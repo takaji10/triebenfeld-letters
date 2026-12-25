@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: III. HA MdA, III. Nr. 12368 added (not yet published)
+
+The third volume of the Miączyńska claim file, 1834-1836: 30 documents on 119 page parts, with English, summaries in
+both languages, the holding's page, 16 people, two timeline events. It shows that the Polish treasury settled with the
+banker Weigel on 25 July 1832: the era pages, the timeline and the page of Nr. 12367, which said payment was unknown,
+are corrected.
+
 ## 2026-12-25: Oe 1 Bü 9454, doubtful readings settled
 
 The editor answered 33 rows of the sheet of doubtful readings; 24 further rows and all the doubtful names were read

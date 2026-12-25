@@ -469,8 +469,8 @@ finally in 1826, and those of the Lichnowski brothers and of Grotowski's widow i
 ([the judgment of 1827]({{ '/documents/iiihamdaiiinr12366/5/' | relative_url }})). Prussia
 protested on Weigel's behalf for years, in St Petersburg and at Warsaw, and the Kingdom's
 Council of State was still weighing the question in 1834
-([the report of 1834]({{ '/documents/agad118501169/1/' | relative_url }})); whether Weigel was
-ever paid is not known. That story belongs to the next era,
+([the report of 1834]({{ '/documents/agad118501169/1/' | relative_url }})); the Polish treasury took over Weigel's claim and paid him by a settlement of 1832
+([the Commission's letter]({{ '/documents/iiihamdaiiinr12368/16/' | relative_url }})). That story belongs to the next era,
 [the Miączyńska restitution]({{ '/eras/restitution/' | relative_url }}).
 
 The same argument was turned against the settlers a generation later. In 1859 the colonists

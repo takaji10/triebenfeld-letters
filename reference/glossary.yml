@@ -2705,6 +2705,65 @@ entries:
     (the Ląd copy-book and the Kodeks Dyplomatyczny Wielkopolski, documents 15 and 24); not yet checked against a reference work'
 
 excluded:
+  - {word: "Juli", reason: "the month after a day; plain (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Anl", reason: "Anlage (enclosure) after a figure in an office note; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Residuum", reason: "the remainder (of a purchase price); translated in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "eod.", reason: "eodem, the same day, in datelines; rendered in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Th.", reason: "Theil, part (of the Allgemeines Landrecht); written out in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Directorium", reason: "the board of an office; translated in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Kön.", reason: "königlich, royal, abbreviated; written out in the English (III. HA MdA, III. Nr. 12368)"}
+
+  - {word: "after a figure: B", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "a.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "regierungs", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "B.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "e.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "A.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "angelegenheiten", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "kenntniß", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "liquidations", reason: "liquidation (of an estate among creditors), an English word (III. HA MdA, III. Nr. 12368)"}
+  - {word: "after a figure: April", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "akten", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "K.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "rathe", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "hohenloheschen", reason: "the adjective from the name Hohenlohe (III. HA MdA, III. Nr. 12368)"}
+  - {word: "u.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "renten", reason: "annuities, plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "unt.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Min.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "genen", reason: "a fragment of a word broken at a line end (III. HA MdA, III. Nr. 12368)"}
+  - {word: "administra", reason: "a fragment of a word broken at a line end (III. HA MdA, III. Nr. 12368)"}
+  - {word: "mitzutheilen", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "mittelst", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "sämmtlichen", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "ergiebt", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "tions", reason: "a fragment of a word broken at a line end (III. HA MdA, III. Nr. 12368)"}
+  - {word: "etwanigen", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "deposito", reason: "Latin legal form, in deposit; translated in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "urtel", reason: "Urteil (judgment) in the older spelling (III. HA MdA, III. Nr. 12368)"}
+  - {word: "g.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "after a figure: pro", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Poln.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "prozeße", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "denenselben", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "frühern", reason: "ordinary German in the spelling of the day; plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "oehringen", reason: "a place in the title Hohenlohe-Oehringen (III. HA MdA, III. Nr. 12368)"}
+  - {word: "fidei", reason: "part of Fideicommiss (family entail), translated in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "locatoria", reason: "the judgment ranking creditors in a liquidation; rendered ranking judgment in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "instruction", reason: "the pleading stage of a suit; rendered pleadings or examination in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "biger", reason: "a fragment of a word broken at a line end (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Gf.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "F.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Exc.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "R.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Gen.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "after a figure: Juny", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Mts.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Js.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "Ludw.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "ausw.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "L.", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
+  - {word: "sgr", reason: "an abbreviation in an office note or a dateline; written out or plain in the English (III. HA MdA, III. Nr. 12368)"}
   - {word: "folgl.", reason: "folglich (consequently) abbreviated (folgl. gewönne das Cap., Oe 1 Bü 9454); an adverb, plain in the English"}
   - {word: "sg", reason: "Silbergroschen abbreviated after a figure (den Rth zu 45 sg., 173 rt 6 sg. Muenze, Oe 1 Bü 9454); a coin, plain in the English; an entry of its own is not yet written"}
   - {word: "Ct.", reason: "Centner or centum abbreviated (300 Ct Staab Eysen, Oe 1 Bü 9454, 54; 600 Ct. Eysen, 56; zu 5. pr Ct. gerechnet, per cent); in full in the English"}

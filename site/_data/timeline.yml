@@ -1132,7 +1132,7 @@
   when: March 1832
   era: restitution
   title: Trąbczyn is to be valued again after the rising
-  note: 'After the November Uprising the claim is taken up again. A commissioner of the state domains is charged with valuing Trąbczyn, and the president of the Bank of Poland with settling it. The scans end here, and do not show whether Weigel was ever paid.'
+  note: 'After the November Uprising the claim is taken up again. A commissioner of the state domains is charged with valuing Trąbczyn, and the president of the Bank of Poland with settling it. The Polish treasury settled with Weigel on 25 July 1832.'
   sources:
   - text: the second volume of the file
     url: /documents/iiihamdaiiinr12367/8/
@@ -1140,7 +1140,21 @@
   kind: political
   when_de: März 1832
   title_de: Trąbczyn soll nach dem Aufstand erneut geschätzt werden
-  note_de: 'Nach dem Novemberaufstand wird die Forderung wieder aufgenommen. Ein Kommissar der Staatsdomänen wird mit der Schätzung Trąbczyns beauftragt, der Präsident der Bank von Polen mit der Regelung. Hier enden die Aufnahmen; sie zeigen nicht, ob Weigel je bezahlt wurde.'
+  note_de: 'Nach dem Novemberaufstand wird die Forderung wieder aufgenommen. Ein Kommissar der Staatsdomänen wird mit der Schätzung Trąbczyns beauftragt, der Präsident der Bank von Polen mit der Regelung. Am 25. Juli 1832 verglich sich der polnische Schatz mit Weigel.'
+- date: '1832-07-25'
+  id: 1832-the-polish-treasury-takes-over-weigels-claim
+  when: 25 July 1832
+  era: restitution
+  title: The Polish treasury takes over Weigel's claim
+  note: By a settlement between Weigel and the president of the Bank of Poland the treasury of the Kingdom acquires Weigel's claim of 180,000 złoty and pays Weigel.
+  sources:
+  - text: the Commission of Finance's letter of 1835
+    url: /documents/iiihamdaiiinr12368/16/
+    text_de: das Schreiben der Finanzkommission von 1835
+  kind: estate
+  when_de: 25. Juli 1832
+  title_de: Der polnische Schatz übernimmt Weigels Forderung
+  note_de: Durch einen Vergleich zwischen Weigel und dem Präsidenten der Bank von Polen erwirbt der Schatz des Königreichs Weigels Forderung von 180.000 Gulden polnisch und bezahlt Weigel.
 - date: '1834-10-28'
   id: 1834-the-conflict-is-advised-away
   when: 28 October 1834
@@ -1155,6 +1169,20 @@
   when_de: 28. Oktober 1834
   title_de: Der Konflikt wird abgewiesen
   note_de: 'Die Instruktionskommission des Staatsrats berichtet, ein Kompetenzkonflikt habe nicht bestanden und bestehe nicht, denn der Rekurs sei in der Sache eine Kassationsbeschwerde, als deren Gericht der Staatsrat nach seiner Organisation nicht gilt, und das Begehren sei als auf keinem Rechtssatz beruhend abzuweisen.'
+- date: '1835-06-15'
+  id: 1835-the-tsar-upholds-the-debts-on-trabczyn
+  when: 15 June 1835
+  era: restitution
+  title: The Tsar upholds the debts on Trąbczyn
+  note: Nicholas I rules that the decree of 1807 took from Prince Hohenlohe-Ingelfingen only the ownership of the estates. Debts entered in good faith after the confiscation stand and are to be paid by the present owner, but mortgages already finally marked for deletion stay deleted.
+  sources:
+  - text: the decree, in the consul's report
+    url: /documents/iiihamdaiiinr12368/12/
+    text_de: die Verordnung, im Bericht des Konsuls
+  kind: political
+  when_de: 15. Juni 1835
+  title_de: Der Zar hält die Schulden auf Trąbczyn aufrecht
+  note_de: Nikolaus I. bestimmt, das Dekret von 1807 habe dem Fürsten Hohenlohe-Ingelfingen nur das Eigentum an den Gütern entzogen. Die nach der Konfiskation in gutem Glauben eingetragenen Schulden bleiben bestehen und sind von der jetzigen Eigentümerin zu bezahlen; bereits rechtskräftig zur Löschung erkannte Hypotheken bleiben gelöscht.
 
 # --- The colonists' land and forest rights ---
 - date: '1840-07-29'

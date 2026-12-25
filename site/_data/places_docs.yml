@@ -555,7 +555,7 @@ jeziorko:
   span: ''
   letters: []
 kalisz:
-  docs: 159
+  docs: 164
   span: 1280–1897
   letters:
   - id: '6'
@@ -1298,11 +1298,36 @@ kalisz:
     url: /documents/iiihamdaiiinr12366/5/
     unit_label: III. HA MdA, III. Nr. 12366
     n: 3
+  - id: '5'
+    uid: iiihamdaiiinr12368-5
+    url: /documents/iiihamdaiiinr12368/5/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '1'
     uid: agad118501169-1
     url: /documents/agad118501169/1/
     unit_label: AGAD 1/185/0/1/169
     n: 14
+  - id: '10'
+    uid: iiihamdaiiinr12368-10
+    url: /documents/iiihamdaiiinr12368/10/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '11'
+    uid: iiihamdaiiinr12368-11
+    url: /documents/iiihamdaiiinr12368/11/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '1'
     uid: app539680783-1
     url: /documents/app539680783/1/
@@ -4301,7 +4326,7 @@ tarszewo-mlyn:
   span: ''
   letters: []
 trabczyn:
-  docs: 261
+  docs: 277
   span: 1240–1936
   letters:
   - id: '2'
@@ -5535,10 +5560,90 @@ trabczyn:
     unit_label: III. HA MdA, III. Nr. 12367
     n: 1
   - id: '1'
+    uid: iiihamdaiiinr12368-1
+    url: /documents/iiihamdaiiinr12368/1/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '2'
+    uid: iiihamdaiiinr12368-2
+    url: /documents/iiihamdaiiinr12368/2/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '3'
+    uid: iiihamdaiiinr12368-3
+    url: /documents/iiihamdaiiinr12368/3/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '6'
+    uid: iiihamdaiiinr12368-6
+    url: /documents/iiihamdaiiinr12368/6/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '1'
     uid: agad118501169-1
     url: /documents/agad118501169/1/
     unit_label: AGAD 1/185/0/1/169
     n: 15
+  - id: '8'
+    uid: iiihamdaiiinr12368-8
+    url: /documents/iiihamdaiiinr12368/8/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '9'
+    uid: iiihamdaiiinr12368-9
+    url: /documents/iiihamdaiiinr12368/9/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '11'
+    uid: iiihamdaiiinr12368-11
+    url: /documents/iiihamdaiiinr12368/11/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 7
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 4
+  - id: '14'
+    uid: iiihamdaiiinr12368-14
+    url: /documents/iiihamdaiiinr12368/14/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 6
+  - id: '15'
+    uid: iiihamdaiiinr12368-15
+    url: /documents/iiihamdaiiinr12368/15/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 4
+  - id: '18'
+    uid: iiihamdaiiinr12368-18
+    url: /documents/iiihamdaiiinr12368/18/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '17'
+    uid: iiihamdaiiinr12368-17
+    url: /documents/iiihamdaiiinr12368/17/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
+  - id: '21'
+    uid: iiihamdaiiinr12368-21
+    url: /documents/iiihamdaiiinr12368/21/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '1'
     uid: app539680783-1
     url: /documents/app539680783/1/
@@ -6293,7 +6398,7 @@ batkowo:
     unit_label: HZAN Oe 1 U 199
     n: 2
 berlin:
-  docs: 246
+  docs: 269
   span: 1794–1936
   letters:
   - id: '13'
@@ -7512,10 +7617,125 @@ berlin:
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
   - id: '1'
+    uid: iiihamdaiiinr12368-1
+    url: /documents/iiihamdaiiinr12368/1/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '2'
+    uid: iiihamdaiiinr12368-2
+    url: /documents/iiihamdaiiinr12368/2/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '3'
+    uid: iiihamdaiiinr12368-3
+    url: /documents/iiihamdaiiinr12368/3/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '4'
+    uid: iiihamdaiiinr12368-4
+    url: /documents/iiihamdaiiinr12368/4/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '6'
+    uid: iiihamdaiiinr12368-6
+    url: /documents/iiihamdaiiinr12368/6/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '7'
+    uid: iiihamdaiiinr12368-7
+    url: /documents/iiihamdaiiinr12368/7/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '1'
     uid: agad118501169-1
     url: /documents/agad118501169/1/
     unit_label: AGAD 1/185/0/1/169
     n: 2
+  - id: '8'
+    uid: iiihamdaiiinr12368-8
+    url: /documents/iiihamdaiiinr12368/8/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '9'
+    uid: iiihamdaiiinr12368-9
+    url: /documents/iiihamdaiiinr12368/9/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '11'
+    uid: iiihamdaiiinr12368-11
+    url: /documents/iiihamdaiiinr12368/11/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '18'
+    uid: iiihamdaiiinr12368-18
+    url: /documents/iiihamdaiiinr12368/18/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '17'
+    uid: iiihamdaiiinr12368-17
+    url: /documents/iiihamdaiiinr12368/17/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '19'
+    uid: iiihamdaiiinr12368-19
+    url: /documents/iiihamdaiiinr12368/19/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 7
+  - id: '28'
+    uid: iiihamdaiiinr12368-28
+    url: /documents/iiihamdaiiinr12368/28/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '22'
+    uid: iiihamdaiiinr12368-22
+    url: /documents/iiihamdaiiinr12368/22/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '21'
+    uid: iiihamdaiiinr12368-21
+    url: /documents/iiihamdaiiinr12368/21/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '30'
+    uid: iiihamdaiiinr12368-30
+    url: /documents/iiihamdaiiinr12368/30/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '2'
     uid: app539680669-2
     url: /documents/app539680669/2/
@@ -7790,8 +8010,8 @@ bologna:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 boronow:
-  docs: 2
-  span: 1805–1815
+  docs: 3
+  span: 1805–1836
   letters:
   - id: '1'
     uid: oe1u199-1
@@ -7803,6 +8023,11 @@ boronow:
     url: /documents/oe1bu9454/264/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
 bruenn:
   docs: 1
   span: '1815'
@@ -7813,8 +8038,8 @@ bruenn:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 brieg:
-  docs: 19
-  span: 1802–1815
+  docs: 31
+  span: 1802–1836
   letters:
   - id: '114'
     uid: oe1bu9454-114
@@ -7906,6 +8131,66 @@ brieg:
     url: /documents/oe1bu9454/6/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '1'
+    uid: iiihamdaiiinr12368-1
+    url: /documents/iiihamdaiiinr12368/1/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '2'
+    uid: iiihamdaiiinr12368-2
+    url: /documents/iiihamdaiiinr12368/2/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '3'
+    uid: iiihamdaiiinr12368-3
+    url: /documents/iiihamdaiiinr12368/3/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '4'
+    uid: iiihamdaiiinr12368-4
+    url: /documents/iiihamdaiiinr12368/4/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '5'
+    uid: iiihamdaiiinr12368-5
+    url: /documents/iiihamdaiiinr12368/5/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '7'
+    uid: iiihamdaiiinr12368-7
+    url: /documents/iiihamdaiiinr12368/7/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '9'
+    uid: iiihamdaiiinr12368-9
+    url: /documents/iiihamdaiiinr12368/9/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '10'
+    uid: iiihamdaiiinr12368-10
+    url: /documents/iiihamdaiiinr12368/10/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '14'
+    uid: iiihamdaiiinr12368-14
+    url: /documents/iiihamdaiiinr12368/14/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '15'
+    uid: iiihamdaiiinr12368-15
+    url: /documents/iiihamdaiiinr12368/15/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
   - id: '303'
     uid: oe1bu9454-303
     url: /documents/oe1bu9454/303/
@@ -8185,8 +8470,8 @@ dormowo:
     unit_label: Oe 1 Bü 14525
     n: 1
 dresden:
-  docs: 33
-  span: 1796–1827
+  docs: 34
+  span: 1796–1836
   letters:
   - id: '5'
     uid: ihagrrep7cnr1413-5
@@ -8348,6 +8633,11 @@ dresden:
     url: /documents/iiihamdaiiinr12366/5/
     unit_label: III. HA MdA, III. Nr. 12366
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
   - id: '303'
     uid: oe1bu9454-303
     url: /documents/oe1bu9454/303/
@@ -8726,13 +9016,18 @@ glogau:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 leobschuetz:
-  docs: 1
-  span: '1810'
+  docs: 2
+  span: 1810–1836
   letters:
   - id: '195'
     uid: oe1bu9454-195
     url: /documents/oe1bu9454/195/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 gola:
   docs: 1
@@ -8905,8 +9200,8 @@ holland:
     unit_label: APP 53/968/0/-/782
     n: 1
 ingelfingen:
-  docs: 6
-  span: 1798–1815
+  docs: 10
+  span: 1798–1836
   letters:
   - id: '90'
     uid: oe1bu9454-90
@@ -8937,6 +9232,26 @@ ingelfingen:
     uid: oe1bu9454-292
     url: /documents/oe1bu9454/292/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '28'
+    uid: iiihamdaiiinr12368-28
+    url: /documents/iiihamdaiiinr12368/28/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 italien:
   docs: 15
@@ -9402,13 +9717,18 @@ unruhstadt:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 karlsruhe:
-  docs: 2
-  span: '1815'
+  docs: 3
+  span: 1815–1836
   letters:
   - id: '2'
     uid: oe1bu9454-2
     url: /documents/oe1bu9454/2/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
   - id: '303'
     uid: oe1bu9454-303
@@ -9458,8 +9778,8 @@ kiew:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kirchberg:
-  docs: 4
-  span: 1805–1815
+  docs: 5
+  span: 1805–1836
   letters:
   - id: '176'
     uid: oe1bu9454-176
@@ -9480,6 +9800,11 @@ kirchberg:
     uid: oe1bu9454-282
     url: /documents/oe1bu9454/282/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '23'
+    uid: iiihamdaiiinr12368-23
+    url: /documents/iiihamdaiiinr12368/23/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 klunowo:
   docs: 1
@@ -10265,8 +10590,8 @@ konty:
     unit_label: Oe 1 Bü 14525
     n: 1
 koschentin:
-  docs: 24
-  span: 1804–1815
+  docs: 25
+  span: 1804–1836
   letters:
   - id: '131'
     uid: oe1bu9454-131
@@ -10388,9 +10713,14 @@ koschentin:
     url: /documents/oe1bu9454/280/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
 cosel:
-  docs: 6
-  span: 1809–1812
+  docs: 7
+  span: 1809–1836
   letters:
   - id: '54'
     uid: oe1bu9454-54
@@ -10421,6 +10751,11 @@ cosel:
     uid: oe1bu9454-73
     url: /documents/oe1bu9454/73/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 krolikower-hollaend:
   docs: 0
@@ -10693,13 +11028,28 @@ lille:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 luebliniz:
-  docs: 1
-  span: '1809'
+  docs: 4
+  span: 1809–1835
   letters:
   - id: '57'
     uid: oe1bu9454-57
     url: /documents/oe1bu9454/57/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '8'
+    uid: iiihamdaiiinr12368-8
+    url: /documents/iiihamdaiiinr12368/8/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 lyon:
   docs: 3
@@ -11087,8 +11437,8 @@ miedzibor:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 miedzyrzecz:
-  docs: 12
-  span: 1794–1819
+  docs: 13
+  span: 1794–1836
   letters:
   - id: '13'
     uid: oe1bu14525-13
@@ -11150,6 +11500,11 @@ miedzyrzecz:
     url: /documents/iiihamdaiiinr12366/1/
     unit_label: III. HA MdA, III. Nr. 12366
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 mollna:
   docs: 1
   span: '1810'
@@ -11207,8 +11562,8 @@ neuchatel:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 neuenstein:
-  docs: 4
-  span: 1805–1815
+  docs: 5
+  span: 1805–1836
   letters:
   - id: '176'
     uid: oe1bu9454-176
@@ -11229,6 +11584,11 @@ neuenstein:
     uid: oe1bu9454-292
     url: /documents/oe1bu9454/292/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '28'
+    uid: iiihamdaiiinr12368-28
+    url: /documents/iiihamdaiiinr12368/28/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 neustadt:
   docs: 2
@@ -11342,8 +11702,8 @@ ofen:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 oehringen:
-  docs: 22
-  span: 1799–1820
+  docs: 25
+  span: 1799–1836
   letters:
   - id: '96'
     uid: oe1bu9454-96
@@ -11455,18 +11815,38 @@ oehringen:
     url: /documents/iiihamdaiiinr12765/22/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '23'
+    uid: iiihamdaiiinr12368-23
+    url: /documents/iiihamdaiiinr12368/23/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 olszyna:
-  docs: 1
-  span: '1805'
+  docs: 2
+  span: 1805–1836
   letters:
   - id: '1'
     uid: oe1u199-1
     url: /documents/oe1u199/1/
     unit_label: HZAN Oe 1 U 199
     n: 4
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 oppeln:
-  docs: 5
-  span: 1809–1820
+  docs: 8
+  span: 1809–1836
   letters:
   - id: '44'
     uid: oe1bu9454-44
@@ -11492,6 +11872,21 @@ oppeln:
     uid: iiihamdaiiinr12765-23
     url: /documents/iiihamdaiiinr12765/23/
     unit_label: III. HA MdA, III Nr. 12765
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '15'
+    uid: iiihamdaiiinr12368-15
+    url: /documents/iiihamdaiiinr12368/15/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 oporowo:
   docs: 1
@@ -11545,8 +11940,8 @@ ostrow:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 paris:
-  docs: 23
-  span: 1804–1815
+  docs: 24
+  span: 1804–1836
   letters:
   - id: '136'
     uid: oe1bu9454-136
@@ -11662,6 +12057,11 @@ paris:
     uid: oe1bu9454-297
     url: /documents/oe1bu9454/297/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 pawlow:
   docs: 14
@@ -11907,7 +12307,7 @@ potsdam:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 posen:
-  docs: 101
+  docs: 102
   span: 1362–1936
   letters:
   - id: '4'
@@ -12410,6 +12810,11 @@ posen:
     url: /documents/agad118501169/1/
     unit_label: AGAD 1/185/0/1/169
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
   - id: '2'
     uid: app539680669-2
     url: /documents/app539680669/2/
@@ -12478,8 +12883,8 @@ prusinowo:
     unit_label: AGAD 1/169/0/1/1745
     n: 1
 betsche:
-  docs: 63
-  span: 1797–1816
+  docs: 65
+  span: 1797–1836
   letters:
   - id: '10'
     uid: oe1bu14525-10
@@ -12796,6 +13201,16 @@ betsche:
     url: /documents/oe1bu9454/301/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '23'
+    uid: iiihamdaiiinr12368-23
+    url: /documents/iiihamdaiiinr12368/23/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 radolin:
   docs: 3
   span: 1784–1797
@@ -12835,7 +13250,7 @@ ruschinowitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 russland:
-  docs: 36
+  docs: 39
   span: 1798–1936
   letters:
   - id: '84'
@@ -13008,6 +13423,21 @@ russland:
     url: /documents/iiihamdaiiinr12765/24/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '14'
+    uid: iiihamdaiiinr12368-14
+    url: /documents/iiihamdaiiinr12368/14/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '17'
+    uid: iiihamdaiiinr12368-17
+    url: /documents/iiihamdaiiinr12368/17/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '1'
     uid: app539680669-1
     url: /documents/app539680669/1/
@@ -13072,8 +13502,8 @@ rzgow:
     unit_label: Oe 1 Bü 14525
     n: 5
 sachsen:
-  docs: 24
-  span: 1808–1815
+  docs: 25
+  span: 1808–1836
   letters:
   - id: '40'
     uid: oe1bu9454-40
@@ -13195,8 +13625,13 @@ sachsen:
     url: /documents/oe1bu9454/287/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '28'
+    uid: iiihamdaiiinr12368-28
+    url: /documents/iiihamdaiiinr12368/28/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 schlesien:
-  docs: 28
+  docs: 33
   span: 1799–1936
   letters:
   - id: '97'
@@ -13333,6 +13768,31 @@ schlesien:
     uid: iiihamdaiiinr12765-24
     url: /documents/iiihamdaiiinr12765/24/
     unit_label: III. HA MdA, III Nr. 12765
+    n: 1
+  - id: '2'
+    uid: iiihamdaiiinr12368-2
+    url: /documents/iiihamdaiiinr12368/2/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '7'
+    uid: iiihamdaiiinr12368-7
+    url: /documents/iiihamdaiiinr12368/7/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '9'
+    uid: iiihamdaiiinr12368-9
+    url: /documents/iiihamdaiiinr12368/9/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
   - id: '1'
     uid: app539680669-1
@@ -13780,8 +14240,8 @@ sommerfeld:
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
 st-petersburg:
-  docs: 19
-  span: 1798–1827
+  docs: 20
+  span: 1798–1835
   letters:
   - id: '83'
     uid: oe1bu9454-83
@@ -13877,6 +14337,11 @@ st-petersburg:
     uid: iiihamdaiiinr12366-4
     url: /documents/iiihamdaiiinr12366/4/
     unit_label: III. HA MdA, III. Nr. 12366
+    n: 1
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 stara-kuznia:
   docs: 1
@@ -13991,8 +14456,8 @@ stolun:
     unit_label: Oe 1 Bü 14526
     n: 6
 strelitz:
-  docs: 4
-  span: 1805–1815
+  docs: 5
+  span: 1805–1836
   letters:
   - id: '162'
     uid: oe1bu9454-162
@@ -14014,9 +14479,14 @@ strelitz:
     url: /documents/oe1bu9454/298/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 suedpreussen:
-  docs: 47
-  span: 1794–1819
+  docs: 48
+  span: 1794–1836
   letters:
   - id: '13'
     uid: oe1bu14525-13
@@ -14252,6 +14722,11 @@ suedpreussen:
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
     unit_label: III. HA MdA, III. Nr. 12366
+    n: 1
+  - id: '28'
+    uid: iiihamdaiiinr12368-28
+    url: /documents/iiihamdaiiinr12368/28/
+    unit_label: III. HA MdA, III. Nr. 12368
     n: 1
 swiecia:
   docs: 35
@@ -14496,8 +14971,8 @@ szarcz:
     unit_label: Oe 1 Bü 14526
     n: 5
 stettin:
-  docs: 6
-  span: 1802–1809
+  docs: 7
+  span: 1802–1836
   letters:
   - id: '7'
     uid: oe1bu14525-7
@@ -14529,15 +15004,25 @@ stettin:
     url: /documents/oe1bu9454/56/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 szczytniki:
-  docs: 2
-  span: '1805'
+  docs: 3
+  span: 1805–1836
   letters:
   - id: '1'
     uid: oe1u199-1
     url: /documents/oe1u199/1/
     unit_label: HZAN Oe 1 U 199
     n: 6
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '303'
     uid: oe1bu9454-303
     url: /documents/oe1bu9454/303/
@@ -14978,7 +15463,7 @@ venedig:
     unit_label: III. HA MdA, III. Nr. 12366
     n: 3
 warschau:
-  docs: 79
+  docs: 100
   span: 1241–1882
   letters:
   - id: '22'
@@ -15352,10 +15837,115 @@ warschau:
     unit_label: III. HA MdA, III. Nr. 12367
     n: 1
   - id: '1'
+    uid: iiihamdaiiinr12368-1
+    url: /documents/iiihamdaiiinr12368/1/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '2'
+    uid: iiihamdaiiinr12368-2
+    url: /documents/iiihamdaiiinr12368/2/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '3'
+    uid: iiihamdaiiinr12368-3
+    url: /documents/iiihamdaiiinr12368/3/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '4'
+    uid: iiihamdaiiinr12368-4
+    url: /documents/iiihamdaiiinr12368/4/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '5'
+    uid: iiihamdaiiinr12368-5
+    url: /documents/iiihamdaiiinr12368/5/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 4
+  - id: '6'
+    uid: iiihamdaiiinr12368-6
+    url: /documents/iiihamdaiiinr12368/6/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '7'
+    uid: iiihamdaiiinr12368-7
+    url: /documents/iiihamdaiiinr12368/7/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '1'
     uid: agad118501169-1
     url: /documents/agad118501169/1/
     unit_label: AGAD 1/185/0/1/169
     n: 3
+  - id: '8'
+    uid: iiihamdaiiinr12368-8
+    url: /documents/iiihamdaiiinr12368/8/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '10'
+    uid: iiihamdaiiinr12368-10
+    url: /documents/iiihamdaiiinr12368/10/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '11'
+    uid: iiihamdaiiinr12368-11
+    url: /documents/iiihamdaiiinr12368/11/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 4
+  - id: '12'
+    uid: iiihamdaiiinr12368-12
+    url: /documents/iiihamdaiiinr12368/12/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
+  - id: '13'
+    uid: iiihamdaiiinr12368-13
+    url: /documents/iiihamdaiiinr12368/13/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '14'
+    uid: iiihamdaiiinr12368-14
+    url: /documents/iiihamdaiiinr12368/14/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
+  - id: '15'
+    uid: iiihamdaiiinr12368-15
+    url: /documents/iiihamdaiiinr12368/15/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 3
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '17'
+    uid: iiihamdaiiinr12368-17
+    url: /documents/iiihamdaiiinr12368/17/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '19'
+    uid: iiihamdaiiinr12368-19
+    url: /documents/iiihamdaiiinr12368/19/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '21'
+    uid: iiihamdaiiinr12368-21
+    url: /documents/iiihamdaiiinr12368/21/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '30'
+    uid: iiihamdaiiinr12368-30
+    url: /documents/iiihamdaiiinr12368/30/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '6'
     uid: apl399801333-6
     url: /documents/apl399801333/6/
@@ -15443,8 +16033,8 @@ wielun:
     unit_label: APP 53/968/0/-/545
     n: 1
 wien:
-  docs: 78
-  span: 1799–1815
+  docs: 79
+  span: 1799–1836
   letters:
   - id: '98'
     uid: oe1bu9454-98
@@ -15836,6 +16426,11 @@ wien:
     url: /documents/oe1bu9454/298/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
 wieniec:
   docs: 16
   span: 1797–1815
@@ -16114,7 +16709,7 @@ konstadt:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 breslau:
-  docs: 159
+  docs: 165
   span: 1796–1936
   letters:
   - id: '39'
@@ -16892,6 +17487,36 @@ breslau:
     url: /documents/iiihamdaiiinr12367/10/
     unit_label: III. HA MdA, III. Nr. 12367
     n: 1
+  - id: '16'
+    uid: iiihamdaiiinr12368-16
+    url: /documents/iiihamdaiiinr12368/16/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '17'
+    uid: iiihamdaiiinr12368-17
+    url: /documents/iiihamdaiiinr12368/17/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '24'
+    uid: iiihamdaiiinr12368-24
+    url: /documents/iiihamdaiiinr12368/24/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
+  - id: '25'
+    uid: iiihamdaiiinr12368-25
+    url: /documents/iiihamdaiiinr12368/25/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 29
+  - id: '27'
+    uid: iiihamdaiiinr12368-27
+    url: /documents/iiihamdaiiinr12368/27/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
+  - id: '29'
+    uid: iiihamdaiiinr12368-29
+    url: /documents/iiihamdaiiinr12368/29/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 1
   - id: '1'
     uid: app539680669-1
     url: /documents/app539680669/1/
@@ -16913,8 +17538,8 @@ breslau:
     unit_label: HZAN Oe 1 Bü 9454
     n: 8
 wuerttemberg:
-  docs: 27
-  span: 1806–1820
+  docs: 28
+  span: 1806–1836
   letters:
   - id: '185'
     uid: oe1bu9454-185
@@ -17051,6 +17676,11 @@ wuerttemberg:
     url: /documents/iiihamdaiiinr12765/24/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '20'
+    uid: iiihamdaiiinr12368-20
+    url: /documents/iiihamdaiiinr12368/20/
+    unit_label: III. HA MdA, III. Nr. 12368
+    n: 2
 frankenstein:
   docs: 1
   span: '1813'

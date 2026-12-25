@@ -1,0 +1,78 @@
+# One archival unit. See units/iiihamdaiiinr12367/unit.yml for the fields.
+# archive_title is the heading on the cover (the editor, 2026-12-25: "Cover
+# heading for now"); the catalogue title and link are still to come.
+slug: iiihamdaiiinr12368
+ref: III. HA MdA, III. Nr. 12368
+archive: Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)
+title: 'The third volume of the Prussian foreign ministry''s file on Countess Michalina Miączyńska, 1834
+  to 1836: the suit of the Lichnowski brothers over 42,000 thalers lent on Trąbczyn, which a decree of
+  the Tsar of June 1835 decides in their favour, and the Polish treasury''s plan to recover 180,000 złoty
+  from the heirs of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.'
+title_de: 'Der dritte Band der Akte des preußischen Außenministeriums über die Gräfin Michalina Miączyńska,
+  1834 bis 1836: der Prozess der Gebrüder von Lichnowski um 42.000 Taler, die sie auf Trąbczyn geliehen
+  hatten und den ein Erlass des Zaren vom Juni 1835 zu ihren Gunsten entscheidet, und die Absicht der
+  polnischen Staatskasse, sich 180.000 Złoty von den Erben des Fürsten Friedrich Ludwig zu Hohenlohe-Ingelfingen
+  zurückzuholen.'
+archive_title: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
+  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
+  der Gebrüder von Lichnowski. Vol. III'
+card_title: File on the compensation claim of Frau von Miączyńska, née von Prusimska, the claim of Weigel
+  against her and that of the Lichnowski brothers, Vol. III
+card_title_de: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
+  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
+  der Gebrüder von Lichnowski. Vol. III'
+short_title: Claims against Miączyńska, Vol. 3
+short_title_de: Forderungen an Miączyńska, Bd. 3
+full_title: File of the Ministry of Foreign Affairs on the compensation claim of Frau von Miączyńska,
+  née von Prusimska, and the claim of Weigel against her, likewise of the Lichnowski brothers, Vol. III
+full_title_de: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
+  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
+  der Gebrüder von Lichnowski. Vol. III'
+original_title: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
+  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
+  der Gebrüder von Lichnowski. Vol. III'
+original_title_card: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
+  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
+  der Gebrüder von Lichnowski. Vol. III'
+types:
+- government-files
+- correspondence
+languages:
+- de
+date_span: 1834-1836
+status: translated
+published_tag: ""
+era: restitution
+repository: gstapk-berlin
+scans:
+  raw_dir: C:/Users/Tersnaus/Downloads/74416_Lacko/III_HA_MdA_III_Nr_12368
+  raw_glob: III_HA_MdA_III_Nr_12368_*.jpg
+  ascii_prefix: III_HA_MdA_III_Nr_12368
+corpus: corpus.txt
+description: The third volume of the Prussian Ministry of Foreign Affairs' file on the claims against
+  Countess Michalina Miączyńska, owner of the Trąbczyn estates in the Kingdom of Poland, 1834 to 1836.
+  Two brothers von Lichnowsky at Brieg are suing her for 42,000 thalers secured on the estates; the Prussian
+  consul general at Warsaw, Niederstetter, reports on the suit, and the ministry drafts its answers. A
+  decree of the Tsar of 3/15 June 1835 orders that debts entered on the estates stand. The Polish treasury,
+  which had paid the banker Weigel for his struck-out mortgage, asks who the heirs of Prince Friedrich
+  Ludwig of Hohenlohe-Ingelfingen are, and the court at Ratibor reports on the Prince's insolvent estate,
+  with a list of 135 creditors' cases.
+translation_note: 'A ministry file in German: the consul general''s reports, German translations of Polish
+  letters made at the time, the ministry''s drafts in a hasty hand with their address blocks in the margin
+  and many abbreviations (''p'' and ''pp'' stand for titles left to the fair copy, ''unt. Min.'' for ''unterzeichnete
+  Ministerium'', ''Ew.'' for ''Euer''), court reports from Ratibor with Latin legal terms, and tables
+  of creditors and accounts. ''rt'' is Reichsthaler, ''fl.'' or ''flr.'' Polish gulden (złoty). ''Mäcenas''
+  is the Polish title of an advocate. A word followed by [?] is one the transcriber was unsure of.'
+prepared:
+  transcription:
+  - t-claude-scans
+  - en: Each page was read twice, separately, and the differences were settled on the page image. The
+      ministry's drafts are written in a quick hand full of abbreviations and deletions; struck-out words
+      are left out, and a word that stays uncertain is marked [?].
+    de: Jede Seite wurde zweimal getrennt gelesen, und die Abweichungen wurden am Seitenbild entschieden.
+      Die Konzepte des Ministeriums sind in rascher Schrift mit vielen Kürzeln und Streichungen geschrieben;
+      Gestrichenes ist weggelassen, ein unsicher gebliebenes Wort trägt [?].
+  translation:
+  - l-claude
+  - l-auto-check
+  - s-claude

@@ -1,0 +1,70 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 3
+  en: |-
+    The Finance Commission here has now urgently renewed with me its request to be given fuller information about the Prince Hohenlohe-Ingelfingen or his heirs, for the purpose of pursuing a capital of 180,000 Polish złoty on the Trąbczyn estates which it acquired from the banker Weigel.
+
+    I therefore permit myself, with reference to my last report in the matter of the 31st of December of last year, most obediently to beg a Royal High Ministry to be so good as to furnish me with further instructions in this regard.
+
+    Warsaw, the 30th of April 1836. Niederstetter
+
+    To a Royal High Ministry of Foreign Affairs
+
+    in
+
+    Berlin.
+
+    [Written by the receiving office:]
+
+    e. a. Vol. II No. 3374 is in the Privy Chancery. N. 3783 B p d 6 Mai 1836
+
+    D. To the files, since the application has been disposed of by the decision stated at Nr. 3374. B. Berlin, 6. Mai 1836. [uncertain: Eich…]
+
+    Pf.
+
+    [illegible]
+
+    3047.
+
+    v. Miączyńska. [uncertain: Interess:] Poland.
+
+    23.
+  names:
+  - de: Hohenlohe-Ingelfingen
+    en: Hohenlohe-Ingelfingen
+    kind: person
+  - de: Weigel
+    en: Weigel
+    kind: person
+  - de: Trąpczyn
+    en: Trąbczyn
+    kind: place
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Niederstetter
+    en: Niederstetter
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Miączinska
+    en: Miączinska
+    kind: person
+  - de: Polen
+    en: Poland
+    kind: place
+  numbers:
+  - 180,000
+  - '31'
+  - '30'
+  - '1836'
+  - '3374'
+  - '3783'
+  - '6'
+  - '3374'
+  - '6'
+  - '1836'
+  - '3047'
+  - '23'

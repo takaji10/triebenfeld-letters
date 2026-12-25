@@ -1,0 +1,1104 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 0
+  en: |-
+    Register
+    of the special files that were pending in the succession liquidation
+    proceedings of Prince Hohenlohe.
+  names:
+  - de: Hohenlohe
+    en: Hohenlohe
+    kind: person
+  numbers: []
+- page: 2
+  confidence: medium
+  marker_count: 1
+  en: |-
+    No of the spec. files,Names of the claimants,Objectum litis,State of the case.
+    1.,Salary Office of the Oberlandesgericht at Ratibor.,1155 Rthl,the special file was closed on 14/3 21. [uncertain: ab] agnitionem.
+    2.,Louise Lessmann at Stargardt.,200 Rthl cum sua causa.,the pleadings are closed.
+    3.,the Lenz heirs at Wrocław.,"685 Rthl, 1,389 Rthl 76 Rthl and 52 Rthl 10 sgr. respectively",likewise
+    4.,wife of Non-commissioned Officer Leichtner at Wrocław.,2000 Rthl capital and 5. per cent interest since Christmas 1811.,likewise
+    5.,Provisions Master Kobes at Wrocław.,"8000 Rthl and 1,200 Rthl",likewise
+    6.,Major v. Sack at Wrocław,500 Rthl,likewise
+    7.,heirs of Chief Forest Master von Koeckritz,undetermined.,the claimants have reserved their rights for subsequent liquidation.
+    8.,Chief Bailiff Koenig at Paniow.,3000 Rthl,the pleadings are closed.
+    9.,wife of Town Councillor Anders at Karlsruhe.,4000 Rthl.,likewise.
+  names:
+  - de: Louise Lessmann
+    en: Louise Lessmann
+    kind: person
+  - de: Lenz
+    en: Lenz
+    kind: person
+  - de: Leichtner
+    en: Leichtner
+    kind: person
+  - de: Kobes
+    en: Kobes
+    kind: person
+  - de: v. Sack
+    en: v. Sack
+    kind: person
+  - de: Koeckritz
+    en: Koeckritz
+    kind: person
+  - de: Koenig
+    en: Koenig
+    kind: person
+  - de: Anders
+    en: Anders
+    kind: person
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  - de: Stargardt
+    en: Stargardt
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Paniow
+    en: Paniow
+    kind: place
+  - de: Carlsruhe
+    en: Carlsruhe
+    kind: place
+  numbers:
+  - '1'
+  - '1155'
+  - 14/3
+  - '21'
+  - '2'
+  - '200'
+  - '3'
+  - '685'
+  - 1,389
+  - '76'
+  - '52'
+  - '10'
+  - '4'
+  - '2000'
+  - '5'
+  - '1811'
+  - '5'
+  - '8000'
+  - 1,200
+  - '6'
+  - '500'
+  - '7'
+  - '8'
+  - '3000'
+  - '9'
+  - '4000'
+- page: 3
+  confidence: high
+  marker_count: 1
+  en: |-
+    10.,Count v. Pückler of Broslawitz,"9,200 pieces Friedrichs d'or and 28,230 Rthl Courant",the pleadings are closed.
+    11.,the pensioned Chief Forester Krippendorf at Groß Strehlitz,3700 Rthl,likewise
+    12.,wife of House Steward Lombardini at Slawen[uncertain: t]zitz.,5674 Rthl,likewise
+    13.,heirs of the Prince-Bishop v. Hohenlohe,"21,442 Rthl",likewise.
+    14.,heirs of President v. Seydlitz.,30/m. Rthl,likewise.
+    15.,the heirs of Doctor Ruprecht at Wrocław.,9400 Rthl,likewise
+    16.,Privy Councillor Strehlin modo merchant Schwalz at Oettingen.,2666 Rthl 16 ggr.,likewise.
+    17.,curatorship of Merchant Jaeschke.,2672 Rthl 27 sgr.,likewise
+    18.,Tailor Schulz at Wrocław.,315 Rthl.,likewise
+    19.,Chief Customs Cashier Rappart at Achen.,—,waives the claim.
+  names:
+  - de: Pückler
+    en: Pückler
+    kind: person
+  - de: Krippendorf
+    en: Krippendorf
+    kind: person
+  - de: Lombardini
+    en: Lombardini
+    kind: person
+  - de: Hohenlohe
+    en: Hohenlohe
+    kind: person
+  - de: Seydlitz
+    en: Seydlitz
+    kind: person
+  - de: Ruprecht
+    en: Ruprecht
+    kind: person
+  - de: Strehlin
+    en: Strehlin
+    kind: person
+  - de: Schwalz
+    en: Schwalz
+    kind: person
+  - de: Jaeschke
+    en: Jaeschke
+    kind: person
+  - de: Schulz
+    en: Schulz
+    kind: person
+  - de: Rappart
+    en: Rappart
+    kind: person
+  - de: Broslawitz
+    en: Broslawitz
+    kind: place
+  - de: Groß Strehlitz
+    en: Groß Strehlitz
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Oettingen
+    en: Oettingen
+    kind: place
+  - de: Achen
+    en: Achen
+    kind: place
+  numbers:
+  - '10'
+  - 9,200
+  - 28,230
+  - '11'
+  - '3700'
+  - '12'
+  - '5674'
+  - '13'
+  - 21,442
+  - '14'
+  - '30'
+  - '15'
+  - '9400'
+  - '16'
+  - '2666'
+  - '16'
+  - '17'
+  - '2672'
+  - '27'
+  - '18'
+  - '315'
+  - '19'
+- page: 4
+  confidence: high
+  marker_count: 0
+  en: |-
+    20.,wife of Captain v. Grottawsky at Althoff.,"20,000 Rthl",the pleadings are closed.
+    21.,Merchant Funk at Reinerz.,1400 Rthl 320 Rthl 49 Rthl,likewise
+    22.,Schindler's testamentary executors at Głubczyce,945 florins,likewise
+    23.,Miss Michaelis at Wrocław.,5000 Rthl,likewise
+    24.,heirs of Tailor Dittel at Brzeg.,1000 Rthl,likewise.
+    25.,Tailor Bineck at Brzeg.,4500 Rthl,likewise
+    26.,widow v. Ziemietzky at Ruptau,12000 Rthl,this claim drops out entirely.
+    27.,Merchant Jung at Suhl,2700 Rthl,the pleadings are closed.
+    28.,heirs of Regimental Surgeon Gleisenberg.,872 Rthl 12 ggr,the claimant has reserved his rights for subsequent liquidation.
+  names:
+  - de: Grottawsky
+    en: Grottawsky
+    kind: person
+  - de: Funk
+    en: Funk
+    kind: person
+  - de: Schindler
+    en: Schindler
+    kind: person
+  - de: Michaelis
+    en: Michaelis
+    kind: person
+  - de: Dittel
+    en: Dittel
+    kind: person
+  - de: Bineck
+    en: Bineck
+    kind: person
+  - de: Ziemietzky
+    en: Ziemietzky
+    kind: person
+  - de: Jung
+    en: Jung
+    kind: person
+  - de: Gleisenberg
+    en: Gleisenberg
+    kind: person
+  - de: Althoff
+    en: Althoff
+    kind: place
+  - de: Reinerz
+    en: Reinerz
+    kind: place
+  - de: Leobschütz
+    en: Leobschütz
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Brieg
+    en: Brieg
+    kind: place
+  - de: Ruptau
+    en: Ruptau
+    kind: place
+  - de: Suhl
+    en: Suhl
+    kind: place
+  numbers:
+  - '20'
+  - 20,000
+  - '21'
+  - '1400'
+  - '320'
+  - '49'
+  - '22'
+  - '945'
+  - '23'
+  - '5000'
+  - '24'
+  - '1000'
+  - '25'
+  - '4500'
+  - '26'
+  - '12000'
+  - '27'
+  - '2700'
+  - '28'
+  - '872'
+  - '12'
+- page: 5
+  confidence: high
+  marker_count: 0
+  en: |-
+    29.,Wesenberg trading house at Szczecin.,146 Rthl.,the pleadings are closed.
+    30.,wife of Captain von Riwotzky at Wrocław.,3000 Rthl.,the claimant has for the time being merely reserved her rights in respect of her claim.
+    31.,Mappes and Schulz trading house at Frankfurth a/M,3464 Rthl.,the pleadings are closed.
+    32.,the heirs of Major v. Kropf,15/m florins,likewise
+    33.,Town Master Carpenter Krause at Wrocław.,629 Rthl,likewise
+    34.,Banker Goldstücker at Wrocław.,2000 Rthl cum usuris.,likewise.
+    35.,the heirs of Baron v. Larisch,"18,230 Rthl",likewise
+    36.,Merchant Bentheim at Berlin,—,renounced on 3/11 20.
+    37.,Weigel et Son trading house at Wrocław,2710 Rthl,the pleadings are closed
+  names:
+  - de: Wesenberg
+    en: Wesenberg
+    kind: person
+  - de: Riwotzky
+    en: Riwotzky
+    kind: person
+  - de: Mappes
+    en: Mappes
+    kind: person
+  - de: Schulz
+    en: Schulz
+    kind: person
+  - de: Kropf
+    en: Kropf
+    kind: person
+  - de: Krause
+    en: Krause
+    kind: person
+  - de: Goldstücker
+    en: Goldstücker
+    kind: person
+  - de: Larisch
+    en: Larisch
+    kind: person
+  - de: Bentheim
+    en: Bentheim
+    kind: person
+  - de: Weigel
+    en: Weigel
+    kind: person
+  - de: Stettin
+    en: Stettin
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Frankfurth a/M
+    en: Frankfurth a/M
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  numbers:
+  - '29'
+  - '146'
+  - '30'
+  - '3000'
+  - '31'
+  - '3464'
+  - '32'
+  - '15'
+  - '33'
+  - '629'
+  - '34'
+  - '2000'
+  - '35'
+  - 18,230
+  - '36'
+  - 3/11
+  - '20'
+  - '37'
+  - '2710'
+- page: 6
+  confidence: high
+  marker_count: 0
+  en: |-
+    38.,guardianship of Baron v Richthofen.,5000 Rthl,the pleadings are closed.
+    39.,Mendel Panofna guardianship,1000 Rthl,likewise
+    40.,Merchant Molinari at Wrocław.,3413 Rthl 18 ggr.,likewise
+    41.,Forester Nerlich at Hernprotsch.,535 Rthl,likewise
+    42.,Glazier Friedrich at Wrocław.,119 Rthl 2 ggr.,likewise
+    43.,Tailor Siebert at Wrocław,155 Rthl 18 ggr,likewise.
+    44.,Locksmith Plass at Wrocław,2074 Rthl and 108 Rthl respectively.,likewise
+    45.,Smith Tümmler at Wrocław,1108 Rthl 13 ggr.,likewise
+    46.,widow Sinne at Wrocław,1625 Rthl,likewise
+    47.,Joiner Schuck at Wrocław,3720 Rthl.,likewise
+  names:
+  - de: Richthofen
+    en: Richthofen
+    kind: person
+  - de: Mendel Panofna
+    en: Mendel Panofna
+    kind: person
+  - de: Molinari
+    en: Molinari
+    kind: person
+  - de: Nerlich
+    en: Nerlich
+    kind: person
+  - de: Friedrich
+    en: Friedrich
+    kind: person
+  - de: Siebert
+    en: Siebert
+    kind: person
+  - de: Plass
+    en: Plass
+    kind: person
+  - de: Tümmler
+    en: Tümmler
+    kind: person
+  - de: Sinne
+    en: Sinne
+    kind: person
+  - de: Schuck
+    en: Schuck
+    kind: person
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Hernprotsch
+    en: Hernprotsch
+    kind: place
+  numbers:
+  - '38'
+  - '5000'
+  - '39'
+  - '1000'
+  - '40'
+  - '3413'
+  - '18'
+  - '41'
+  - '535'
+  - '42'
+  - '119'
+  - '2'
+  - '43'
+  - '155'
+  - '18'
+  - '44'
+  - '2074'
+  - '108'
+  - '45'
+  - '1108'
+  - '13'
+  - '46'
+  - '1625'
+  - '47'
+  - '3720'
+- page: 7
+  confidence: medium
+  marker_count: 1
+  en: |-
+    48.,Tinsmith Fürst at Wrocław,339 Rthl 22 ggr,the pleadings are closed
+    49.,widowed Baroness von Eichendorff at Tworkau.,3333 Rthl 8 ggr.,likewise
+    50.,Salary Office of the Wrocław Oberlandesgericht.,280 Rthl,likewise
+    51.,heirs of Chief Bailiff Scupin.,960 Rthl,likewise
+    52.,"Fiscus, representing the Commission for the Examination of the Cash and Accounting Affairs of the disbanded Regiments.",2220 Rthl 16 sgr,likewise.
+    53.,Chief Bailiff Bruner,1000 Rthl,likewise
+    54.,Merchant [uncertain: Oltm…] at Anspach,14000 Rthl,likewise
+    55.,Zastrow and Company trading house,4000 Rthl,likewise
+    56.,curator of Merchant Lampe.,5397 Rthl 13 sgr,renounced on 21' May 1822.
+  names:
+  - de: Fürst
+    en: Fürst
+    kind: person
+  - de: Eichendorff
+    en: Eichendorff
+    kind: person
+  - de: Scupin
+    en: Scupin
+    kind: person
+  - de: Bruner
+    en: Bruner
+    kind: person
+  - de: Zastrow
+    en: Zastrow
+    kind: person
+  - de: Lampe
+    en: Lampe
+    kind: person
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Tworkau
+    en: Tworkau
+    kind: place
+  - de: Anspach
+    en: Anspach
+    kind: place
+  numbers:
+  - '48'
+  - '339'
+  - '22'
+  - '49'
+  - '3333'
+  - '8'
+  - '50'
+  - '280'
+  - '51'
+  - '960'
+  - '52'
+  - '2220'
+  - '16'
+  - '53'
+  - '1000'
+  - '54'
+  - '14000'
+  - '55'
+  - '4000'
+  - '56'
+  - '5397'
+  - '13'
+  - '21'
+  - '1822'
+- page: 8
+  confidence: high
+  marker_count: 1
+  en: |-
+    57.,Miss v. Holli,300 Rthl,the pleadings are closed
+    58.,Fraenkel and Fürst trading house,8000 Rthl cum usuris,likewise
+    59.,Court Actress Cordemann,14600 Rthl,likewise
+    60.,Royal General Auditoriate at Berlin,1 Rthl 18 ggr,likewise
+    61.,Salary Office of the Oberlandesgericht at Wrocław,329 Rthl.,likewise
+    62,Fiscus representing the former Royal Government at Poznań.,2470 Rthl,the special file has been laid aside in contumaciam.
+    63.,Fiscus representing the Opole Government,1204 Rthl,renounced.
+    64.,Fiscus representing the Government at Opole.,"35000 Rthl and 300,000 Rthl capital cum usuris respectively",the pleadings are closed
+    65.,The same —,—,this file is combined with the preceding one under No [uncertain: 4].
+  names:
+  - de: Holli
+    en: Holli
+    kind: person
+  - de: Fraenkel
+    en: Fraenkel
+    kind: person
+  - de: Fürst
+    en: Fürst
+    kind: person
+  - de: Cordemann
+    en: Cordemann
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Posen
+    en: Posen
+    kind: place
+  - de: Oppeln
+    en: Oppeln
+    kind: place
+  numbers:
+  - '57'
+  - '300'
+  - '58'
+  - '8000'
+  - '59'
+  - '14600'
+  - '60'
+  - '1'
+  - '18'
+  - '61'
+  - '329'
+  - '62'
+  - '2470'
+  - '63'
+  - '1204'
+  - '64'
+  - '35000'
+  - 300,000
+  - '65'
+  - '4'
+- page: 9
+  confidence: medium
+  marker_count: 1
+  en: |-
+    66.,guardianship of Court Councillor [uncertain: Breitner].,147 Rthl,the pleadings are closed
+    67.,Schweitzer's testamentary executrix,400 Rthl,likewise
+    68.,Banker Frank at Wrocław,4097 Rthl 16 ggr,likewise
+    69.,Abraham Hirsch,4079 Rthl and 666 Rthl respectively,likewise
+    70.,widow of Chief Bailiff Koehler,979 Rthl,likewise
+    71.,Coffee-house Keeper Krause at Alt Szczytniki,257 Rthl 28 sgr,likewise
+    72.,Lieutenant v. Kessel,"1600 Rthl and 1,000 Rthl",likewise
+    73.,heirs of Iron Forwarding Agent Beller,2000 Rthl,likewise
+    74.,curator of the v. Stössel bankruptcy,100/m and 2/m respectively,likewise
+    75.,guardianship of Captain v Bornstädt.,5000 Rthl,likewise
+  names:
+  - de: Schweitzer
+    en: Schweitzer
+    kind: person
+  - de: Frank
+    en: Frank
+    kind: person
+  - de: Abraham Hirsch
+    en: Abraham Hirsch
+    kind: person
+  - de: Koehler
+    en: Koehler
+    kind: person
+  - de: Krause
+    en: Krause
+    kind: person
+  - de: Kessel
+    en: Kessel
+    kind: person
+  - de: Beller
+    en: Beller
+    kind: person
+  - de: Stoessel
+    en: Stoessel
+    kind: person
+  - de: Bornstaedt
+    en: Bornstaedt
+    kind: person
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Alt Scheitnig
+    en: Alt Scheitnig
+    kind: place
+  numbers:
+  - '66'
+  - '147'
+  - '67'
+  - '400'
+  - '68'
+  - '4097'
+  - '16'
+  - '69'
+  - '4079'
+  - '666'
+  - '70'
+  - '979'
+  - '71'
+  - '257'
+  - '28'
+  - '72'
+  - '1600'
+  - 1,000
+  - '73'
+  - '2000'
+  - '74'
+  - '100'
+  - '2'
+  - '75'
+  - '5000'
+- page: 10
+  confidence: high
+  marker_count: 0
+  en: |-
+    76.,Citizen Mattersdorf at Brzeg,600 Rthl,the pleadings are closed
+    77.,Carl v. Rothkirch at Wrocław.,40000 Rthl cum usuris,likewise
+    78.,Zadig trading house at Wrocław.,6250. Rthl,likewise
+    79.,curator of the Schlipalius bankruptcy.,2208 Rthl,likewise
+    80.,Brehling trading house at Dresden,10000 Rthl,likewise
+    81.,Schlesinger trading house,2000 Rthl cum usuris,likewise
+    82,Justiciary Wzetinski,570 Rthl,likewise
+    83.,Fiscus —,190 Rthl,likewise
+    84.,"Mossé, curator of Loebel Lewin",—,likewise
+    85.,Banker Goldstücker,"76,950 Rthl","owing to the absence of the claimant, this claim could not be verified."
+    86.,Chief Bank Directorate at Berlin,sundry claims of several hundred thousands,the pleadings are closed
+  names:
+  - de: Mattersdorf
+    en: Mattersdorf
+    kind: person
+  - de: Carl v. Rothkirch
+    en: Carl v. Rothkirch
+    kind: person
+  - de: Zadig
+    en: Zadig
+    kind: person
+  - de: Schlipalius
+    en: Schlipalius
+    kind: person
+  - de: Brehling
+    en: Brehling
+    kind: person
+  - de: Schlesinger
+    en: Schlesinger
+    kind: person
+  - de: Wzetinski
+    en: Wzetinski
+    kind: person
+  - de: Loebel Lewin
+    en: Loebel Lewin
+    kind: person
+  - de: Mossé
+    en: Mossé
+    kind: person
+  - de: Goldstücker
+    en: Goldstücker
+    kind: person
+  - de: Brieg
+    en: Brieg
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Dresden
+    en: Dresden
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  numbers:
+  - '76'
+  - '600'
+  - '77'
+  - '40000'
+  - '78'
+  - '6250'
+  - '79'
+  - '2208'
+  - '80'
+  - '10000'
+  - '81'
+  - '2000'
+  - '82'
+  - '570'
+  - '83'
+  - '190'
+  - '84'
+  - '85'
+  - 76,950
+  - '86'
+- page: 11
+  confidence: high
+  marker_count: 0
+  en: |-
+    87.,Banker Ottenfosser,454 Rthl 5 ggr 6 d Courant,the pleadings are closed.
+    88.,Carl Heinrich Gottlob von Sebottendorf modo his heirs,"31,000 Rthl",likewise
+    89.,First Lieutenant Carl v. Sebottendorf.,3504 Rthl,likewise
+    90.,First Lieutenant Ferdinand v. Sebottendorf.,3000 Rthl,likewise
+    91.,Captain Gottlob v Sebottendorff.,3000 Rthl,likewise
+    92.,Captain Friedrich v Sebottendorff.,3000 Rthl,likewise
+    93.,Wendel's Widow trading house,608 Rthl 15 ggr. and 49 Rthl 8 ggr.,likewise
+    94.,Baron v Henneberg of Beneschau,1354 Rthl cum sua causa.,likewise
+    95.,Estate Owner Schindler,undetermined,likewise
+    96.,heirs of Provisions Commissary Zinzer,4000 Rthl,likewise
+    97.,heirs of Butcher Schumm,5900 Rthl,likewise
+  names:
+  - de: Ottenfosser
+    en: Ottenfosser
+    kind: person
+  - de: Carl Heinrich Gottlob von Sebottendorf
+    en: Carl Heinrich Gottlob von Sebottendorf
+    kind: person
+  - de: Carl v. Sebottendorf
+    en: Carl v. Sebottendorf
+    kind: person
+  - de: Ferdinand v. Sebottendorf
+    en: Ferdinand v. Sebottendorf
+    kind: person
+  - de: Gottlob v Sebottendorff
+    en: Gottlob v Sebottendorff
+    kind: person
+  - de: Friedrich v Sebottendorff
+    en: Friedrich v Sebottendorff
+    kind: person
+  - de: Wendel
+    en: Wendel
+    kind: person
+  - de: Henneberg
+    en: Henneberg
+    kind: person
+  - de: Schindler
+    en: Schindler
+    kind: person
+  - de: Zinzer
+    en: Zinzer
+    kind: person
+  - de: Schumm
+    en: Schumm
+    kind: person
+  - de: Beneschau
+    en: Beneschau
+    kind: place
+  numbers:
+  - '87'
+  - '454'
+  - '5'
+  - '6'
+  - '88'
+  - 31,000
+  - '89'
+  - '3504'
+  - '90'
+  - '3000'
+  - '91'
+  - '3000'
+  - '92'
+  - '3000'
+  - '93'
+  - '608'
+  - '15'
+  - '49'
+  - '8'
+  - '94'
+  - '1354'
+  - '95'
+  - '96'
+  - '4000'
+  - '97'
+  - '5900'
+- page: 12
+  confidence: medium
+  marker_count: 1
+  en: |-
+    98.,Traugott v. Ziemietzky's curator.,12000 Rthl,the pleadings are closed.
+    99.,heirs of Merchant Schmidt,"1300 Rthl and 1,500 Rthl",likewise
+    100,—,—,is combined with No 74.
+    101.,the wage servants of the common debtor,sundry servants' wages.,the pleadings are closed.
+    102.,[uncertain: v] Giesche —,850 Rthl cum usuris,likewise
+    103.,Fiscus representing the Rent Office at Koźle,110 Rthl 24 sgr. 3½ d,likewise
+    104.,Merchant Weyl —,1043 Rthl,likewise
+    105.,heirs of Count v. Schlabrendorff,25/m Rthl,likewise
+    106.,the v. Mumm heirs,400 Rthl.,likewise
+    107.,the Eisenhardt heirs,Diversa,likewise
+    108.,curator of the bankruptcy of Merchant Zerboni,4974 Rthl,likewise
+    109.,Christian Kreiselmeyer,500 Rthl and 200 Rthl respectively,likewise
+    110.,Merchant Haertel,4000 Rthl,likewise
+    111.,Echter's curator ad litem,864 Rthl,likewise
+  names:
+  - de: Traugott v. Ziemietzky
+    en: Traugott v. Ziemietzky
+    kind: person
+  - de: Schmidt
+    en: Schmidt
+    kind: person
+  - de: Giesche
+    en: Giesche
+    kind: person
+  - de: Weyl
+    en: Weyl
+    kind: person
+  - de: Schlaberndorff
+    en: Schlaberndorff
+    kind: person
+  - de: Mumm
+    en: Mumm
+    kind: person
+  - de: Eisenhardt
+    en: Eisenhardt
+    kind: person
+  - de: Zerboni
+    en: Zerboni
+    kind: person
+  - de: Christian Kreiselmeyer
+    en: Christian Kreiselmeyer
+    kind: person
+  - de: Haertel
+    en: Haertel
+    kind: person
+  - de: Echter
+    en: Echter
+    kind: person
+  - de: Cosel
+    en: Cosel
+    kind: place
+  numbers:
+  - '98'
+  - '12000'
+  - '99'
+  - '1300'
+  - 1,500
+  - '100'
+  - '74'
+  - '101'
+  - '102'
+  - '850'
+  - '103'
+  - '110'
+  - '24'
+  - '3'
+  - '104'
+  - '1043'
+  - '105'
+  - '25'
+  - '106'
+  - '400'
+  - '107'
+  - '108'
+  - '4974'
+  - '109'
+  - '500'
+  - '200'
+  - '110'
+  - '4000'
+  - '111'
+  - '864'
+- page: 13
+  confidence: high
+  marker_count: 0
+  en: |-
+    112.,George Kuch guardianship,4538 Rthl,the pleadings are closed
+    113.,Chamber Commission Councillor Mützel,6000 Rthl,likewise
+    114.,heirs of Merchant Gische,700 Rthl in mortgage bonds together with 5 per cent.,likewise
+    115.,Banker Meyer Bernhard at Wrocław.,11000 Rthl together with interest,likewise
+    116.,Merchant H. C. Baswitz at Wrocław,6000 Rthl together with 6. per cent interest,likewise
+    117.,Amalie widow v. Stössel née v. Doering,22100 Rthl together with 5 per cent interest.,likewise
+    118.,Heinrich Wilhelm Bassenge trading house at Dresden,"50,000 Rthl together with interest.",likewise
+    119.,Banker Michael Bernsdorf otherwise Michel Bendis at Berlin,6550 Rthl together with 6 per cent interest,likewise
+    120.,Royal Danish Privy Finance Councillor and Consul General J. H. C. Hoppe,76791 Rthl together with 6 per cent interest,likewise
+    121.,Fiscus representing the Directorate of the Penitentiary and Lunatic Asylum at Jauer,200 Rthl together with 6 per cent interest,likewise
+  names:
+  - de: George Kuch
+    en: George Kuch
+    kind: person
+  - de: Mützel
+    en: Mützel
+    kind: person
+  - de: Gische
+    en: Gische
+    kind: person
+  - de: Meyer Bernhard
+    en: Meyer Bernhard
+    kind: person
+  - de: H. C. Baswitz
+    en: H. C. Baswitz
+    kind: person
+  - de: Amalie v. Stoessel
+    en: Amalie v. Stoessel
+    kind: person
+  - de: Doering
+    en: Doering
+    kind: person
+  - de: Heinrich Wilhelm Bassenge
+    en: Heinrich Wilhelm Bassenge
+    kind: person
+  - de: Michael Bernsdorf
+    en: Michael Bernsdorf
+    kind: person
+  - de: Michel Bendis
+    en: Michel Bendis
+    kind: person
+  - de: J. H. C. Hoppe
+    en: J. H. C. Hoppe
+    kind: person
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Dresden
+    en: Dresden
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Jauer
+    en: Jauer
+    kind: place
+  numbers:
+  - '112'
+  - '4538'
+  - '113'
+  - '6000'
+  - '114'
+  - '700'
+  - '5'
+  - '115'
+  - '11000'
+  - '116'
+  - '6000'
+  - '6'
+  - '117'
+  - '22100'
+  - '5'
+  - '118'
+  - 50,000
+  - '119'
+  - '6550'
+  - '6'
+  - '120'
+  - '76791'
+  - '6'
+  - '121'
+  - '200'
+  - '6'
+- page: 14
+  confidence: high
+  marker_count: 0
+  en: |-
+    122.,Manufacturer Bernhard August Zadig at Berlin,3000 Rthl,the pleadings are closed.
+    123.,heirs of Chief Postal Director Scheffler at Wrocław.,1526 Rthl 7 sgr. 10 4/5 ₰ together with 5 per cent interest since 1' January 1807.,likewise.
+    124.,"Justice Commission Councillor Kunowsky in Berlin, testamentary executor of Princess v. d. Osten Sacken",44000 Rthl,likewise.
+    125.,curator of the estate of Justice Commissary Pedell,280 Rthl 25 sg 4 ₰,likewise.
+    126.,Merchant Marcus Friedlaender at Wrocław.,1000 Rthl together with interest,likewise.
+    127.,"J. C. Wirth, curator of the bankrupt estate of Councillor of War v. Triebenfeld.",62000 Rthl together with interest,likewise.
+    128.,"Councillor of Justice Krickende at Tarnowitz, curator of the estate of Leopold v. Larisch",12000 Rthl together with interest at 6 per cent,likewise.
+    129.,Fiscus representing the Commission for the Collection of the Oldest Costs at Poznań.,2470 Rthl 16 gg 3 ₰,likewise.
+  names:
+  - de: Bernhard August Zadig
+    en: Bernhard August Zadig
+    kind: person
+  - de: Scheffler
+    en: Scheffler
+    kind: person
+  - de: Osten Sacken
+    en: Osten Sacken
+    kind: person
+  - de: Kunowsky
+    en: Kunowsky
+    kind: person
+  - de: Pedell
+    en: Pedell
+    kind: person
+  - de: Marcus Friedlaender
+    en: Marcus Friedlaender
+    kind: person
+  - de: Triebenfeld
+    en: Triebenfeld
+    kind: person
+  - de: Wirth
+    en: Wirth
+    kind: person
+  - de: Leopold v. Larisch
+    en: Leopold v. Larisch
+    kind: person
+  - de: Krickende
+    en: Krickende
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Tarnowitz
+    en: Tarnowitz
+    kind: place
+  - de: Posen
+    en: Posen
+    kind: place
+  numbers:
+  - '122'
+  - '3000'
+  - '123'
+  - '1526'
+  - '7'
+  - '10'
+  - 4/5
+  - '5'
+  - '1'
+  - '1807'
+  - '124'
+  - '44000'
+  - '125'
+  - '280'
+  - '25'
+  - '4'
+  - '126'
+  - '1000'
+  - '127'
+  - '62000'
+  - '128'
+  - '12000'
+  - '6'
+  - '129'
+  - '2470'
+  - '16'
+  - '3'
+- page: 15
+  confidence: high
+  marker_count: 0
+  en: |-
+    130.,Carl v. Zerboni at Vienna,5000 Rthl together with interest,the pleadings are closed.
+    131.,Merchant Johann Christ. Jonisch at Międzyrzecz,6000 Rthl together with interest,likewise.
+    132.,Wilhelm Korn bookshop at Wrocław.,647 Rthl 3 sgr 3 ₰ together with 6 per cent interest.,likewise.
+    133.,"J. C. Stiller at Ratibor, curator of the Henoch Fraenkel bankruptcy",122 Rthl 10 sg.,likewise.
+    134.,Government Commissary Goldstücker at Paris,6000 Rthl together with 6 per cent interest,likewise.
+    135.,"Justice Commission Councillor Kunowsky at Berlin, testamentary executor of Princess v. d. Osten Sacken, and Prince August of Hohenlohe","sundry claims exceeding 50,000 Rthl",the pleadings in the case are still in progress.
+  names:
+  - de: Carl v. Zerboni
+    en: Carl v. Zerboni
+    kind: person
+  - de: Johann Christ. Jonisch
+    en: Johann Christ. Jonisch
+    kind: person
+  - de: Wilhelm Korn
+    en: Wilhelm Korn
+    kind: person
+  - de: Henoch Fraenkel
+    en: Henoch Fraenkel
+    kind: person
+  - de: Stiller
+    en: Stiller
+    kind: person
+  - de: Goldstücker
+    en: Goldstücker
+    kind: person
+  - de: Osten Sacken
+    en: Osten Sacken
+    kind: person
+  - de: Kunowsky
+    en: Kunowsky
+    kind: person
+  - de: August von Hohenlohe
+    en: August of Hohenlohe
+    kind: person
+  - de: Meseritz
+    en: Meseritz
+    kind: place
+  - de: Breslau
+    en: Breslau
+    kind: place
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  - de: Paris
+    en: Paris
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Wien
+    en: Vienna
+    kind: place
+  numbers:
+  - '130'
+  - '5000'
+  - '131'
+  - '6000'
+  - '132'
+  - '647'
+  - '3'
+  - '3'
+  - '6'
+  - '133'
+  - '122'
+  - '10'
+  - '134'
+  - '6000'
+  - '6'
+  - '135'
+  - 50,000

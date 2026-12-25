@@ -1,0 +1,97 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 5
+  en: |-
+    According to a letter of the Royal Polish Government Commission of Revenue and Treasury submitted by the Royal Consulate General of this state at Warsaw, this authority, for the purpose of the action of recourse which it now intends to bring, as assignee of a private claim of 180,000 Polish złoty in capital against the late Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, which had been mortgaged on an estate in the Kingdom of Poland and has been discharged on the other side, against his heirs, wishes to obtain information as to who these heirs are by name, and where they reside, where and what funds they possess, and whether they are solvent?
+
+    In so far as this enquiry should also relate to the actual principality of Hohenlohe-Oehringen (formerly Ingelfingen), formerly sovereign, now mediatised and standing under the territorial sovereignty of Württemberg, of which the present Prince Friedrich August Carl assumed the government after the resignation of his father, the above-named Prince Friedrich Ludwig, the Royal Polish authority would have to apply on that account to the Royal Württemberg Government. With regard to the property of the Princely Hohenlohe heirs situated in the Prussian states, namely in Silesia,
+
+    [Written in the margin:]
+
+    Berlin, the 19th of January 1836. To the Royal Acting Privy Minister of State and of Justice Herr Mühler, Excellency.
+
+    concerning the claim of the Royal Polish Government on the heirs of the Prince Friedrich Ludwig of Hohenlohe Ingelfingen.
+
+    [Written by the receiving office:]
+
+    ad Nr. 166. B.
+
+    [uncertain: Stz.] of 11/1.
+
+    [uncertain: Wd] with: A. Compensation petition of the said:
+
+    von Miączyńska, III. The files are [uncertain: eventuell] to be laid before [me] again after 6 weeks, 11/3.
+
+    d 20 [illegible] [uncertain: Jnb.] v. Miączyńska Poland 23.
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Friedrich Ludwig von Hohenlohe-Ingelfingen
+    en: Friedrich Ludwig of Hohenlohe-Ingelfingen
+    kind: person
+  - de: Polen
+    en: Poland
+    kind: place
+  - de: Hohenlohe-Oehringen
+    en: Hohenlohe-Oehringen
+    kind: place
+  - de: Friedr. August Carl
+    en: Friedrich August Carl
+    kind: person
+  - de: Würtembergischer
+    en: Württemberg
+    kind: place
+  - de: Schlesien
+    en: Silesia
+    kind: place
+  - de: Mühler
+    en: Mühler
+    kind: person
+  - de: Miączynska
+    en: Miaczynska
+    kind: person
+  numbers:
+  - 180,000
+  - '19'
+  - '1836'
+  - '166'
+  - 11/1
+  - '6'
+  - 11/3
+  - '20'
+  - '23'
+  flagged:
+  - de: ''
+    note: 'in diesseits ... Forderung ... an den verstorbenen Fürsten: the sentence is rendered as a claim against the late Prince, pursued against the heirs.'
+- page: 2
+  confidence: high
+  marker_count: 2
+  en: |-
+    the undersigned Ministry believes, however, that, so far as circumstances permit, it cannot refuse the Polish Government the desired information, and therefore permits itself, on the supposition that information about the circumstances of the Princely Hohenlohe estate of the deceased should be available at the Royal Most Laudable Ministry of Justice, most respectfully to request Your Excellency to be so good as to communicate to it soon
+
+    whether, and what, allodial property the late Prince Friedrich Ludwig of Hohenlohe Ingelfingen left in the lands of this state, who became his heirs to this property, against whom claims on their testator may therefore be brought, and where these heirs reside. What the latter possess in property in the states of this side as their maternal inheritance does not, as a matter of course, come into consideration here. Berlin, the etc. Ministry of Foreign Affairs.
+
+    [Written by the receiving office:]
+
+    [uncertain: Ga] 19/1.
+
+    [uncertain: Pf]. 19/1.
+  names:
+  - de: Friedrich Ludwig v
+    Hohenlohe Ingelfingen: null
+    en: Friedrich Ludwig von Hohenlohe Ingelfingen
+    kind: person
+  numbers:
+  - 19/1
+  - 19/1
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: |-
+    [Written by the receiving office:]
+
+    [Office note, not transcribed]
+  names: []
+  numbers: []

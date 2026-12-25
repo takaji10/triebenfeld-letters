@@ -1,0 +1,747 @@
+﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
+1,35,break,high,short_line,0.36,15,42,schäftigt sind.,Ich werde indeß dieselbe im Auge behalten
+1,40,break,high,rubric+short_line,0.29,12,42,Bevorwortung,e. a.
+1,43,break,high,short_line,0.12,5,42,Extr.,13/1
+1,44,break,high,rubric+short_line,0.1,4,42,13/1,185.
+1,45,break,high,rubric,0.1,4,42,185.,v. Miączinska — [Interess:?] Polen. 23.
+1,58,break,high,short_line,0.71,30,42,Warschau den 3ten Januar 1834.,Niederstetter
+1,59,break,high,short_line+column,0.31,13,42,Niederstetter,Einem Königlichen Hohen
+1,60,break,high,short_line+column,0.54,23,42,Einem Königlichen Hohen,Ministerio der auswärtigen
+1,61,break,high,short_line+column,0.61,26,42,Ministerio der auswärtigen,Angelegenheiten.
+1,62,break,high,short_line,0.38,16,42,Angelegenheiten.,in
+1,63,break,high,short_line+column,0.05,2,42,in,Berlin.
+2,69,break,high,rubric,1.0,21,21,scheides vom 26t Nov:,"v. J. , den von Ew p gegen"
+2,83,break,high,rubric,0.86,18,21,unter dem 26t Nov.,v. J. ertheilten Auftrages
+2,86,break,high,short_line,0.43,9,21,Berlin p.,M. d. a. A.
+2,87,break,high,short_line,0.52,11,21,M. d. a. A.,An den Königl Regierungs Rath
+2,92,break,high,short_line+column,0.71,15,21,Hochwohlgeboren,zu
+2,93,break,high,short_line+column,0.1,2,21,zu,Brieg
+2,94,break,high,short_line+column,0.24,5,21,Brieg,in Schlesien.
+2,95,break,high,short_line,0.62,13,21,in Schlesien.,B 263.
+2,96,break,high,short_line,0.29,6,21,B 263.,[md H?]:
+2,97,break,high,short_line,0.38,8,21,[md H?]:,betr die Kapitalforderung
+2,100,break,high,short_line,0.43,9,21,Trapczyn.,fiat Cop der angestr.
+2,106,break,high,short_line+column,0.52,11,21,[En?] III/7,Gf. 14/1.
+3,111,break,high,rubric,1.5,42,28,"mich, mit Bezug auf meinen Bericht vom 3.t",v. M. in der Sache des Regierungsraths
+3,118,break,high,rubric,1.32,37,28,Herrn StaatsRathe v Lubowidzki unterm,13.t d. M. zugegangenen Schreibens ganz ge¬
+3,128,run,review,short_line,0.18,5,28,Einem,Königlichen Hohen Ministerio
+3,131,break,high,short_line+column,0.39,11,28,legenheiten,in
+3,132,break,high,short_line+column,0.07,2,28,in,Berlin.
+3,133,break,high,short_line,0.25,7,28,Berlin.,Niederstetter
+3,134,break,high,rubric+short_line,0.46,13,28,Niederstetter,e. a. Vol. II u III
+3,136,break,high,rubric,0.93,26,28,N. 1573 B p d 27 febr 1834,D.
+3,138,break,high,short_line+column,0.57,16,28,Nachrichtlich zu,den Acten.
+3,139,break,high,short_line,0.36,10,28,den Acten.,Berlin d. 27.
+3,140,break,high,short_line,0.46,13,28,Berlin d. 27.,Febr. 1834.
+3,141,break,high,short_line,0.39,11,28,Febr. 1834.,[Eich…?]
+3,142,break,high,short_line+column,0.29,8,28,[Eich…?],7
+3,143,break,high,rubric+short_line,0.04,1,28,7,F.
+3,145,break,high,short_line+column,0.11,3,28,[?],1335.
+3,146,break,high,rubric+short_line,0.18,5,28,1335.,v. Miączinska — [Interess:?] Polen: 23.
+3,149,break,high,short_line,0.3,13,44,Uebersetzung.,Der bevollmächtigte Commis¬
+3,151,break,high,short_line+column,0.57,25,44,sarius zur Ausführung der,"Convention vom 17/29 Mai 1830.,"
+3,152,break,high,short_line+column,0.7,31,44,"Convention vom 17/29 Mai 1830.,","No: 411.,"
+3,153,break,high,short_line+column,0.2,9,44,"No: 411.,",Warschau d 13. Februar
+3,154,break,high,short_line+column,0.5,22,44,Warschau d 13. Februar,"1834.,"
+3,155,break,high,short_line+column,0.14,6,44,"1834.,",An
+3,156,run,review,short_line,0.05,2,44,An,den Königlich Preußischen General-Consul
+3,176,break,high,short_line,0.59,26,44,ten beeinträchtigt werden.,Der StaatsRath
+3,177,break,high,short_line+column,0.32,14,44,Der StaatsRath,:/gezeichnet/: Lubowidzki.
+4,206,break,high,short_line,0.57,16,28,Angelegenheiten.,in
+4,207,break,high,short_line+column,0.07,2,28,in,Berlin.
+4,208,break,high,short_line,0.25,7,28,Berlin.,Niederstetter
+4,209,break,high,rubric+short_line,0.46,13,28,Niederstetter,e. a. Vol. II u III
+4,211,break,high,rubric,1.29,36,28,No. 3281. B. pr: d. 27. April. 1834.,D.
+4,214,break,high,short_line+column,0.46,13,28,weilen zu den,Acten und ev.
+4,215,break,high,short_line,0.46,13,28,Acten und ev.,in 3. Monaten
+4,216,break,high,short_line+column,0.46,13,28,in 3. Monaten,wieder vor¬
+4,218,break,high,short_line,0.29,8,28,zulegen.,Berlin d. 27.
+4,219,break,high,short_line,0.46,13,28,Berlin d. 27.,Apr. 1834.
+4,220,break,high,short_line,0.36,10,28,Apr. 1834.,[Eich…?]
+4,221,break,high,short_line+column,0.29,8,28,[Eich…?],27/4
+4,222,break,high,short_line+column,0.14,4,28,27/4,7
+4,223,break,high,rubric+short_line,0.04,1,28,7,F.
+4,225,break,high,rubric+short_line,0.54,15,28,Vorgelegt 28/8.,F.
+4,227,break,high,rubric+short_line,0.18,5,28,2839.,v. Miączinska
+4,231,break,high,short_line,0.27,13,49,Uebersetzung.,Warschau den 14ten April 1834.
+4,232,break,high,short_line,0.61,30,49,Warschau den 14ten April 1834.,Die Regierungs-Justiz-Kommißion hat im Verfolg ihres
+4,244,break,high,short_line,0.08,4,49,ist.,Der die Regierungs-Justiz-Kommißion
+4,245,break,high,short_line+column,0.71,35,49,Der die Regierungs-Justiz-Kommißion,präsidirende General Direktor.
+4,246,break,high,short_line,0.61,30,49,präsidirende General Direktor.,/:gezeichnet:/ Kossecki.
+4,247,break,high,short_line,0.49,24,49,/:gezeichnet:/ Kossecki.,Der Generalsekretair.
+4,248,break,high,short_line,0.43,21,49,Der Generalsekretair.,/:gezeichnet:/ Młodzianowski.
+5,254,run,review,short_line,0.59,22,38,"Hochwohlgeborner Herr,",Hochzuverehrender und Hochgebietender Herr geheimer
+5,256,break,high,short_line,0.4,15,38,Staatsminister!,Aus dem letzten Berichte des Königlichen
+5,270,break,high,rubric,1.01,38,38,"wartete Nachricht erhalten, daß Fiscus",e. a. 3 Vol.
+5,273,break,high,short_line,0.59,22,38,Hr. Ref. Himly vorgel.,mit sämtl. Voracten
+5,274,break,high,short_line+column,0.51,19,38,mit sämtl. Voracten,zu gef. Rücksprache.
+5,275,break,high,short_line,0.53,20,38,zu gef. Rücksprache.,[Pf?]. 7/9.
+5,276,break,high,rubric+short_line,0.29,11,38,[Pf?]. 7/9.,v. Miączinska. [Interess:?] Polen. 23.
+5,295,break,high,short_line,0.2,7,34,anlaßt:,durch den Königlichen General¬
+5,307,break,high,short_line+column,0.34,7,20,ren wir,Ew: Excellenz
+5,308,break,high,short_line+column,0.63,13,20,Ew: Excellenz,Brieg
+5,309,run,review,short_line,0.24,5,20,Brieg,den 1ten September
+5,311,break,high,short_line,0.24,5,20,1834.,unterthänige Diener
+6,348,break,high,short_line+column,0.15,4,26,bald,An
+6,349,run,review,short_line,0.08,2,26,An,den Königl. General Consul p
+6,352,break,high,short_line+column,0.58,15,26,Hochwohlgeboren,zu
+6,353,break,high,short_line+column,0.08,2,26,zu,Warschau.
+6,354,break,high,short_line,0.35,9,26,Warschau.,Zu Nro. 6771 B.
+6,355,break,high,short_line,0.58,15,26,Zu Nro. 6771 B.,bit z. Gr. K. d. S;
+6,357,break,high,short_line+column,0.58,15,26,sodann Herz[…?],warsch. [Liq?]. S.
+6,358,break,high,short_line,0.69,18,26,warsch. [Liq?]. S.,betr.
+6,359,break,high,short_line,0.19,5,26,betr.,die Forderung der Gebrüder
+6,362,break,high,short_line,0.58,15,26,von Miaczinska.,M. Dff.
+6,363,break,high,short_line,0.27,7,26,M. Dff.,Fiat cop et jung.
+6,364,break,high,short_line,0.65,17,26,Fiat cop et jung.,5082.
+6,365,break,high,short_line,0.19,5,26,5082.,12 z[f?]. 1 [L?].
+6,366,break,high,short_line,0.65,17,26,12 z[f?]. 1 [L?].,[Inter?] v Miaczynska. Polen 23.
+6,374,break,high,short_line,0.27,8,30,net ist.,Ueber den Erfolg sehe ich dem¬
+7,380,break,high,short_line,0.5,12,24,vom 1. d. M.,Ihren Rechtsstreit wider die
+7,383,run,review,short_line,0.38,9,24,"treffend,",geäußerten Wünsche[n?] habe ich
+7,395,run,review,short_line,0.08,2,24,An,"den Königl. Regierungs Rath,"
+7,398,run,review,short_line,0.12,3,24,und,"den Königl. KammerHerrn,"
+7,401,break,high,short_line+column,0.62,15,24,Hochwohlgeboren,zu
+7,402,run,review,short_line,0.08,2,24,zu,Brieg in Schlesien.
+7,404,break,high,short_line,0.29,7,24,M. Dff.,zf.
+7,411,run,review,short_line,0.62,8,13,Berlin p,Nc. Sr. Exc.
+8,418,break,high,short_line,0.61,20,33,11t. September d. J.,den Rechtsstreit der Gebrüder von
+8,424,run,review,short_line,0.27,9,33,"treffend,","habe ich, in der Voraussetzung, daß die¬"
+8,437,break,high,short_line,0.12,4,33,gen.,Einem Hohen Ministerio verfehle ich
+8,446,break,high,short_line+column,0.39,13,33,Niederstetter,Einem
+8,447,run,review,short_line,0.15,5,33,Einem,Königlichen Hohen Ministerio
+8,450,break,high,short_line+column,0.27,9,33,genheiten,in
+8,451,break,high,short_line+column,0.06,2,33,in,Berlin.
+8,452,break,high,rubric+short_line,0.21,7,33,Berlin.,e. a. Vol. III
+8,455,break,high,short_line+column,0.09,3,33,[?],7174.
+8,456,break,high,rubric+short_line,0.15,5,33,7174.,v. Miączinska - [Interess:?] Polen 23.
+8,459,break,high,short_line,0.33,13,39,Uebersetzung.,"No: 81,079."
+8,460,break,high,short_line,0.28,11,39,"No: 81,079.",Warschau d 24. October
+8,461,break,high,short_line+column,0.56,22,39,Warschau d 24. October,1834.
+8,462,break,high,short_line,0.13,5,39,1834.,In der Sache der Gebrüder v Lichnowski und
+8,477,break,high,rubric,1.05,41,39,Dieser Auftrag ist unterm 1[0?] September,"d. J. No: 68267., erneuert, und heute wieder¬"
+8,485,break,high,short_line,0.67,26,39,dig abgewartet werden muß.,Von dem Inhalte des zu erwartenden
+8,491,break,high,short_line,0.64,25,39,:/gezeichnet/: Ostrowski.,Für den Sections Chef
+8,492,break,high,short_line+column,0.54,21,39,Für den Sections Chef,gez: Parzelski.
+9,517,break,high,short_line+column,0.63,16,26,wiederholentlich,Zu Nro. 8453 B.
+9,518,break,high,short_line,0.59,15,26,Zu Nro. 8453 B.,An
+9,519,run,review,short_line,0.08,2,26,An,"den Königl. Regierungs Rath,"
+9,522,run,review,short_line,0.12,3,26,und,"den Kön. KammerHerrn, Herrn"
+9,524,break,high,short_line+column,0.55,14,26,von Lichnowsky,Hochwohlgeboren
+9,525,break,high,short_line+column,0.59,15,26,Hochwohlgeboren,zu
+9,526,run,review,short_line,0.08,2,26,zu,Brieg in Schlesien.
+9,528,break,high,short_line,0.43,11,26,md: [Jkt?]:,bit z. Gr. K. d. S.
+9,531,run,review,short_line,0.39,10,26,betreffend,die Forderung der Gebrüder
+9,534,break,high,rubric+short_line,0.71,18,26,fin von Miaczinska,D.
+9,537,break,high,short_line+column,0.47,12,26,vier Monaten,zu reproduciren.
+9,538,break,high,short_line,0.63,16,26,zu reproduciren.,Bln. eod.
+9,539,break,high,short_line,0.35,9,26,Bln. eod.,30/3.
+9,540,break,high,short_line,0.2,5,26,30/3.,vorgelegt 31/3
+9,541,break,high,short_line+column,0.55,14,26,vorgelegt 31/3,6508.
+9,542,break,high,short_line,0.2,5,26,6508.,30 z[f?].
+9,543,break,high,short_line,0.35,9,26,30 z[f?].,Inter. v. Miaczynska Polen 23
+9,557,break,high,short_line,0.52,14,27,niß zu setzen.,Berlin p
+9,558,break,high,short_line+column,0.3,8,27,Berlin p,M. d. a. A.
+9,559,break,high,short_line,0.41,11,27,M. d. a. A.,[En?] 28/11
+9,560,break,high,short_line+column,0.41,11,27,[En?] 28/11,Gf. 29/11.
+10,568,run,review,short_line,0.54,22,40,"Hochwohlgeborner Herr,",Hochzuverehrender und Hochgebietender Herr Geheimer Staatsminister!
+10,583,break,high,rubric,1.06,43,40,zweyter Instanz noch nicht abgefaßt worden.,e. a. Vol. III
+10,585,break,high,short_line+column,0.64,26,40,N. 8114 B p d 10 Octb 1835,z. g. R.
+10,586,break,high,short_line,0.2,8,40,z. g. R.,[?]
+10,587,break,high,short_line+column,0.07,3,40,[?],6588.
+10,588,break,high,short_line,0.12,5,40,6588.,17/18
+10,589,break,high,rubric+short_line,0.12,5,40,17/18,v. Miączinska. - [Interess:?] [Russ?]: 23.
+10,599,break,high,short_line,0.61,19,31,bewirken zu lassen.,Mit der größten Hochachtung verharren wir
+10,601,break,high,short_line+column,0.42,13,31,Ew: Excellenz,Brieg
+10,602,break,high,short_line+column,0.16,5,31,Brieg,den 5ten October
+10,603,break,high,short_line+column,0.52,16,31,den 5ten October,1835.
+10,604,break,high,short_line,0.16,5,31,1835.,unterthänige Diener
+10,605,run,review,short_line,0.61,19,31,unterthänige Diener,der Regierungsrath vLichnowsky.
+11,627,run,review,short_line,0.27,6,22,[vge?],"Berlin, den 21. October 1835."
+11,629,run,review,short_line,0.09,2,22,An,"den K. Pr. General Consul,"
+11,632,break,high,short_line+column,0.68,15,22,Hochwohlgeboren,zu
+11,633,break,high,short_line+column,0.09,2,22,zu,Warschau.
+11,634,break,high,short_line,0.41,9,22,Warschau.,m [Rlg?]
+11,635,break,high,short_line+column,0.36,8,22,m [Rlg?],Betreffend
+11,636,run,review,short_line,0.45,10,22,Betreffend,die Forderung der Gebrüder
+11,639,break,high,short_line,0.68,15,22,von Miączinska.,Bis z. Gr: K. d. Sache.
+11,645,break,high,short_line,0.45,10,22,[Bln?] ed.,/8957.
+11,646,break,high,short_line,0.27,6,22,/8957.,[Stg.?] v. 12/10.
+11,649,break,high,short_line+column,0.32,7,22,[Hest?],d 25 [?]
+11,650,run,review,short_line,0.36,8,22,d 25 [?],Int. v. Miączynska Polen [23?]
+11,661,break,high,rubric,0.96,27,28,"theilung, der im Monate May",v. J. von dem K. Polnischen Gene¬
+11,677,break,high,short_line,0.46,13,28,werden wolle.,Das unt. Min. nimmt nun
+11,680,break,high,short_line+column,0.32,9,28,ergebenst,[u'trz.?]
+11,681,break,high,short_line+column,0.32,9,28,[u'trz.?],a linea
+11,736,break,high,short_line,0.26,7,27,würden.,"Ew. p wird nicht entgehen,"
+11,766,break,high,short_line+column,0.64,18,28,gefälligen Anzeige,entgegen.
+11,767,break,high,short_line,0.32,9,28,entgegen.,Berlin p
+11,768,break,high,short_line+column,0.29,8,28,Berlin p,M. d. a. A.
+11,769,break,high,short_line,0.39,11,28,M. d. a. A.,[Ei?] 21/10
+11,770,break,high,short_line+column,0.39,11,28,[Ei?] 21/10,[Jf?]. 21/10.
+12,789,break,high,short_line,0.54,20,37,gebracht worden sei.,Einem Hohen Ministerio beeile ich mich
+12,795,break,high,rubric+short_line,0.14,5,37,falls,e. a. Vol: III
+12,798,break,high,short_line+column,0.05,2,37,18,z. g. R.
+12,799,break,high,short_line,0.22,8,37,z. g. R.,16/11
+12,800,break,high,short_line+column,0.14,5,37,16/11,7275.
+12,801,break,high,rubric+short_line,0.14,5,37,7275.,v. Miączinska — [Interess:?] Polen. 23.
+12,840,break,high,short_line+column,0.4,13,32,Niederstetter,Einem Königlichen Hohen
+12,841,run,review,short_line,0.71,23,32,Einem Königlichen Hohen,Ministerio der auswärtigen
+12,843,break,high,short_line,0.49,16,32,Angelegenheiten.,in
+12,844,break,high,short_line+column,0.06,2,32,in,Berlin.
+12,848,break,high,short_line,0.45,19,42,"No 82, 313. pro 35.",Zur Erledigung Ew. Hochwohlgeboren Schreibens
+12,881,break,high,short_line+column,0.17,7,42,fordert,8957
+12,896,break,high,short_line,0.44,17,39,fügt werden wird.,Der Staatsrath und Sektionsdirektor.
+12,898,break,high,short_line,0.64,25,39,/:gezeichnet:/ Ostrowski.,Für den Sektionschef.
+12,899,break,high,short_line,0.54,21,39,Für den Sektionschef.,/:gezeichnet:/ Oslowski.
+12,900,break,high,short_line,0.62,24,39,/:gezeichnet:/ Oslowski.,An
+12,901,break,high,short_line+column,0.05,2,39,An,den Königlich Preußischen
+12,902,break,high,short_line+column,0.64,25,39,den Königlich Preußischen,General Consul pp
+12,903,break,high,short_line+column,0.44,17,39,General Consul pp,Herrn v. Niederstetter
+12,904,break,high,short_line+column,0.56,22,39,Herrn v. Niederstetter,Hochwohlgeboren.
+12,905,break,high,short_line,0.41,16,39,Hochwohlgeboren.,hieselbst
+12,906,break,high,short_line+column,0.23,9,39,hieselbst,Auszug
+12,907,run,review,short_line,0.15,6,39,Auszug,aus dem Protokoll des Königlich
+12,910,break,high,short_line+column,0.41,16,39,Von Gotts Gnaden,Wir Nicolaus der 1te
+12,911,run,review,short_line,0.51,20,39,Wir Nicolaus der 1te,"Kaiser aller Reußen, König von Polen pp"
+12,939,break,high,short_line,0.53,24,45,anhängig gemacht worden.,Nachdem Wir die Uns gemachte Anzeige einer
+12,950,break,high,rubric,1.07,48,45,"21ten July 1807, wonach die Michaline primo voto",v. Dąbska jetzt verehelichte v. Miączyńska in den
+12,967,break,high,short_line,0.29,13,45,werden müßen.,Art: 2. Die vorstehende Auslegung des Dekrets der Re¬
+12,982,break,high,short_line,0.53,24,45,/:gezeichnet:/ Nicolaus.,durch den Kaiser und König.
+12,983,break,high,short_line,0.6,27,45,durch den Kaiser und König.,der Minister Staatssekretair.
+12,984,break,high,short_line,0.64,29,45,der Minister Staatssekretair.,In Vertretung der Gehülfe des
+12,985,break,high,short_line+column,0.64,29,45,In Vertretung der Gehülfe des,Ministers.
+12,986,break,high,short_line,0.22,10,45,Ministers.,/:gezeichnet:/ Turkull.
+13,994,run,review,short_line,0.69,18,26,Gräfinn Miaczynska,wegen einer auf deren
+13,1011,run,review,short_line,0.42,11,26,Mittheilung,"Berlin, den 5. December 1835"
+13,1013,run,review,short_line,0.08,2,26,An,"den K. Reg. Rath, Herrn von"
+13,1015,break,high,short_line+column,0.38,10,26,Lichnowsky,und
+13,1016,run,review,short_line,0.12,3,26,und,"den K. Kammerherrn, Herrn von"
+13,1018,run,review,short_line,0.38,10,26,Lichnowsky,md Rlch[?]: Hochwohlgeboren
+13,1020,break,high,short_line+column,0.08,2,26,zu,Brieg in Schlesien
+13,1021,break,high,short_line+column,0.69,18,26,Brieg in Schlesien,Betreffend
+13,1022,run,review,short_line,0.38,10,26,Betreffend,die auf den Gütern Trąpczyn
+13,1025,break,high,short_line,0.69,18,26,tiger Unterthanen.,[Stg.?] v. 16/11.
+13,1026,break,high,short_line,0.65,17,26,[Stg.?] v. 16/11.,bei: A. I — III.
+13,1027,break,high,short_line,0.62,16,26,bei: A. I — III.,[d?] 10 [?]
+13,1028,run,review,short_line,0.42,11,26,[d?] 10 [?],Inter. Polen. Miaczynska 23.
+13,1029,break,high,rubric,1.08,28,26,Inter. Polen. Miaczynska 23.,1.
+13,1043,break,high,rubric,1.13,30,26,durch Verordnung vom 3/15 Juny,c. bestimmt worden:
+13,1058,break,high,short_line,0.53,14,26,werden müßten.,"Da, wie anzunehmen, auch von der gedachten Commission geäußert worden,"
+13,1065,break,high,rubric+short_line,0.34,9,26,Gerichten,2.
+13,1069,run,review,short_line,0.7,21,30,ein günstiger Ausfall,"gesichert ist, so hat die K. Pol¬"
+13,1098,break,high,rubric+short_line,0.07,2,30,an,3.
+13,1130,break,high,short_line+column,0.52,14,27,wird. Berlin p,An
+13,1131,break,high,short_line+column,0.07,2,27,An,4
+14,1136,break,high,rubric,1.12,28,25,Min. in seinem Schreiben vom,"4. Novbr 1832,"
+14,1142,run,review,short_line,0.44,11,25,"betreffend,",durch abschriftliche Mittheilung
+14,1145,break,high,rubric,1.0,25,25,sulate zu Warschau unterm,25. October 1832 wegen dieser
+14,1162,break,high,short_line+column,0.08,2,25,in,An
+14,1163,run,review,short_line,0.08,2,25,An,den K. w. Geh. Staats Mi¬
+14,1166,run,review,short_line,0.36,9,25,"fanterie,",Herrn Grafen von Lottum
+14,1168,break,high,short_line,0.4,10,25,Excellenz.,m [Kl…?]
+14,1169,break,high,rubric+short_line,0.32,8,25,m [Kl…?],5.
+14,1175,break,high,short_line,0.26,7,27,müssen.,In Gemäßheit — dieser Versicherung ertheilte auf
+14,1178,break,high,short_line+column,0.67,18,27,Anregung der Sache,der Ad¬
+14,1185,run,review,short_line,0.44,12,27,"auch damals,",bereits die erforderlichen Maß¬
+14,1192,break,high,short_line,0.33,9,27,verhüten.,Als ein Ergebniß dieser
+14,1198,run,review,short_line,0.68,20,30,vermittelst Berichts,vom 19. April v. J. eingereichtem
+14,1229,run,review,short_line,0.27,8,30,Trąpczyn,fiat [Adjung.?] [wp?]. dr
+14,1231,break,high,rubric,0.92,27,30,Schreibens bei Nro. 8957 B.,7.
+14,1249,run,review,short_line,0.67,18,27,Ersteren bona fide,vorschriftsmäßig in das
+14,1265,break,high,rubric+short_line,0.19,5,27,Sache,8.
+14,1298,break,high,rubric+short_line,0.21,6,29,hoffen,9.
+14,1301,break,high,short_line+column,0.44,20,45,hoffen läßt; wodurch,dann eine jede etwanige Be¬
+14,1303,break,high,short_line+column,0.6,27,45,theiligung des diesseitigen,Fiscus bei der Sache
+14,1304,run,review,short_line,0.44,20,45,Fiscus bei der Sache,als wegfallend zu betrachten sein
+14,1306,break,high,short_line,0.16,7,45,dürfte.,Uebrigens beabsichtiget die K. Poln. Finanz Com¬
+14,1321,run,review,short_line,0.71,32,45,aus der diesfälligen Mittheilung,der K. Polnischen Finanz Commission nicht hervor;
+14,1327,break,high,rubric+short_line,0.62,28,45,verfehlen wollen. [Balan?] p,10.
+15,1333,run,review,short_line,0.18,5,28,"1830,",die Forderungs Sache der Gro¬
+15,1338,run,review,short_line,0.32,9,28,"treffend,",von den Maßregeln in Kennt¬
+15,1343,run,review,short_line,0.7,20,28,"in den, wegen dieser",und ähnlicher Forderungen vor
+15,1351,break,high,short_line+column,0.25,7,28,bekannt,An
+15,1352,run,review,short_line,0.07,2,28,An,den K. w. Geh. Staats- und Minister
+15,1356,break,high,short_line,0.32,9,28,m [Kl…?]:,Excellenz.
+15,1389,break,high,rubric+short_line,0.3,9,30,abzusehen,11.
+15,1405,run,review,short_line,0.37,10,27,"der Frage,",was für Ausdehnung und
+15,1422,break,high,short_line+column,0.7,19,27,Lichnowsky zu Brieg,anhängig
+15,1423,break,high,rubric+short_line,0.3,8,27,anhängig,12.
+15,1456,break,high,rubric+short_line,0.11,3,28,dem,13.
+15,1461,break,high,short_line,0.24,7,29,Worten:,„wie sich aus dem —
+15,1462,break,high,short_line+column,0.66,19,29,„wie sich aus dem —,bis
+15,1463,run,review,short_line,0.1,3,29,bis,„veranlaßt gefunden”:/
+15,1483,break,high,short_line,0.41,12,29,zuzustellen.,Unter obgedachten Umständen
+15,1489,break,high,short_line+column,0.17,5,29,wegen,14
+15,1497,run,review,short_line,0.71,20,28,Ew. Exc. die weitere,Verfügung hierunter ganz ergebenst
+15,1509,break,high,short_line,0.14,4,28,hat.,[Balan?]
+15,1510,break,high,short_line+column,0.29,8,28,[Balan?],M. v. a. A.
+15,1511,break,high,rubric+short_line,0.39,11,28,M. v. a. A.,15.
+15,1513,break,high,short_line,0.21,6,28,[?] 5.,[N?]
+15,1514,break,high,short_line+column,0.14,4,28,[N?],[Gf?]. 5/12.
+16,1519,break,high,rubric,1.08,41,38,be ich mir in Verfolg meines Berichts vom,3. v. M. betreffend die auf den Trąbczy¬
+16,1545,break,high,short_line,0.18,7,38,können.,Warschau d 5. December 1835.
+16,1547,break,high,short_line+column,0.34,13,38,Niederstetter,Einem
+16,1548,run,review,short_line,0.13,5,38,Einem,Königlichen Hohen Ministerio
+16,1551,break,high,short_line+column,0.29,11,38,legenheiten,in.
+16,1552,break,high,short_line,0.08,3,38,in.,Berlin.
+16,1553,break,high,rubric+short_line,0.18,7,38,Berlin.,e. a. Vol. III
+16,1555,break,high,short_line+column,0.71,27,38,N. 9932 B pr d 12 Debr 1835,[?]
+16,1556,break,high,short_line+column,0.08,3,38,[?],8073.
+16,1557,break,high,short_line,0.13,5,38,8073.,14/12
+16,1558,run,review,short_line,0.13,5,38,14/12,Miączinska — [Interess:?] Polen
+16,1559,break,high,rubric,0.82,31,38,Miączinska — [Interess:?] Polen,23.
+16,1562,break,high,short_line,0.27,13,48,Uebersetzung.,Warschau d 4/16. November
+16,1563,break,high,short_line+column,0.52,25,48,Warschau d 4/16. November,1835.
+16,1564,break,high,short_line,0.1,5,48,1835.,"No 90,187."
+16,1565,break,high,short_line,0.21,10,48,"No 90,187.","In Verfolg ihres Schreibens vom 11/23. October d. J. No: 82313,"
+16,1627,break,high,short_line,0.3,14,46,lich versetzt.,"Bei dieser Lage der Sache, da sowohl nach den"
+16,1630,break,high,rubric,1.2,55,46,"rechts und zwar des § 494., Theil I., Tit: 20., und des","§ 727., Theil I., Tit: II., als auch nach den Vorschriften"
+16,1651,break,high,short_line,0.52,24,46,/gezeichnet/: Ostrowski.,für den Sections Chef
+16,1652,break,high,short_line+column,0.46,21,46,für den Sections Chef,/gezeichnet/: [Orłowski?].
+16,1653,break,high,short_line,0.57,26,46,/gezeichnet/: [Orłowski?].,Tit. XI.
+17,1684,break,high,short_line+column,0.55,18,33,"Vermögen besitzen,",oder
+17,1685,run,review,short_line,0.12,4,33,oder,darüber ob die gedachten Erben mit
+17,1688,run,review,short_line,0.24,8,33,stehende,"Berlin, den 23.ten December 1835."
+17,1690,run,review,short_line,0.06,2,33,An,den Königl. Preußischen Regierungs¬
+17,1692,break,high,short_line+column,0.7,23,33,Rath und General Konsul,Herrn von Niederstetter
+17,1693,break,high,short_line+column,0.7,23,33,Herrn von Niederstetter,Hochwohlgebohrn zu
+17,1694,break,high,short_line+column,0.55,18,33,Hochwohlgebohrn zu,Warschau.
+17,1695,break,high,short_line,0.27,9,33,Warschau.,betref. die auf den Trąpczyner
+17,1699,break,high,short_line,0.64,21,33,thanen und Institute.,[s.?] b. z. Gr. Königl. D. S. sodann
+17,1702,break,high,short_line,0.52,17,33,[Stz.?] v. 14/12.,bei: A. Entschäd. Gesuch der p
+17,1704,break,high,short_line,0.52,17,33,v Miączynska III.,[P. und Z.?]
+17,1705,break,high,short_line+column,0.36,12,33,[P. und Z.?],ad Nr. 9932. B.
+17,1706,break,high,short_line,0.45,15,33,ad Nr. 9932. B.,d 25 [?]
+17,1707,run,review,short_line,0.24,8,33,d 25 [?],[Jnb.?] v. Miaczynska Polen 23
+17,1717,break,high,short_line,0.48,15,32,abgeben können.,"Es ist indessen möglich, daß hinsicht¬"
+17,1725,run,review,short_line,0.7,22,32,das Polnische Original,des Schreibens vom 4/16t Novbr.
+17,1726,break,high,rubric,0.98,31,32,des Schreibens vom 4/16t Novbr.,"d. Js. einzureichen, um daraus den"
+17,1737,run,review,short_line,0.67,21,32,die Gräfin Miączynska,in betreff einer auf die Güter
+17,1745,break,high,short_line+column,0.35,11,32,"Eysenhardt,",und
+17,1746,run,review,short_line,0.1,3,32,und,dem Herrn Minister der geistlichen pp
+17,1752,run,review,short_line,0.66,21,32,"towskischen Stiftung,",von dem Inhalte Ihres Berichts und
+17,1765,break,high,short_line,0.22,7,32,können.,Die Gebrüder v Lichnowsky sind
+17,1775,break,high,short_line,0.56,18,32,näher zu erklären.,Berlin den pp
+17,1776,run,review,short_line,0.41,13,32,Berlin den pp,Ministerium d. ausw. Angelegenheiten.
+17,1778,break,high,short_line+column,0.38,12,32,[Gr?]. 23/12,[Pf?]. 23/12.
+18,1789,break,high,short_line+column,0.3,7,23,Altmann,An
+18,1790,run,review,short_line,0.09,2,23,An,Ein Königliches Hochlöbliches Ministerium
+18,1793,break,high,rubric+short_line,0.22,5,23,Hier.,e. a. Vol. III
+18,1795,break,high,rubric,1.0,23,23,N. 11 B p d 2 Jan 1836.,D.
+18,1797,break,high,short_line,0.35,8,23,ad Acta.,Berlin d. 2. Jan. 1836.
+18,1799,break,high,short_line+column,0.35,8,23,[Eich…?],Pf.
+18,1800,break,high,short_line,0.13,3,23,Pf.,[?]
+18,1801,break,high,short_line+column,0.13,3,23,[?],23593. 8504.
+18,1802,break,high,rubric+short_line,0.52,12,23,23593. 8504.,v. Miączinska. [Interess:?] Polen.
+18,1803,break,high,rubric,1.48,34,23,v. Miączinska. [Interess:?] Polen.,23.
+19,1823,run,review,short_line,0.41,14,34,wortlich sind“,"dem Sinne in der polnischen Sprache nach,"
+19,1827,break,high,short_line,0.56,19,34,zahlungsfähig sind.,Warschau d 31. December 1835.
+19,1829,break,high,short_line+column,0.38,13,34,Niederstetter,Einem
+19,1830,run,review,short_line,0.15,5,34,Einem,Königlichen Hohen Ministerio
+19,1833,break,high,short_line+column,0.41,14,34,legenheiten in,Berlin.
+19,1834,break,high,rubric+short_line,0.21,7,34,Berlin.,e. a. Vol. III
+19,1836,break,high,short_line+column,0.68,23,34,N. 166 B p d 7 Jan 1836,[18?]
+19,1837,break,high,short_line+column,0.15,5,34,[18?],Mühl.
+19,1838,break,high,short_line,0.15,5,34,Mühl.,11/1
+19,1839,break,high,rubric+short_line,0.12,4,34,11/1,103.
+19,1841,break,high,rubric+short_line,0.09,3,34,[?],v. Miączinska — [Interess:?] Polen: 23.
+20,1850,run,review,short_line,0.61,19,31,"behufs der von ihr,",als Cessionaria einer jenseits berichtig¬
+20,1859,run,review,short_line,0.35,11,31,zu erhalten,"wer diese Erben namentlich sind,"
+20,1864,break,high,short_line,0.35,11,31,fähig sind?,In so fern sich diese Anfrage auch auf
+20,1874,run,review,short_line,0.45,14,31,angetreten hat,"mit beziehen sollte, würde die Kgl-Polnische"
+20,1881,run,review,short_line,0.13,4,31,aber,"Berlin, den 19ten Januar 1836."
+20,1883,run,review,short_line,0.06,2,31,An,den Königl. wirklichen Geheimen Staats-
+20,1886,break,high,short_line,0.55,17,31,Mühler Excellenz.,betrf. die Forderung der Königl.
+20,1891,break,high,short_line,0.45,14,31,ad Nr. 166. B.,[Stz.?] v. 11/1.
+20,1892,break,high,short_line,0.52,16,31,[Stz.?] v. 11/1.,[Wd?]
+20,1893,run,review,short_line,0.16,5,31,[Wd?],bei: A. Entschäd. Gesuch der p:
+20,1894,break,high,rubric,1.0,31,31,bei: A. Entschäd. Gesuch der p:,"v. Miaczynska, III."
+20,1898,break,high,short_line,0.16,5,31,11/3.,d 20 [?]
+20,1899,run,review,short_line,0.26,8,31,d 20 [?],[Jnb.?] v. Miaczynska Polen 23.
+20,1913,break,high,short_line+column,0.65,18,28,"benst zu ersuchen,",ob- und welches
+20,1914,run,review,short_line,0.55,15,28,ob- und welches,Allodial Vermögen der verstorbene
+20,1925,run,review,short_line,0.55,15,28,"sich aufhalten,","Was letztere, als mütterlichen"
+20,1928,run,review,short_line,0.69,19,28,Staaten an Vermögen,"besitzen, kömmt hierbei, selbst¬"
+20,1931,run,review,short_line,0.47,13,28,Berlin den pp,Ministerium der ausw. Angelegenheiten.
+20,1933,break,high,short_line,0.4,11,28,[Ga?] 19/1.,[Pf?]. 19/1.
+21,1947,break,high,short_line,0.62,18,29,dringend erneuert.,Ein Königliches Hohes Ministerium er¬
+21,1954,break,high,short_line,0.66,19,29,versehen zu wollen.,Warschau d 30 April 1836.
+21,1956,break,high,short_line+column,0.45,13,29,Niederstetter,Einem
+21,1957,run,review,short_line,0.17,5,29,Einem,Königlichen Hohen Ministerio
+21,1960,break,high,short_line+column,0.38,11,29,legenheiten,in
+21,1961,break,high,short_line+column,0.07,2,29,in,Berlin.
+21,1962,break,high,rubric+short_line,0.24,7,29,Berlin.,e. a. Vol. II
+21,1965,break,high,rubric,0.83,24,29,N. 3783 B p d 6 Mai 1836,D.
+21,1970,break,high,short_line+column,0.28,8,29,[Eich…?],Pf.
+21,1971,break,high,short_line,0.1,3,29,Pf.,[?]
+21,1972,break,high,short_line+column,0.1,3,29,[?],3047.
+21,1973,break,high,rubric+short_line,0.17,5,29,3047.,v. Miączinska. [Interess:?] Polen.
+21,1974,break,high,rubric,1.17,34,29,v. Miączinska. [Interess:?] Polen.,23.
+22,1981,run,review,short_line,0.69,43,62,"Friedrich Ludwig von Hohenlohe-Ingelfingen,","verfehle ich nicht, Denenselben die von dem Ober Landesgerichte zu Rat"
+22,1987,break,high,short_line,0.13,8,62,ersehen.,"Die Präclusion der Gläubiger, die sich nicht gemeldet haben, ist, da d"
+22,1999,break,high,short_line,0.45,28,62,Berlin den 14ten April 1836.,Mühler
+22,2000,break,high,short_line+column,0.1,6,62,Mühler,An
+22,2001,run,review,short_line,0.03,2,62,An,des Königlichen Wirklichen Geheimen Staats- und
+22,2003,break,high,short_line+column,0.66,41,62,Ministers der auswärtigen Angelegenheiten,Herrn Ancillon
+22,2004,break,high,short_line+column,0.23,14,62,Herrn Ancillon,Excellenz.
+22,2005,break,high,short_line,0.16,10,62,Excellenz.,No. 3374. B. pr: d. 24. April. 1836.
+22,2006,break,high,short_line,0.58,36,62,No. 3374. B. pr: d. 24. April. 1836.,2 Anl.
+22,2007,break,high,rubric+short_line,0.1,6,62,2 Anl.,e. a. vol. III
+22,2008,break,high,rubric,0.23,14,62,e. a. vol. III,3.
+22,2010,break,high,short_line+column,0.06,4,62,25/4,III 2724.
+22,2011,break,high,short_line,0.15,9,62,III 2724.,24[?]3
+22,2012,break,high,short_line+column,0.1,6,62,24[?]3,Miączinska — [Interess:?] Polen: 23.
+23,2016,run,review,short_line,0.21,9,43,Abschrift,Das Oberlandesgericht von Oberschlesien
+23,2019,break,high,short_line+column,0.7,30,43,von Hohenlohe-Ingelfingenschen,Kredit Sache
+23,2020,run,review,short_line,0.28,12,43,Kredit Sache,auf das hohe Rescript vom 25t Januar d. J.
+23,2024,break,high,rubric+short_line,0.42,18,43,Bericht erfordert:,"1, ob und welches Allodial-Vermögen der verstorbene Herr Fürst F. L. v"
+23,2026,break,high,rubric,1.35,58,43,Hohenlohe-Ingelfingen in diesseitigen Landen hinterlassen?,"2, ob derselbe ein Testament errichtet, und"
+23,2027,break,high,rubric,1.0,43,43,"2, ob derselbe ein Testament errichtet, und","3, wer seine Erben in diesem Allodial Vermögen geworden sind; ferner"
+23,2028,break,high,rubric,1.58,68,43,"3, wer seine Erben in diesem Allodial Vermögen geworden sind","4, in welcher Lage gegenwärtig der Fürst Hohenlohesche Liquidations"
+23,2030,break,high,rubric,1.0,43,43,"Proceß überhaupt sich befindet, und endlich","5, ob ein auswärtiger Gläubiger noch jetzt zur Liquidation seiner An¬"
+23,2033,break,high,rubric,1.35,58,43,Zur Genügung dessen schiken wir kürzlich Folgendes voraus:,"a, der Herr Fürst Fr. Ludw. v. Hohenlohe starb zu Slawenczitz,"
+23,2036,break,high,rubric,0.74,32,43,"lassung von 6. Kindern, nämlich:","1, des Fürsten August zu Hohenlohe Oehringen"
+23,2037,break,high,rubric,1.02,44,43,"1, des Fürsten August zu Hohenlohe Oehringen","2, der Prinzeßin Adelaide verehelichte Erbprinz zu Hohenlohe Kirchberg"
+23,2038,break,high,rubric,1.63,70,43,"2, der Prinzeßin Adelaide verehelichte Erbprinz zu Hohenlohe","3, der Prinzeßin Emilie verehel. Graf Erbach zu Fürstenau im Hessen-"
+23,2040,break,high,rubric+short_line,0.4,17,43,Darmstaedtischen.,"4, der Prinzeßin Auguste verehel. Landgraf zu Hessen-Barchfeld"
+23,2042,break,high,rubric+short_line,0.37,16,43,und Herleshausen,5. des Prinzen Adolph
+23,2043,break,high,rubric,0.49,21,43,5. des Prinzen Adolph,"6, des Prinzen Alexander."
+23,2045,break,high,short_line+column,0.19,8,43,Letztere,Lit. A.
+23,2046,break,high,short_line,0.16,7,43,Lit. A.,3374 9543 Bde 41
+23,2051,break,high,short_line,0.28,18,64,Pupillen Kollegii.,Erstere 4 Geschwister entsagten der Erbschaft pure im Maerz u resp Apr
+23,2056,break,high,short_line,0.24,15,64,tion der Masse.,Der Prinz Alexander ist übrigens schon vor mehreren Jahren unvermählt
+23,2058,break,high,rubric,0.98,62,64,mit Tode abgegangen und von seinen Geschwistern beerbt worde,"b, Was nun die speziellen Punkte betrift und zwar"
+23,2059,break,high,rubric,0.77,49,64,"b, Was nun die speziellen Punkte betrift und zwar","ad 1. den Allodial Nachlaß anlangend, so bemerken wir, daß nach dem"
+23,2068,break,high,short_line,0.5,32,64,heute in dessen Besitz befindet.,Betreffend den übrigen Nachlaß und zwar
+23,2069,break,high,rubric+short_line,0.61,39,64,Betreffend den übrigen Nachlaß und zwar,"a, das Mobiliar Vermögen, so ist solches nach Ausweis des gericht¬"
+23,2079,break,high,rubric,0.82,55,67,biliare ausdrücklich dem Fideikommiß einverleibt hatte.,"b, das Immobiliar Vermögen des Herrn Fürsten war ebenfalls zur Zeit"
+23,2084,break,high,rubric,0.96,64,67,"Bemerkung wegen [?] Betsch beifügen, mit einem Total Betrage","905,000 rt abschließt, so ist dies nichts weniger als richtig, indem v"
+23,2088,break,high,short_line,0.21,14,67,kommen sollen.,"Indeß kommt es hierauf denn doch wesentlich nicht an, da nach dem Vor¬"
+23,2092,break,high,rubric,1.0,67,67,"ein Minus und Passiv Summe von 1,443,824 rt 13 sgr. 3 d sich","ad 2. so hat der Herr Fürst weder ein Testament, noch eine sonstige le"
+23,2095,break,high,rubric,0.73,49,67,in der That über nichts mehr zu disponiren hatte.,ad 3. beziehen wir uns lediglich auf das ad Lit. a. bereits Erwähnte u
+23,2097,break,high,rubric+short_line,0.15,10,67,was ferner,ad 4. die gegenwärtige Lage des Fürst Hohenloheschen erbschaftlichen L
+23,2112,break,high,rubric,1.0,65,65,in Abschrift beigeschlossenen Manual Abschluß nur ein Bestan,"a, baar . . . . . . . . . . . . . . . . . . 103 rt 20 sgr"
+23,2113,break,high,rubric,0.88,57,65,"a, baar . . . . . . . . . . . . . . . . . . 103 rt 20 sgr","b, an Activis . . . . . . . . . . . 6370 rt"
+23,2115,run,review,short_line,0.71,46,65,oder vielmehr nach Abzug des untransferirbaren,Pilchowitzer Capital Antheils per 2010 rt — .. 4360 rt
+23,2123,break,high,rubric+short_line,0.37,24,65,Abschluß ein Bestand von,a. baar . . . . 690 rt —„ 8 d
+23,2124,break,high,rubric,0.45,29,65,a. baar . . . . 690 rt —„ 8 d,"b, Activa . . . 97895 rt —"
+23,2130,break,high,short_line+column,0.54,35,65,"uns erlauben, und daher schließlich",ad No 6.
+23,2137,break,high,short_line,0.24,16,66,gestellt worden:,"daß sie aller ihrer etwanigen Vorrechte für verlustig zu erklären,"
+23,2152,break,high,short_line,0.27,18,66,devotest entgegen.,Ratibor den 15t Maerz 1836.
+23,2153,break,high,short_line,0.41,27,66,Ratibor den 15t Maerz 1836.,Das Oberlandesgericht von Oberschlesien.
+23,2154,break,high,short_line,0.61,40,66,Das Oberlandesgericht von Oberschlesien.,/. Unterschriften :/
+23,2155,break,high,short_line+column,0.3,20,66,/. Unterschriften :/,Extract.
+24,2159,break,high,short_line+column,0.13,7,52,Extract,aus dem Inventario des Nachlasses
+24,2160,break,high,short_line+column,0.63,33,52,aus dem Inventario des Nachlasses,des
+24,2161,run,review,short_line,0.06,3,52,des,den 15t Februar 1818. zu Slawenc[z?]itz verstorbenen
+24,2164,break,high,short_line,0.46,24,52,Ingelfingen Durchlaucht.,Tit I.
+24,2165,break,high,short_line,0.12,6,52,Tit I.,an unbeweglichen Gütern und liegenden Gründen.
+24,2167,break,high,rubric+short_line,0.1,5,52,[rr?],"2. die Herrschaft Betsch im Posener Departement, welche der Herr"
+24,2173,break,high,rubric,1.0,52,52,hat. /: der Hypothekenschein ergiebt keinen Werth :/,3. die Herrschaft Koschentin und Boronow — die jedoch laut adjudica¬
+24,2178,break,high,rubric,1.08,56,52,"schaft Koschentin, Boronow, Harbultowitz und Olschin für","900,000 rt Kaufgeld und 1000 Stück Friedrichsd'or Schlüssel Geld gekau"
+24,2179,break,high,rubric,1.48,77,52,"900,000 rt Kaufgeld und 1000 Stück Friedrichsd'or Schlüssel ","905,000 rt"
+24,2182,break,high,short_line,0.48,25,52,19t Novemb. 1804 Breslau.,[rr?]
+24,2183,run,review,short_line,0.1,5,52,[rr?],Mit dem in den Fürst v Hohenloheschen Verlassenschafts Akten befindlic
+24,2187,break,high,short_line+column,0.19,10,52,/gez/ Sack,Copia vidimata.
+25,2191,run,review,short_line,0.31,11,36,Verzeichniß,der in dem Fürst Hohenlohe'schen erbschaftlichen Liquidations
+25,2195,break,high,rubric,0.8,70,87,"No der Spec Fasc.,Namen der Liquidanten,Objectum litis,Lage ","1.,Oberlandesgerichts Salarien Kasse zu Ratibor.,1155 rt,das Spezial F"
+25,2196,break,high,rubric,1.41,123,87,"1.,Oberlandesgerichts Salarien Kasse zu Ratibor.,1155 rt,das","2.,Louise Lessmann zu Stargardt.,200 rt cum sua causa.,die Instruction"
+25,2197,break,high,rubric,1.0,87,87,"2.,Louise Lessmann zu Stargardt.,200 rt cum sua causa.,die I","3.,die Lenzschen Erben zu Breslau.,""685 rt, 1389 rt 76 rt und resp. 52"
+25,2198,break,high,rubric,1.08,94,87,"3.,die Lenzschen Erben zu Breslau.,""685 rt, 1389 rt 76 rt un","4.,verehl. Unteroffizier Leichtner zu Breslau.,2000 rt Kapital und 5. "
+25,2199,break,high,rubric,1.32,115,87,"4.,verehl. Unteroffizier Leichtner zu Breslau.,2000 rt Kapit","5.,Proviantmeister Kobes zu Breslau.,8000 rt und 1200 rt,desgleichen"
+25,2200,break,high,rubric,0.78,68,87,"5.,Proviantmeister Kobes zu Breslau.,8000 rt und 1200 rt,des","6.,Major v. Sack zu Breslau,500 rt,desgl"
+25,2201,break,high,rubric,0.46,40,87,"6.,Major v. Sack zu Breslau,500 rt,desgl","7.,Oberforstmeister von Koeckritzsche Erben,unbestimmt.,die Liquidante"
+25,2202,break,high,rubric,1.64,143,87,"7.,Oberforstmeister von Koeckritzsche Erben,unbestimmt.,die ","8.,Oberamtmann Koenig zu Paniow.,3000 rt,die Instruction ist geschloss"
+25,2203,break,high,rubric,0.84,73,87,"8.,Oberamtmann Koenig zu Paniow.,3000 rt,die Instruction ist","9.,verehel. Rathmann Anders zu Carlsruhe.,4000 rt.,desgleichen."
+25,2206,break,high,rubric,1.79,109,61,"10.,Graf v. Pückler auf Broslawitz,""9200 Stück Friedrd: und ","11.,der pensionirte Oberförster Krippendorf zu Groß Strehlitz,3700 rt,"
+25,2207,break,high,rubric,1.23,75,61,"11.,der pensionirte Oberförster Krippendorf zu Groß Strehlit","12.,verehel. Haushofmeister Lombardini zu Slawen[t?]zitz.,5674 rt,desg"
+25,2208,break,high,rubric,1.16,71,61,"12.,verehel. Haushofmeister Lombardini zu Slawen[t?]zitz.,56","13.,Fürst Bischof v. Hohenlohesche Erben,""21,442 rt"",desgl."
+25,2209,break,high,rubric,0.97,59,61,"13.,Fürst Bischof v. Hohenlohesche Erben,""21,442 rt"",desgl.","14.,Praesident v. Seydlitzsche Erben.,30/m. rt,desgl."
+25,2210,break,high,rubric,0.87,53,61,"14.,Praesident v. Seydlitzsche Erben.,30/m. rt,desgl.","15.,die Doctor Ruprechtischen Erben zu Breslau.,9400 rt,desgl"
+25,2211,break,high,rubric,1.0,61,61,"15.,die Doctor Ruprechtischen Erben zu Breslau.,9400 rt,desg","16.,Geheime Rath Strehlin modo Handelsmann Schwalz zu Oettingen.,2666 "
+25,2212,break,high,rubric,1.43,87,61,"16.,Geheime Rath Strehlin modo Handelsmann Schwalz zu Oettin","17.,Kaufmann Jaeschkesche Kuratel.,2672 rt 27 sgr.,desgl"
+25,2213,break,high,rubric,0.92,56,61,"17.,Kaufmann Jaeschkesche Kuratel.,2672 rt 27 sgr.,desgl","18.,Schneider Schulz zu Breslau.,315 rt.,desgl"
+25,2214,break,high,rubric,0.75,46,61,"18.,Schneider Schulz zu Breslau.,315 rt.,desgl","19.,Ober Zoll Rendant Rappart zu Achen.,—,entsagt."
+25,2217,break,high,rubric,1.52,93,61,"20.,verehel. Hauptmann v. Grottawsky zu Althoff.,""20,000 rt""","21.,Kaufmann Funk zu Reinerz.,1400 rt 320 rt 49 rt,desgl"
+25,2218,break,high,rubric,0.92,56,61,"21.,Kaufmann Funk zu Reinerz.,1400 rt 320 rt 49 rt,desgl","22.,Schindlersche Testaments Exekutoren zu Leobschütz,945 Floren,desgl"
+25,2219,break,high,rubric,1.15,70,61,"22.,Schindlersche Testaments Exekutoren zu Leobschütz,945 Fl","23.,Jungfrau Michaelis zu Breslau.,5000 rt,desgl"
+25,2220,break,high,rubric,0.79,48,61,"23.,Jungfrau Michaelis zu Breslau.,5000 rt,desgl","24.,Schneider Dittelsche Erben zu Brieg.,1000 rt,desgl."
+25,2221,break,high,rubric,0.9,55,61,"24.,Schneider Dittelsche Erben zu Brieg.,1000 rt,desgl.","25.,Schneider Bineck zu Brieg.,4500 rt,desgl"
+25,2222,break,high,rubric,0.72,44,61,"25.,Schneider Bineck zu Brieg.,4500 rt,desgl","26.,verwittw. v. Ziemietzky zu Ruptau,12000 rt,dieses Liquidat scheide"
+25,2223,break,high,rubric,1.39,85,61,"26.,verwittw. v. Ziemietzky zu Ruptau,12000 rt,dieses Liquid","27.,Kaufmann Jung zu Suhl,2700 rt,die Instruction ist geschlossen."
+25,2224,break,high,rubric,1.08,66,61,"27.,Kaufmann Jung zu Suhl,2700 rt,die Instruction ist geschl","28.,Regiments Chirurgus Gleisenbergsche Erben.,872 rt 12 ggr,Liquidant"
+25,2227,break,high,rubric,1.27,75,59,"29.,Handlung Wesenberg zu Stettin.,146 rt.,die Instruction i","30.,verehel. Hauptmann von Riwotzky zu Breslau.,3000 rt.,die Liquidant"
+25,2228,break,high,rubric,2.46,145,59,"30.,verehel. Hauptmann von Riwotzky zu Breslau.,3000 rt.,die","31.,Handlung Mappes und Schulz zu Frankfurth a/M,3464 rt.,die Instruct"
+25,2229,break,high,rubric,1.53,90,59,"31.,Handlung Mappes und Schulz zu Frankfurth a/M,3464 rt.,di","32.,die Major v. Kropfschen Erben,15/m Floren,desgl"
+25,2230,break,high,rubric,0.86,51,59,"32.,die Major v. Kropfschen Erben,15/m Floren,desgl","33.,Stadt Zimmer Meister Krause zu Breslau.,629 rt,desgl"
+25,2231,break,high,rubric,0.95,56,59,"33.,Stadt Zimmer Meister Krause zu Breslau.,629 rt,desgl","34.,Bankier Goldstücker zu Breslau.,2000 rt cum usuris.,desgl."
+25,2232,break,high,rubric,1.05,62,59,"34.,Bankier Goldstücker zu Breslau.,2000 rt cum usuris.,desg","35.,die Baron v. Larischschen Erben,""18,230 rt"",desgl"
+25,2233,break,high,rubric,0.9,53,59,"35.,die Baron v. Larischschen Erben,""18,230 rt"",desgl","36.,Kaufmann Bentheim zu Berlin,—,am 3/11 20. renuncirt."
+25,2234,break,high,rubric,0.95,56,59,"36.,Kaufmann Bentheim zu Berlin,—,am 3/11 20. renuncirt.","37.,Handlung Weigel et Sohn zu Breslau,2710 rt,die Instruction ist ges"
+25,2237,break,high,rubric,1.48,77,52,"38.,Freiherr v Richthofensche Tutel.,5000 rt,die Instruction","39.,Mendel Panofnasche Tutel,1000 rt,desgl"
+25,2238,break,high,rubric,0.81,42,52,"39.,Mendel Panofnasche Tutel,1000 rt,desgl","40.,Kaufmann Molinari zu Breslau.,3413 rt 18 ggr.,desgl"
+25,2239,break,high,rubric,1.06,55,52,"40.,Kaufmann Molinari zu Breslau.,3413 rt 18 ggr.,desgl","41.,Förster Nerlich zu Hernprotsch.,535 rt,desgl"
+25,2240,break,high,rubric,0.92,48,52,"41.,Förster Nerlich zu Hernprotsch.,535 rt,desgl","42.,Glaser Friedrich zu Breslau.,119 rt 2 ggr.,desgl"
+25,2241,break,high,rubric,1.0,52,52,"42.,Glaser Friedrich zu Breslau.,119 rt 2 ggr.,desgl","43.,Schneider Siebert zu Breslau,155 rt 18 ggr,desgl."
+25,2242,break,high,rubric,1.02,53,52,"43.,Schneider Siebert zu Breslau,155 rt 18 ggr,desgl.","44.,Schlosser Plass zu Breslau,2074 rt und resp. 108 rt.,desgl"
+25,2243,break,high,rubric,1.19,62,52,"44.,Schlosser Plass zu Breslau,2074 rt und resp. 108 rt.,des","45.,Schmidt Tümmler zu Breslau,1108 rt 13 ggr.,desgl"
+25,2244,break,high,rubric,1.0,52,52,"45.,Schmidt Tümmler zu Breslau,1108 rt 13 ggr.,desgl","46.,verwittwete Sinne zu Breslau,1625 rt,desgl"
+25,2245,break,high,rubric,0.88,46,52,"46.,verwittwete Sinne zu Breslau,1625 rt,desgl","47.,Tischler Schuck zu Breslau,3720 rt.,desgl"
+25,2248,break,high,rubric,1.44,75,52,"48.,Klempner Fürst zu Breslau,339 rt 22 ggr,die Instruction ","49.,verwittw. Freyin von Eichendorff zu Tworkau.,3333 rt 8 ggr.,desgl"
+25,2249,break,high,rubric,1.33,69,52,"49.,verwittw. Freyin von Eichendorff zu Tworkau.,3333 rt 8 g","50.,Breslauer Oberlandesger. Salarien Kasse.,280 rt,desgl"
+25,2250,break,high,rubric,1.1,57,52,"50.,Breslauer Oberlandesger. Salarien Kasse.,280 rt,desgl","51.,Oberamtmann Scupinsche Erben.,960 rt,desgl"
+25,2251,break,high,rubric,0.88,46,52,"51.,Oberamtmann Scupinsche Erben.,960 rt,desgl","52.,""Fiscus, in Vertretung der Commission zur Untersuchung des Kassen "
+25,2252,break,high,rubric,2.71,141,52,"52.,""Fiscus, in Vertretung der Commission zur Untersuchung d","53.,Oberamtmann Bruner,1000 rt,desgl"
+25,2253,break,high,rubric,0.69,36,52,"53.,Oberamtmann Bruner,1000 rt,desgl","54.,Kaufmann [Oltm…?] zu Anspach,14000 rt,desgl"
+25,2254,break,high,rubric,0.9,47,52,"54.,Kaufmann [Oltm…?] zu Anspach,14000 rt,desgl","55.,Handlung Zastrow und Comp.,4000 rt,desgl"
+25,2255,break,high,rubric,0.85,44,52,"55.,Handlung Zastrow und Comp.,4000 rt,desgl","56.,Kaufmann Lampesche Curator.,5397 rt 13 sgr,den 21' May 1822. renun"
+25,2258,break,high,rubric,0.98,60,61,"57.,Fräulein v. Holli,300 rt,die Instruction ist geschlossen","58.,Handlung Fraenkel und Fürst,8000 rt cum usuris,desgl"
+25,2259,break,high,rubric,0.92,56,61,"58.,Handlung Fraenkel und Fürst,8000 rt cum usuris,desgl","59.,Hofschauspielerin Cordemann,14600 rt,desgl"
+25,2260,break,high,rubric,0.75,46,61,"59.,Hofschauspielerin Cordemann,14600 rt,desgl","60.,Koenigl General Auditoriat zu Berlin,1 rt 18 ggr,desgl"
+25,2261,break,high,rubric,0.95,58,61,"60.,Koenigl General Auditoriat zu Berlin,1 rt 18 ggr,desgl","61.,Oberlandesgerichts Salarien Kasse zu Breslau,329 rt.,desgl"
+25,2262,break,high,rubric,1.02,62,61,"61.,Oberlandesgerichts Salarien Kasse zu Breslau,329 rt.,des","62,Fiscus in Vertretung der ehemaligen Koenigl Regierung zu Posen.,247"
+25,2263,break,high,rubric,2.03,124,61,"62,Fiscus in Vertretung der ehemaligen Koenigl Regierung zu ","63.,Fiscus in Vertretung der Oppler Regierung,1204 rt,renuncirt."
+25,2264,break,high,rubric,1.05,64,61,"63.,Fiscus in Vertretung der Oppler Regierung,1204 rt,renunc","64.,Fiscus in Vertretung der Regierung zu Oppeln.,35000 rt und resp. 3"
+25,2265,break,high,rubric,2.11,129,61,"64.,Fiscus in Vertretung der Regierung zu Oppeln.,35000 rt u","65.,Derselbe —,—,dieses Fascikel ist mit dem vorstehenden sub No [4?]."
+25,2268,break,high,rubric,1.62,81,50,"66.,Hofrath [Breitnersche?] Vormundschaft.,147 rt,die Instru","67.,Schweitzersche Testaments Exekutorin,400 rt,desgl"
+25,2269,break,high,rubric,1.06,53,50,"67.,Schweitzersche Testaments Exekutorin,400 rt,desgl","68.,Banquier Frank zu Breslau,4097 rt 16 ggr,desgl"
+25,2270,break,high,rubric,1.0,50,50,"68.,Banquier Frank zu Breslau,4097 rt 16 ggr,desgl","69.,Abraham Hirsch,4079 rt und resp. 666 rt,desgl"
+25,2271,break,high,rubric,0.98,49,50,"69.,Abraham Hirsch,4079 rt und resp. 666 rt,desgl","70.,verwittw. Oberamtmann Koehler,979 rt,desgl"
+25,2272,break,high,rubric,0.92,46,50,"70.,verwittw. Oberamtmann Koehler,979 rt,desgl","71.,Kaffetier Krause zu Alt Scheitnig,257 rt 28 sgr,desgl"
+25,2273,break,high,rubric,1.14,57,50,"71.,Kaffetier Krause zu Alt Scheitnig,257 rt 28 sgr,desgl","72.,Lieutenant v. Kessel,1600 rt und 1000 rt,desgl"
+25,2274,break,high,rubric,1.0,50,50,"72.,Lieutenant v. Kessel,1600 rt und 1000 rt,desgl","73.,Eisenspediteur Bellersche Erben,2000 rt,desgl"
+25,2275,break,high,rubric,0.98,49,50,"73.,Eisenspediteur Bellersche Erben,2000 rt,desgl","74.,v. Stoesselscher Concurs Kurator,100/m und resp. 2/m,desgl"
+25,2276,break,high,rubric,1.24,62,50,"74.,v. Stoesselscher Concurs Kurator,100/m und resp. 2/m,des","75.,Hauptmann v Bornstaedtsche Vormundschaft.,5000 rt,desgl"
+25,2279,break,high,rubric,1.58,76,48,"76.,Staatsbürger Mattersdorf zu Brieg,600 rt,die Instruction","77.,Carl v. Rothkirch zu Breslau.,40000 rt cum usuris,desgl"
+25,2280,break,high,rubric,1.23,59,48,"77.,Carl v. Rothkirch zu Breslau.,40000 rt cum usuris,desgl","78.,Handlung Zadig zu Breslau.,6250. rt,desgl"
+25,2281,break,high,rubric,0.94,45,48,"78.,Handlung Zadig zu Breslau.,6250. rt,desgl","79.,Schlipaliussche Concurs Curator.,2208 rt,desgl"
+25,2282,break,high,rubric,1.04,50,48,"79.,Schlipaliussche Concurs Curator.,2208 rt,desgl","80.,Handlung Brehling zu Dresden,10000 rt,desgl"
+25,2283,break,high,rubric,0.98,47,48,"80.,Handlung Brehling zu Dresden,10000 rt,desgl","81.,Handlung Schlesinger,2000 rt cum usuris,desgl"
+25,2284,break,high,rubric,1.02,49,48,"81.,Handlung Schlesinger,2000 rt cum usuris,desgl","82,Justitiarius Wzetinski,570 rt,desgl"
+25,2285,break,high,rubric,0.79,38,48,"82,Justitiarius Wzetinski,570 rt,desgl","83.,Fiscus —,190 rt,desgl"
+25,2286,break,high,rubric,0.52,25,48,"83.,Fiscus —,190 rt,desgl","84.,Loebel Lewinsche Curator Mossé,—,desgl"
+25,2287,break,high,rubric,0.88,42,48,"84.,Loebel Lewinsche Curator Mossé,—,desgl","85.,Banquier Goldstücker,""76,950 rt"",wegen Abwesenheit des Liquidanten"
+25,2288,break,high,rubric,2.65,127,48,"85.,Banquier Goldstücker,""76,950 rt"",wegen Abwesenheit des L","86.,Haupt Banco Directorium zu Berlin,diverse Forderungen von mehreren"
+25,2291,break,high,rubric,1.26,80,64,"87.,Banquier Ottenfosser,454 rt 5 ggr 6 d Cour.,die Instruct","88.,Carl Heinrich Gottlob von Sebottendorf modo dessen Erben,""31,000 r"
+25,2292,break,high,rubric,1.23,78,64,"88.,Carl Heinrich Gottlob von Sebottendorf modo dessen Erben","89.,der Premier Lieutenant Carl v. Sebottendorf.,3504 rt,desgl"
+25,2293,break,high,rubric,0.98,62,64,"89.,der Premier Lieutenant Carl v. Sebottendorf.,3504 rt,des","90.,der Premier Lieutenant Ferdinand v. Sebottendorf.,3000 rt,desgl"
+25,2294,break,high,rubric,1.06,67,64,"90.,der Premier Lieutenant Ferdinand v. Sebottendorf.,3000 r","91.,Hauptmann Gottlob v Sebottendorff.,3000 rt,desgl"
+25,2295,break,high,rubric,0.82,52,64,"91.,Hauptmann Gottlob v Sebottendorff.,3000 rt,desgl","92.,Hauptmann Friedrich v Sebottendorff.,3000 rt,desgl"
+25,2296,break,high,rubric,0.85,54,64,"92.,Hauptmann Friedrich v Sebottendorff.,3000 rt,desgl","93.,Handlung Wendels Wittwe,608 rt 15 ggr. und 49 rt 8 ggr.,desgl"
+25,2297,break,high,rubric,1.02,65,64,"93.,Handlung Wendels Wittwe,608 rt 15 ggr. und 49 rt 8 ggr.,","94.,Freiherr v Henneberg auf Beneschau,1354 rt cum sua causa.,desgl"
+25,2298,break,high,rubric,1.06,67,64,"94.,Freiherr v Henneberg auf Beneschau,1354 rt cum sua causa","95.,Gutsbesitzer Schindler,unbestimmt,desgl"
+25,2299,break,high,rubric,0.68,43,64,"95.,Gutsbesitzer Schindler,unbestimmt,desgl","96.,Proviant Commissarius Zinzersche Erben,4000 rt,desgl"
+25,2300,break,high,rubric,0.88,56,64,"96.,Proviant Commissarius Zinzersche Erben,4000 rt,desgl","97.,Fleischer Schummsche Erben,5900 rt,desgl"
+25,2303,break,high,rubric,1.61,82,51,"98.,Traugott v. Ziemietzkyscher Curator.,12000 rt,die Instru","99.,Kaufmann Schmidtsche Erben,1300 rt und 1500 rt,desgl"
+25,2304,break,high,rubric,1.1,56,51,"99.,Kaufmann Schmidtsche Erben,1300 rt und 1500 rt,desgl","100,—,—,ist mit No 74. vereinigt."
+25,2305,break,high,rubric,0.65,33,51,"100,—,—,ist mit No 74. vereinigt.","101.,die Liedlöhner des Cridarii,diverses Liedlohn.,die Instruction is"
+25,2306,break,high,rubric,1.65,84,51,"101.,die Liedlöhner des Cridarii,diverses Liedlohn.,die Inst","102.,[v?] Giesche —,850 rt cum usuris,desgl"
+25,2307,break,high,rubric,0.84,43,51,"102.,[v?] Giesche —,850 rt cum usuris,desgl","103.,Fiscus in Vertretung des Rentamts zu Cosel,110 rt 24 sgr. 3½ d,de"
+25,2308,break,high,rubric,1.43,73,51,"103.,Fiscus in Vertretung des Rentamts zu Cosel,110 rt 24 sg","104.,Kaufmann Weyl —,1043 rt,desgl"
+25,2309,break,high,rubric,0.67,34,51,"104.,Kaufmann Weyl —,1043 rt,desgl","105.,Graf v. Schlaberndorffsche Erben,25/m rt,desgl"
+25,2310,break,high,rubric,1.0,51,51,"105.,Graf v. Schlaberndorffsche Erben,25/m rt,desgl","106.,die v. Mummschen Erben,400 rt.,desgl"
+25,2311,break,high,rubric,0.8,41,51,"106.,die v. Mummschen Erben,400 rt.,desgl","107.,die Eisenhardtschen Erben,Diversa,desgl"
+25,2312,break,high,rubric,0.86,44,51,"107.,die Eisenhardtschen Erben,Diversa,desgl","108.,Kaufmann Zerbonischer Concurs Curator,4974 rt,desgl"
+25,2313,break,high,rubric,1.1,56,51,"108.,Kaufmann Zerbonischer Concurs Curator,4974 rt,desgl","109.,Christian Kreiselmeyer,500 rt und resp. 200 rt,desgl"
+25,2314,break,high,rubric,1.12,57,51,"109.,Christian Kreiselmeyer,500 rt und resp. 200 rt,desgl","110.,Kaufmann Haertel,4000 rt,desgl"
+25,2315,break,high,rubric,0.69,35,51,"110.,Kaufmann Haertel,4000 rt,desgl","111.,Echterscher Litis Curator,864 rt,desgl"
+25,2318,break,high,rubric,0.88,66,75,"112.,George Kuchsche Tutel,4538 rt,die Instruction ist gesch","113.,Kammer Commissions Rath Mützel,6000 rt,desgl"
+25,2319,break,high,rubric,0.65,49,75,"113.,Kammer Commissions Rath Mützel,6000 rt,desgl","114.,Kaufmann Gischesche Erben,700 rt in Pfandbriefen nebst 5 proCt.,d"
+25,2320,break,high,rubric,0.99,74,75,"114.,Kaufmann Gischesche Erben,700 rt in Pfandbriefen nebst ","115.,Banquier Meyer Bernhard zu Breslau.,11000 rt nebst Zinsen,desgl"
+25,2321,break,high,rubric,0.91,68,75,"115.,Banquier Meyer Bernhard zu Breslau.,11000 rt nebst Zins","116.,Kaufmann H. C. Baswitz zu Breslau,6000 rt nebst 6. proCt. Zinsen,"
+25,2322,break,high,rubric,1.0,75,75,"116.,Kaufmann H. C. Baswitz zu Breslau,6000 rt nebst 6. proC","117.,Amalie verw. v. Stoessel geb. v. Doering,22100 rt nebst 5 proCt. "
+25,2323,break,high,rubric,1.11,83,75,"117.,Amalie verw. v. Stoessel geb. v. Doering,22100 rt nebst","118.,Handlung Heinrich Wilhelm Bassenge zu Dresden,""50,000 rt nebst Zi"
+25,2324,break,high,rubric,1.09,82,75,"118.,Handlung Heinrich Wilhelm Bassenge zu Dresden,""50,000 r","119.,Banquier Michael Bernsdorf sonst Michel Bendis zu Berlin,6550 rt "
+25,2325,break,high,rubric,1.31,98,75,"119.,Banquier Michael Bernsdorf sonst Michel Bendis zu Berli","120.,Koenig Dänische Geheimer Finanz Rath und General Consul J. H. C. "
+25,2326,break,high,rubric,1.49,112,75,"120.,Koenig Dänische Geheimer Finanz Rath und General Consul","121.,Fiscus in Vertretung der Zucht und Irrenhaus Direktion zu Jauer,2"
+25,2329,break,high,rubric,0.89,87,98,"122.,Fabrikant Bernhard August Zadig zu Berlin,3000 rt,die I","123.,Ober Post Director Schefflersche Erben zu Breslau.,1526 rt 7 sgr."
+25,2330,break,high,rubric,1.36,133,98,"123.,Ober Post Director Schefflersche Erben zu Breslau.,1526","124.,Fürstin v. d. Osten Sackenscher Testaments Executor J. C. Rath Ku"
+25,2331,break,high,rubric,1.04,102,98,"124.,Fürstin v. d. Osten Sackenscher Testaments Executor J. ","125.,Justiz Commissarius Pedellsche Nachlaß Curator,280 rt 25 sg 4 ₰,d"
+25,2332,break,high,rubric,0.77,75,98,"125.,Justiz Commissarius Pedellsche Nachlaß Curator,280 rt 2","126.,Kaufmann Marcus Friedlaender zu Breslau.,1000 rt nebst Zinsen,des"
+25,2333,break,high,rubric,0.74,73,98,"126.,Kaufmann Marcus Friedlaender zu Breslau.,1000 rt nebst ","127.,Kriegsrath v. Triebenfeldsche Concurs Masse Curator J. C. Wirth.,"
+25,2334,break,high,rubric,1.0,98,98,"127.,Kriegsrath v. Triebenfeldsche Concurs Masse Curator J. ","128.,der Leopold v. Larische Curator Massae J. Rath Krickende in Tarno"
+25,2335,break,high,rubric,1.17,115,98,"128.,der Leopold v. Larische Curator Massae J. Rath Krickend","129.,Fiscus in Vertretung der Commission zur Einziehung ältester Koste"
+25,2338,break,high,rubric,0.92,82,89,"130.,Carl v. Zerboni zu Wien,5000 rt nebst Zinsen,die Instru","131.,Kaufmann Johann Christ. Jonisch zu Meseritz,6000 rt nebst Zinsen,"
+25,2339,break,high,rubric,0.85,76,89,"131.,Kaufmann Johann Christ. Jonisch zu Meseritz,6000 rt neb","132.,Buchhandlung Wilhelm Korn zu Breslau.,647 rt 3 sgr 3 ₰ nebst 6 pr"
+25,2340,break,high,rubric,1.0,89,89,"132.,Buchhandlung Wilhelm Korn zu Breslau.,647 rt 3 sgr 3 ₰ ","133.,der Henoch Fraenkelsche Concurs Curator J. C. Stiller zu Ratibor,"
+25,2341,break,high,rubric,1.01,90,89,"133.,der Henoch Fraenkelsche Concurs Curator J. C. Stiller z","134.,der Regierungs Commissarius Goldstücker zu Paris,6000 rt nebst 6 "
+25,2342,break,high,rubric,1.01,90,89,"134.,der Regierungs Commissarius Goldstücker zu Paris,6000 r","135.,Fürstin v. d. Osten Sackensche Testaments Executor J C. Rath Kuno"
+26,2346,run,review,short_line,0.22,8,37,Abschluß,der Fürst von Hohenlohe'schen Liquidations Masse
+26,2347,break,high,rubric,1.3,48,37,der Fürst von Hohenlohe'schen Liquidations Masse,A. Im General Deposito. | Baar | | | Activa | |
+26,2349,run,review,short_line,0.68,25,37,rt | sg | ₰ | rt | sg | ₰,die Einnahme beträgt . . . . . | 1905. | 6. | 11. | 7990. | „ | „
+26,2353,break,high,rubric+short_line,0.22,8,37,und zwar,a. 2010. rt Pilchowitzer Kapital à 5 1/2 pro Cent
+26,2356,break,high,rubric,1.24,46,37,bereits gezahlten: 278 — 8 — 4 und 368 — 15 sg,b. 590. rt Bodzanowitzer Kapital seit Weihnachten
+26,2358,break,high,rubric,0.73,27,37,1835. à 5 pro Cent zinsbar.,c. 160 rt Teschenauer Capital seit Weihnachten
+26,2360,break,high,rubric,0.78,29,37,1835 à 4 1/2 pro Cent zinsbar,d. 3230 rt Pfandbrief Kapital seit Weihnachten 35
+26,2362,break,high,rubric+short_line,0.54,20,37,à 4 pro Ct. zinsbar.,"e, 380 rt Banco Activa seit dem 1"" Januar d. J."
+26,2364,break,high,short_line,0.62,23,37,à 2 1/2 pro Ct zinsbar.,6370 rt
+26,2365,break,high,rubric+short_line,0.19,7,37,6370 rt,B. Im Instrumenten Deposito
+26,2367,run,review,short_line,0.35,13,37,befinden sich,An Pfandbriefen seit Weihnachten 1832 zinsbar
+26,2368,break,high,rubric,1.22,45,37,An Pfandbriefen seit Weihnachten 1832 zinsbar,1. No 5. Slawitz O. S. über — 1000 rt
+26,2369,break,high,rubric,1.0,37,37,1. No 5. Slawitz O. S. über — 1000 rt,2. No 29. Zawitz B. L. Grotta. 300 rt
+26,2375,break,high,short_line+column,0.67,18,27,Baar. | | | Activa,rt | sg | ₰ | rt
+26,2376,run,review,short_line,0.59,16,27,rt | sg | ₰ | rt,Mithin befinden sich im General und Instrumenten Deposito
+26,2380,break,high,short_line+column,0.44,12,27,/gez/ [Mu…?],Abschluss
+26,2381,run,review,short_line,0.33,9,27,Abschluss,der Fürst von Hohenlohe'scher Vergleichs Masse
+26,2382,break,high,rubric,1.7,46,27,der Fürst von Hohenlohe'scher Vergleichs Masse,A. Im General Deposito.
+26,2387,break,high,rubric+short_line,0.33,9,27,und zwar.,a. 1560 rt Grottkyer Kapital seit Weihnachten 1835 à
+26,2389,break,high,rubric+short_line,0.63,17,27,4 pro Ct zinsbar:,b. 22506 rt — Pfandbrief Kapital ebenfalls seit Weihnachten
+26,2392,break,high,rubric+short_line,0.3,8,27,24120 rt,B. Im Instrumenten Deposito
+26,2394,break,high,rubric+short_line,0.48,13,27,befinden sich,I. An Pfandbriefen
+26,2395,break,high,rubric,0.67,18,27,I. An Pfandbriefen,1. No. 1. Ober Niewiadam — 1000 rt
+26,2397,break,high,rubric,1.3,35,27,2 No 30. Nieder Kühschmalz — 300 rt,3. No 4. Ober Brockendorff — 1000 rt
+26,2398,break,high,rubric,1.33,36,27,3. No 4. Ober Brockendorff — 1000 rt,4. No 79. Raudnitz u Raschdorff M. [9?] — 50.
+26,2402,break,high,short_line+column,0.43,13,30,Baar | Activa,rt | sg | ₰ | rt
+26,2403,run,review,short_line,0.52,16,30,rt | sg | ₰ | rt,Transport. — | „ | „ | „ | 2350.
+26,2404,break,high,rubric,1.05,32,30,Transport. — | „ | „ | „ | 2350.,II. An Staats Schuldscheinen . . . . — — | „ | „ | „ | 71425.
+27,2413,break,high,short_line,0.16,10,64,Abschrift.,Ratibor den 15. März 1836.
+27,2414,break,high,short_line,0.41,26,64,Ratibor den 15. März 1836.,Das Ober Landesgericht von Oberschlesien
+27,2415,break,high,short_line+column,0.62,40,64,Das Ober Landesgericht von Oberschlesien,berichtet in Betreff der Immediat-Vorstel¬
+27,2417,break,high,short_line+column,0.53,34,64,lung der Handlung Bauch & Focke zu,"Breslau, auf die hohe Marginal-Verfü¬"
+27,2419,break,high,short_line,0.58,37,64,gung vom 19. Februar 1836. III. 1239.,"Ew. Excellenz verfehlen wir nicht, in Folge der neben allegirten hohen"
+27,2428,break,high,rubric,1.08,69,64,"und Vergleichs-Masse, welche beim Ableben des Herrn Fürsten ","III. des Inventarii No 2. in 55,710 rt bestand, inzwischen aber derge¬"
+27,2431,break,high,rubric+short_line,0.67,43,64,Deposital-Manual-Abschluß einen Bestand von,"a, baar . . . 690 rt — „ — 8 ₰"
+27,2432,break,high,rubric,0.47,30,64,"a, baar . . . 690 rt — „ — 8 ₰","b, Activa . . 97,895 — „ — „ —"
+27,2434,run,review,short_line,0.33,21,64,"= 98,585 rt — „ — 8 ₰","nachweiset, die noch eingeklagten Renten-Reste ungerechnet."
+27,2444,break,high,rubric,0.09,6,64,Liqui¬,1.
+27,2462,break,high,short_line,0.55,36,66,Recht auszuüben befugt sein sollten.,"Der Gemeinschuldner hatte sowohl von den vor 1811 bezogenen Revenüen,"
+27,2473,break,high,short_line,0.38,25,66,Landesgerichts zu zahlen.,Diese Executions-Maaßregeln hatten zur Folge
+27,2474,break,high,rubric+short_line,0.67,44,66,Diese Executions-Maaßregeln hatten zur Folge,"1, daß der Gemeinschuldner im Jahre 1815 gegen die Gläubiger auf Bewil"
+27,2477,break,high,rubric+short_line,0.53,35,66,und per sententiam zuerkannt wurde;,"2, daß Prinz August und die Fürstl. v. Sackensche Testaments-Executori"
+27,2491,break,high,short_line,0.46,29,63,tions-Recht aufgeben wollten.,"Diese Vergleichs-Unterhandlungen dauerten bis zum 27. Mai 1818,"
+27,2495,break,high,short_line,0.68,43,63,des Gemeinschuldners sein Bewenden behielt.,Inzwischen hatte der Prinz August dem Gemeinschuldner die ganze
+27,2498,break,high,rubric,1.02,64,63,"sah, im Jahre 1815 zu klagen, worauf ersterer per sententiam","15. December 1815 verurtheilt wurde,"
+27,2508,break,high,short_line,0.22,14,63,jetzt besteht.,Wegen aller dieser Beziehungen und hauptsächlich wohl wegen des
+27,2523,break,high,short_line,0.09,6,64,führt:,"daß diese Masse eo ipso, da sie lediglich für Rechnung des Gemein¬"
+27,2530,break,high,short_line,0.33,21,64,und abzumachen seien.,"Letzteres ist denn auch hiernächst judicando in der Art geschehen, daß"
+27,2537,break,high,short_line,0.3,19,64,erkannt worden ist.,Dadurch ist aber das unseres Erachtens schon früher unzuläßige se¬
+27,2545,break,high,rubric+short_line,0.08,5,64,falls,2.
+27,2578,break,high,rubric,1.06,72,68,die Liquidations-Masse geltend machte und für diesen Betrag ,ad 2.
+27,2597,break,high,short_line,0.69,45,65,Erachtens nicht im geringsten alteriren kann.,"Ew. Excellenz höherem Ermessen submittirend, sehen wir jedoch der"
+27,2605,break,high,short_line,0.25,16,65,zu erwarten ist.,Das Oberlandesgericht von Oberschlesien.
+27,2606,break,high,short_line,0.62,40,65,Das Oberlandesgericht von Oberschlesien.,/: Unterschriften :/
+27,2607,break,high,rubric+short_line,0.31,20,65,/: Unterschriften :/,3.
+27,2608,break,high,rubric,0.03,2,65,3.,4.
+27,2609,break,high,rubric,0.03,2,65,4.,5.
+28,2613,break,high,rubric+short_line,0.23,12,52,Abschriften.,1.
+28,2615,run,review,short_line,0.15,8,52,Abschluß,der Fürst v. Hohenloheschen Vergleichs-Masse am 15. März 1836.
+28,2617,break,high,short_line,0.25,13,52,baar. Activa.,"Die Einnahme beträgt . . . . . 4243 rt 3 sgr 8 ₰ und 36,070 rt"
+28,2622,break,high,rubric,1.27,66,52,1560 rt Grottkyer Kapital } seit Weihnachten 1835 à 4 pCt. z,"22,560 — Pfandbriefen –"
+28,2623,break,high,rubric,0.44,23,52,"22,560 — Pfandbriefen –","i. e. 24,120 rt."
+28,2626,break,high,rubric,1.04,54,52,"2350 rt Pfandbriefe seit Weihnachten 1835 zinsbar, und","71,425 — Staatsschuldscheine, mit 6 Coupons, seit dem 2. Januar 1836 z"
+28,2628,break,high,short_line,0.6,31,52,"zusammen . . . . . . 73,775 rt.",Dazu der obige Bestand von . . . . . . 690 — „ — 8 ₰
+28,2632,break,high,rubric+short_line,0.23,12,52,gez. Mühler.,2.
+28,2634,run,review,short_line,0.13,7,52,Resolut,des 2ten Senats zu den General Liquidations-Acten über den Nachlaß des
+28,2644,break,high,short_line+column,0.06,3,52,auf,9543 b d 4[1?]
+28,2647,break,high,rubric,1.18,71,60,auf dies Object durch die Concurs-Eröffnung ein allgemeines ,§ 33. Tit. 54. Th. I. der G. O.
+28,2656,break,high,short_line,0.57,34,60,vom 14. November 1824 fol. 1. act.,eine solche Abweichung konnte nur nach abgefaßter Präclusoria in dem
+28,2660,break,high,short_line,0.62,37,60,biger rechtsgültig constatirt werden.,Der vorliegende Prioritätsstreit bildet einen Special-Proceß;
+28,2663,break,high,rubric,1.0,60,60,Instanz und hätte daher zum Concurs verwiesen werden sollen;,§ 27. und 318. Anhang zur G. O.
+28,2672,break,high,rubric,1.0,60,60,noch zu erwartendes Haupt-Urtel vorschriftlich zu verfahren.,V. R. W.
+28,2674,break,high,rubric+short_line,0.5,30,60,Ratibor den 5. September 1826.,3.
+28,2679,run,review,short_line,0.32,23,72,Abschriftlicher Extract,aus dem Liquidations-Libell des v. d. Osten-Sackenschen Testaments-
+28,2685,break,high,rubric+short_line,0.51,37,72,Ich richte daher meinen Antrag dahin:,"1, zu erkennen, daß das per transactum vom 9/19"" November 1799 gestift"
+28,2701,break,high,rubric+short_line,0.6,43,72,"ausreicht, compensando in Abzug zu bringen.",2) daß demgemäß die gesammte in Deposito befindliche Rentenmasse von u
+28,2705,break,high,rubric+short_line,0.38,27,72,Verwendung zu transferiren;,"3, daß die Kosten des Prozeßes, so wie die Kosten der Deposition und d"
+28,2708,break,high,short_line,0.64,46,72,spruch machenden Gläubigern zur Last zu legen.,gez: Kunowski.
+28,2709,break,high,rubric+short_line,0.19,14,72,gez: Kunowski.,4.
+28,2713,run,review,short_line,0.37,23,62,(z. O. 15 sgr Stempel.),Der Justiz Commissionsrath Kunowski hieselbst hat sich darüber beschwe
+28,2729,break,high,short_line,0.58,36,62,darüber salvis remediis zu erkennen.,Berlin den 16. Mai 1826.
+28,2730,break,high,short_line,0.39,24,62,Berlin den 16. Mai 1826.,Der Justiz-Minister
+28,2731,break,high,short_line+column,0.31,19,62,Der Justiz-Minister,GDankelman.
+28,2732,break,high,short_line,0.18,11,62,GDankelman.,An
+28,2733,break,high,short_line+column,0.03,2,62,An,das Königl. Oberlandesgericht zu Ratibor.
+28,2734,break,high,rubric+short_line,0.66,41,62,das Königl. Oberlandesgericht zu Ratibor.,B. 2468.
+28,2737,break,high,short_line,0.15,10,67,Abschrift.,In der Rechtssache des Justiz Com̄issions Raths Kunowski als Fürstlich
+28,2743,run,review,short_line,0.61,41,67,"jetzt beiderseits Revidenten und Revisen,",Erkennt das Königliche Geheime Ober Tribunal für Recht:
+28,2746,break,high,rubric+short_line,0.16,11,67,selbst auch,1. ad revisionem der Liquidanten und zwar
+28,2753,run,review,short_line,0.66,44,67,"det zu achten, sondern zu verwerfen; dagegen",ad gravamem revis: 2. es bei der eventuellen Bestimmung dieser Urtel
+28,2755,break,high,rubric+short_line,0.27,18,67,ad A. zu belassen;,"2, ad revisionem des verklagten Kurators aber sententia a qua ad 2. B."
+28,2757,break,high,rubric+short_line,0.21,14,67,"zu bestätigen,","3, die durch die Revision des Kurators entstandenen Kosten der Fürst"
+28,2761,break,high,rubric,1.03,69,67,"Liquidations-Masse, und 2/3 die Liquidanten zu berichtigen v",V. R. W.
+28,2763,break,high,short_line,0.1,7,67,Gründe.,Durch das wiederholte Geständniß des Kurators der Fürstl. Hohenlohesch
+28,2765,break,high,short_line,0.63,42,67,Nachlaß- und resp. Rentenmasse steht fest:,daß nicht blos von Einem Gläubiger des Fürsten Friedrich Ludwig v Hohe
+28,2769,break,high,short_line+column,0.04,3,67,wie,9543 B[dc?] 41
+28,2779,break,high,short_line,0.25,16,65,ward oder nicht?,Die vorigen Richter verneinen diese Frage und führen als Gründe ihrer
+28,2781,break,high,short_line,0.25,16,65,Entscheidung an:,die mehrgedachte Bedingung lasse sich nur auf diejenigen Fideicommiß-
+28,2795,break,high,short_line,0.55,36,65,Anfechtung des Vertrages abzuhalten.,Sie sei daher nicht auf die Beschlagnahme der durch den Vertrag kon¬
+28,2797,break,high,short_line,0.45,29,65,stituirten Rente zu beziehen.,Eine Verkürzung der Gläubiger habe nicht im Sinne der Kontrahenten
+28,2805,break,high,short_line,0.71,42,59,"Gläubigern angegriffen, angestellt worden.",Diese Ansichten lassen sich mit dem Inhalte des Vertrages vom Jahre 18
+28,2817,break,high,short_line,0.34,20,59,Hiernächst heißt es:,"die Frau Fürstin Sacken erklären aber, daß sie aus Liebe und"
+28,2820,run,review,short_line,0.47,28,59,"Kapital und Zinsen aufgeben,",und es beginnt sodann der Art: XI. so lautend:
+28,2856,break,high,short_line+column,0.51,29,57,"Recht zusteht und einräumt. ,",Der Art: XII. lautet dahin:
+28,2857,break,high,short_line,0.47,27,57,Der Art: XII. lautet dahin:,"Theils aus den schon im Eingange bemerkten Gründen, theils"
+28,2884,break,high,rubric,1.04,58,56,"talien, unter folgenden Bedingungen administriren sollen.:","1, der Herr Fürst reserviren sich auf Ihre Lebenszeit"
+28,2885,break,high,rubric,0.95,53,56,"1, der Herr Fürst reserviren sich auf Ihre Lebenszeit","a, eine reine, bestimmte und keinem Abzuge unterworfene"
+28,2889,run,review,short_line,0.16,9,56,Familie p,Es folgen nun noch mehrere Reservate an Zinsen eines Kapitals
+28,2904,break,high,short_line,0.29,17,59,Endlich heißt es:,sollten die jährlichen Revenüen der gesammten Fideicommiß-Masse
+28,2909,break,high,short_line,0.63,37,59,Fürsten August gleichgetheilt werden.,"Aus diesen Bestimmungen ist unverkennbar zu entnehmen, daß der"
+28,2913,break,high,rubric+short_line,0.41,24,59,"stände umfaßte, nemlich:","1, die Feststellung der Forderungen der Fürstin Sacken und des"
+28,2917,break,high,rubric+short_line,0.17,10,59,"Entsagung,","2, die Aufhebung der bisher bestandenen Gemeinschafts-Administra¬"
+28,2922,break,high,short_line,0.44,26,59,bisher bezogenen Revenüen.,"Diese Gegenstände müßen von einander abgesondert werden, wie sie"
+28,2953,break,high,short_line,0.2,12,60,Forderungen.,"Denselben wurde entsagt, aber unter der Bedingung ihres Wieder¬"
+28,2955,break,high,short_line,0.17,10,60,auflebens:,wenn die Kreditoren des Fürsten oder nur einer derselben
+28,2960,break,high,short_line,0.7,42,60,wie es denn auch im Vertrage selbst heißt:,aus Liebe und Freundschaft für den Fürsten.
+28,2961,break,high,short_line,0.72,43,60,aus Liebe und Freundschaft für den Fürsten.,Gegen den Fürsten sollten jene Forderungen nicht geltend gemacht
+28,2965,break,high,short_line,0.27,16,60,entzogen werden.,"Diese Rüksichten fielen weg, sobald es zu gerichtlichen Beschlag¬"
+28,2983,break,high,short_line,0.57,36,63,"es völlig unzuläßig, die Bestimmung:",wenn die Gläubiger seine /: des Fürsten :/ Fideicommiß-Re¬
+28,3008,break,high,short_line,0.17,10,60,Hypothese.,Was in dem Codizill der Fürstin Sacken /:fol. 55. 1:) von dem mög¬
+28,3016,break,high,short_line,0.37,22,60,"Vertrages, in welcher:",der Fürst wegen des bedingterweise eintretenden Rechts der
+28,3021,run,review,short_line,0.65,39,60,"tungs- und Abrechnungs-Recht zugesteht,","ganz deutlich, daß unter den Fideicommiß-Revenüen die durch"
+28,3053,break,high,short_line,0.55,33,60,jetzt für berechtigt zu erachten?,Hierbei ist von dem Appellations-Richter mit Recht zwischen den
+28,3055,break,high,rubric+short_line,0.62,37,60,"Forderungen unterschieden worden, die","a, als der Fürstin Sacken ursprünglich zuständig,"
+28,3057,break,high,rubric+short_line,0.22,13,60,und denen die,"b, als dem v Hohenloheschen Fideicommiß zuständig,"
+28,3059,break,high,short_line,0.37,22,60,liquidirt worden sind.,"ad a. sind die Liquidanten eventualiter, wenn nämlich der Präjudizial-"
+28,3065,break,high,short_line,0.17,10,60,folgendes:,"die Frau Fürstin Sacken erklärte hierbei, daß die Summe,"
+28,3095,break,high,short_line,0.64,38,59,"Fürstin v Hohenlohe, verwendet werden.",Wenn nun der Fürstl. Sackensche Testaments-Executor jene
+28,3110,break,high,short_line,0.49,33,67,daß sie zur Zeit abgewiesen sind.,"ad b. ergiebt dagegen die allegirte Stelle des Vertrages von 1811, daß"
+28,3115,break,high,short_line,0.72,48,67,"werden muß, gebührt unbedingt dem Fideicommisse.",Der Appellations-Richter hat daher mit Recht eventuell deren sofortige
+28,3123,break,high,short_line,0.48,32,67,"geschehen, erkannt werden müßen.",(L. S.) gez: Sack.
+29,3128,run,review,short_line,0.06,2,34,An,den Königl. Preuß. Regierungs Rath
+29,3132,break,high,short_line,0.35,12,34,zu Warschau.,"betrf. die Forderung, der Königl."
+29,3135,run,review,short_line,0.71,24,34,Nachlaß des verstorbenen,Fürsten von Hohenlohe Ingelfingen.
+29,3157,break,high,short_line,0.53,18,34,Nachricht ersucht:,ob und welches Allodial Vermögen der
+29,3166,break,high,short_line,0.44,15,34,sich aufhalten.,Hierauf ist jetzt von dem Herrn Geh. Staats-
+29,3171,break,high,short_line+column,0.21,7,34,Ratibor,/Miączynska/
+29,3172,break,high,short_line+column,0.35,12,34,/Miączynska/,ad Nr. 3374. B.
+29,3173,break,high,short_line,0.44,15,34,ad Nr. 3374. B.,bis z. Gr.
+29,3174,break,high,short_line,0.29,10,34,bis z. Gr.,K. d. J;
+29,3175,break,high,short_line+column,0.24,8,34,K. d. J;,[sod?]. herz. resp.
+29,3176,break,high,short_line,0.56,19,34,[sod?]. herz. resp.,Liqu. J.
+29,3177,break,high,short_line,0.24,8,34,Liqu. J.,[Stz?]. v. 25/4.
+29,3178,break,high,short_line,0.47,16,34,[Stz?]. v. 25/4.,[MB?].
+29,3179,break,high,short_line,0.18,6,34,[MB?].,jung. das Polnische Originale
+29,3182,break,high,short_line,0.47,16,34,[Conc?]: A. III.,jung. vollständige Abschr. des
+29,3185,break,high,short_line+column,0.21,7,34,Anlagen,[?]
+29,3186,break,high,short_line+column,0.09,3,34,[?],d 12 [Spt?]
+29,3187,break,high,short_line+column,0.32,11,34,d 12 [Spt?],2 [Bl?]
+29,3188,run,review,short_line,0.21,7,34,2 [Bl?],Int. [o?] Miaczynska Polen 23.
+29,3210,run,review,short_line,0.39,14,36,"stellt worden,",daß sie aller ihrer etwanigen Vor¬
+29,3219,run,review,short_line,0.42,15,36,"bleiben sollte,","nichts desto weniger, im Fall die Kgl. Polnische Regie¬"
+29,3239,break,high,short_line,0.15,6,40,würde.,Was die in dem beigefügten Bericht des
+29,3246,break,high,short_line+column,0.58,23,40,tung separat behandelte,sogenannte Renten- und Ver¬
+29,3248,run,review,short_line,0.33,13,40,gleichs Masse,und die noch ausgesetzte Vertheilung
+29,3254,break,high,short_line,0.25,10,40,Bewandniß:,"Die Frau Fürstin von Sacken, Schwieger¬"
+29,3271,run,review,short_line,0.63,25,40,"Hohenlohe-Oehringen), als","nächsten Agnaten und Nutznießer, einen"
+29,3311,break,high,rubric+short_line,0.16,6,38,"Folge,","1, daß der Gemeinschuldner im Jahre 1815"
+29,3316,break,high,rubric+short_line,0.55,21,38,tiam zuerkannt wurde.,"2, daß der Prinz August und die fürstl."
+29,3345,break,high,short_line,0.39,15,38,wenden behielt.,Inzwischen hatte der Prinz August von
+29,3360,break,high,rubric+short_line,0.16,6,38,"kutor,","9,990 Rtlr. in Pommerschen Pfand¬"
+29,3362,run,review,short_line,0.32,12,38,"briefen, und",48450 Rtlr. in Banko Obligationen
+29,3368,break,high,short_line,0.68,26,38,gegenwärtig noch bestehet.,"Wegen aller dieser Beziehungen, und haupt¬"
+29,3388,break,high,short_line,0.38,14,37,ändert worden:,"„daß diese Masse eo ipso, da sie le¬"
+29,3394,run,review,short_line,0.7,26,37,"geworden, und allen respec","Gläubigern, nur nach Verschiedenheit"
+29,3397,run,review,short_line,0.38,14,37,"gefallen sey“,",Letzteres ist dann auch hiernächst judicando
+29,3428,run,review,short_line,0.54,21,39,weisung post omnes.)—,Die bis jetzt noch ausgesetzt gebliebene Aus¬
+29,3464,break,high,short_line,0.33,13,39,werden müßte.,Diese Angelegenheit befindet sich indessen seit
+29,3474,break,high,short_line,0.55,23,42,Erfolg zu erwarten ist.,Das unterz. Ministerium findet nun kein Bedenken
+30,3497,run,review,short_line,0.24,11,45,Nachrichten,Dasselbe hat kein Bedenken gefunden das disseitige
+30,3509,break,high,short_line,0.69,31,45,"Renten Masse, Kentniß zu geben.",Berlin den pp
+30,3510,run,review,short_line,0.29,13,45,Berlin den pp,Ministerium d. ausw. Angelegenheiten.
+30,3512,break,high,short_line+column,0.04,2,45,An,des Königl. wirklichen Geheimen
+30,3513,break,high,short_line+column,0.69,31,45,des Königl. wirklichen Geheimen,Staats- und Justiz Ministers
+30,3514,break,high,short_line+column,0.62,28,45,Staats- und Justiz Ministers,Herrn Mühler Excellenz.
+30,3515,break,high,short_line,0.51,23,45,Herrn Mühler Excellenz.,[Mz?]
+30,3516,break,high,short_line+column,0.11,5,45,[Mz?],[Gr?] 4/5
+30,3517,break,high,short_line+column,0.2,9,45,[Gr?] 4/5,[Pf?]. 4/5.

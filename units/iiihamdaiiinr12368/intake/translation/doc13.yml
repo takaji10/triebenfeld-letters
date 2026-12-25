@@ -1,0 +1,125 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 6
+  en: |-
+    The Royal Consul General at Warsaw, who, on the occasion of your petition of the 5th of October of this year concerning your lawsuit against the Countess Miączyńska over a claim entered by way of mortgage on her Trąbczyn estates, had been instructed to intervene in the matter with the Royal Polish government in a manner corresponding to your wishes expressed [uncertain: therein], as well as to the state of the matter as it had come to the knowledge of the undersigned Ministry from the said petition, has, by means of a report of the 3rd of last month, a communication on this subject made to him in consequence of his having raised this affair as instructed,
+
+    [Written in the margin:]
+
+    Berlin, the 5th of December 1835. To the Royal Government Councillor, Herr von Lichnowski
+
+    and the Royal Chamberlain, Herr von Lichnowski md Rlch[illegible]: Right Honourable, at
+
+    Brzeg in Silesia
+
+    Concerning the capital sums of subjects of this state entered on the Trąbczyn estates.
+
+    [Written by the receiving office:]
+
+    [uncertain: Stg.] of 16/11.
+
+    with: A. I — III.
+
+    [uncertain: d] 10 [illegible] Inter. Poland. Miączyńska 23.
+
+    1. To Nro. 8,957. [uncertain: IB]. Cito.
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Miaczynska
+    en: Miaczynska
+    kind: person
+  - de: Trąpczyn
+    en: Trąbczyn
+    kind: place
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Brieg
+    en: Brzeg
+    kind: place
+  - de: Schlesien
+    en: Silesia
+    kind: place
+  - de: Polen
+    en: Poland
+    kind: place
+  numbers:
+  - '5'
+  - '3'
+  - '1835'
+  - 16/11
+  - '10'
+  - '23'
+  - '1'
+  - 8,957
+- page: 2
+  confidence: high
+  marker_count: 1
+  en: |-
+    of the Royal Polish Government Commission of Revenue and Treasury of the 11/23rd of October of this year, brought to the knowledge of the undersigned Ministry. According to its contents, the matter in question was [uncertain: worden] laid before His Majesty the Emperor of Russia for decision by the Royal Polish Council of Administration, and thereupon it was determined by His Majesty by an ordinance of the 3/15th of June
+
+    of this year: that the debts and other charges entered by way of mortgage on the Trąbczyn estates, which after the confiscation of the former which had already taken place had been entered bona fide and in due form in the mortgage book, are upheld and must accordingly be discharged by the present owners of these estates.
+
+    Since, as is to be assumed, it has also been stated by the said Commission that by this decision of His Majesty the Emperor of Russia a favourable result is assured to the lawsuits pending before the Royal Polish courts over claims which are entered by way of mortgage on the Trąbczyn estates,
+
+    [Written by the receiving office:]
+
+    2.
+  names:
+  - de: Trąpczyn
+    en: Trąbczyn
+    kind: place
+  - de: Rußland
+    en: Russia
+    kind: place
+  numbers:
+  - 11/23
+  - 3/15
+  - '2'
+- page: 3
+  confidence: medium
+  marker_count: 2
+  en: |-
+    the Royal Polish authority concerned has judged it expedient to leave their further conduct to the ordinary courts, discontinuing the jurisdictional dispute raised before the Council of State there on account of the claim [uncertain: frag.]. In order accordingly to enable the interested parties to pursue further the appeal lodged against the judgment given in the first instance, the Royal Polish Finance Commission, in accordance with its promise to this effect in the aforementioned communication to the Royal Consul General at Warsaw [uncertain: g…], will in due course deliver the files concerned, which had been handed to the General Procuratorate for drawing up the written defence in the jurisdictional dispute, and which the latter has already been called upon to send back, to the said Royal Consul General for return to
+
+    [Written by the receiving office:]
+
+    3.
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  numbers:
+  - '3'
+- page: 4
+  confidence: high
+  marker_count: 0
+  en: |-
+    the creditors of this state who are concerned. In hereby informing you of this turn of the matter, which is to be regarded as favourable, the undersigned leaves it to you, in accordance with an application of the Consul General to that effect, to provide him as soon as possible by direct means with information as to whether you wish the files concerning your lawsuit against the Countess von Miączyńska, when they have reached the former, to be handed to the advocate (Mäcenas) Johann Kanty Wolowski, who has already conducted the matter before the High Court of Appeal at Warsaw, or to another advocate there, for its further pursuit by course of law; whereby it finds itself moved only to add the remark that the said Wolowski is recommended by the Royal Consul General as an active and skilful attorney. Berlin etc.
+
+    To
+
+    [Written by the receiving office:]
+
+    4
+  names:
+  - de: Miączynska
+    en: Miaczynska
+    kind: person
+  - de: Johann Kanty Wolowski
+    en: Johann Kanty Wolowski
+    kind: person
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  numbers:
+  - '4'
+  flagged:
+  - de: ''
+    note: 'stellt E es Ihnen: the single letter E is taken as standing for the Ministry ("the undersigned leaves it to you").'

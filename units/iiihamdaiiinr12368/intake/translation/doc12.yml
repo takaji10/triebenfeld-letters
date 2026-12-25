@@ -1,0 +1,292 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 2
+  en: |-
+    In accordance with the most gracious directive of the 21st of last month, I have the honour most obediently to report to a High Ministry, concerning the capital sums entered on the Trąbczyn estates for the brothers von Lichnowski and the Grotowski foundation, that I have not failed to send reminders to the Finance Commission here, so as to be informed from time to time of the state of the matter, and that I had only quite recently raised this affair again, having learned that it had been brought before His Majesty the Emperor for decision.
+
+    I hasten likewise most obediently to submit to a High Ministry the enclosed German translation of the reply which reached me today from the said authority in answer to this, together with the enclosure referred to therein, likewise
+
+    [Written by the receiving office:]
+
+    e. a. Vol: III N. 8957 B p[uncertain: r] 10 Nov 1835 18
+
+    z. g. R.
+
+    16/11
+
+    7275.
+
+    v. Miączyńska — [uncertain: Interess:] Poland. 23. H
+  names:
+  - de: Trąbczyner
+    en: Trąbczyn
+    kind: place
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Grotowskische
+    en: Grotowski
+    kind: person
+  - de: Miączinska
+    en: Miączinska
+    kind: person
+  - de: Polen
+    en: Poland
+    kind: place
+  numbers:
+  - '21'
+  - '8957'
+  - '10'
+  - '1835'
+  - '18'
+  - 16/11
+  - '7275'
+  - '23'
+- page: 2
+  confidence: high
+  marker_count: 0
+  en: in German translation, according to which His Majesty the Emperor has been pleased to determine that the said von Miączyńska is obliged to discharge the debts entered by way of mortgage on Trąbczyn, whereupon the Finance Commission, since the principal difficulty in the matter has thus been removed, has given up the dispute over jurisdiction which it had instituted, and has now left it to the creditors to pursue their claims by course of law. I am today informing the Royal Government at Opole, which has applied to me on this account, directly of this turn of the matter, which is indeed favourable, and most obediently leave it to a High Ministry to be so good as to cause the Messrs. von Lichnowski to provide me as soon as possible with direct information as to whether I
+  names:
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  - de: Trąbczyn
+    en: Trąbczyn
+    kind: place
+  - de: Oppeln
+    en: Opole
+    kind: place
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  numbers: []
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: |-
+    should deliver the files, the return of which has been promised me by the Finance Commission, to the present advocate (Mäcenas) Johann Kanty Wolowski, who has already had charge of the matter before the Court of Appeal here, or to another advocate here, for its further pursuit? Mr Wolowski is personally known to me as an active and skilful attorney. Warsaw, the 3rd of November 1835. Niederstetter
+
+    To a Royal High Ministry of Foreign Affairs.
+
+    in
+
+    Berlin.
+  names:
+  - de: Johann Kanty Wolowski
+    en: Johann Kanty Wolowski
+    kind: person
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Niederstetter
+    en: Niederstetter
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  numbers:
+  - '3'
+  - '1835'
+- page: 4
+  confidence: high
+  marker_count: 0
+  en: |-
+    Translation. Warsaw, the 11/23rd of October 1835. No 82, 313. pro 35.
+
+    In disposal of Your Right Honourable's letter of the 9th of this month, No 2,235., concerning the capital sums of 42,000. and 20,000 Rthl respectively secured for Prussian creditors on the estates of Trąbczyn with appurtenances, the Government Commission of Revenue and Treasury has the honour to communicate to you in the enclosed copy the ordinance issued on the application of the Royal Polish Council of Administration by His Majesty the Emperor and King under the 3/15th of June of this year, No 746., by which the provisions of the decree of the Government Commission of the 21st of July 1807, according to which Michaline Miączyńska again entered into possession of the said estates, are more closely explained. Since according to Art: 1. of this ordinance the mortgage rights granted by the donatary of Trąbczyn to his creditors have been declared unshakeable, and the present owner of these estates has been placed under the duty of discharging the mortgage debts, a favourable outcome is in any case assured also to the lawsuit pending between the said Miączyńska and the brothers Lichnowski, as well as the said Ziegler as curator of the Grotowski educational institution at Lubliniec, and it has accordingly been judged expedient by the Finance Commission to leave the decision of this matter to the ordinary courts. Accordingly the General Procuratorate too has recently been called upon
+
+    [Written by the receiving office:]
+
+    8957
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Trąbczyn
+    en: Trąbczyn
+    kind: place
+  - de: Michaline Miączyńska
+    en: Michaline Miączyńska
+    kind: person
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Ziegler
+    en: Ziegler
+    kind: person
+  - de: Grotowskischen
+    en: Grotowski
+    kind: person
+  - de: Lublinitz
+    en: Lubliniec
+    kind: place
+  numbers:
+  - 11/23
+  - '1835'
+  - '82'
+  - '313'
+  - '35'
+  - '9'
+  - 2,235
+  - 42,000
+  - 20,000
+  - 3/15
+  - '746'
+  - '21'
+  - '1807'
+  - '1'
+  - '8957'
+- page: 5
+  confidence: high
+  marker_count: 0
+  en: |-
+    been called upon to return the files delivered to it for drawing up the written defence in the jurisdictional dispute that had been instituted, and the Finance Commission will not fail, as soon as these files reach it, to communicate them to Your Right Honourable for return to the interested parties, so as to enable them to pursue the appeal lodged against the judgment of the Civil Tribunal of the Voivodeship of Kalisz of the 30th of July 1827., while at the same time the discontinuance of the jurisdictional dispute will be ordered.
+
+    The Councillor of State and Director of the Section. /:signed:/ Ostrowski.
+
+    For the head of the section.
+
+    /:signed:/ Oslowski.
+
+    To
+
+    the Royal Prussian
+
+    Consul General etc.
+
+    Herr von Niederstetter
+
+    Right Honourable.
+
+    here
+
+    Extract from the protocol of the Royal Polish Secretariat of State. By the Grace of God
+
+    We Nicholas the 1st, Emperor of all the Russias, King of Poland etc. The Council of Administration of the Kingdom of Poland has reported to Us that the former Government Commission of the Duchy of Warsaw, by a decree of the 21st of July 1807., placed Michaline, born von Prusimska, primo voto von Dąbska, now married von Miączyńska, in possession
+  names:
+  - de: Kalisch
+    en: Kalisz
+    kind: place
+  - de: Ostrowski
+    en: Ostrowski
+    kind: person
+  - de: Oslowski
+    en: Oslowski
+    kind: person
+  - de: Niederstetter
+    en: Niederstetter
+    kind: person
+  - de: Nicolaus
+    en: Nicholas
+    kind: person
+  - de: Michaline
+    en: Michaline
+    kind: person
+  - de: Prusimska
+    en: Prusimska
+    kind: person
+  - de: Dąbska
+    en: Dąbska
+    kind: person
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  numbers:
+  - '30'
+  - '1827'
+  - '1'
+  - '21'
+  - '1807'
+- page: 6
+  confidence: high
+  marker_count: 0
+  en: |-
+    of the estates of Trąbczyn with appurtenances, situated in the Voivodeship of Kalisz, which had been confiscated from her father Anton von Prusimski in the year 1796. by the Prussian government, without determining who is obliged to pay the debts secured by mortgage on them by the former owner of these estates, the Prince Hohenlohe of Ingelfingen, to the amount of 101,000 Rthl. This incompleteness of the decree of the said Commission has occasioned difficulties in its execution which up to now it has not been possible to remove, and in particular it has come to a lawsuit between the mortgage creditors of Trąbczyn and the present owner of this estate, and in consequence of it a dispute over jurisdiction has been brought before the Council of State by the Government Commission of Revenue and Treasury.
+
+    After We had subjected the report made to Us to a closer examination, and in consideration that the above-named decree is indeed incomplete and that difficulties arise in its execution, that it must accordingly be explained and completed, but that the explanation and completion of decrees and of all acts is reserved solely to Us, We have resolved and do resolve: Art: 1. The decree of the Government Commission of the 21st of July 1807, according to which Michaline, primo voto
+
+    von Dąbska, now married von Miączyńska, was placed in possession of the estates of Trąbczyn with appurtenances situated in the Voivodeship of Kalisz, shall be construed in its strict wording,
+  names:
+  - de: Trąbczyn
+    en: Trąbczyn
+    kind: place
+  - de: Kalisch
+    en: Kalisz
+    kind: place
+  - de: Anton v. Prusimski
+    en: Anton von Prusimski
+    kind: person
+  - de: Hohenlohe von Ingelfingen
+    en: Hohenlohe of Ingelfingen
+    kind: person
+  - de: Michaline
+    en: Michaline
+    kind: person
+  - de: Dąbska
+    en: Dąbska
+    kind: person
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  numbers:
+  - '1796'
+  - 101,000
+  - '1'
+  - '21'
+  - '1807'
+- page: 7
+  confidence: high
+  marker_count: 0
+  en: |-
+    and in particular be so understood that, in consequence of the provisions contained therein, merely the right of ownership of these estates was withdrawn from the Prince Hohenlohe von Ingelfingen, whereas the debts and other perpetual charges entered on them by way of mortgage, which after the confiscation that had already taken place were entered bona fide and in due form in the mortgage book, are upheld and must accordingly be discharged by the present owners of these estates.
+
+    Art: 2. The above construction of the decree of the Government Commission of the 21st of July 1807., however, in no way endangers rights already acquired, and in particular does not prevent the deletion of those debts which were placed on the estates of Trąbczyn before their restoration to Michaline, primo voto Dąbska, now married Miączyńska, born von Prusimska, and which have been recognised by judgments with legal force as fit for deletion. Art: 3. The Government Commissions of Justice and of Revenue and Treasury are charged with the execution of this ordinance. Given at St Petersburg, the 3/15th of June 1835. /:signed:/ Nicholas.
+
+    by the Emperor and King.
+
+    the Minister Secretary of State.
+
+    Acting for him, the Assistant to the
+
+    Minister.
+
+    /:signed:/ Turkull.
+  names:
+  - de: Hohenlohe v. Ingelfingen
+    en: Hohenlohe von Ingelfingen
+    kind: person
+  - de: Trąbczyn
+    en: Trąbczyn
+    kind: place
+  - de: Michaline
+    en: Michaline
+    kind: person
+  - de: Dąbska
+    en: Dąbska
+    kind: person
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  - de: Prusimska
+    en: Prusimska
+    kind: person
+  - de: St. Petersburg
+    en: St Petersburg
+    kind: place
+  - de: Nicolaus
+    en: Nicholas
+    kind: person
+  - de: Turkull
+    en: Turkull
+    kind: person
+  numbers:
+  - '2'
+  - '21'
+  - '1807'
+  - '3'
+  - 3/15
+  - '1835'

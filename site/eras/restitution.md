@@ -57,8 +57,19 @@ states, was empowered to settle the questions of the claim as well
 did the Council's reporting committee answer. The courts had been entitled to judge, what
 the finance commission wanted was a further appeal, and the Council of State was no court of
 appeal; the demand should be rejected
-([the report]({{ '/documents/agad118501169/1/' | relative_url }})). Whether Weigel was ever
-paid is not known.
+([the report]({{ '/documents/agad118501169/1/' | relative_url }})). But Weigel had by then been paid. By a settlement of 25 July 1832 the Polish treasury had taken
+over his claim from him
+([the Commission's letter]({{ '/documents/iiihamdaiiinr12368/16/' | relative_url }})).
+
+Other Prussian creditors were still in court, among them two brothers von Lichnowski of Brzeg,
+who claimed 42,000 thalers. On 15 June 1835 the Tsar ruled that the decree of 1807 had taken from
+the Prince only the ownership of the estates. Debts entered in good faith and due form after the
+confiscation stood, and the present owners had to pay them; mortgages that judgments had already
+finally marked for deletion stayed deleted
+([the decree]({{ '/documents/iiihamdaiiinr12368/12/' | relative_url }})). Weigel's mortgage was one of those, so the Treasury turned to the heirs of
+the Prince to recover its 180,000 złoty. The court at Ratibor that was winding up the Prince's
+estate answered in 1836 that a creditor coming so late had no prospect of payment
+([the court's report]({{ '/documents/iiihamdaiiinr12368/23/' | relative_url }})).
 
 ## Events of this era
 

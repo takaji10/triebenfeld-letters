@@ -1,0 +1,131 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 2
+  en: |-
+    With reference to my most obedient report of 21 February of this year, in the matter of the Government Councillor von Lichnowski and the Chamberlain von Lichnowski at Brzeg against Countess von Miączyńska, I have the honour to present to a High Ministry the translation, overleaf, of the letter of the 14th of this month which reached me yesterday from the Government Commission of Justice here, according to which this matter, since it is here a question of a dispute over jurisdiction, was referred by the Polish Court of Appeal on 28 February of this year to the State Council here for decision. The Finance Commission here is now occupied with the pursuit of the matter; on my part, too, the counsel of the said Herren von Lichnowski has already been induced to hand in the manual files, which the said Commission wishes to inspect in order then to set in train what is necessary, after which I reserve to myself to submit to a High Ministry my further most obedient report in the matter. Warsaw, 19 April 1834. To a Royal High Ministry of Foreign Affairs
+
+    in
+
+    Berlin.
+
+    Niederstetter
+
+    [Written by the receiving office:]
+
+    e. a. Vol. II and III No. 3281. B. pr: 27 April 1834.
+
+    D. For information, for the time being to the
+
+    files, and if need be
+
+    to be submitted again
+
+    in 3 months.
+
+    Berlin, 27
+
+    Apr. 1834.
+
+    [uncertain: Eich…]
+
+    27/4
+
+    7
+
+    F. Submitted 28/8.
+
+    F. 2839.
+
+    v. Miączyńska [uncertain: Interess:] Poland. 23.
+  names:
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Brieg
+    en: Brzeg
+    kind: place
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Niederstetter
+    en: Niederstetter
+    kind: person
+  - de: Miączinska
+    en: Miączyńska
+    kind: person
+  numbers:
+  - '21'
+  - '14'
+  - '28'
+  - '19'
+  - '1834'
+  - '3281'
+  - '27'
+  - '1834'
+  - '3'
+  - '27'
+  - '1834'
+  - '27'
+  - '4'
+  - '7'
+  - '28'
+  - '8'
+  - '2839'
+  - '23'
+- page: 2
+  confidence: high
+  marker_count: 0
+  en: |-
+    Translation.
+
+    Warsaw, 14 April 1834.
+
+    The Government Commission of Justice, further to its letter of 24 December of last year, No. 10,967, has the honour to inform a Consulate General, etc., that according to a report rendered by the Procurator General of the Court of Appeal, the lawsuit of the brothers Lichnowski against Countess von Miączyńska, in consequence of the declaration made on the part of the administrative authority — that it was here a question of a dispute over jurisdiction — was referred by the said Court of Appeal on 28 February of this year to the competent authority, that is, to the State Council, for decision.
+
+    The Director General presiding over the
+
+    Government Commission of Justice.
+
+    (signed:) Kossecki.
+
+    The Secretary General.
+
+    (signed:) Młodzianowski.
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Miączyńska
+    en: Miączyńska
+    kind: person
+  - de: Kossecki
+    en: Kossecki
+    kind: person
+  - de: Młodzianowski
+    en: Młodzianowski
+    kind: person
+  numbers:
+  - '14'
+  - '1834'
+  - '24'
+  - 10,967
+  - '28'
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: |-
+    [Written by the receiving office:]
+
+    [Office note, not transcribed]
+  names: []
+  numbers: []

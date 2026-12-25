@@ -1,0 +1,224 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    Closing account
+    of the Prince of Hohenlohe liquidation estate
+    A. In the general deposit. | Cash | | | Assets | |
+    rt | sg | ₰ | rt | sg | ₰
+    the receipts amount to . . . . . | 1905. | 6. | 11. | 7,990. | „ | „
+    the expenditure, on the other hand . . | 1801. | 16. | 11. | 1620. | „
+    Balance remaining . | 103. | 20. | „ | 6,370.
+    namely
+    a. 2,010. rt Pilchowitz capital, bearing interest at 5 1/2 per cent
+    since Midsummer 1821, after deduction of the
+    278 — 8 — 4 and 368 — 15 sg already paid
+    b. 590. rt Bodzanowitz capital, bearing interest at 5 per cent
+    since Christmas 1835.
+    c. 160 rt Teschenau capital, bearing interest at 4 1/2 per cent
+    since Christmas 1835
+    d. 3,230 rt mortgage bond capital, bearing interest at 4 per ct.
+    since Christmas 35.
+    e, 380 rt bank assets, bearing interest at 2 1/2 per ct
+    since the 1st of January of this year.
+    6,370 rt
+    B. In the deposit of instruments
+    are to be found
+    In mortgage bonds bearing interest since Christmas 1832
+    1. No 5. Slawitz O. S. for — 1,000 rt
+    2. No 29. Zawitz B. L. Grotta. 300 rt
+    together . . — . | „ | „ | „ | 1,300
+    [Written in the margin:]
+
+    NB. non-
+    transferable
+  names:
+  - de: Hohenlohe'schen
+    en: Hohenlohe
+    kind: person
+  - de: Pilchowitzer
+    en: Pilchowitz
+    kind: place
+  - de: Bodzanowitzer
+    en: Bodzanowitz
+    kind: place
+  - de: Teschenauer
+    en: Teschenau
+    kind: place
+  - de: Slawitz
+    en: Slawitz
+    kind: place
+  - de: Zawitz
+    en: Zawitz
+    kind: place
+  - de: Grotta
+    en: Grotta
+    kind: place
+  numbers:
+  - '1905'
+  - '6'
+  - '11'
+  - 7,990
+  - '1801'
+  - '16'
+  - '11'
+  - '1620'
+  - '103'
+  - '20'
+  - 6,370
+  - 2,010
+  - '5'
+  - '1'
+  - '2'
+  - '1821'
+  - '278'
+  - '8'
+  - '4'
+  - '368'
+  - '15'
+  - '590'
+  - '5'
+  - '1835'
+  - '160'
+  - '4'
+  - '1'
+  - '2'
+  - '1835'
+  - 3,230
+  - '4'
+  - '35'
+  - '380'
+  - '2'
+  - '1'
+  - '2'
+  - '1'
+  - 6,370
+  - '1832'
+  - '1'
+  - '5'
+  - 1,000
+  - '2'
+  - '29'
+  - '300'
+  - 1,300
+- page: 2
+  confidence: medium
+  marker_count: 2
+  en: |-
+    Cash. | | | Assets
+    rt | sg | ₰ | rt
+    Accordingly there are in the general deposit and the deposit of instruments
+    altogether . . . . . . . . . . . | 103 rt | 20. | — | 7,670 rt
+    Ratibor, the 18th of February 1836
+    /signed/ [uncertain: Mu…]
+    Closing account
+    of the Prince of Hohenlohe settlement estate
+    A. In the general deposit.
+    the receipts amount to . . | 4,243. | 3 | 8. | 36,070.
+    the expenditure, on the other hand — | 3,553. | 3. | „ | 11,950.
+    Balance remaining | 690. | „ | 8. | 24,120.
+    namely.
+    a. 1,560 rt Grottky capital, bearing interest at
+    4 per ct since Christmas 1835:
+    b. 22,506 rt — mortgage bond capital, likewise bearing interest at 4 per ct since Christmas
+    1835.
+    24,120 rt
+    B. In the deposit of instruments
+    are to be found
+    I. In mortgage bonds
+    1. No. 1. Ober Niewiadam — 1,000 rt
+    2 No 30. Nieder Kühschmalz — 300 rt
+    3. No 4. Ober Brockendorff — 1,000 rt
+    4. No 79. Raudnitz and Raschdorff M. [uncertain: 9] — 50.
+    together — | „ | „ | „ | 2,350.
+  names:
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  - de: Hohenlohe'scher
+    en: Hohenlohe
+    kind: person
+  - de: Grottkyer
+    en: Grottky
+    kind: place
+  - de: Ober Niewiadam
+    en: Ober Niewiadam
+    kind: place
+  - de: Nieder Kühschmalz
+    en: Nieder Kühschmalz
+    kind: place
+  - de: Ober Brockendorff
+    en: Ober Brockendorff
+    kind: place
+  - de: Raudnitz
+    en: Raudnitz
+    kind: place
+  - de: Raschdorff
+    en: Raschdorff
+    kind: place
+  numbers:
+  - '103'
+  - '20'
+  - 7,670
+  - '18'
+  - '1836'
+  - 4,243
+  - '3'
+  - '8'
+  - 36,070
+  - 3,553
+  - '3'
+  - 11,950
+  - '690'
+  - '8'
+  - 24,120
+  - 1,560
+  - '4'
+  - '1835'
+  - 22,506
+  - '4'
+  - '1835'
+  - 24,120
+  - '1'
+  - '1'
+  - 1,000
+  - '2'
+  - '30'
+  - '300'
+  - '3'
+  - '4'
+  - 1,000
+  - '4'
+  - '79'
+  - '50'
+  - 2,350
+- page: 3
+  confidence: high
+  marker_count: 1
+  en: |-
+    Cash | Assets
+    rt | sg | ₰ | rt
+    Carried forward. — | „ | „ | „ | 2,350.
+    II. In State debt certificates . . . . — — | „ | „ | „ | 71,425.
+    Together | „ | „ | „ | 73,775.
+    To this, those to be found in the general deposit — | 690 | — | 8 | 24,120
+    Sum total. | 690. | „ | 8. | 97,895.
+    Ratibor, the 18th of February 1836.
+    /signed/ [uncertain: Mu…]
+  names:
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  numbers:
+  - 2,350
+  - 71,425
+  - 73,775
+  - '690'
+  - '8'
+  - 24,120
+  - '690'
+  - '8'
+  - 97,895
+  - '18'
+  - '1836'

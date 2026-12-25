@@ -1,7 +1,7 @@
 [
  {
   "place": "Berlin",
-  "count": 113,
+  "count": 127,
   "documents": [
    "ihagrrep7cnr3570-1",
    "ihagrrep7cnr1413-1",
@@ -115,7 +115,21 @@
    "iiihamdaiiinr12366-2",
    "iiihamdaiiinr12765-22",
    "iiihamdaiiinr12765-23",
-   "iiihamdaiiinr12765-24"
+   "iiihamdaiiinr12765-24",
+   "iiihamdaiiinr12368-2",
+   "iiihamdaiiinr12368-6",
+   "iiihamdaiiinr12368-7",
+   "iiihamdaiiinr12368-9",
+   "iiihamdaiiinr12368-11",
+   "iiihamdaiiinr12368-13",
+   "iiihamdaiiinr12368-14",
+   "iiihamdaiiinr12368-15",
+   "iiihamdaiiinr12368-18",
+   "iiihamdaiiinr12368-17",
+   "iiihamdaiiinr12368-20",
+   "iiihamdaiiinr12368-22",
+   "iiihamdaiiinr12368-29",
+   "iiihamdaiiinr12368-30"
   ]
  },
  {
@@ -488,6 +502,32 @@
   ]
  },
  {
+  "place": "Warschau",
+  "count": 20,
+  "documents": [
+   "agad1174016-1",
+   "oe1bu9454-72d",
+   "oe1bu9454-72e",
+   "iiihamdaiiinr12366-3",
+   "iiihamdaiiinr12367-1",
+   "iiihamdaiiinr12367-4",
+   "iiihamdaiiinr12367-6",
+   "iiihamdaiiinr12367-5",
+   "iiihamdaiiinr12367-8",
+   "iiihamdaiiinr12367-9",
+   "iiihamdaiiinr12367-10",
+   "iiihamdaiiinr12368-1",
+   "iiihamdaiiinr12368-3",
+   "iiihamdaiiinr12368-4",
+   "agad118501169-1",
+   "iiihamdaiiinr12368-8",
+   "iiihamdaiiinr12368-12",
+   "iiihamdaiiinr12368-16",
+   "iiihamdaiiinr12368-19",
+   "iiihamdaiiinr12368-21"
+  ]
+ },
+ {
   "place": "Kalisch",
   "count": 17,
   "documents": [
@@ -527,24 +567,6 @@
    "oe1bu9454-299",
    "oe1bu9454-300",
    "oe1bu9454-5"
-  ]
- },
- {
-  "place": "Warschau",
-  "count": 12,
-  "documents": [
-   "agad1174016-1",
-   "oe1bu9454-72d",
-   "oe1bu9454-72e",
-   "iiihamdaiiinr12366-3",
-   "iiihamdaiiinr12367-1",
-   "iiihamdaiiinr12367-4",
-   "iiihamdaiiinr12367-6",
-   "iiihamdaiiinr12367-5",
-   "iiihamdaiiinr12367-8",
-   "iiihamdaiiinr12367-9",
-   "iiihamdaiiinr12367-10",
-   "agad118501169-1"
   ]
  },
  {
@@ -682,6 +704,27 @@
   ]
  },
  {
+  "place": "Brieg",
+  "count": 5,
+  "documents": [
+   "oe1bu9454-220",
+   "oe1bu9454-14",
+   "oe1bu9454-278",
+   "iiihamdaiiinr12368-5",
+   "iiihamdaiiinr12368-10"
+  ]
+ },
+ {
+  "place": "Ratibor",
+  "count": 4,
+  "documents": [
+   "iiihamdaiiinr12368-26",
+   "iiihamdaiiinr12368-23",
+   "iiihamdaiiinr12368-24",
+   "iiihamdaiiinr12368-27"
+  ]
+ },
+ {
   "place": "Łazińsk",
   "count": 4,
   "documents": [
@@ -707,15 +750,6 @@
    "oe1bu9454-57",
    "oe1bu9454-202",
    "oe1bu9454-203"
-  ]
- },
- {
-  "place": "Brieg",
-  "count": 3,
-  "documents": [
-   "oe1bu9454-220",
-   "oe1bu9454-14",
-   "oe1bu9454-278"
   ]
  },
  {
@@ -1075,7 +1109,7 @@
  },
  {
   "place": "Unknown",
-  "count": 61,
+  "count": 63,
   "documents": [
    "kdw-2",
    "app5314550221-3",
@@ -1106,6 +1140,8 @@
    "oe1bu9454-19",
    "oe1bu9454-272",
    "oe1bu9454-285",
+   "iiihamdaiiinr12368-25",
+   "iiihamdaiiinr12368-28",
    "apl399801333-2",
    "app539680716-5",
    "apl399806603-1",

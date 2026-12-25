@@ -1,0 +1,94 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 3
+  en: |-
+    Extract
+
+    from the inventory of the estate
+
+    of His Serene Highness the Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, who died at Slawenc[uncertain: z]itz on the 15th of February 1818.
+
+    Tit I.
+
+    In immovable property and landed estates. [uncertain: rr]
+
+    2. the lordship of Pszczew in the Poznań department, which Prince Friedrich Ludwig of Hohenlohe Ingelfingen received as a gift in consequence of the deed of grant of His Majesty King Friedrich Wilhelm II, dated Berlin the 19th of June 1797, and of His Majesty King Friedrich Wilhelm III, dated Berlin the 1st of December 1797. /: the mortgage certificate shows no value :/
+
+    3. the lordship of Koszęcin and Boronów — which, however, according to the adjudication judgment published at Ratibor the 13th of March 1819, has been sold to Prince Adolph of Hohenlohe Ingelfingen for 559,000 rt. Prince Friedrich Ludwig of Hohenlohe Ingelfingen bought the lordship of Koszęcin, Boronów, Harbultowitz and Olszyna for
+
+    900,000 rt purchase money and 1,000 Friedrichsd'or of key money ....
+
+    905,000 rt, as the mortgage certificate states, and the contract of purchase confirmed the 19th of November 1804, Wrocław.
+
+    [uncertain: rr] Agreeing word for word with the inventory to be found in the Prince of Hohenlohe's probate records. Ratibor, the 15th of March 1836. Royal Higher Regional Court of Upper Silesia /signed/ Sack
+
+    Certified copy.
+  names:
+  - de: Friedrich Ludwig zu Hohenlohe- Ingelfingen
+    en: Friedrich Ludwig of Hohenlohe-Ingelfingen
+    kind: person
+  - de: Slawenc[z?]itz
+    en: 'Slawenc[uncertain: z]itz'
+    kind: place
+  - de: Betsch
+    en: Pszczew
+    kind: place
+  - de: Posener
+    en: Poznań
+    kind: place
+  - de: Friedrich Wilhelm II.
+    en: Friedrich Wilhelm II
+    kind: person
+  - de: Friedrich Wilhelm III.
+    en: Friedrich Wilhelm III
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Koschentin
+    en: Koszęcin
+    kind: place
+  - de: Boronow
+    en: Boronów
+    kind: place
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  - de: Adolph zu Hohenlohe Ingelfingen
+    en: Adolph of Hohenlohe Ingelfingen
+    kind: person
+  - de: Harbultowitz
+    en: Harbultowitz
+    kind: place
+  - de: Olschin
+    en: Olszyna
+    kind: place
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Oberschlesien
+    en: Upper Silesia
+    kind: place
+  - de: Sack
+    en: Sack
+    kind: person
+  numbers:
+  - '15'
+  - '1818'
+  - '2'
+  - '19'
+  - '1797'
+  - '1'
+  - '1797'
+  - '3'
+  - '13'
+  - '1819'
+  - 559,000
+  - 900,000
+  - 1,000
+  - 905,000
+  - '19'
+  - '1804'
+  - '15'
+  - '1836'

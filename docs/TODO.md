@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-34 open: 5 decision, 7 task, 14 claude, 8 waiting.
+33 open: 5 decision, 6 task, 14 claude, 8 waiting.
 
 ## The site as a visitor meets it (2026-12-24)
 
@@ -21,16 +21,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: say when to make the spot sheet of doubtful readings** (`t1015-nr12368-integrity`, task). All the pages of the file are transcribed, the 39 draft pages among them, and the
-      differences of the integrity check are settled. Next is one spot sheet of the
-      doubtful readings for you to rule on; Claude makes and serves it at your word. Say
-      "make the Nr. 12368 spot sheet"; the steps are in docs/NR12368_PLAN.md.
-
-- [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
-      1834 to May 1836) is being transcribed; your page splits are applied. Send the
-      unit's metadata (title, link to the archive's catalogue, and any transcription you
-      have), which the holding's page needs. The plan and the progress are in
-      docs/NR12368_PLAN.md.
+- [ ] **Nr. 12368: send the catalogue title and link, and say whether to publish** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
+      1834 to May 1836) is ready but not published: 30 documents with English, summaries
+      and the holding's page. It shows that the Polish treasury paid the banker Weigel
+      by a settlement of 25 July 1832. The holding's title is the heading on the file's
+      cover; send the archive's catalogue title and link when you have them, and say
+      "publish" when it should go online.
 
 ## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
 

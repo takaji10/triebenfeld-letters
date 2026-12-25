@@ -60,8 +60,19 @@ Instruktionskommission des Staatsrats beantwortete den Kompetenzkonflikt erst im
 1834. Keiner habe bestanden und keiner bestehe, der Rekurs sei in der Sache eine
 Kassationsbeschwerde, als deren Gericht der Staatsrat nach seiner Organisation nicht
 gelte, und das Begehren sei als auf keinem Rechtssatz beruhend abzuweisen
-([der Bericht]({{ '/documents/agad118501169/1/' | relative_url }})). Die Aufnahmen enden
-dort und zeigen nicht, ob Weigel je bezahlt wurde.
+([der Bericht]({{ '/documents/agad118501169/1/' | relative_url }})). Doch Weigel war damals schon bezahlt. Durch einen Vergleich vom 25. Juli 1832 hatte der
+polnische Schatz seine Forderung von ihm übernommen
+([das Schreiben der Kommission]({{ '/documents/iiihamdaiiinr12368/16/' | relative_url }})).
+
+Andere preußische Gläubiger standen noch vor Gericht, darunter zwei Brüder von Lichnowski aus
+Brieg, die 42.000 Taler forderten. Am 15. Juni 1835 bestimmte der Zar, das Dekret von 1807 habe
+dem Fürsten nur das Eigentum an den Gütern entzogen. Die nach der Konfiskation in gutem Glauben
+und vorschriftsmäßig eingetragenen Schulden blieben bestehen und waren von den jetzigen
+Eigentümern zu bezahlen; Hypotheken, deren Löschung bereits rechtskräftig erkannt war, blieben
+gelöscht ([die Verordnung]({{ '/documents/iiihamdaiiinr12368/12/' | relative_url }})). Weigels Hypothek gehörte dazu, und so wandte sich der
+Schatz an die Erben des Fürsten, um seine 180.000 Gulden polnisch zurückzuholen. Das Gericht in
+Ratibor, das den Nachlass des Fürsten abwickelte, antwortete 1836, ein so später Gläubiger habe
+keine Aussicht auf Zahlung ([der Bericht des Gerichts]({{ '/documents/iiihamdaiiinr12368/23/' | relative_url }})).
 
 Die Akten dieser Jahre liegen im Archiwum Główne Akt Dawnych in Warschau und in den
 Akten des preußischen Außenministeriums, heute im Geheimen Staatsarchiv in Berlin; zusammen

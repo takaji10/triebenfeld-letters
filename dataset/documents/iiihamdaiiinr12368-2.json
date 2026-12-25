@@ -1,0 +1,500 @@
+{
+ "letter_id": "2",
+ "seq_archival": 2,
+ "parent_letter": "",
+ "unit": "iiihamdaiiinr12368",
+ "uid": "iiihamdaiiinr12368-2",
+ "pad": "iiihamdaiiinr12368-002",
+ "permalink": "/documents/iiihamdaiiinr12368/2/",
+ "doc_type": "draft",
+ "era": "restitution",
+ "themes": [],
+ "date_iso": "1834-01-14",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1834-01-14",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1834,
+ "month": 1,
+ "day": 14,
+ "place": "Berlin",
+ "sender": "Prussian Ministry of Foreign Affairs",
+ "recipient": "the Lichnowski brothers",
+ "line_start": 64,
+ "line_end": 106,
+ "uncertainty_count": 9,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "1",
+   "note": "The draft sends the Lichnowskis the part of the consul's report of 3 January 1834 that concerns their suit."
+  }
+ ],
+ "estates": [
+  "trabczyn"
+ ],
+ "is_missing": 0,
+ "n_lines": 41,
+ "n_pages": 1,
+ "text": "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/\nIn Verfolg seines Be¬\nscheides vom 26t Nov:\nv. J. , den von Ew p gegen\ndie Gräfin v. Miaczynska\nwegen einer auf den\nGütern Trapczyn haf¬\ntenden Kapitalforderung\nvon 42000 rp anhängig gemachten Rechtsstreit betreffend,\ntheilt Ihnen das u. M.\nin der abschriftlichen\nAnlage dasjenige mit,\nwas der Königl General-\nConsul zu Warschau\nüber die Ausführung\ndes ihm in dieser Sache\nunter dem 26t Nov.\nv. J. ertheilten Auftrages\neinberichtet hat.\nBerlin p.\nM. d. a. A.\nAn den Königl Regierungs Rath\nHr von Lichnowsky und\nden Königl Kammerherrn,\nHerrn von Lichnowsky\nHochwohlgeboren\nzu\nBrieg\nin Schlesien.\nB 263.\n[md H?]:\nbetr die Kapitalforderung\nder Gebr. v Lichnowsky auf\nTrapczyn.\nfiat Cop der angestr.\n[…?] Stelle des Berichts\n[ß?] 263, & [jung?].\n16 z[f?] 1 [L?].\n[Inter?] v Miaczynska [Polen?] 23\n[En?] III/7\nGf. 14/1.",
+ "text_reading": "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/ In Verfolg seines Bescheides vom 26t Nov:\n\nv. J. , den von Ew p gegen die Gräfin v. Miaczynska wegen einer auf den Gütern Trapczyn haftenden Kapitalforderung von 42,000 rp anhängig gemachten Rechtsstreit betreffend, theilt Ihnen das u. M. in der abschriftlichen Anlage dasjenige mit, was der Königl GeneralConsul zu Warschau über die Ausführung des ihm in dieser Sache unter dem 26t Nov.\n\nv. J. ertheilten Auftrages einberichtet hat. Berlin p.\n\nM. d. a. A.\n\nAn den Königl Regierungs Rath Hr von Lichnowsky und den Königl Kammerherrn, Herrn von Lichnowsky Hochwohlgeboren\n\nzu\n\nBrieg\n\nin Schlesien.\n\nB 263.\n\n[md H?]:\n\nbetr die Kapitalforderung der Gebr. v Lichnowsky auf Trapczyn.\n\nfiat Cop der angestr. […?] Stelle des Berichts [ß?] 263, & [jung?]. 16 z[f?] 1 [L?]. [Inter?] v Miaczynska [Polen?] 23 [En?] III/7\n\nGf. 14/1.",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0006_a2",
+   "line_start": 66,
+   "line_end": 106,
+   "n_lines": 41,
+   "diplomatic": "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/\nIn Verfolg seines Be¬\nscheides vom 26t Nov:\nv. J. , den von Ew p gegen\ndie Gräfin v. Miaczynska\nwegen einer auf den\nGütern Trapczyn haf¬\ntenden Kapitalforderung\nvon 42000 rp anhängig gemachten Rechtsstreit betreffend,\ntheilt Ihnen das u. M.\nin der abschriftlichen\nAnlage dasjenige mit,\nwas der Königl General-\nConsul zu Warschau\nüber die Ausführung\ndes ihm in dieser Sache\nunter dem 26t Nov.\nv. J. ertheilten Auftrages\neinberichtet hat.\nBerlin p.\nM. d. a. A.\nAn den Königl Regierungs Rath\nHr von Lichnowsky und\nden Königl Kammerherrn,\nHerrn von Lichnowsky\nHochwohlgeboren\nzu\nBrieg\nin Schlesien.\nB 263.\n[md H?]:\nbetr die Kapitalforderung\nder Gebr. v Lichnowsky auf\nTrapczyn.\nfiat Cop der angestr.\n[…?] Stelle des Berichts\n[ß?] 263, & [jung?].\n16 z[f?] 1 [L?].\n[Inter?] v Miaczynska [Polen?] 23\n[En?] III/7\nGf. 14/1.",
+   "transcription": "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/\nIn Verfolg seines Be-\nscheides vom 26t Nov:\nv. J. , den von Ew p gegen\ndie Gräfin v. Miaczynska\nwegen einer auf den\nGütern Trapczyn haf-\ntenden Kapitalforderung\nvon 42000 rp anhängig gemachten Rechtsstreit betreffend,\ntheilt Ihnen das u. M.\nin der abschriftlichen\nAnlage dasjenige mit,\nwas der Königl General-\nConsul zu Warschau\nüber die Ausführung\ndes ihm in dieser Sache\nunter dem 26t Nov.\nv. J. ertheilten Auftrages\neinberichtet hat.\nBerlin p.\nM. d. a. A.\nAn den Königl Regierungs Rath\nHr von Lichnowsky und\nden Königl Kammerherrn,\nHerrn von Lichnowsky\nHochwohlgeboren\nzu\nBrieg\nin Schlesien.\nB 263.\n[md H?]:\nbetr die Kapitalforderung\nder Gebr. v Lichnowsky auf\nTrapczyn.\nfiat Cop der angestr.\n[…?] Stelle des Berichts\n[ß?] 263, & [jung?].\n16 z[f?] 1 [L?].\n[Inter?] v Miaczynska [Polen?] 23\n[En?] III/7\nGf. 14/1.",
+   "reading": "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/ In Verfolg seines Bescheides vom 26t Nov:\n\nv. J. , den von Ew p gegen die Gräfin v. Miaczynska wegen einer auf den Gütern Trapczyn haftenden Kapitalforderung von 42,000 rp anhängig gemachten Rechtsstreit betreffend, theilt Ihnen das u. M. in der abschriftlichen Anlage dasjenige mit, was der Königl GeneralConsul zu Warschau über die Ausführung des ihm in dieser Sache unter dem 26t Nov.\n\nv. J. ertheilten Auftrages einberichtet hat. Berlin p.\n\nM. d. a. A.\n\nAn den Königl Regierungs Rath Hr von Lichnowsky und den Königl Kammerherrn, Herrn von Lichnowsky Hochwohlgeboren\n\nzu\n\nBrieg\n\nin Schlesien.\n\nB 263.\n\n[md H?]:\n\nbetr die Kapitalforderung der Gebr. v Lichnowsky auf Trapczyn.\n\nfiat Cop der angestr. […?] Stelle des Berichts [ß?] 263, & [jung?]. 16 z[f?] 1 [L?]. [Inter?] v Miaczynska [Polen?] 23 [En?] III/7\n\nGf. 14/1.",
+   "paragraphs": [
+    "Berlin den 14. Januar 1834 /: Entsch. Sache der p v Miączynska/ In Verfolg seines Bescheides vom 26t Nov:",
+    "v. J. , den von Ew p gegen die Gräfin v. Miaczynska wegen einer auf den Gütern Trapczyn haftenden Kapitalforderung von 42,000 rp anhängig gemachten Rechtsstreit betreffend, theilt Ihnen das u. M. in der abschriftlichen Anlage dasjenige mit, was der Königl GeneralConsul zu Warschau über die Ausführung des ihm in dieser Sache unter dem 26t Nov.",
+    "v. J. ertheilten Auftrages einberichtet hat. Berlin p.",
+    "M. d. a. A.",
+    "An den Königl Regierungs Rath Hr von Lichnowsky und den Königl Kammerherrn, Herrn von Lichnowsky Hochwohlgeboren",
+    "zu",
+    "Brieg",
+    "in Schlesien.",
+    "B 263.",
+    "[md H?]:",
+    "betr die Kapitalforderung der Gebr. v Lichnowsky auf Trapczyn.",
+    "fiat Cop der angestr. […?] Stelle des Berichts [ß?] 263, & [jung?]. 16 z[f?] 1 [L?]. [Inter?] v Miaczynska [Polen?] 23 [En?] III/7",
+    "Gf. 14/1."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": false,
+   "para_lines": [
+    3,
+    17,
+    20,
+    21,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    34,
+    40
+   ],
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "voices": [
+    {
+     "kind": "margin",
+     "title": "Margin note",
+     "title_de": "Randnotiz",
+     "writer": null,
+     "routine": false
+    },
+    {
+     "kind": "office",
+     "title": "Office note",
+     "title_de": "Kanzleivermerk",
+     "writer": null,
+     "routine": true
+    },
+    {
+     "kind": "margin",
+     "title": "Margin note",
+     "title_de": "Randnotiz",
+     "writer": null,
+     "routine": false
+    },
+    {
+     "kind": "office",
+     "title": "Office note",
+     "title_de": "Kanzleivermerk",
+     "writer": null,
+     "routine": false
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "office_lines": [
+    29,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "office_paragraphs": [
+    8,
+    11,
+    12
+   ],
+   "margin_lines": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33
+   ],
+   "margin_paragraphs": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 41
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miączynska",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 66,
+   "doc_line": 1
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miaczynska",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 70,
+   "doc_line": 5
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 88,
+   "doc_line": 23
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 90,
+   "doc_line": 25
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 98,
+   "doc_line": 33
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miaczynska",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 104,
+   "doc_line": 39
+  }
+ ],
+ "mentions_english": [
+  {
+   "entity": "",
+   "display": "Berlin",
+   "kind": "place",
+   "surface_de": "Berlin",
+   "surface_en": "Berlin",
+   "page": 1
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface_de": "Miączynska",
+   "surface_en": "Miączyńska",
+   "page": 1
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface_de": "Miaczynska",
+   "surface_en": "Miączyńska",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface_de": "Trąbczyn",
+   "surface_en": "Trąbczyn",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Warsaw",
+   "kind": "place",
+   "surface_de": "Warschau",
+   "surface_en": "Warsaw",
+   "page": 1
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface_de": "Lichnowski",
+   "surface_en": "Lichnowski",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Brzeg",
+   "kind": "place",
+   "surface_de": "Brieg",
+   "surface_en": "Brzeg",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Silesia",
+   "kind": "place",
+   "surface_de": "Schlesien",
+   "surface_en": "Silesia",
+   "page": 1
+  }
+ ],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 66,
+   "doc_line": 1
+  },
+  {
+   "entity": "trabczyn",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface": "Trapczyn",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 72,
+   "doc_line": 7
+  },
+  {
+   "entity": "warschau",
+   "display": "Warszawa (Warschau)",
+   "kind": "place",
+   "surface": "Warschau",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 79,
+   "doc_line": 14
+  },
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 85,
+   "doc_line": 20
+  },
+  {
+   "entity": "brieg",
+   "display": "Brzeg (Brieg)",
+   "kind": "place",
+   "surface": "Brieg",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 93,
+   "doc_line": 28
+  },
+  {
+   "entity": "schlesien",
+   "display": "Schlesien",
+   "kind": "place",
+   "surface": "Schlesien",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 94,
+   "doc_line": 29
+  },
+  {
+   "entity": "trabczyn",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface": "Trapczyn",
+   "page": 1,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg",
+   "line": 99,
+   "doc_line": 34
+  }
+ ],
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "Berlin, 14 January 1834 (Compensation matter of the said v. Miączyńska) Further to the notice to you of 26 Nov.\n\nof last year, concerning the lawsuit brought by you against Countess v. Miączyńska over a capital claim of 42,000 rp secured on the Trąbczyn estates, the undersigned Ministry communicates to you, in the enclosed copy, what the Royal Consul General at Warsaw has reported on the execution of the commission given to him in this matter on 26 Nov.\n\nof last year. Berlin, etc.\n\nMinistry of Foreign Affairs\n\n[Written in the margin:]\n\nTo the Royal Government Councillor Herr von Lichnowski and the Royal Chamberlain Herr von Lichnowski, Right Honourable\n\nat\n\nBrzeg\n\nin Silesia.\n\n[Written by the receiving office:]\n\nB 263.\n\n[Written in the margin:]\n\n[uncertain: md H]:\n\nre the capital claim of the brothers v. Lichnowski on Trąbczyn.\n\n[Written by the receiving office:]\n\nLet a copy be made of the marked [uncertain: …] passage of the report [uncertain: ß] 263, & [uncertain: jung]. 16 z[uncertain: f] 1 [uncertain: L]. [uncertain: Inter] v. Miączyńska [uncertain: Poland] 23 [uncertain: En] III/7\n\nGf. 14/1.",
+   "names": [
+    {
+     "de": "Berlin",
+     "en": "Berlin",
+     "kind": "place"
+    },
+    {
+     "de": "Miączynska",
+     "en": "Miączyńska",
+     "kind": "person"
+    },
+    {
+     "de": "Miaczynska",
+     "en": "Miączyńska",
+     "kind": "person"
+    },
+    {
+     "de": "Trąbczyn",
+     "en": "Trąbczyn",
+     "kind": "place"
+    },
+    {
+     "de": "Warschau",
+     "en": "Warsaw",
+     "kind": "place"
+    },
+    {
+     "de": "Lichnowski",
+     "en": "Lichnowski",
+     "kind": "person"
+    },
+    {
+     "de": "Brieg",
+     "en": "Brzeg",
+     "kind": "place"
+    },
+    {
+     "de": "Schlesien",
+     "en": "Silesia",
+     "kind": "place"
+    }
+   ],
+   "numbers": [
+    "14",
+    "1834",
+    "26",
+    "42,000",
+    "26",
+    "263",
+    "263",
+    "16",
+    "1",
+    "23",
+    "7",
+    "14",
+    "1"
+   ]
+  }
+ ],
+ "text_english": "Berlin, 14 January 1834 (Compensation matter of the said v. Miączyńska) Further to the notice to you of 26 Nov.\n\nof last year, concerning the lawsuit brought by you against Countess v. Miączyńska over a capital claim of 42,000 rp secured on the Trąbczyn estates, the undersigned Ministry communicates to you, in the enclosed copy, what the Royal Consul General at Warsaw has reported on the execution of the commission given to him in this matter on 26 Nov.\n\nof last year. Berlin, etc.\n\nMinistry of Foreign Affairs\n\n[Written in the margin:]\n\nTo the Royal Government Councillor Herr von Lichnowski and the Royal Chamberlain Herr von Lichnowski, Right Honourable\n\nat\n\nBrzeg\n\nin Silesia.\n\n[Written by the receiving office:]\n\nB 263.\n\n[Written in the margin:]\n\n[uncertain: md H]:\n\nre the capital claim of the brothers v. Lichnowski on Trąbczyn.\n\n[Written by the receiving office:]\n\nLet a copy be made of the marked [uncertain: …] passage of the report [uncertain: ß] 263, & [uncertain: jung]. 16 z[uncertain: f] 1 [uncertain: L]. [uncertain: Inter] v. Miączyńska [uncertain: Poland] 23 [uncertain: En] III/7\n\nGf. 14/1.",
+ "summary_en": "The Ministry of Foreign Affairs drafts a letter to the brothers von Lichnowski at Brzeg. For their suit against Countess Miączyńska over a claim of 42,000 thalers of capital secured on Trąbczyn, it sends them a copy of what the consul general at Warsaw has reported on carrying out his instruction.",
+ "summary_de": "Konzept des Außenministeriums an die Gebrüder von Lichnowski in Brieg. Zu ihrem Prozess gegen die Gräfin Miączyńska um eine auf Trąbczyn haftende Kapitalforderung von 42.000 Talern übersendet es in Abschrift, was der Generalkonsul in Warschau über die Ausführung seines Auftrags berichtet hat.",
+ "reading": {}
+}

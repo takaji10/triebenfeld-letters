@@ -1293,7 +1293,7 @@ people:
       (letter 241). Added 2026-09-27."
   eberhard:
     display: "Eberhard"
-    match: 'Eberhardt?(?:s|sche\w*)?(?![a-zà-ÿ])'
+    match: '(?<!Justiz Rath )(?<!J\. C\. )Eberhardt?(?:s|sche\w*)?(?! als Curator)(?![a-zà-ÿ])'
     tier: "Context-inferred"
     variants: []
     identity: "Justizcommissarius Eberhard of Brieg, mandatary in the Courland heirs'
@@ -2983,6 +2983,129 @@ people:
     variants: []
     identity: "Antoni Rembowski, president of the civil tribunal of first instance at Kalisz, who signs the judgment of 30 July 1827 (III. HA MdA, III. Nr. 12366, document 6). A Rembowski is named with two tribunal councillors in 9454. Added 2026-10-04."
   # --- III. HA MdA, III. Nr. 12367, added 2026-10-04 --------------------------
+  # --- III. HA MdA, III. Nr. 12368, added 2026-12-25 --------------------------
+  niederstetter:
+    display: "Niederstetter"
+    match: 'Nied?erstetter'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Prussian consul general at Warsaw, a government councillor, who from 1834 to 1836 reports on the creditors' suits over the Trąbczyn estates and receives the ministry's instructions. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  muehler:
+    display: "Mühler"
+    match: 'Mühler'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Prussian privy minister of state and justice, who in 1836 sends the foreign ministry the Ratibor court's account of Prince Hohenlohe-Ingelfingen's estate. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  altenstein:
+    display: "Altenstein"
+    match: 'Altenstein'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Freiherr von Altenstein, Prussian minister of state for ecclesiastical affairs, told on 5 December 1835 of the Tsar's decree because of the Grotowski foundation's capital on Trąbczyn. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  lottum:
+    display: "Count Lottum"
+    match: 'Lottum'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Graf von Lottum, privy minister of state and general of infantry, told on 5 December 1835 of the Tsar's decree because of the merchant Eysenhardt's claim on Trąbczyn. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  altmann:
+    display: "Altmann"
+    match: 'Altmann'
+    only_in: [iiihamdaiiinr12368-18]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Signs the acknowledgement of 22 December 1835 to the foreign ministry on the Grotowski foundation's capital of 20,000 thalers. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  chrystowski:
+    display: "Chrystowski"
+    match: 'Chrystows?ki|Chrystowki'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Advocate at the tribunal of Kalisz, who acted for the Lichnowski brothers in the first instance of their suit against Michalina Miączyńska. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  wolowski:
+    display: "Johann Kanty Wolowski"
+    match: 'Wolowski'
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Warsaw advocate who handled the Lichnowski brothers' appeal, recommended by the consul Niederstetter in 1835 to carry it on. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  ostrowski:
+    display: "Ostrowski"
+    match: 'Ostrowski'
+    only_in: [iiihamdaiiinr12368-8, iiihamdaiiinr12368-12, iiihamdaiiinr12368-16]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Councillor of state and director of a department of the Polish Commission of Finance and Treasury, who signs its letters of 1834 and 1835 to the Prussian consul general. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  ziegler-curator:
+    display: "Ziegler-Kliphausen"
+    match: 'Ziegler(?: Kliphausen)?'
+    only_in: [iiihamdaiiinr12368-8, iiihamdaiiinr12368-12]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Curator of the Grotowski school foundation at Lubliniec in its suit against Michalina Miączyńska. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  kunowsky:
+    display: "Kunowsky"
+    match: 'Kunows\w+'
+    only_in: [iiihamdaiiinr12368-25, iiihamdaiiinr12368-28]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Justice commission councillor at Berlin, executor of the will of Princess von der Osten-Sacken, who pursued her claims in the liquidation of Prince Hohenlohe-Ingelfingen's estate. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  kossecki:
+    display: "Kossecki"
+    match: 'Kossecki'
+    only_in: [iiihamdaiiinr12368-4]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      General director presiding over the Government Commission of Justice of the Kingdom of Poland in 1834. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  mlodzianowski:
+    display: "Młodzianowski"
+    match: 'Młodzianowski'
+    only_in: [iiihamdaiiinr12368-4]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      General secretary of the Government Commission of Justice of the Kingdom of Poland in 1834. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  turkull:
+    display: "Turkull"
+    match: 'Turkull'
+    only_in: [iiihamdaiiinr12368-12]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Assistant of the minister secretary of state of the Kingdom of Poland, who countersigns for the minister the Tsar's decree of 3/15 June 1835. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  nicholas-i:
+    display: "Tsar Nicholas I"
+    match: 'Nicolaus'
+    only_in: [iiihamdaiiinr12368-12]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Emperor of Russia and King of Poland, whose decree of 3/15 June 1835 upheld debts entered on confiscated estates. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  eberhard-ratibor:
+    display: "Eberhard (Ratibor)"
+    match: 'Eberhard'
+    only_in: [iiihamdaiiinr12368-23, iiihamdaiiinr12368-28]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Justice councillor, curator of the estate of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen in the liquidation at Ratibor. Not shown to be the justice commissary Eberhard of Brieg in the letters of Oe 1 Bü 9454; kept apart. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
+  majewski:
+    display: "Anton Majewski"
+    match: 'Majewski'
+    only_in: [iiihamdaiiinr12368-16]
+    tier: "Text-confirmed"
+    variants: []
+    identity: >-
+      Advocate at Warsaw whose files in the suit of the Lichnowski brothers and the Grotowski foundation the Polish Commission of Finance returned in November 1835. Added 2026-12-25 (III. HA MdA, III. Nr. 12368).
   mohrenheim:
     display: "Mohrenheim"
     # M[ohrenheim] is the initial he signs a private note with (document 2).

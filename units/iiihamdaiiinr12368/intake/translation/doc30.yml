@@ -1,0 +1,49 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 3
+  en: |-
+    The undersigned Ministry thanks Your Excellency most obligingly for the exhaustive information, procured and kindly communicated by Yourself with so much readiness and completeness, contained in the esteemed letter of the 14th of last month and its enclosures, the two reports of the Higher Regional Court at Ratibor, on the position of the inheritance liquidation estate of the late Prince Friedr. Ludwig of Hohenlohe-Ingelfingen and of the annuity fund belonging to it. It has found no objection to instructing the Royal Consulate General on this side at Warsaw to communicate to the Royal Polish Government Commission of Revenues and the Treasury, for the purpose of the intended claims on the estate of the said Prince, not only the report of the Higher Regional Court at Ratibor of the 15th of March of this year on the Princely Hohenlohe credit matter in general, with its enclosures, in copy, but also to give it knowledge of the essential content of the separate report on the so-called annuity fund, which has been fully made known to the Consulate General.
+
+    Berlin, the etc. Ministry of Foreign Affairs.
+
+    [Written in the margin:]
+
+    To
+
+    His Excellency the Royal Actual Privy
+
+    Minister of State and Justice
+
+    Mr Mühler.
+
+    [Written by the receiving office:]
+
+    [uncertain: Mz]
+
+    [uncertain: Gr] 4/5
+
+    [uncertain: Pf]. 4/5.
+  names:
+  - de: Ratibor
+    en: Ratibor
+    kind: place
+  - de: Friedr. Ludwig von Hohenlohe-Ingelfingen
+    en: Friedr. Ludwig of Hohenlohe-Ingelfingen
+    kind: person
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Mühler
+    en: Mühler
+    kind: person
+  numbers:
+  - '14'
+  - '15'
+  - '4'
+  - '5'
+  - '4'
+  - '5'

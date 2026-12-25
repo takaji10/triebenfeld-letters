@@ -1,0 +1,131 @@
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 3
+  en: |-
+    I have the honour, with reference to my report of the 3rd
+
+    of last month in the matter of the Government Councillor v. Lichnowski and the Chamberlain v. Lichnowski at Brzeg against Countess v. Miączyńska, over a mortgage claim entered on the Trąbczyn estates, most obediently to present to a Royal High Ministry the translation, overleaf, of the letter which reached me from the State Councillor v. Lubowidzki under date of
+
+    the 13th of this month, according to which the necessary measures for the maintenance of the mortgage rights for the capital sums of Prussian subjects and institutions secured on the said estates have already been taken on the part of the Royal Polish Government. Warsaw, 21 February 1834. To a Royal High Ministry of Foreign Affairs
+
+    in
+
+    Berlin.
+
+    Niederstetter
+
+    [Written by the receiving office:]
+
+    e. a. Vol. II and III N. 1573 B p d 27 Febr. 1834
+
+    D. To the files
+
+    for information.
+
+    Berlin, 27
+
+    Febr. 1834.
+
+    [uncertain: Eich…]
+
+    7
+
+    F. [illegible]
+
+    1335.
+
+    v. Miączyńska — [uncertain: Interess:] Poland: 23.
+  names:
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Brieg
+    en: Brzeg
+    kind: place
+  - de: Miączynska
+    en: Miączyńska
+    kind: person
+  - de: Trąpczyn
+    en: Trąbczyn
+    kind: place
+  - de: Lubowidzki
+    en: Lubowidzki
+    kind: person
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Niederstetter
+    en: Niederstetter
+    kind: person
+  - de: Miączinska
+    en: Miączyńska
+    kind: person
+  numbers:
+  - '3'
+  - '13'
+  - '21'
+  - '1834'
+  - '1573'
+  - '27'
+  - '1834'
+  - '27'
+  - '1834'
+  - '7'
+  - '1335'
+  - '23'
+- page: 2
+  confidence: high
+  marker_count: 0
+  en: |-
+    Translation.
+
+    The Commissioner plenipotentiary for the execution of the
+
+    Convention of 17/29 May 1830,
+
+    No. 411,
+
+    Warsaw, 13 February
+
+    1834,
+
+    To the Royal Prussian Consul General Herr v. Niderstetter, Right Honourable. In reply to Your Right Honourable's letter of 3 January of this year, No. 19, in which you express the concern of your Government in the matter of the lawsuit of the brothers v. Lichnowski against Frau v. Miączyńska, as well as of other Prussian subjects and institutions who have mortgage claims standing on the Trąbczyn estates, I hasten to inform Your Right Honourable that the Administrative Council of the Kingdom already, under date of 27 May/8 June 1832, charged the Government Commission of Justice to keep a watchful eye on similar lawsuits, in consequence of which the necessary measures have also already been taken, so that neither the brothers v. Lichnowski nor other Prussian subjects who hold capital sums on the Trąbczyn estates shall be prejudiced in their rights.
+
+    The State Councillor
+
+    (signed): Lubowidzki.
+  names:
+  - de: Warschau
+    en: Warsaw
+    kind: place
+  - de: Niderstetter
+    en: Niderstetter
+    kind: person
+  - de: Lichnowski
+    en: Lichnowski
+    kind: person
+  - de: Miączynska
+    en: Miączyńska
+    kind: person
+  - de: Trąpczyn
+    en: Trąbczyn
+    kind: place
+  - de: Lubowidzki
+    en: Lubowidzki
+    kind: person
+  numbers:
+  - '17'
+  - '29'
+  - '1830'
+  - '411'
+  - '13'
+  - '1834'
+  - '3'
+  - '19'
+  - '27'
+  - '8'
+  - '1832'

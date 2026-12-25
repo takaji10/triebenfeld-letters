@@ -13,7 +13,7 @@ lang: en
 <nav class="bib-nav" aria-label="Contents of the bibliography">
 <details class="bib-nav-d" open><summary>Contents</summary>
 <ol class="bib-nav-list">
-<li><a href="#archival" data-spy="archival">Archival sources <span class="bib-count">62</span></a>
+<li><a href="#archival" data-spy="archival">Archival sources <span class="bib-count">63</span></a>
 <ol>
 <li><a href="#archival-1" data-spy="archival-1">Central Archives of Historical Records</a></li>
 <li><a href="#archival-2" data-spy="archival-2">Diocesan Archive in Włocławek</a></li>
@@ -48,7 +48,7 @@ lang: en
 </nav>
 <div class="bib-main">
 <section class="bib-section" id="archival">
-<h2>Archival sources <span class="bib-count">62 entries</span></h2>
+<h2>Archival sources <span class="bib-count">63 entries</span></h2>
 <h3 id="archival-1">Central Archives of Historical Records, Warsaw</h3>
 <h4>Generalne Dyrektorium. Departament Prus Południowych</h4>
 <ul class="bib-list">
@@ -98,6 +98,7 @@ lang: en
 <li id="bib-iiihamdaiiinr12765"><a class="bib-title" href="{{ '/sources/iiihamdaiiinr12765/' | relative_url }}">Acta betr: Ein Entschädigungs Gesuch des Fürsten zu Hohenlohe wegen der Güter Trąbczyn im Kalischer Departement - the foreign ministry's file on the Prince's claim for compensation for Trąbczyn</a>, 1814-1820. III. HA MdA, III Nr. 12765. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_3ebaeab5-ed62-4210-ae98-db094e02da60" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_3ebaeab5-ed62-4210-ae98-db094e02da60</a></li>
 <li id="bib-iiihamdaiiinr12366"><a class="bib-title" href="{{ '/sources/iiihamdaiiinr12366/' | relative_url }}">Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs der Frau v. Miączyńska geb. v. Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen: der Gebrüder von Lichnowski</a>, 1818-1827. III. HA MdA, III. Nr. 12366. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7</a></li>
 <li id="bib-iiihamdaiiinr12367"><a class="bib-title" href="{{ '/sources/iiihamdaiiinr12367/' | relative_url }}">Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen: der Gebrüder von Lichnowski. Vol. II</a>, 1828-1832. III. HA MdA, III. Nr. 12367. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0</a></li>
+<li id="bib-iiihamdaiiinr12368"><a class="bib-title" href="{{ '/sources/iiihamdaiiinr12368/' | relative_url }}">Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen: der Gebrüder von Lichnowski. Vol. III</a>, 1834-1836. III. HA MdA, III. Nr. 12368.</li>
 </ul>
 <h3 id="archival-5">State Archive in Łódź</h3>
 <h4>Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)</h4>

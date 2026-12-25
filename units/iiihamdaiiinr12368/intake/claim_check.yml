@@ -1,0 +1,235 @@
+# The claim check of the thirty summaries of III. HA MdA, III. Nr. 12368, made
+# on 2026-12-25 by a second reader (a sub-agent) under the rules read_letters.py
+# --verify gives its checker (VERIFY_SYSTEM): each statement of the German held
+# to its own document as supported, overstated (the document says something
+# weaker or different) or unsupported, and the English held to the German. A
+# fact that stands only in a neighbouring document counts as unsupported here.
+# Every document was read whole in the corpus text; page numbers are the
+# document's own; "quote" is the document's wording with line breaks joined.
+#
+# Result: 159 statements, 132 supported, 16 overstated, 11 unsupported
+# (rows beginning "English:" are faults of the English alone).
+# Applied the same day to intake/summaries_draft.py: every overstated or unsupported
+# statement weakened as the checker proposed, except these identifications taken from
+# a neighbouring document and kept (Niederstetter consul general; the Lichnowskis
+# brothers; Muehler's office in documents 20 and 30; Bauch and Focke in document 28).
+# The verdicts below are of the text before those changes.
+
+iiihamdaiiinr12368-001:
+- {claim: "Niederstetter ist preußischer Generalkonsul in Warschau", verdict: unsupported, quote: "Niederstetter Einem Königlichen Hohen Ministerio der auswärtigen Angelegenheiten", where: "p. 2: This document gives no title; the office stands in documents 2 and 3."}
+- {claim: "er berichtet dem Außenministerium", verdict: supported, quote: "Ministerio der auswärtigen Angelegenheiten", where: "p. 2"}
+- {claim: "die von Lichnowski sind Brüder", verdict: unsupported, quote: "des Regierungsraths von Lichnowski und des Kammerherrn von Lichnowski zu Brieg", where: "p. 1: Not said here; stands in document 3 and on the cover."}
+- {claim: "Klage der von Lichnowski aus Brieg gegen die Gräfin Miączyńska", verdict: supported, quote: "zu Brieg wider die Gräfin von Miączyńska", where: "p. 1"}
+- {claim: "er hat beim polnischen Justizministerium darauf gedrängt, dass das Appellationsgericht bald urteilt", verdict: supported, quote: "bei dem hiesigen Justiz-Ministerio darauf angetragen", where: "p. 1"}
+- {claim: "nach dessen Antwort ist die Sache längst spruchreif, wurde aber mehrmals vertagt", verdict: supported, quote: "bereits seit längerer Zeit zur Aburtheilung reif ist, einigemal vertagt werden müßen", where: "p. 1"}
+- {claim: "weil die Anwälte vor dem Sondergericht für die Teilnehmer des letzten Aufstands als Verteidiger beschäftigt sind", verdict: supported, quote: "mit der Defension der implicirten Individuen beschäftigt sind", where: "p. 1"}
+- {claim: "er hat bei Lubowidzki an dessen frühere Zusage vom 25. Oktober 1832 erinnert", verdict: supported, quote: "mit Bezug auf seine frühere Zusicherung vom 25ten October 1832. von Neuem in Erinnerung zu bringen", where: "p. 2"}
+- {claim: "Inhalt der Zusage war, die Hypotheken preußischer Untertanen und Einrichtungen zu wahren", verdict: overstated, quote: "Bevorwortung angemeßener, Seitens der Königlich Polnischen Regierung zu treffender Maaßregeln", where: "p. 2: The document names measures to uphold the rights as the matter he raised again; it does not say what the assurance of 1832 contained."}
+
+iiihamdaiiinr12368-002:
+- {claim: "Konzept des Außenministeriums an die Gebrüder von Lichnowski in Brieg", verdict: supported, quote: "betr die Kapitalforderung der Gebr. v Lichnowsky auf Trapczyn", where: "p. 1"}
+- {claim: "Prozess gegen die Gräfin Miączyńska um eine auf Trąbczyn haftende Kapitalforderung von 42.000 Talern", verdict: supported, quote: "Kapitalforderung von 42000 rp anhängig gemachten Rechtsstreit", where: "p. 1"}
+- {claim: "es übersendet in Abschrift, was der Generalkonsul in Warschau über die Ausführung seines Auftrags berichtet hat", verdict: supported, quote: "über die Ausführung des ihm in dieser Sache unter dem 26t Nov. v. J. ertheilten Auftrages einberichtet hat", where: "p. 1"}
+
+iiihamdaiiinr12368-003:
+- {claim: "Niederstetter schickt dem Ministerium die Übersetzung eines Schreibens Lubowidzkis vom 13. Februar 1834", verdict: supported, quote: "umstehende Uebersetzung des mir von dem Herrn StaatsRathe v Lubowidzki unterm 13.t d. M. zugegangenen Schreibens", where: "p. 1"}
+- {claim: "der Administrationsrat hat schon 1832 die Justizkommission angewiesen, auf solche Prozesse zu achten", verdict: supported, quote: "bereits unterm 27. Mai/8. Juni 1832., der Regierungs-Justiz-Commission den Auftrag ertheilt hat", where: "p. 2"}
+- {claim: "die nötigen Maßnahmen sind getroffen, damit preußische Gläubiger nicht in ihren Rechten verletzt werden", verdict: supported, quote: "in ihren Rechten beeinträchtigt werden", where: "p. 2"}
+
+iiihamdaiiinr12368-004:
+- {claim: "Niederstetter übersendet ein Schreiben der polnischen Justizkommission vom 14. April 1834", verdict: supported, quote: "von der hiesigen Regierungs-Justiz-Kommißion zugegangenen Schreibens vom 14ten d. M.", where: "p. 1"}
+- {claim: "das Appellationsgericht hat den Prozess am 28. Februar an den Staatsrat verwiesen", verdict: supported, quote: "von dem gedachten Appellationsgerichte unterm 28ten Februar d. J. an die betreffende Behörde d. h. an den Staatsrath zur Entscheidung verwiesen worden ist", where: "p. 2"}
+- {claim: "weil die Verwaltung erklärt hat, es handle sich um einen Zuständigkeitsstreit", verdict: supported, quote: "daß es sich hier um einen Jurisdictions-Streit handle", where: "p. 2"}
+- {claim: "die Finanzkommission verfolgt die Sache nun", verdict: supported, quote: "Die hiesige Finanz-Kommißion ist nunmehr mit der Verfolgung der Sache beschäftigt", where: "p. 1"}
+- {claim: "Niederstetter hat den Anwalt veranlasst, der Kommission seine Handakten vorzulegen", verdict: supported, quote: "zur Einreichung der Manual Akten veranlaßt worden", where: "p. 1: The English \"has had the lawyer hand in\" reads as done; the document says the lawyer was got to submit them."}
+
+iiihamdaiiinr12368-005:
+- {claim: "die von Lichnowski sind Brüder", verdict: unsupported, quote: "der Regierungsrath vLichnowsky. der Kammerherr vLichnowsky", where: "p. 3: Not said here; stands in documents 3 and 6."}
+- {claim: "ein Regierungsrat und ein Kammerherr wenden sich aus Brieg an den Minister", verdict: supported, quote: "Hochzuverehrender und Hochgebietender Herr geheimer Staatsminister", where: "p. 1"}
+- {claim: "der Adressat ist der Außenminister", verdict: overstated, quote: "Hochzuverehrender und Hochgebietender Herr geheimer Staatsminister", where: "p. 1: The letter says \"Geheimer Staatsminister\" only; that the matter lies with the foreign ministry is shown by document 6."}
+- {claim: "der Prozess ist in zweiter Instanz spruchreif gewesen", verdict: supported, quote: "bereits seit längerer Zeit zur Aburtheilung in zweiter Instanz reif ist", where: "p. 1"}
+- {claim: "ihr Anwalt Chrystowski in Kalisch hat den Zuständigkeitsstreit des Fiskus gemeldet", verdict: supported, quote: "durch den General-Procurator zu Warschau den sogenannten Jurisdictionsstreit habe anmelden lassen", where: "p. 2"}
+- {claim: "über den Streit muss erst der Administrationsrat entscheiden", verdict: supported, quote: "erst von dem Administrations-Rathe zu Warschau entschieden werden", where: "p. 2"}
+- {claim: "sie bitten, den Generalkonsul zu beauftragen, den schon über ein halbes Jahr dauernden Streit zu Ende zu bringen", verdict: supported, quote: "schon über ein halbes Jahr dauernde Jurisdictionsstreit bald zu Ende gebracht wird", where: "p. 3"}
+
+iiihamdaiiinr12368-006:
+- {claim: "die Lichnowskis haben gebeten, die baldige Beendigung des Zuständigkeitsstreits zu bewirken", verdict: supported, quote: "die baldige Beendigung des, in gedachter Rechtssache eingetretenen JurisdictionsStreites", where: "p. 1"}
+- {claim: "der Generalkonsul soll auf dem ihm passend erscheinenden Weg dahin wirken", verdict: supported, quote: "auf dem, Ihnen angemessen erscheinenden Wege", where: "p. 1"}
+- {claim: "der Streit liegt seit dem 28. Februar dem Staatsrat vor", verdict: overstated, quote: "nach Ihrem, Eingangs erwähnten Berichte, bereits am 28. Februar d. J. dem K. Polnischen StaatsRathe zur Entscheidung vorgelegt worden ist", where: "p. 1: The draft gives this on the authority of Niederstetter's report (and document 8 says the dispute had not been laid before the Council)."}
+- {claim: "bald und so entschieden, wie man es in Berlin erwartet", verdict: supported, quote: "den diesseits gehegten gerechten Erwartungen", where: "p. 2"}
+
+iiihamdaiiinr12368-007:
+- {claim: "die Empfänger sind Brüder", verdict: unsupported, quote: "den Königl. KammerHerrn, Herrn von Lichnowsky", where: "p. 1: Not said here; stands in documents 3 and 6."}
+- {claim: "das Ministerium hat den Generalkonsul am selben Tag beauftragt, auf die baldige Beendigung des Streits hinzuwirken", verdict: supported, quote: "zu Warschau unter heutigem Dato beauftragt", where: "p. 1"}
+- {claim: "es wird sie über das Ergebnis unterrichten", verdict: supported, quote: "behalte ich mir vor, Sie von dem Erfolge", where: "p. 1"}
+
+iiihamdaiiinr12368-008:
+- {claim: "die Schatzkommission hat den Streit dem Staatsrat noch gar nicht vorgelegt", verdict: supported, quote: "diesen StreitPunkt dem Staatsrathe noch gar nicht zur Entscheidung vorgelegt habe", where: "p. 1"}
+- {claim: "Niederstetter hat sie dringend daran erinnert", verdict: supported, quote: "bei der gedachten Regierungs-Commission dringend in Anregung zu bringen", where: "p. 1"}
+- {claim: "ihre Antwort vom 24. Oktober 1834 betrifft die 42.000 Taler der Lichnowskis und die 20.000 Taler der Grotowski'schen Erziehungsanstalt zu Lublinitz", verdict: supported, quote: "wegen zweier Summen von resp: 42000 rthl und 20000 rthl", where: "p. 2"}
+- {claim: "die Generalprokuratur wurde im Mai mit der Begründung beauftragt", verdict: supported, quote: "bereits unterm 16 May d. J. No: 34,320. der General-Prokuratur aufgetragen worden", where: "p. 2"}
+- {claim: "sie wurde seither zweimal erinnert", verdict: supported, quote: "erneuert, und heute wiederholt in Erinnerung gebracht worden", where: "p. 2"}
+- {claim: "danach wird der Staatsrat entscheiden", verdict: supported, quote: "dessen Beschluß nothwendig abgewartet werden muß", where: "p. 2"}
+
+iiihamdaiiinr12368-009:
+- {claim: "die Generalprokuratur ist seit Mai 1834 mit der Begründung beauftragt", verdict: supported, quote: "im Monat May d. J. mit der Vorbereitung zur Deduction", where: "p. 1"}
+- {claim: "sie wurde wiederholt daran erinnert", verdict: supported, quote: "wiederholentlich erinnert worden ist", where: "p. 2"}
+- {claim: "danach soll die Sache vor den Staatsrat kommen", verdict: supported, quote: "bei dem jenseitigen Staats-Rathe zum Vortrage gebracht werden", where: "p. 2"}
+- {claim: "das Ministerium will über die Entscheidung unterrichten", verdict: supported, quote: "behält sich vor, Ew. p von dem Inhalte", where: "p. 2"}
+
+iiihamdaiiinr12368-010:
+- {claim: "die von Lichnowski sind Brüder", verdict: unsupported, quote: "der Kammerher vLichnowsky", where: "p. 2: Not said here; stands in documents 8 and 11."}
+- {claim: "der Staatsrat hat sich nach Nachricht ihres Anwalts für unzuständig erklärt und dem Appellationsgericht die Entscheidung überlassen", verdict: supported, quote: "Dieser habe sich jedoch für incompetent erklärt", where: "p. 1"}
+- {claim: "das Appellationsgericht hat noch nicht geurteilt", verdict: supported, quote: "das Erkenntniß zweyter Instanz noch nicht abgefaßt worden", where: "p. 1"}
+- {claim: "sie bitten, der Generalkonsul möge auf das Urteil zweiter Instanz drängen", verdict: supported, quote: "die Beschleunigung des Erkenntnisses zweyter Instanz", where: "p. 2"}
+
+iiihamdaiiinr12368-011:
+- {claim: "die Lichnowskis haben gemeldet, der Zuständigkeitsstreit liege wieder beim Appellationsgericht", verdict: unsupported, quote: "lezterer sich aber für incompetent erklärt, u. die Sache dem AppellationsGerichte zu Warschau überwiesen habe", where: "p. 2: It is the case that went back to the court; the Council of State declined the jurisdiction dispute. The English says \"their case\", correctly."}
+- {claim: "der Konsul soll auf ein baldiges Urteil drängen", verdict: supported, quote: "baldige Abfassung des fraglichen Erkenntnisses", where: "p. 3"}
+- {claim: "er soll vor allem die polnische Regierung darauf aufmerksam machen, dass Vorsorge nötig ist, damit kein Urteil wie in der Sache Weigel ergeht", verdict: supported, quote: "vorsorgliche Maßregeln zu dem Zwecke getroffen würden", where: "p. 3"}
+- {claim: "\"das (Handelshaus Weigel bzw. Urteil) auf demselben Grund beruhe\"", verdict: overstated, quote: "auf demselben Fundamente, wie die Lichnowskysche beruhenden Forderung des Handlungshauses", where: "p. 3: What rests on the same foundation is Weigel's claim; the German relative clause hangs on the judgment or the house. The English is right."}
+- {claim: "Preußen kann Richtersprüche, die die unter preußischer Herrschaft eingetragenen Hypotheken angreifen, nicht anerkennen", verdict: supported, quote: "niemals als gültig u. rechtmäßig anerkannt werden könnten", where: "p. 4"}
+- {claim: "solche Sprüche müssten den polnischen Fiskus zur Entschädigung verpflichten", verdict: overstated, quote: "Reklamationen hervorrufen müßten, welche dann, wie dies bei der Weigelschen Sache der Fall gewesen, eine Belastung des K. Polnischen Fiscus", where: "p. 4: The draft says they would provoke claims which would then burden the treasury, not that the judgments themselves oblige it."}
+
+iiihamdaiiinr12368-012:
+- {claim: "der Zar hat am 3./15. Juni 1835 entschieden, dass die eingetragenen Schulden gültig bleiben und von der Gräfin Miączyńska bezahlt werden müssen", verdict: supported, quote: "zur Berichtigung der auf Trąbczyn hypothekarisch eingetragenen Schulden verpflichtet ist", where: "p. 2: The enclosed decree limits this to debts entered in good faith and due form after the confiscation (Art. 1) and excepts debts already adjudged for deletion (Art. 2); the covering letter states it without limit."}
+- {claim: "die Finanzkommission hat den Zuständigkeitsstreit aufgegeben und die Gläubiger auf den Rechtsweg verwiesen", verdict: supported, quote: "ihre Ansprüche im Wege Rechtens zu verfolgen", where: "p. 2"}
+- {claim: "er schickt das Schreiben vom 11./23. Oktober 1835 und die Verordnung in Übersetzung", verdict: supported, quote: "gleichfalls in deutscher Uebersetzung", where: "p. 2"}
+- {claim: "er meldet die Wendung auch der Regierung in Oppeln", verdict: supported, quote: "setze ich heute die Königliche Regierung zu Oppeln", where: "p. 2"}
+- {claim: "er fragt das Ministerium, ob er die Akten Wolowski oder einem anderen Advokaten übergeben soll", verdict: overstated, quote: "die Herren v. Lichnowski geneigt veranlassen zu wollen, mich mit einer direkten Auskunft darüber baldmöglichst zu versehen", where: "p. 2: He asks the ministry to get the Lichnowskis to tell him; the decision is not the ministry's."}
+
+iiihamdaiiinr12368-013:
+- {claim: "die Empfänger sind Brüder", verdict: unsupported, quote: "den K. Kammerherrn, Herrn von Lichnowsky", where: "p. 1: Not said here; stands in documents 11 and 14."}
+- {claim: "die Verordnung bestimmt, dass die auf Trąbczyn eingetragenen Schulden aufrechterhalten und bezahlt werden", verdict: overstated, quote: "welche nach der bereits Statt gefundenen Confiscation der ersteren bona fide vorschriftsmäßig in das Hypothekenbuch eingetragen worden", where: "p. 2: The condition is dropped."}
+- {claim: "damit ist ein günstiger Ausgang gesichert", verdict: supported, quote: "ein günstiger Ausfall gesichert ist", where: "p. 3"}
+- {claim: "die polnische Finanzbehörde überlässt die Sache den ordentlichen Gerichten", verdict: supported, quote: "den gewöhnlichen Gerichten zu überlassen", where: "p. 3"}
+- {claim: "ihre Akten werden zurückgegeben, damit sie die Berufung weiterführen können", verdict: supported, quote: "demnächst dem gedachten Kön. Gen. Consul Behufs der Rückgabe", where: "p. 3"}
+- {claim: "sie sollen sagen, ob Wolowski oder ein anderer Anwalt die Akten erhalten soll", verdict: supported, quote: "oder einem anderen dortigen Advokaten", where: "p. 4"}
+- {claim: "Wolowski hat den Fall schon geführt", verdict: supported, quote: "welcher die Sache bei dem Ober AppellationsGerichte zu Warschau bereits geführt hat", where: "p. 4"}
+
+iiihamdaiiinr12368-014:
+- {claim: "Konzept an Graf von Lottum über die Forderung des verstorbenen Kaufmanns Eysenhardt", verdict: supported, quote: "Forderung des verstorbenen Kaufmanns Eysenhardt", where: "p. 1"}
+- {claim: "die Zusicherung der polnischen Regierung hat dazu geführt, dass der Prozess der Lichnowskis an den Staatsrat kam", verdict: overstated, quote: "Als ein Ergebniß dieser Maßregeln erschien es", where: "p. 2: The draft says it appeared to be a result of the measures taken."}
+- {claim: "die eingetragenen Schulden bleiben gültig", verdict: overstated, quote: "welche nach der bereits Statt gefundenen Confiscation der Ersteren bona fide vorschriftsmäßig", where: "p. 4: The condition is dropped."}
+- {claim: "Eysenhardts Forderung wird nicht besonders genannt", verdict: supported, quote: "auf den Trąpczyner Gütern eingetragenen Forderung nicht besondern Erwähnung geschehen", where: "p. 5: It is the Treasury Commission's letter that does not name it."}
+- {claim: "die Verordnung gilt für alle Forderungen dieser Art", verdict: supported, quote: "auf alle Forderungen der fraglichen Kategorie erstreckt", where: "p. 5"}
+- {claim: "die Erben können ein günstiges Ergebnis erwarten, und der preußische Fiskus wird nicht mehr belangt", verdict: overstated, quote: "für die Eysenhardtschen Erben günstiges Resultat", where: "p. 5: \"hoffen\", and the Fiscus's involvement \"dürfte\" be regarded as falling away."}
+
+iiihamdaiiinr12368-015:
+- {claim: "Konzept an den Kultusminister von Altenstein über das Kapital der Grotowski'schen Stiftung", verdict: supported, quote: "Forderungs Sache der Grotowskischen Stiftung", where: "p. 1"}
+- {claim: "jetzt ist mit einiger Sicherheit ein günstiger Ausgang für die preußischen Gläubiger abzusehen", verdict: supported, quote: "mit einiger Sicherheit", where: "p. 2"}
+- {claim: "Grund ist die Verordnung des Zaren", verdict: supported, quote: "Inseratur die roth eingeklammerte Stelle in dem", where: "p. 4: The decree is not written out here; the draft orders the passage of document 14 to be inserted."}
+- {claim: "die Finanzkommission gibt die Akten zurück", verdict: overstated, quote: "beabsichtiget die K. Polnische FinanzCommission", where: "p. 5: An intention, not yet carried out."}
+- {claim: "die Regierung in Oppeln kann das Verfahren unbedenklich fortsetzen", verdict: overstated, quote: "unbedenklich fortsetzen können", where: "p. 6: The draft says \"dürfte ... wohl\"."}
+
+iiihamdaiiinr12368-016:
+- {claim: "Niederstetter schickt die Übersetzung eines Schreibens der Finanzkommission vom 4./16. November 1835", verdict: supported, quote: "unterm 4/16t v. M. zugegangenen Schreibens", where: "p. 1"}
+- {claim: "mit dem Schreiben gibt die Kommission die Akten zurück", verdict: supported, quote: "womit mir nunmehr die Akten in der Sache remittirt worden", where: "p. 1"}
+- {claim: "sie fragt nach dem Fürsten oder seinen Erben", verdict: supported, quote: "über den Herrn Fürsten Friedrich Ludwig Hohenlohe Ingelfingen oder deßen Erben", where: "p. 1"}
+- {claim: "der Schatz hat Weigels gelöschte Forderung von 180.000 Złoty erworben und bezahlt", verdict: supported, quote: "die Verfolgung des Kapitals von 180000 flr", where: "p. 2"}
+- {claim: "er will sie vom ursprünglichen Schuldner zurückholen", verdict: supported, quote: "gegen den ursprünglichen Schuldner", where: "p. 1"}
+- {claim: "gegen die Güter kann er sie nach der Verordnung nicht mehr verfolgen", verdict: supported, quote: "gegen diese Güter unwiderruflich versetzt", where: "p. 3"}
+- {claim: "gefragt wird nach Namen, Wohnorten und Vermögen der Erben", verdict: supported, quote: "wo und welche Fonds sie besitzen, ihre Namen", where: "p. 3"}
+
+iiihamdaiiinr12368-017:
+- {claim: "ein Satz der Übersetzung ist unklar", verdict: supported, quote: "in Rücksicht ihres Vermögens verantwortlich sind", where: "p. 1"}
+- {claim: "er soll das polnische Original einsenden", verdict: supported, quote: "das Polnische Original des Schreibens vom 4/16t Novbr. d. Js. einzureichen", where: "p. 2"}
+- {claim: "die Lichnowskis, Graf Lottum und der Kultusminister sind über die Entscheidung des Zaren unterrichtet worden", verdict: supported, quote: "vollständig Kenntniß gegeben worden ist", where: "p. 3"}
+
+iiihamdaiiinr12368-018:
+- {claim: "Altmann dankt dem Außenministerium für die Auskunft vom 5. Dezember", verdict: supported, quote: "mittels geehrten Schreibens vom 5ten d. M.", where: "p. 1"}
+- {claim: "es geht um die Grotowski'sche Stiftung und ihr Kapital von 20.000 Talern auf den Trąbczyner Gütern", verdict: supported, quote: "eingetragenen Kapitals von 20000. Rrthlr", where: "p. 1"}
+
+iiihamdaiiinr12368-019:
+- {claim: "Niederstetter schickt das polnische Original", verdict: supported, quote: "das polnische Original", where: "p. 1"}
+- {claim: "der Satz bedeutet nur, ob die Erben des Fürsten zahlungsfähig sind", verdict: supported, quote: "ob die Erben des gedachten Fürsten zahlungsfähig sind", where: "p. 1"}
+
+iiihamdaiiinr12368-020:
+- {claim: "Konzept an den Justizminister Mühler", verdict: supported, quote: "Justiz Minister Herrn Mühler", where: "p. 1"}
+- {claim: "die Schatzkommission will die Erben auf Rückzahlung von 180.000 Złoty verklagen", verdict: supported, quote: "beabsichtigten Anstellung einer Regreß Klage gegen dessen Erben", where: "p. 1"}
+- {claim: "sie fragt, wer sie sind, wo sie leben, was sie besitzen und ob sie zahlen können", verdict: supported, quote: "wer diese Erben namentlich sind", where: "p. 1"}
+- {claim: "für das Fürstentum Hohenlohe-Öhringen muss sie sich an Württemberg wenden", verdict: supported, quote: "an die Kgl. Würtembergische Regierung sich zu wenden haben", where: "p. 1"}
+- {claim: "über das Vermögen in Preußen will das Ministerium Auskunft geben", verdict: supported, quote: "die gewünschte Auskunft nicht versagen zu können", where: "p. 2"}
+- {claim: "es bittet um Nachricht über Allodialvermögen, Erben und Aufenthalt", verdict: supported, quote: "Allodial Vermögen der verstorbene Fürst", where: "p. 2"}
+
+iiihamdaiiinr12368-021:
+- {claim: "die Finanzkommission hat dringend erneut um Auskunft gebeten", verdict: supported, quote: "bei mir dringend erneuert", where: "p. 1"}
+- {claim: "um das von Weigel erworbene Kapital von 180.000 Złoty zu verfolgen", verdict: supported, quote: "von dem Banquier Weigel erworbenen Kapitals von 180000 flr", where: "p. 1"}
+- {claim: "Niederstetter bittet um weiteren Bescheid", verdict: supported, quote: "mit weiterem Bescheide in dieser Beziehung", where: "p. 1"}
+- {claim: "English: asks the ministry \"for further instructions\"", verdict: unsupported, quote: "mit weiterem Bescheide in dieser Beziehung", where: "p. 1: \"Bescheid\" is an answer or word, not instructions."}
+
+iiihamdaiiinr12368-022:
+- {claim: "Mühler ist Justizminister", verdict: unsupported, quote: "Berlin den 14ten April 1836. Mühler", where: "p. 1: The office is not named here; stands in documents 20 and 30."}
+- {claim: "er schickt Ancillon zwei Berichte des Oberlandesgerichts Ratibor", verdict: supported, quote: "erstatteten beiden Berichte", where: "p. 1"}
+- {claim: "wer sich nicht gemeldet hat, ist seit dem Urteil von 1827 rechtskräftig ausgeschlossen", verdict: supported, quote: "das Locations-Urtel schon im Jahre 1827 erging, längst rechtskräftig", where: "p. 1"}
+- {claim: "die Masse ist größtenteils schon verteilt", verdict: supported, quote: "zum größern Theile geschehen", where: "p. 1"}
+- {claim: "die zugelassenen Gläubiger fallen mit über anderthalb Millionen Talern aus", verdict: supported, quote: "beträgt über 1½ Million Thaler", where: "p. 1"}
+- {claim: "von einem Überschuss kann keine Rede sein", verdict: supported, quote: "kann unter diesen Umständen nicht die Rede seyn", where: "p. 1"}
+- {claim: "Ancillon möge die polnische Behörde nach seinem Ermessen unterrichten", verdict: supported, quote: "die weitere Benachrichtigung der Königlichen Polnischen Behörde ganz ergebenst anheim", where: "p. 1"}
+
+iiihamdaiiinr12368-023:
+- {claim: "das Oberlandesgericht beantwortet fünf Fragen über den Nachlass", verdict: supported, quote: "über folgende Punkte Bericht erfordert", where: "p. 1"}
+- {claim: "der Fürst starb am 15. Februar 1818 in Slawentzitz", verdict: supported, quote: "zurükgezogen hatte, am 15t Februar 1818", where: "p. 1"}
+- {claim: "sechs Kinder überlebten ihn", verdict: supported, quote: "mit Hinterlassung von 6. Kindern", where: "p. 1"}
+- {claim: "vier schlugen die Erbschaft aus", verdict: supported, quote: "Erstere 4 Geschwister entsagten der Erbschaft pure", where: "p. 2"}
+- {claim: "für die minderjährigen wurde sie nur mit Vorbehalt angetreten", verdict: supported, quote: "blos sub beneficio legis", where: "p. 2"}
+- {claim: "ein Testament gibt es nicht", verdict: supported, quote: "weder ein Testament", where: "p. 3"}
+- {claim: "die Güter waren beim Tod größtenteils nicht mehr sein Eigentum", verdict: supported, quote: "größtentheils schon aus seinem Eigenthum herausgegangen", where: "p. 3"}
+- {claim: "die Möbel hatte er 1811 an die Fürstin von Sacken verkauft", verdict: supported, quote: "vom 30t May 1811. an die Frau. Frau Fürstin v. Sacken verkauft", where: "p. 2"}
+- {claim: "English: the Princess von Sacken is \"the Prince's mother-in-law\"", verdict: unsupported, quote: "Frau Fürstin v. Sacken verkauft", where: "p. 3: Not in this document and not in the German summary; stands in documents 27 and 29."}
+- {claim: "das Inventar ergab 1.443.824 Taler mehr Schulden als Vermögen", verdict: supported, quote: "Passiv Summe von 1,443,824 rt", where: "p. 3"}
+- {claim: "\"Von 135 Gläubigersachen ist das Haupturteil von 1827 erst seit etwa einem Jahr voll rechtskräftig\"", verdict: overstated, quote: "seit nur etwa ein Jahr völlig rechtskräftig geworden", where: "p. 4: The 135 are the files in the enclosed list; the judgment is not one \"of\" them."}
+- {claim: "ein ausländischer Gläubiger ist nicht völlig ausgeschlossen, käme aber zuletzt und ohne Aussicht", verdict: supported, quote: "gar keine Perceptions Aussicht zu eröffnen", where: "p. 5"}
+
+iiihamdaiiinr12368-024:
+- {claim: "beglaubigter Auszug aus dem Nachlassinventar vom 15. März 1836", verdict: supported, quote: "Ratibor den 15t Maerz 1836", where: "p. 1"}
+- {claim: "Herrschaft Betsch, 1797 von beiden Königen geschenkt, ohne Wertangabe", verdict: supported, quote: "der Hypothekenschein ergiebt keinen Werth", where: "p. 1"}
+- {claim: "Koschentin und Boronow hatte er für 900.000 Taler und 1000 Friedrichsdor gekauft", verdict: overstated, quote: "die Herrschaft Koschentin, Boronow, Harbultowitz und Olschin für 900,000 rt Kaufgeld", where: "p. 1: The price was for four: Harbultowitz and Olschin are left out."}
+- {claim: "Koschentin und Boronow wurden 1819 für 559.000 Taler an Adolph zu Hohenlohe verkauft", verdict: supported, quote: "an den Herrn Fürsten Adolph zu Hohenlohe Ingelfingen für 559,000 rt. verkauft ist", where: "p. 1: This extract calls him \"Fürst\"; \"Prinz\" is document 23's word."}
+
+iiihamdaiiinr12368-025:
+- {claim: "Verzeichnis der 135 Einzelsachen mit Betrag und Stand", verdict: supported, quote: "geschwebter Special Fascikel", where: "p. 1"}
+- {claim: "Weigel und Sohn in Breslau, 2710 Taler, Nr. 37", verdict: supported, quote: "Handlung Weigel et Sohn zu Breslau,2710 rt", where: "p. 5"}
+- {claim: "die Erben Eisenhardt, Nr. 107", verdict: supported, quote: "die Eisenhardtschen Erben", where: "p. 12"}
+- {claim: "die Konkursmasse Triebenfeld, 62.000 Taler nebst Zinsen, Nr. 127", verdict: supported, quote: "Kriegsrath v. Triebenfeldsche Concurs Masse Curator J. C. Wirth.,62000 rt nebst Zinsen", where: "p. 14"}
+- {claim: "der Testamentsvollstrecker der Fürstin von der Osten-Sacken, Nr. 124 und 135, die letzte mit Fürst August und noch in der Instruktion", verdict: supported, quote: "die Sache steht noch auf der Instruction", where: "p. 15: Typing slip in both languages: a stray comma before the bracket."}
+
+iiihamdaiiinr12368-026:
+- {claim: "Abschlüsse der Liquidationsmasse und der Vergleichsmasse vom 18. Februar 1836", verdict: supported, quote: "der Fürst von Hohenlohe'scher Vergleichs Masse", where: "p. 2"}
+- {claim: "von der Hauptmasse sind 103 Taler 20 Silbergroschen bar und 6370 Taler in Forderungen und Pfandbriefen übrig", verdict: supported, quote: "Bleibt Bestand . | 103. | 20.", where: "p. 1"}
+- {claim: "dazu 1300 Taler Pfandbriefe im Verwahrungsdepot", verdict: supported, quote: "zusammen . . — . | „ | „ | „ | 1300", where: "p. 1"}
+- {claim: "die Vergleichsmasse ist weit größer: 690 Taler bar und 97.895 Taler in Werten", verdict: supported, quote: "690. | „ | 8. | 97,895", where: "p. 3"}
+
+iiihamdaiiinr12368-027:
+- {claim: "das Oberlandesgericht erklärt auf die Eingabe von Bauch und Focke, woher die Masse stammt", verdict: supported, quote: "der Immediat-Vorstellung der Handlung Bauch & Focke", where: "p. 1"}
+- {claim: "sie geht auf den Vergleich von 1811 zwischen der Fürstin von Sacken, dem Fürsten und Prinz August zurück", verdict: supported, quote: "führten im Jahre 1811 zwischen der Stifterin, dem Gemeinschuldner und dessen ältesten Sohn Prinz August", where: "p. 2"}
+- {claim: "Rente von 24.000 Talern statt der halben Einkünfte des Fideikommisses", verdict: supported, quote: "statt der Hälfte der Revenüen eine fixirte Rente von 24000 rt erhielt", where: "p. 2"}
+- {claim: "und auf die Rente, die der Sohn erst 1817 ins Depot zahlte", verdict: supported, quote: "Erst im Jahre 1817 zahlte auf verfügte Execution", where: "p. 3"}
+- {claim: "1826 wurde sie als Teil des Nachlasses behandelt, alle Gläubiger teilen nach Rang", verdict: supported, quote: "allen resp. sämmtlichen Gläubigern nur nach Verschiedenheit ihrer Priorität", where: "p. 4"}
+- {claim: "Bauch und Focke haben sich aus Irrtum nicht gemeldet und kommen nach allen anderen", verdict: supported, quote: "mithin aus eigenem Versehen", where: "p. 5"}
+- {claim: "offen ist ein Prozess, in dem der Testamentsvollstrecker mehr als 400.000 Taler aus dieser Masse fordert", verdict: overstated, quote: "gegen die Liquidations-Masse geltend machte und für diesen Betrag insbesondere", where: "p. 5: The 400,000 is claimed against the liquidation estate; from the annuity fund the executor claims the whole of what is there (under 100,000)."}
+
+iiihamdaiiinr12368-028:
+- {claim: "die Abschriften gehören zum Bericht über Bauch und Focke", verdict: unsupported, quote: "Abschriften.", where: "p. 1: Bauch and Focke are not named in this document; stands in document 27."}
+- {claim: "Abschluss der Vergleichsmasse vom 15. März 1836 über 98.585 Taler", verdict: supported, quote: "macht überhaupt . . 98,585 rt", where: "p. 1"}
+- {claim: "Beschluss von 1826, dass der Streit um die Masse im Konkurs zu verhandeln ist", verdict: supported, quote: "hätte daher zum Concurs verwiesen werden sollen", where: "p. 2"}
+- {claim: "Auszug aus der Klage von 1825 mit 155.977 Talern Kapital und 200.793 Talern Zinsen aus dem Vergleich von 1811", verdict: supported, quote: "im Gesammtbetrage von 155,977 rt Kapital und von 200,793 rt", where: "p. 3"}
+- {claim: "eine Verfügung des Justizministers von 1826 lässt ihn zu", verdict: overstated, quote: "Wenn daher derselbe den Erinnerungen ad 1. der Verfügung vom 22' März c. genügt haben wird", where: "p. 4: Admitted on condition that the executor first meets the court's points."}
+- {claim: "das Obertribunal verwirft den Einwand, die Forderungen seien erloschen, weil sie bei Pfändung der Rente wieder aufleben", verdict: supported, quote: "daher der Präjudizial-Einwand zu verwerfen", where: "p. 14"}
+- {claim: "die Forderungen der Fürstin werden vorerst abgewiesen", verdict: supported, quote: "zur Zeit abgewiesen worden", where: "p. 14"}
+- {claim: "die Forderung des Fideikommisses auf Ergänzungsgelder wird zur Verhandlung zugelassen", verdict: supported, quote: "eventuell deren sofortige Instruction angeordnet", where: "p. 16"}
+
+iiihamdaiiinr12368-029:
+- {claim: "Konzept an Niederstetter mit den Auskünften für die polnische Regierung", verdict: supported, quote: "Behufs der von der Königl. Polnischen Regierungs Commission", where: "p. 1"}
+- {claim: "er darf ihr den Bericht mit Beilagen abschriftlich mitteilen", verdict: supported, quote: "zu ermächtigen und zu beauftragen", where: "p. 8: The document authorises and instructs; \"darf\" is weaker."}
+- {claim: "Nachzügler sind durch das Urteil von 1827 ausgeschlossen", verdict: supported, quote: "schon im Jahre 1827 ergangene Lokations Urtel", where: "p. 2"}
+- {claim: "ein ausländischer Gläubiger käme nach allen anderen in Betracht", verdict: supported, quote: "nur locus post omnes angewiesen bleibt", where: "p. 2"}
+- {claim: "bei mehr als anderthalb Millionen Talern Ausfall ist nichts zu erwarten", verdict: supported, quote: "keine Aussicht zu irgend einer Perzeption", where: "p. 2"}
+- {claim: "die Rentenmasse wird ausführlich erklärt", verdict: supported, quote: "sogenannte Renten- und Vergleichs Masse", where: "p. 3"}
+- {claim: "um sie läuft noch ein Prozess mit dem Testamentsvollstrecker", verdict: supported, quote: "welche bei ihrer großen Weitläufigkeit gegenwärtig noch schwebt", where: "p. 7"}
+
+iiihamdaiiinr12368-030:
+- {claim: "Konzept an den Justizminister Mühler", verdict: supported, quote: "Staats- und Justiz Ministers Herrn Mühler", where: "p. 1"}
+- {claim: "Dank für die beiden Berichte über Nachlass- und Rentenmasse", verdict: supported, quote: "den beiden Berichten des Oberlandes Gerichts zu Ratibor", where: "p. 1"}
+- {claim: "der Generalkonsul ist beauftragt, der Schatzkommission den Bericht mit Beilagen abschriftlich zu übergeben", verdict: supported, quote: "nebst Beilagen in Abschrift mitzutheilen", where: "p. 1"}
+- {claim: "und sie über den Inhalt des zweiten Berichts zu unterrichten", verdict: supported, quote: "Inhalte des Separat Berichts", where: "p. 1"}

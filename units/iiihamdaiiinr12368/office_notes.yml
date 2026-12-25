@@ -1,0 +1,294 @@
+# Text set apart on the site, written by intake/build_unit.py.
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+blocks:
+  - letter: '1'
+    page: '0005_a2'
+    first: 'e. a.'
+    lines: 6
+  - letter: '2'
+    page: '0006_a2'
+    first: 'B 263.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '2'
+    page: '0006_a2'
+    first: 'fiat Cop der angestr.'
+    lines: 7
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '3'
+    page: '0008_a2'
+    first: 'e. a. Vol. II u III'
+    lines: 13
+  - letter: '4'
+    page: '0010_a2'
+    first: 'e. a. Vol. II u III'
+    lines: 20
+  - letter: '4'
+    page: '0012_a2'
+    first: '[Kanzleivermerk, nicht transkribiert]'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '5'
+    page: '0014_a2'
+    first: 'e. a. 3 Vol.'
+    lines: 8
+  - letter: '6'
+    page: '0016_a2'
+    first: 'Zu Nro. 6771 B.'
+    lines: 4
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '6'
+    page: '0016_a2'
+    first: 'M. Dff.'
+    lines: 5
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '7'
+    page: '0017_a1'
+    first: 'M. Dff.'
+    lines: 2
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '7'
+    page: '0017_a2'
+    first: 'Gf. 11/9.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '8'
+    page: '0019_a2'
+    first: 'e. a. Vol. III'
+    lines: 5
+  - letter: '9'
+    page: '0021_a2'
+    first: 'Zu Nro. 8453 B.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '9'
+    page: '0021_a2'
+    first: 'md: [Jkt?]:'
+    lines: 3
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '9'
+    page: '0021_a2'
+    first: 'D.'
+    lines: 10
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '9'
+    page: '0022_a1'
+    first: 'Gf. 29/11.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '9'
+    page: '0022_a2'
+    first: '[Kanzleivermerk, nicht transkribiert]'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '9'
+    page: '0023_a1'
+    first: '[Zweiter Kanzleivermerk, nicht transkribiert]'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '10'
+    page: '0024_a2'
+    first: 'e. a. Vol. III'
+    lines: 7
+  - letter: '11'
+    page: '0025_a2'
+    first: 'm [Rlg?]'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '11'
+    page: '0025_a2'
+    first: 'Bis z. Gr: K. d. Sache.'
+    lines: 12
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '11'
+    page: '0027_a2'
+    first: '[Ei?] 21/10'
+    lines: 2
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '12'
+    page: '0029_a2'
+    first: 'e. a. Vol: III'
+    lines: 8
+  - letter: '12'
+    page: '0031_a2'
+    first: '8957'
+    lines: 1
+  - letter: '13'
+    page: '0033_a2'
+    first: '[Stg.?] v. 16/11.'
+    lines: 7
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '13'
+    page: '0034_a1'
+    first: '2.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '13'
+    page: '0034_a2'
+    first: '3.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '13'
+    page: '0035_a1'
+    first: '4'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '14'
+    page: '0035_a2'
+    first: 'm [Kl…?]'
+    lines: 2
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '14'
+    page: '0036_a2'
+    first: 'fiat [Adjung.?] [wp?]. dr'
+    lines: 3
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '14'
+    page: '0037_a1'
+    first: '8.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '14'
+    page: '0037_a2'
+    first: '9.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '14'
+    page: '0038_a1'
+    first: '10.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '15'
+    page: '0038_a2'
+    first: '11.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '15'
+    page: '0039_a1'
+    first: '12.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '15'
+    page: '0039_a2'
+    first: '13.'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '15'
+    page: '0040_a1'
+    first: '14'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '15'
+    page: '0040_a2'
+    first: '15.'
+    lines: 4
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '16'
+    page: '0041_a2'
+    first: 'e. a. Vol. III'
+    lines: 7
+  - letter: '17'
+    page: '0043_a2'
+    first: '[s.?] b. z. Gr. Königl. D. S. sodann'
+    lines: 9
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '17'
+    page: '0044_a2'
+    first: '[Gr?]. 23/12'
+    lines: 2
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '18'
+    page: '0045_a2'
+    first: 'e. a. Vol. III'
+    lines: 11
+  - letter: '19'
+    page: '0047_a2'
+    first: 'e. a. Vol. III'
+    lines: 8
+  - letter: '20'
+    page: '0049_a2'
+    first: 'ad Nr. 166. B.'
+    lines: 10
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '20'
+    page: '0050_a1'
+    first: '[Ga?] 19/1.'
+    lines: 2
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '20'
+    page: '0050_a2'
+    first: '[Kanzleivermerk, nicht transkribiert]'
+    lines: 1
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '21'
+    page: '0052_a2'
+    first: 'e. a. Vol. II'
+    lines: 13
+  - letter: '22'
+    page: '0054_a2'
+    first: 'No. 3374. B. pr: d. 24. April. 1836.'
+    lines: 8
+  - letter: '23'
+    page: '0056_a2'
+    first: 'Lit. A.'
+    lines: 2
+  - letter: '27'
+    page: '0068_a2'
+    first: '3374. 9543 B [d41?]'
+    lines: 1
+  - letter: '28'
+    page: '0072_a2'
+    first: '9543 b d 4[1?]'
+    lines: 1
+  - letter: '28'
+    page: '0074_a2'
+    first: '9543 B[dc?] 41'
+    lines: 1
+  - letter: '29'
+    page: '0080_a2'
+    first: '/Miączynska/'
+    lines: 18
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'
+  - letter: '30'
+    page: '0084_a1'
+    first: '[Mz?]'
+    lines: 3
+    title: 'Office note'
+    title_de: 'Kanzleivermerk'

@@ -1,0 +1,484 @@
+{
+ "letter_id": "6",
+ "seq_archival": 6,
+ "parent_letter": "",
+ "unit": "iiihamdaiiinr12368",
+ "uid": "iiihamdaiiinr12368-6",
+ "pad": "iiihamdaiiinr12368-006",
+ "permalink": "/documents/iiihamdaiiinr12368/6/",
+ "doc_type": "draft",
+ "era": "restitution",
+ "themes": [],
+ "date_iso": "1834-09-11",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1834-09-11",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1834,
+ "month": 9,
+ "day": 11,
+ "place": "Berlin",
+ "sender": "Prussian Ministry of Foreign Affairs",
+ "recipient": "Niederstetter",
+ "line_start": 314,
+ "line_end": 375,
+ "uncertainty_count": 5,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "5",
+   "note": "Passes on the Lichnowskis' petition of 1 September 1834 to the consul general."
+  }
+ ],
+ "estates": [
+  "trabczyn"
+ ],
+ "is_missing": 0,
+ "n_lines": 59,
+ "n_pages": 2,
+ "text": "Berlin den 11sten September 1834\nUnter Bezugnahme auf Ew. p\nBericht vom 19 April d. J.\nden Rechtsstreit der Gebrüder\nvon Lichnowsky gegen die\nGräfinn von Miaczynska\nwegen einer, auf deren\nGütern Trapczyn eingetra¬\ngenen hypothekarischen Schuld¬\nForderung betreffend,\ntheile ich Ihnen eine, mir neuer¬\ndings zugegangene Eingabe\nder Herren von Lichnowsky\nvom 1. d. M. anbei in Abschrift\nmit, worin dieselben bitten,\ndaß durch diesseitige Vermitte¬\nlung die baldige Beendigung\ndes, in gedachter Rechtssache\neingetretenen Jurisdictions¬\nStreites herbeigeführt werden\nmöge. Unter den obwaltenden\nUmständen ersuche ich Ew. p,\nauf dem, Ihnen angemessen erschei¬\nnenden Wege gefälligst dahin\nwirken zu wollen, daß jener\nJurisdictionsStreit, welcher\nnach Ihrem, Eingangs erwähn¬\nten Berichte, bereits am 28.\nFebruar d. J. dem K. Polnischen\nStaatsRathe zur Entscheidung\nvorgelegt worden ist, möglichst\nbald\nAn\nden Königl. General Consul p\nHerrn von Niederstetter\nHochwohlgeboren\nzu\nWarschau.\nZu Nro. 6771 B.\nbit z. Gr. K. d. S;\nsodann Herz[…?]\nwarsch. [Liq?]. S.\nbetr.\ndie Forderung der Gebrüder\nLichnowsky an die Gräfin\nvon Miaczinska.\nM. Dff.\nFiat cop et jung.\n5082.\n12 z[f?]. 1 [L?].\n[Inter?] v Miaczynska. Polen 23.\nbald, und in einer Art beendiget\nwerde, welche den diesseits geheg¬\nten gerechten Erwartungen\nvon dem Ausgange der Sache\nüberhaupt zu entsprechen geeig¬\nnet ist.\nUeber den Erfolg sehe ich dem¬\nnächst Ihrem Berichte entgegen.",
+ "text_reading": "Berlin den 11sten September 1834 Unter Bezugnahme auf Ew. p Bericht vom 19 April d. J. den Rechtsstreit der Gebrüder von Lichnowsky gegen die Gräfinn von Miaczynska wegen einer, auf deren Gütern Trapczyn eingetragenen hypothekarischen SchuldForderung betreffend, theile ich Ihnen eine, mir neuerdings zugegangene Eingabe der Herren von Lichnowsky vom 1. d. M. anbei in Abschrift mit, worin dieselben bitten, daß durch diesseitige Vermittelung die baldige Beendigung des, in gedachter Rechtssache eingetretenen JurisdictionsStreites herbeigeführt werden möge. Unter den obwaltenden Umständen ersuche ich Ew. p, auf dem, Ihnen angemessen erscheinenden Wege gefälligst dahin wirken zu wollen, daß jener JurisdictionsStreit, welcher nach Ihrem, Eingangs erwähnten Berichte, bereits am 28. Februar d. J. dem K. Polnischen StaatsRathe zur Entscheidung vorgelegt worden ist, möglichst bald\n\nAn den Königl. General Consul p Herrn von Niederstetter Hochwohlgeboren\n\nzu\n\nWarschau.\n\nZu Nro. 6,771 B.\n\nbit z. Gr. K. d. S; sodann Herz[…?]\n\nwarsch. [Liq?]. S.\n\nbetr.\n\ndie Forderung der Gebrüder Lichnowsky an die Gräfin von Miaczinska.\n\nM. Dff.\n\nFiat cop et jung.\n\n5082.\n\n12 z[f?]. 1 [L?].\n\n[Inter?] v Miaczynska. Polen 23.\n\nbald, und in einer Art beendiget werde, welche den diesseits gehegten gerechten Erwartungen von dem Ausgange der Sache überhaupt zu entsprechen geeignet ist.\n\nUeber den Erfolg sehe ich demnächst Ihrem Berichte entgegen.",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0016_a2",
+   "line_start": 316,
+   "line_end": 366,
+   "n_lines": 51,
+   "diplomatic": "Berlin den 11sten September 1834\nUnter Bezugnahme auf Ew. p\nBericht vom 19 April d. J.\nden Rechtsstreit der Gebrüder\nvon Lichnowsky gegen die\nGräfinn von Miaczynska\nwegen einer, auf deren\nGütern Trapczyn eingetra¬\ngenen hypothekarischen Schuld¬\nForderung betreffend,\ntheile ich Ihnen eine, mir neuer¬\ndings zugegangene Eingabe\nder Herren von Lichnowsky\nvom 1. d. M. anbei in Abschrift\nmit, worin dieselben bitten,\ndaß durch diesseitige Vermitte¬\nlung die baldige Beendigung\ndes, in gedachter Rechtssache\neingetretenen Jurisdictions¬\nStreites herbeigeführt werden\nmöge. Unter den obwaltenden\nUmständen ersuche ich Ew. p,\nauf dem, Ihnen angemessen erschei¬\nnenden Wege gefälligst dahin\nwirken zu wollen, daß jener\nJurisdictionsStreit, welcher\nnach Ihrem, Eingangs erwähn¬\nten Berichte, bereits am 28.\nFebruar d. J. dem K. Polnischen\nStaatsRathe zur Entscheidung\nvorgelegt worden ist, möglichst\nbald\nAn\nden Königl. General Consul p\nHerrn von Niederstetter\nHochwohlgeboren\nzu\nWarschau.\nZu Nro. 6771 B.\nbit z. Gr. K. d. S;\nsodann Herz[…?]\nwarsch. [Liq?]. S.\nbetr.\ndie Forderung der Gebrüder\nLichnowsky an die Gräfin\nvon Miaczinska.\nM. Dff.\nFiat cop et jung.\n5082.\n12 z[f?]. 1 [L?].\n[Inter?] v Miaczynska. Polen 23.",
+   "transcription": "Berlin den 11sten September 1834\nUnter Bezugnahme auf Ew. p\nBericht vom 19 April d. J.\nden Rechtsstreit der Gebrüder\nvon Lichnowsky gegen die\nGräfinn von Miaczynska\nwegen einer, auf deren\nGütern Trapczyn eingetra-\ngenen hypothekarischen Schuld-\nForderung betreffend,\ntheile ich Ihnen eine, mir neuer-\ndings zugegangene Eingabe\nder Herren von Lichnowsky\nvom 1. d. M. anbei in Abschrift\nmit, worin dieselben bitten,\ndaß durch diesseitige Vermitte-\nlung die baldige Beendigung\ndes, in gedachter Rechtssache\neingetretenen Jurisdictions-\nStreites herbeigeführt werden\nmöge. Unter den obwaltenden\nUmständen ersuche ich Ew. p,\nauf dem, Ihnen angemessen erschei-\nnenden Wege gefälligst dahin\nwirken zu wollen, daß jener\nJurisdictionsStreit, welcher\nnach Ihrem, Eingangs erwähn-\nten Berichte, bereits am 28.\nFebruar d. J. dem K. Polnischen\nStaatsRathe zur Entscheidung\nvorgelegt worden ist, möglichst\nbald\nAn\nden Königl. General Consul p\nHerrn von Niederstetter\nHochwohlgeboren\nzu\nWarschau.\nZu Nro. 6771 B.\nbit z. Gr. K. d. S;\nsodann Herz[…?]\nwarsch. [Liq?]. S.\nbetr.\ndie Forderung der Gebrüder\nLichnowsky an die Gräfin\nvon Miaczinska.\nM. Dff.\nFiat cop et jung.\n5082.\n12 z[f?]. 1 [L?].\n[Inter?] v Miaczynska. Polen 23.",
+   "reading": "Berlin den 11sten September 1834 Unter Bezugnahme auf Ew. p Bericht vom 19 April d. J. den Rechtsstreit der Gebrüder von Lichnowsky gegen die Gräfinn von Miaczynska wegen einer, auf deren Gütern Trapczyn eingetragenen hypothekarischen SchuldForderung betreffend, theile ich Ihnen eine, mir neuerdings zugegangene Eingabe der Herren von Lichnowsky vom 1. d. M. anbei in Abschrift mit, worin dieselben bitten, daß durch diesseitige Vermittelung die baldige Beendigung des, in gedachter Rechtssache eingetretenen JurisdictionsStreites herbeigeführt werden möge. Unter den obwaltenden Umständen ersuche ich Ew. p, auf dem, Ihnen angemessen erscheinenden Wege gefälligst dahin wirken zu wollen, daß jener JurisdictionsStreit, welcher nach Ihrem, Eingangs erwähnten Berichte, bereits am 28. Februar d. J. dem K. Polnischen StaatsRathe zur Entscheidung vorgelegt worden ist, möglichst bald\n\nAn den Königl. General Consul p Herrn von Niederstetter Hochwohlgeboren\n\nzu\n\nWarschau.\n\nZu Nro. 6,771 B.\n\nbit z. Gr. K. d. S; sodann Herz[…?]\n\nwarsch. [Liq?]. S.\n\nbetr.\n\ndie Forderung der Gebrüder Lichnowsky an die Gräfin von Miaczinska.\n\nM. Dff.\n\nFiat cop et jung.\n\n5082.\n\n12 z[f?]. 1 [L?].\n\n[Inter?] v Miaczynska. Polen 23.",
+   "paragraphs": [
+    "Berlin den 11sten September 1834 Unter Bezugnahme auf Ew. p Bericht vom 19 April d. J. den Rechtsstreit der Gebrüder von Lichnowsky gegen die Gräfinn von Miaczynska wegen einer, auf deren Gütern Trapczyn eingetragenen hypothekarischen SchuldForderung betreffend, theile ich Ihnen eine, mir neuerdings zugegangene Eingabe der Herren von Lichnowsky vom 1. d. M. anbei in Abschrift mit, worin dieselben bitten, daß durch diesseitige Vermittelung die baldige Beendigung des, in gedachter Rechtssache eingetretenen JurisdictionsStreites herbeigeführt werden möge. Unter den obwaltenden Umständen ersuche ich Ew. p, auf dem, Ihnen angemessen erscheinenden Wege gefälligst dahin wirken zu wollen, daß jener JurisdictionsStreit, welcher nach Ihrem, Eingangs erwähnten Berichte, bereits am 28. Februar d. J. dem K. Polnischen StaatsRathe zur Entscheidung vorgelegt worden ist, möglichst bald",
+    "An den Königl. General Consul p Herrn von Niederstetter Hochwohlgeboren",
+    "zu",
+    "Warschau.",
+    "Zu Nro. 6,771 B.",
+    "bit z. Gr. K. d. S; sodann Herz[…?]",
+    "warsch. [Liq?]. S.",
+    "betr.",
+    "die Forderung der Gebrüder Lichnowsky an die Gräfin von Miaczinska.",
+    "M. Dff.",
+    "Fiat cop et jung.",
+    "5082.",
+    "12 z[f?]. 1 [L?].",
+    "[Inter?] v Miaczynska. Polen 23."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": true,
+   "para_lines": [
+    32,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "voices": [
+    {
+     "kind": "margin",
+     "title": "Margin note",
+     "title_de": "Randnotiz",
+     "writer": null,
+     "routine": false
+    },
+    {
+     "kind": "office",
+     "title": "Office note",
+     "title_de": "Kanzleivermerk",
+     "writer": null,
+     "routine": true
+    },
+    {
+     "kind": "margin",
+     "title": "Margin note",
+     "title_de": "Randnotiz",
+     "writer": null,
+     "routine": false
+    },
+    {
+     "kind": "office",
+     "title": "Office note",
+     "title_de": "Kanzleivermerk",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "voice_paras": [
+    null,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "office_lines": [
+    38,
+    39,
+    40,
+    41,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "office_paragraphs": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "margin_lines": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    42,
+    43,
+    44,
+    45
+   ],
+   "margin_paragraphs": [
+    1,
+    2,
+    3,
+    7,
+    8
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 51
+  },
+  {
+   "page": 2,
+   "page_id": "0017_a1",
+   "line_start": 368,
+   "line_end": 375,
+   "n_lines": 8,
+   "diplomatic": "bald, und in einer Art beendiget\nwerde, welche den diesseits geheg¬\nten gerechten Erwartungen\nvon dem Ausgange der Sache\nüberhaupt zu entsprechen geeig¬\nnet ist.\nUeber den Erfolg sehe ich dem¬\nnächst Ihrem Berichte entgegen.",
+   "transcription": "bald, und in einer Art beendiget\nwerde, welche den diesseits geheg-\nten gerechten Erwartungen\nvon dem Ausgange der Sache\nüberhaupt zu entsprechen geeig-\nnet ist.\nUeber den Erfolg sehe ich dem-\nnächst Ihrem Berichte entgegen.",
+   "reading": "bald, und in einer Art beendiget werde, welche den diesseits gehegten gerechten Erwartungen von dem Ausgange der Sache überhaupt zu entsprechen geeignet ist.\n\nUeber den Erfolg sehe ich demnächst Ihrem Berichte entgegen.",
+   "paragraphs": [
+    "bald, und in einer Art beendiget werde, welche den diesseits gehegten gerechten Erwartungen von dem Ausgange der Sache überhaupt zu entsprechen geeignet ist.",
+    "Ueber den Erfolg sehe ich demnächst Ihrem Berichte entgegen."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": false,
+   "para_lines": [
+    6
+   ],
+   "scan": "III_HA_MdA_III_Nr_12368_0017_a1-L7_01.jpg",
+   "doc_line_start": 52,
+   "doc_line_end": 59
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 320,
+   "doc_line": 5
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miaczynska",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 321,
+   "doc_line": 6
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 328,
+   "doc_line": 13
+  },
+  {
+   "entity": "niederstetter",
+   "display": "Niederstetter",
+   "kind": "person",
+   "surface": "Niederstetter",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 350,
+   "doc_line": 35
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface": "Lichnowsky",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 360,
+   "doc_line": 45
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miaczynska",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 366,
+   "doc_line": 51
+  }
+ ],
+ "mentions_english": [
+  {
+   "entity": "",
+   "display": "Berlin",
+   "kind": "place",
+   "surface_de": "Berlin",
+   "surface_en": "Berlin",
+   "page": 1
+  },
+  {
+   "entity": "lichnowski",
+   "display": "Lichnowski",
+   "kind": "person",
+   "surface_de": "Lichnowski",
+   "surface_en": "Lichnowski",
+   "page": 1
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface_de": "Miaczynska",
+   "surface_en": "Miączyńska",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface_de": "Trąbczyn",
+   "surface_en": "Trąbczyn",
+   "page": 1
+  },
+  {
+   "entity": "niederstetter",
+   "display": "Niederstetter",
+   "kind": "person",
+   "surface_de": "Niederstetter",
+   "surface_en": "Niederstetter",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Warsaw",
+   "kind": "place",
+   "surface_de": "Warschau",
+   "surface_en": "Warsaw",
+   "page": 1
+  },
+  {
+   "entity": "",
+   "display": "Miączyńska",
+   "kind": "person",
+   "surface_de": "Miaczinska",
+   "surface_en": "Miączyńska",
+   "page": 1
+  }
+ ],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 316,
+   "doc_line": 1
+  },
+  {
+   "entity": "trabczyn",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface": "Trapczyn",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 323,
+   "doc_line": 8
+  },
+  {
+   "entity": "warschau",
+   "display": "Warszawa (Warschau)",
+   "kind": "place",
+   "surface": "Warschau",
+   "page": 1,
+   "page_id": "0016_a2",
+   "scan": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg",
+   "line": 353,
+   "doc_line": 38
+  }
+ ],
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "Berlin, 11 September 1834. With reference to your report of 19 April of this year, concerning the lawsuit of the brothers von Lichnowski against Countess von Miączyńska over a mortgage debt claim entered on her Trąbczyn estates, I communicate to you herewith in copy a petition of the Herren von Lichnowski of the 1st of this month which has lately reached me, in which they ask that through mediation from this side the speedy termination of the dispute over jurisdiction which has arisen in the said lawsuit may be brought about. Under the prevailing circumstances I request you to be good enough to work, in such manner as appears to you appropriate, towards this end, that the said dispute over jurisdiction, which according to your report mentioned at the outset was already laid before the Royal Polish State Council for decision on 28 February of this year, be as soon as possible\n\n[Written in the margin:]\n\nTo the Royal Consul General, Herr von Niederstetter, Right Honourable\n\nat\n\nWarsaw.\n\n[Written by the receiving office:]\n\nTo No. 6,771 B.\n\nbit z. Gr. K. d. S; then Herz[uncertain: …]\n\nwarsch. [uncertain: Liq]. S.\n\n[Written in the margin:]\n\nre\n\nthe claim of the brothers Lichnowski upon Countess von Miączyńska.\n\n[Written by the receiving office:]\n\nM. Dff.\n\nLet a copy be made and attached.\n\n5082.\n\n12 z[uncertain: f]. 1 [uncertain: L].\n\n[uncertain: Inter] v. Miączyńska. Poland 23.",
+   "names": [
+    {
+     "de": "Berlin",
+     "en": "Berlin",
+     "kind": "place"
+    },
+    {
+     "de": "Lichnowski",
+     "en": "Lichnowski",
+     "kind": "person"
+    },
+    {
+     "de": "Miaczynska",
+     "en": "Miączyńska",
+     "kind": "person"
+    },
+    {
+     "de": "Trąbczyn",
+     "en": "Trąbczyn",
+     "kind": "place"
+    },
+    {
+     "de": "Niederstetter",
+     "en": "Niederstetter",
+     "kind": "person"
+    },
+    {
+     "de": "Warschau",
+     "en": "Warsaw",
+     "kind": "place"
+    },
+    {
+     "de": "Miaczinska",
+     "en": "Miączyńska",
+     "kind": "person"
+    }
+   ],
+   "numbers": [
+    "11",
+    "1834",
+    "19",
+    "1",
+    "28",
+    "6,771",
+    "5082",
+    "12",
+    "1",
+    "23"
+   ]
+  },
+  {
+   "page": 2,
+   "en": "brought to an end, and in a manner suited to answer the just expectations entertained on this side as to the outcome of the matter in general.\n\nAs to the result, I look forward in due course to your report."
+  }
+ ],
+ "text_english": "Berlin, 11 September 1834. With reference to your report of 19 April of this year, concerning the lawsuit of the brothers von Lichnowski against Countess von Miączyńska over a mortgage debt claim entered on her Trąbczyn estates, I communicate to you herewith in copy a petition of the Herren von Lichnowski of the 1st of this month which has lately reached me, in which they ask that through mediation from this side the speedy termination of the dispute over jurisdiction which has arisen in the said lawsuit may be brought about. Under the prevailing circumstances I request you to be good enough to work, in such manner as appears to you appropriate, towards this end, that the said dispute over jurisdiction, which according to your report mentioned at the outset was already laid before the Royal Polish State Council for decision on 28 February of this year, be as soon as possible\n\n[Written in the margin:]\n\nTo the Royal Consul General, Herr von Niederstetter, Right Honourable\n\nat\n\nWarsaw.\n\n[Written by the receiving office:]\n\nTo No. 6,771 B.\n\nbit z. Gr. K. d. S; then Herz[uncertain: …]\n\nwarsch. [uncertain: Liq]. S.\n\n[Written in the margin:]\n\nre\n\nthe claim of the brothers Lichnowski upon Countess von Miączyńska.\n\n[Written by the receiving office:]\n\nM. Dff.\n\nLet a copy be made and attached.\n\n5082.\n\n12 z[uncertain: f]. 1 [uncertain: L].\n\n[uncertain: Inter] v. Miączyńska. Poland 23.\n\nbrought to an end, and in a manner suited to answer the just expectations entertained on this side as to the outcome of the matter in general.\n\nAs to the result, I look forward in due course to your report.",
+ "summary_en": "A draft to Niederstetter. The Lichnowski brothers have asked for help in ending the dispute over jurisdiction in their suit. The consul general is to work, by whatever means he thinks fit, for an early outcome of the dispute, which according to Niederstetter's report has been before the Polish Council of State since 28 February, in the way Berlin expects.",
+ "summary_de": "Konzept an Niederstetter: Die Lichnowskis haben gebeten, die baldige Beendigung des Zuständigkeitsstreits in ihrem Prozess zu bewirken. Der Generalkonsul soll auf dem ihm passend erscheinenden Weg dahin wirken, dass der Streit, der nach Niederstetters Bericht seit dem 28. Februar dem polnischen Staatsrat vorliegt, bald und so entschieden wird, wie man es in Berlin erwartet.",
+ "reading": {}
+}

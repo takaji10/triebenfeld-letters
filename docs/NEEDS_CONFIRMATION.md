@@ -9,6 +9,15 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## III. HA MdA, III. Nr. 12368 (added 2026-12-25)
+
+- **17 July 1830 or 1826?** The Polish Commission of Finance's letter of 4/16 November 1835 (document 16) dates the
+  final judgment striking out Weigel's mortgage 17 July 1830; the report of 1834 (`agad118501169`) dates it 15
+  and 17 July 1826. The edition keeps 1826; the letter stands as written.
+- **Eberhard at Ratibor** (curator of the Prince's estate) is kept apart from the justice commissary Eberhard of
+  Brieg in Oe 1 Bü 9454 (Claude).
+- **The title and catalogue link** of the holding: the cover's heading stands until the editor sends them.
+
 ## People in Oe 1 Bü 9454 after the scan check (2026-12-25)
 
 - **Göschel**: settled (the editor, 2026-12-25: "Yes, let's assume"): "der Geheime Rath Goesch" (letter 242) and "Geh.

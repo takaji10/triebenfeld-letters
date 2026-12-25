@@ -1,0 +1,88 @@
+# Text set apart on the site, written by intake/build_unit.py.
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+blocks:
+  - letter: '2'
+    page: '0006_a2'
+    first: 'An den Königl Regierungs Rath'
+    lines: 8
+  - letter: '2'
+    page: '0006_a2'
+    first: '[md H?]:'
+    lines: 4
+  - letter: '6'
+    page: '0016_a2'
+    first: 'An'
+    lines: 6
+  - letter: '6'
+    page: '0016_a2'
+    first: 'betr.'
+    lines: 4
+  - letter: '7'
+    page: '0017_a1'
+    first: 'An'
+    lines: 9
+  - letter: '9'
+    page: '0021_a2'
+    first: 'An'
+    lines: 9
+  - letter: '9'
+    page: '0021_a2'
+    first: 'betreffend'
+    lines: 4
+  - letter: '11'
+    page: '0025_a2'
+    first: 'Berlin, den 21. October 1835.'
+    lines: 7
+  - letter: '11'
+    page: '0025_a2'
+    first: 'Betreffend'
+    lines: 4
+  - letter: '11'
+    page: '0026_a1'
+    first: '[u''trz.?]'
+    lines: 2
+  - letter: '13'
+    page: '0033_a2'
+    first: 'Berlin, den 5. December 1835'
+    lines: 14
+  - letter: '14'
+    page: '0035_a2'
+    first: 'An'
+    lines: 6
+  - letter: '15'
+    page: '0038_a1'
+    first: 'An'
+    lines: 6
+  - letter: '16'
+    page: '0043_a1'
+    first: 'Tit. XI.'
+    lines: 1
+  - letter: '17'
+    page: '0043_a2'
+    first: 'Berlin, den 23.ten December 1835.'
+    lines: 11
+  - letter: '20'
+    page: '0049_a2'
+    first: 'Berlin, den 19ten Januar 1836.'
+    lines: 9
+  - letter: '26'
+    page: '0067_a1'
+    first: 'NB. untrans¬'
+    lines: 2
+  - letter: '27'
+    page: '0068_a2'
+    first: '1.'
+    lines: 1
+  - letter: '27'
+    page: '0070_a1'
+    first: '2.'
+    lines: 1
+  - letter: '27'
+    page: '0071_a1'
+    first: '3.'
+    lines: 3
+  - letter: '30'
+    page: '0084_a1'
+    first: 'An'
+    lines: 4

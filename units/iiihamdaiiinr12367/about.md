@@ -14,7 +14,7 @@ Trąbczyn lay in the Kingdom of Poland, of which the Russian Emperor was king. H
 
 **After the rising.** On 14 December 1831 the head of the finance commission wrote to Schmidt that he had ordered the commission to hasten the valuation of Trąbczyn and to examine how well Weigel's capital was secured on it. He added that the special authority which the Emperor had given Lubecki to treat with Weigel could serve no one else, and that he had taken steps to remove that obstacle [[8]]. On 13 March 1832 Engel informed Schmidt that Józef Lubowidzki, president of the Bank of Poland, had been charged with carrying out the agreement of 29 May 1830 between the Prussian and Polish governments on their mutual claims, and was also authorised to settle the questions arising from Weigel's claim [[9]]. On 20 March 1832 Fuhrmann reported that the Commission of Finance and Treasury had on 29 February charged Drake, a commissioner in the department of state domains, with valuing the Trąbczyn estates, and that the work would take some time [[10]].
 
-Whether Weigel was ever paid is not known. <!-- context -->
+This volume does not show how the claim ended. The third volume records that the Polish treasury took it over from Weigel by a settlement of 25 July 1832 and paid Weigel ([[unit:iiihamdaiiinr12368]]). <!-- context -->
 
 ### Related holdings
 

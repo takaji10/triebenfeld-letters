@@ -30213,7 +30213,7 @@
   "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 9,
+  "mentions": 8,
   "places_named": 8,
   "estates": [
    "trabczyn",
@@ -33973,7 +33973,7 @@
   "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 6,
+  "mentions": 7,
   "places_named": 6,
   "estates": [
    "trabczyn"
@@ -34336,6 +34336,333 @@
   "permalink": "/documents/iiihamdaiiinr12367/10/"
  },
  {
+  "uid": "iiihamdaiiinr12368-1",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "1",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-01-03",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 2,
+  "n_lines": 47,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0005_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0005_a2-L1_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0006_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0006_a1-L1_02.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 1",
+  "path": "documents/iiihamdaiiinr12368-1.json",
+  "text_path": "text/iiihamdaiiinr12368-1.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/1/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-2",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "2",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-01-14",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "the Lichnowski brothers",
+  "n_pages": 1,
+  "n_lines": 41,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0006_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0006_a2-L2_01.jpg"
+   }
+  ],
+  "uncertainty_count": 9,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 5,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 2",
+  "path": "documents/iiihamdaiiinr12368-2.json",
+  "text_path": "text/iiihamdaiiinr12368-2.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/2/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-3",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "3",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-02-21",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 2,
+  "n_lines": 68,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0008_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0008_a2-L3_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0009_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0009_a2-L3_02.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 3",
+  "path": "documents/iiihamdaiiinr12368-3.json",
+  "text_path": "text/iiihamdaiiinr12368-3.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/3/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-4",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "4",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-04-19",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 3,
+  "n_lines": 69,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0010_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0010_a2-L4_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0011_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0011_a2-L4_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0012_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0012_a2-L4_03.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 5,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 4",
+  "path": "documents/iiihamdaiiinr12368-4.json",
+  "text_path": "text/iiihamdaiiinr12368-4.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/4/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-5",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "5",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-09-01",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Brieg",
+  "sender": "the Lichnowski brothers",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 3,
+  "n_lines": 59,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0014_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0014_a2-L5_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0015_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0015_a1-L5_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0015_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0015_a2-L5_03.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "petition 5",
+  "path": "documents/iiihamdaiiinr12368-5.json",
+  "text_path": "text/iiihamdaiiinr12368-5.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/5/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-6",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "6",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-09-11",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Niederstetter",
+  "n_pages": 2,
+  "n_lines": 59,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0016_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0016_a2-L6_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0017_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0017_a1-L7_01.jpg"
+   }
+  ],
+  "uncertainty_count": 5,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 6",
+  "path": "documents/iiihamdaiiinr12368-6.json",
+  "text_path": "text/iiihamdaiiinr12368-6.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/6/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-7",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "7",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-09-11",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "the Lichnowski brothers",
+  "n_pages": 2,
+  "n_lines": 34,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0017_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0017_a1-L7_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0017_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0017_a2-L7_02.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 7",
+  "path": "documents/iiihamdaiiinr12368-7.json",
+  "text_path": "text/iiihamdaiiinr12368-7.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/7/"
+ },
+ {
   "uid": "agad118501169-1",
   "unit": "agad118501169",
   "letter_id": "1",
@@ -34578,6 +34905,1354 @@
   "path": "documents/agad118501169-1.json",
   "text_path": "text/agad118501169-1.txt",
   "permalink": "/documents/agad118501169/1/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-8",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "8",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-11-06",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 2,
+  "n_lines": 77,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0019_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0019_a2-L8_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0020_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0020_a2-L8_02.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 8",
+  "path": "documents/iiihamdaiiinr12368-8.json",
+  "text_path": "text/iiihamdaiiinr12368-8.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/8/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-9",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "9",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1834-11-29",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "the Lichnowski brothers",
+  "n_pages": 4,
+  "n_lines": 67,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0021_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0021_a2-L9_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0022_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0022_a1-L9_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0022_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0022_a2-L9_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0023_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0023_a1-L9_04.jpg"
+   }
+  ],
+  "uncertainty_count": 4,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 5,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 9",
+  "path": "documents/iiihamdaiiinr12368-9.json",
+  "text_path": "text/iiihamdaiiinr12368-9.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/9/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-10",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "10",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-10-05",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Brieg",
+  "sender": "the Lichnowski brothers",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 2,
+  "n_lines": 39,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0024_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0024_a2-L10_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0025_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0025_a1-L10_02.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "petition 10",
+  "path": "documents/iiihamdaiiinr12368-10.json",
+  "text_path": "text/iiihamdaiiinr12368-10.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/10/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-11",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "11",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-10-21",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Niederstetter",
+  "n_pages": 5,
+  "n_lines": 158,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0025_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0025_a2-L11_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0026_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0026_a1-L11_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0026_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0026_a2-L11_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0027_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0027_a1-L11_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0027_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0027_a2-L11_05.jpg"
+   }
+  ],
+  "uncertainty_count": 16,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 11",
+  "path": "documents/iiihamdaiiinr12368-11.json",
+  "text_path": "text/iiihamdaiiinr12368-11.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/11/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-12",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "12",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-11-03",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 7,
+  "n_lines": 208,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0029_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0029_a2-L12_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0030_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0030_a1-L12_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0030_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0030_a2-L12_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0031_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0031_a2-L12_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0032_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0032_a1-L12_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0032_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0032_a2-L12_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0033_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0033_a1-L12_07.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 11,
+  "places_named": 8,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 12",
+  "path": "documents/iiihamdaiiinr12368-12.json",
+  "text_path": "text/iiihamdaiiinr12368-12.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/12/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-13",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "13",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-05",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "the Lichnowski brothers",
+  "n_pages": 4,
+  "n_lines": 140,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0033_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0033_a2-L13_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0034_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0034_a1-L13_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0034_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0034_a2-L13_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0035_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0035_a1-L13_04.jpg"
+   }
+  ],
+  "uncertainty_count": 9,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 6,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 13",
+  "path": "documents/iiihamdaiiinr12368-13.json",
+  "text_path": "text/iiihamdaiiinr12368-13.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/13/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-14",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "14",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-05",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Lottum",
+  "n_pages": 6,
+  "n_lines": 189,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0035_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0035_a2-L14_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0036_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0036_a1-L14_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0036_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0036_a2-L14_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0037_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0037_a1-L14_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0037_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0037_a2-L14_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0038_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0038_a1-L15_01.jpg"
+   }
+  ],
+  "uncertainty_count": 5,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 14",
+  "path": "documents/iiihamdaiiinr12368-14.json",
+  "text_path": "text/iiihamdaiiinr12368-14.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/14/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-15",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "15",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-05",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Altenstein",
+  "n_pages": 6,
+  "n_lines": 180,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0038_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0038_a1-L15_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0038_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0038_a2-L15_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0039_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0039_a1-L15_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0039_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0039_a2-L15_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0040_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0040_a1-L15_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0040_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0040_a2-L15_06.jpg"
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 8,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 15",
+  "path": "documents/iiihamdaiiinr12368-15.json",
+  "text_path": "text/iiihamdaiiinr12368-15.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/15/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-16",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "16",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-05",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 3,
+  "n_lines": 135,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0041_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0041_a2-L16_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0042_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0042_a2-L16_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0043_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0043_a1-L16_03.jpg"
+   }
+  ],
+  "uncertainty_count": 5,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 9,
+  "places_named": 6,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 16",
+  "path": "documents/iiihamdaiiinr12368-16.json",
+  "text_path": "text/iiihamdaiiinr12368-16.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/16/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-18",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "18",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-22",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Altmann",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 1,
+  "n_lines": 23,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0045_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0045_a2-L18_01.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 18",
+  "path": "documents/iiihamdaiiinr12368-18.json",
+  "text_path": "text/iiihamdaiiinr12368-18.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/18/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-17",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "17",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-23",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Niederstetter",
+  "n_pages": 3,
+  "n_lines": 121,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0043_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0043_a2-L17_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0044_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0044_a1-L17_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0044_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0044_a2-L17_03.jpg"
+   }
+  ],
+  "uncertainty_count": 8,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 9,
+  "places_named": 5,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 17",
+  "path": "documents/iiihamdaiiinr12368-17.json",
+  "text_path": "text/iiihamdaiiinr12368-17.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/17/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-19",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "19",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1835-12-31",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 1,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0047_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0047_a2-L19_01.jpg"
+   }
+  ],
+  "uncertainty_count": 5,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 19",
+  "path": "documents/iiihamdaiiinr12368-19.json",
+  "text_path": "text/iiihamdaiiinr12368-19.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/19/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-20",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "20",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-01-19",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Mühler",
+  "n_pages": 3,
+  "n_lines": 90,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0049_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0049_a2-L20_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0050_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0050_a1-L20_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0050_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0050_a2-L20_03.jpg"
+   }
+  ],
+  "uncertainty_count": 7,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 6,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 20",
+  "path": "documents/iiihamdaiiinr12368-20.json",
+  "text_path": "text/iiihamdaiiinr12368-20.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/20/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-26",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "26",
+  "doc_type": "register",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-02-18",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Ratibor",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 3,
+  "n_lines": 63,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0067_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0067_a1-L26_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0067_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0067_a2-L26_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0068_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0068_a1-L26_03.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 0,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "register 26",
+  "path": "documents/iiihamdaiiinr12368-26.json",
+  "text_path": "text/iiihamdaiiinr12368-26.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/26/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-23",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "23",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-03-15",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Ratibor",
+  "sender": "Higher Regional Court at Ratibor",
+  "recipient": "Mühler",
+  "n_pages": 5,
+  "n_lines": 137,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0056_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0056_a2-L23_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0057_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0057_a1-L23_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0057_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0057_a2-L23_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0058_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0058_a1-L23_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0058_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0058_a2-L23_05.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 7,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 23",
+  "path": "documents/iiihamdaiiinr12368-23.json",
+  "text_path": "text/iiihamdaiiinr12368-23.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/23/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-24",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "24",
+  "doc_type": "certified_copy",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-03-15",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Ratibor",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 30,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0059_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0059_a1-L24_01.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 7,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "certified copy 24",
+  "path": "documents/iiihamdaiiinr12368-24.json",
+  "text_path": "text/iiihamdaiiinr12368-24.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/24/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-25",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "25",
+  "doc_type": "register",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-03-15",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Unknown",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 15,
+  "n_lines": 139,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0059_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0059_a2-L25_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0060_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0060_a1-L25_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0060_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0060_a2-L25_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0061_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0061_a1-L25_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0061_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0061_a2-L25_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0062_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0062_a1-L25_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0062_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0062_a2-L25_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0063_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0063_a1-L25_08.jpg"
+   },
+   {
+    "page": 9,
+    "page_id": "0063_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0063_a2-L25_09.jpg"
+   },
+   {
+    "page": 10,
+    "page_id": "0064_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0064_a1-L25_10.jpg"
+   },
+   {
+    "page": 11,
+    "page_id": "0064_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0064_a2-L25_11.jpg"
+   },
+   {
+    "page": 12,
+    "page_id": "0065_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0065_a1-L25_12.jpg"
+   },
+   {
+    "page": 13,
+    "page_id": "0065_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0065_a2-L25_13.jpg"
+   },
+   {
+    "page": 14,
+    "page_id": "0066_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0066_a1-L25_14.jpg"
+   },
+   {
+    "page": 15,
+    "page_id": "0066_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0066_a2-L25_15.jpg"
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 14,
+  "places_named": 15,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "register 25",
+  "path": "documents/iiihamdaiiinr12368-25.json",
+  "text_path": "text/iiihamdaiiinr12368-25.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/25/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-27",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "27",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-03-15",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Ratibor",
+  "sender": "Higher Regional Court at Ratibor",
+  "recipient": "Mühler",
+  "n_pages": 6,
+  "n_lines": 193,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0068_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0068_a2-L27_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0069_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0069_a1-L27_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0069_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0069_a2-L27_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0070_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0070_a1-L27_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0070_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0070_a2-L27_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0071_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0071_a1-L27_06.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 1,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 27",
+  "path": "documents/iiihamdaiiinr12368-27.json",
+  "text_path": "text/iiihamdaiiinr12368-27.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/27/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-28",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "28",
+  "doc_type": "certified_copy",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-03-15",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Unknown",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 16,
+  "n_lines": 497,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0072_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0072_a2-L28_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0073_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0073_a1-L28_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0073_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0073_a2-L28_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0074_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0074_a1-L28_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0074_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0074_a2-L28_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0075_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0075_a1-L28_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0075_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0075_a2-L28_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0076_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0076_a1-L28_08.jpg"
+   },
+   {
+    "page": 9,
+    "page_id": "0076_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0076_a2-L28_09.jpg"
+   },
+   {
+    "page": 10,
+    "page_id": "0077_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0077_a1-L28_10.jpg"
+   },
+   {
+    "page": 11,
+    "page_id": "0077_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0077_a2-L28_11.jpg"
+   },
+   {
+    "page": 12,
+    "page_id": "0078_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0078_a1-L28_12.jpg"
+   },
+   {
+    "page": 13,
+    "page_id": "0078_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0078_a2-L28_13.jpg"
+   },
+   {
+    "page": 14,
+    "page_id": "0079_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0079_a1-L28_14.jpg"
+   },
+   {
+    "page": 15,
+    "page_id": "0079_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0079_a2-L28_15.jpg"
+   },
+   {
+    "page": 16,
+    "page_id": "0080_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0080_a1-L28_16.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 7,
+  "places_named": 5,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "certified copy 28",
+  "path": "documents/iiihamdaiiinr12368-28.json",
+  "text_path": "text/iiihamdaiiinr12368-28.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/28/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-22",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "22",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-04-14",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Mühler",
+  "recipient": "Ancillon",
+  "n_pages": 1,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0054_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0054_a2-L22_01.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 1,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 22",
+  "path": "documents/iiihamdaiiinr12368-22.json",
+  "text_path": "text/iiihamdaiiinr12368-22.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/22/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-21",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "21",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-04-30",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Warschau",
+  "sender": "Niederstetter",
+  "recipient": "Prussian Ministry of Foreign Affairs",
+  "n_pages": 1,
+  "n_lines": 37,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0052_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0052_a2-L21_01.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 3,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 21",
+  "path": "documents/iiihamdaiiinr12368-21.json",
+  "text_path": "text/iiihamdaiiinr12368-21.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/21/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-29",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "29",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-05-04",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Niederstetter",
+  "n_pages": 8,
+  "n_lines": 351,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0080_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0080_a2-L29_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0081_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0081_a1-L29_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0081_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0081_a2-L29_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0082_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0082_a1-L29_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0082_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0082_a2-L29_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0083_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0083_a1-L29_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0083_a2",
+    "image": "III_HA_MdA_III_Nr_12368_0083_a2-L29_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0084_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0084_a1-L30_01.jpg"
+   }
+  ],
+  "uncertainty_count": 11,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 7,
+  "places_named": 6,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 29",
+  "path": "documents/iiihamdaiiinr12368-29.json",
+  "text_path": "text/iiihamdaiiinr12368-29.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/29/"
+ },
+ {
+  "uid": "iiihamdaiiinr12368-30",
+  "unit": "iiihamdaiiinr12368",
+  "letter_id": "30",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1836-05-04",
+  "date_precision": "day",
+  "date_source": "inferred",
+  "place": "Berlin",
+  "sender": "Prussian Ministry of Foreign Affairs",
+  "recipient": "Mühler",
+  "n_pages": 1,
+  "n_lines": 33,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0084_a1",
+    "image": "III_HA_MdA_III_Nr_12368_0084_a1-L30_01.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 30",
+  "path": "documents/iiihamdaiiinr12368-30.json",
+  "text_path": "text/iiihamdaiiinr12368-30.txt",
+  "permalink": "/documents/iiihamdaiiinr12368/30/"
  },
  {
   "uid": "app539680716-1",

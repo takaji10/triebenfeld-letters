@@ -229,14 +229,11 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
-- **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23):
-  the third volume of the Miączyńska claim file, 1834-1836. Page splits approved;
-  **74 pages transcribed: every clean copy and the cover** (2026-12-23). The spot sheet is answered
-  and applied, and the editor approved 18 documents (the plan). Then the editor ruled that **the 39
-  draft pages are transcribed too** (they are the ministry's own letters; no clean copy of them is
-  in the file). **All are transcribed and the 204 differences of the integrity check are settled**
-  (2026-12-25). Next: a spot sheet of the doubtful readings, at the editor's word; waiting on the
-  editor's metadata. Plan: `docs/NR12368_PLAN.md`.
+- **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23, **ready 2026-12-25, not
+  published**): the third volume of the Miączyńska claim file, 1834-1836, 30 documents on 119 page parts (the
+  drafts each their own document: editor). Transcribed, translated, summarised, claim-checked; status
+  `translated`. It shows Weigel was paid (settlement of 25 July 1832). Waiting on the editor: the publish word,
+  the catalogue title and link, and the proposed connections. Read `units/iiihamdaiiinr12368/notes.md` first.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
   `app53170koningr150`, added and translated 2026-11-29, **published 2026-12-01**): leaf 294, one

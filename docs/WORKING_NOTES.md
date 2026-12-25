@@ -7498,3 +7498,19 @@ checks the English spellings.
 - A quickly written 4 in this office hand looks like a 1: both readers took the year of the draft on
   0016_a2 as 1831 (one corrected to 183[4?]). Enlarged, the crossbar shows, and the sister draft of the
   same day (to Lichnowsky) and the later reference to it settle 1834 (batch D5).
+
+## Preparing Nr. 12368 for publishing (2026-12-25)
+
+- **In-session translation by sub-agents works**: dump each document's translator input (translate.py's system
+  prompt and user block) to the scratchpad, four Sonnet agents write `intake/translation/doc<N>.yml`. Their
+  `flagged`/`unparseable`/`emendation_suggestions` come back as strings; check_translations.py needs dicts.
+  The checks then need "of Hohenlohe" (not "von"), Miączyńska, and Polish place names in table cells.
+- **A table whose column heads repeat with changing spelling** fails the English table check (the English heads
+  are identical and get dropped, the German ones do not): leave the repeats out of the table in the build script.
+- **A translator's "these dates disagree" is worth taking to the image**: two of three were our own misreadings.
+  This clerk's "Decbr." looks like "Octbr" and his 3 like a 7; compare with the same word elsewhere in his hand.
+- **A later volume can overturn "not known"**: before writing the era text, grep the era pages, the timeline and
+  the earlier volumes' about pages for "not known" sentences the new documents answer.
+- **Never run `make_scan_derivatives.py --prune`** on a machine that lacks other holdings' page images: it deleted
+  17 tracked web images of another holding (restored with git checkout).
+
