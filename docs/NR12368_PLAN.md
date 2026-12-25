@@ -153,7 +153,13 @@ Batches 4 and 5 (2026-12-25): 0056_a2 to 0063_a2. Changed: "gradehin" on 0058; "
 "Fascicul") on 0060 and 0063; doubt marks on "Slawencitz" (0059), "ab agnitionem" and "Slawentzitz"
 (0060) and creditor 66's name (0063). Ordinal endings and the flourishes of "ggr" and "sgr" are written
 as before. Page 0054 had been missed in batch 3 and was settled with these: the small number under
-"III 2724" is "24[?]3" again. **71 left**, from 0064_a1 on.
+"III 2724" is "24[?]3" again.
+
+Batches 6 and 7 (2026-12-25): 0064_a1 to 0080_a1, the last 71. Changed: "[v?] Giesche" (0065),
+"6 proCt" (0065), "Namen des Liquidanten" (0066), "v" restored before "Hohenlohe" three times (0074,
+0075), and "Schuldentilgungsfond", the "en" written in under the line (0076). **All 204 differences
+are settled.** Next: the spelling differences the comparison ignores, then the spot sheet, then the
+draft pages.
 
 ## Picking this up elsewhere
 

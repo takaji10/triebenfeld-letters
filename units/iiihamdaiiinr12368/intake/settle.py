@@ -170,6 +170,12 @@ CHECK = {
     '0060_a2': [('Slawentzitz', 'Slawen[t?]zitz')],
     '0063_a1': [('Fascicul ist in', 'Fascicel ist in')],
     '0063_a2': [('Breitnersche', '[Breitnersche?]')],
+    '0065_a1': [('[?] Giesche', '[v?] Giesche')],
+    '0065_a2': [('6 proc.', '6 proCt')],
+    '0066_a1': [('Namen der Liquidanten', 'Namen des Liquidanten')],
+    '0076_a2': [('Schuldtilgungsfond', 'Schuldentilgungsfond')],
+    '0074_a2': [('der Fürst\nHohenloheschen Liquidations', 'der Fürst\nv Hohenloheschen Liquidations'), ('Friedrich Ludwig Hohenlohe,\nsondern', 'Friedrich Ludwig v Hohenlohe,\nsondern')],
+    '0075_a2': [('zu dem Hohenlohe', 'zu dem v Hohenlohe')],
 }
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)
