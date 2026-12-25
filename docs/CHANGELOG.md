@@ -4,7 +4,7 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
-## 2026-12-25: III. HA MdA, III. Nr. 12368 added (not yet published)
+## 2026-12-25: III. HA MdA, III. Nr. 12368 added and published
 
 The third volume of the Miączyńska claim file, 1834-1836: 30 documents on 119 page parts, with English, summaries in
 both languages, the holding's page, 16 people, two timeline events. It shows that the Polish treasury settled with the

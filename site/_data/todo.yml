@@ -24,22 +24,6 @@ groups:
     note: ''
     editor_note: ''
     h: 4340f272
-- name: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
-  items:
-  - id: t1013-nr12368-page-splits
-    title: 'Nr. 12368: say whether to publish'
-    kind: task
-    text: 'The third volume of the Foreign Ministry''s file on Michalina Miączyńska''s claim (January
-      1834 to May 1836) is ready but not published: 30 documents with English, summaries and the holding''s
-      page. It shows that the Polish treasury paid the banker Weigel by a settlement of 25 July 1832.
-      Say "publish" when it should go online.'
-    points: []
-    options: []
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: f80fd031
 - name: Oe 1 Bü 14525 - doubtful readings (2026-12-23)
   items:
   - id: t1012-oe1bu14525-doubtful-readings
@@ -700,7 +684,7 @@ groups:
 counts:
   question: 0
   decision: 5
-  task: 6
+  task: 5
   claude: 14
   waiting: 8
-total: 33
+total: 32

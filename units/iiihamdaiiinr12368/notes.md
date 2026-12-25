@@ -42,6 +42,6 @@ Volumes 1 and 2: `iiihamdaiiinr12366`, `iiihamdaiiinr12367`. Plan of the work: `
 - Catalogue title and permalink (read from the archive's page).
 - Connections: `weigel-settlement-1832` and `lichnowski-suit-1827-1835` in `reference/connections.yml`.
 
-## Still to do
+## Published
 
-- The editor's word to publish.
+2026-12-25, at the editor's word.

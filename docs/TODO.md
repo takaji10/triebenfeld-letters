@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 5 decision, 6 task, 14 claude, 8 waiting.
+32 open: 5 decision, 5 task, 14 claude, 8 waiting.
 
 ## The site as a visitor meets it (2026-12-24)
 
@@ -18,13 +18,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       not change during the trial.
       Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
       Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
-
-## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
-
-- [ ] **Nr. 12368: say whether to publish** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
-      1834 to May 1836) is ready but not published: 30 documents with English, summaries
-      and the holding's page. It shows that the Polish treasury paid the banker Weigel
-      by a settlement of 25 July 1832. Say "publish" when it should go online.
 
 ## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
 
