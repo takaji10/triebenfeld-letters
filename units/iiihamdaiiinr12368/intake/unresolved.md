@@ -105,3 +105,8 @@ fresh reader (`intake/recheck_questions.txt`, `recheck_answers.txt`: 47 the
 first reading, 28 the second, 22 unsure), and the places that changed anything
 of substance were looked at once more ("Brehling" for "Biehling"; 6370; G
 Dankelman; Paciscenten).
+
+## Settled by another copy in the file, 2026-12-25
+
+- 0082_a2 "27tn May 1818" (the other reading, March): the clean copy on 0069_a2 has "27. Mai 1818".
+- 0043_a2, 0049_a2 "180000" (150000): the clean pages 0041, 0042, 0043_a1 and 0052 have 180000.
