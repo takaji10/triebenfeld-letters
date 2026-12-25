@@ -1012,3 +1012,6 @@ not "Dombrowska[Dąbska?]"), "Melz:" (131, very probably Melzer, not "Mell[itz?]
 Names batch 3 (24 rows, letters 136 to 198): "Tausendtstük[?]" (158, not "Tausendtstäd") and "Eichaust"
 (180, as in letters 189 and 297; the English keeps the standard "Echaust"); "Girard[?]", "Przybielaw[?]",
 "Stettensfeld[?]" and "Giese[?]" marked; the rest stand.
+Names batch 4 (24 rows, letters 200 to 227): "Lincks um" (226: "links um", about-turn, was read as a name
+"Lincksum"; the English already had it right) and "Pukarsky" (227, the first letter now read); nine names marked
+`[?]` (Brufurt, Poninskischen, Haien, Radzinski, Wittow, Schmid, Gumperts, Künsel, Gollawice); the rest stand.
