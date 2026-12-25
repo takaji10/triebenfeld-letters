@@ -7323,6 +7323,9 @@ corrected English (the editor asked, 2026-12-24).
 - **Take each batch's pages from the list of differences itself, never from the pages already in hand.** Page
   0054 (6 differences) fell out of batch 3, and the running total was wrong by 6 until the pages were
   recounted from `intake/sealed_differences.txt` (2026-12-25).
+- **In the Ratibor clean copies of Nr. 12368 the "v" before "Hohenlohe" looks like the entry stroke of
+  the H.** Compare with "Fürstl. Hohenloheschen" or "zu Hohenlohe", where the H has none. Both first
+  readers lost it in three places (pages 0074, 0075); look for it when the drafts are read.
 
 ## The editor's photographs and the site's design (2026-12-24)
 
