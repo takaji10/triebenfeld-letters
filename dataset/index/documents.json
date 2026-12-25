@@ -7728,7 +7728,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
-  "places_named": 10,
+  "places_named": 11,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -14640,10 +14640,10 @@
     "image": "Oe_1_Bu_9454_0233_a2-L116_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 4,
+  "mentions": 3,
   "places_named": 2,
   "estates": [
    "trabczyn"
@@ -15416,11 +15416,11 @@
     "image": "Oe_1_Bu_9454_0251_a1-L131_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
-  "places_named": 4,
+  "places_named": 5,
   "estates": [
    "koschentin"
   ],
@@ -15961,7 +15961,7 @@
     "image": "Oe_1_Bu_9454_0271_a1-L138_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -17753,7 +17753,7 @@
     "image": "Oe_1_Bu_9454_0302_a1-L158_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -17894,7 +17894,7 @@
     "image": "Oe_1_Bu_9454_0304_a1-L160_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -19878,7 +19878,7 @@
     "image": "Oe_1_Bu_9454_0334_a2-L177_07.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 17,
@@ -21484,7 +21484,7 @@
     "image": "Oe_1_Bu_9454_0368_a2-L192_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -21543,7 +21543,7 @@
     "image": "Oe_1_Bu_9454_0042_a2-L24_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 15,
@@ -22449,7 +22449,7 @@
     "image": "Oe_1_Bu_9454_0069_a-L36_08.jpg"
    }
   ],
-  "uncertainty_count": 8,
+  "uncertainty_count": 9,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -22675,7 +22675,7 @@
     "image": "Oe_1_Bu_9454_0077_a-L41_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -22746,7 +22746,7 @@
     "image": "Oe_1_Bu_9454_0080_a2-L42_07.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -23000,7 +23000,7 @@
     "image": "Oe_1_Bu_9454_0088_a1-L46_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 4,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 2,
@@ -23096,7 +23096,7 @@
     "image": "Oe_1_Bu_9454_0094_a1-L48_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -23337,7 +23337,7 @@
     "image": "Oe_1_Bu_9454_0106_a-L55_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 15,
@@ -23818,7 +23818,7 @@
     "image": "Oe_1_Bu_9454_0117_b-L62_01.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 3,
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 2,
@@ -23930,7 +23930,7 @@
     "image": "Oe_1_Bu_9454_0120_a-L63_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -23991,7 +23991,7 @@
     "image": "Oe_1_Bu_9454_0129_b-L66_05.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -24048,7 +24048,7 @@
     "image": "Oe_1_Bu_9454_0132_a-L67_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -24108,10 +24108,10 @@
     "image": "Oe_1_Bu_9454_0037_a1-L22_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 12,
+  "mentions": 11,
   "places_named": 4,
   "estates": [
    "witow"
@@ -24164,7 +24164,7 @@
     "image": "Oe_1_Bu_9454_0040_a-L23_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -24209,7 +24209,7 @@
     "image": "Oe_1_Bu_9454_0034_b-L21_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -24310,7 +24310,7 @@
     "image": "Oe_1_Bu_9454_0135_a1-L69_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -24359,10 +24359,10 @@
     "image": "Oe_1_Bu_9454_0137_a2-L70_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 9,
+  "mentions": 10,
   "places_named": 5,
   "estates": [
    "trabczyn",
@@ -24828,47 +24828,6 @@
   "permalink": "/documents/oe1bu9454/199/"
  },
  {
-  "uid": "oe1bu9454-202",
-  "unit": "oe1bu9454",
-  "letter_id": "202",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1810-08-20",
-  "date_precision": "day",
-  "date_source": "supplied",
-  "place": "Schweinern",
-  "sender": "",
-  "recipient": "",
-  "n_pages": 1,
-  "n_lines": 36,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0381_a",
-    "image": "Oe_1_Bu_9454_0381_a-L202_01.jpg"
-   }
-  ],
-  "uncertainty_count": 0,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 4,
-  "places_named": 2,
-  "estates": [
-   "zagorowo"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 202",
-  "path": "documents/oe1bu9454-202.json",
-  "text_path": "text/oe1bu9454-202.txt",
-  "permalink": "/documents/oe1bu9454/202/"
- },
- {
   "uid": "oe1bu9454-200",
   "unit": "oe1bu9454",
   "letter_id": "200",
@@ -24897,7 +24856,7 @@
     "image": "Oe_1_Bu_9454_0380_a1-L200_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -24977,7 +24936,7 @@
     "image": "Oe_1_Bu_9454_0380_a2-L201_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -24995,6 +24954,47 @@
   "path": "documents/oe1bu9454-201.json",
   "text_path": "text/oe1bu9454-201.txt",
   "permalink": "/documents/oe1bu9454/201/"
+ },
+ {
+  "uid": "oe1bu9454-202",
+  "unit": "oe1bu9454",
+  "letter_id": "202",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1810-08-30",
+  "date_precision": "day",
+  "date_source": "supplied",
+  "place": "Schweinern",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0381_a",
+    "image": "Oe_1_Bu_9454_0381_a-L202_01.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 2,
+  "estates": [
+   "zagorowo"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 202",
+  "path": "documents/oe1bu9454-202.json",
+  "text_path": "text/oe1bu9454-202.txt",
+  "permalink": "/documents/oe1bu9454/202/"
  },
  {
   "uid": "oe1bu9454-203",
@@ -25030,7 +25030,7 @@
     "image": "Oe_1_Bu_9454_0383_a1-L203_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -25404,7 +25404,7 @@
     "image": "Oe_1_Bu_9454_0394_a-L210_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 13,
@@ -25650,7 +25650,7 @@
     "image": "Oe_1_Bu_9454_0405_a-L215_08.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 4,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 31,
@@ -25765,7 +25765,7 @@
     "image": "Oe_1_Bu_9454_0406_a2-L216_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -26007,7 +26007,7 @@
     "image": "Oe_1_Bu_9454_0411_a-L218_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -26367,7 +26367,7 @@
     "image": "Oe_1_Bu_9454_0422_b-L223_09.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
@@ -26545,7 +26545,7 @@
     "image": "Oe_1_Bu_9454_0429_a-L227_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -27093,7 +27093,7 @@
     "image": "Oe_1_Bu_9454_0152_a-L72f_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -27151,7 +27151,7 @@
     "image": "Oe_1_Bu_9454_0438_a-L232_04.jpg"
    }
   ],
-  "uncertainty_count": 7,
+  "uncertainty_count": 8,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -27212,7 +27212,7 @@
     "image": "Oe_1_Bu_9454_0028_a-L17_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -27391,7 +27391,7 @@
     "image": "Oe_1_Bu_9454_0032_a-L19_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -27521,7 +27521,7 @@
   "era": "hohenlohe",
   "themes": [],
   "repository": "hzan-neuenstein",
-  "date_iso": "1812-07-11",
+  "date_iso": "1812-07-15",
   "date_precision": "day",
   "date_source": "signature",
   "place": "Blizanów",
@@ -29222,7 +29222,7 @@
     "image": "Oe_1_Bu_9454_0486_a1-L266_02.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -29362,7 +29362,7 @@
     "image": "Oe_1_Bu_9454_0488_a2-L268_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 17,
@@ -29604,7 +29604,7 @@
     "image": "Oe_1_Bu_9454_0492_a2-L270_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
@@ -29929,7 +29929,7 @@
     "image": "Oe_1_Bu_9454_0023_a2-L15_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -30023,7 +30023,7 @@
     "image": "Oe_1_Bu_9454_0022_a-L14_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -31652,7 +31652,7 @@
     "image": "Oe_1_Bu_9454_0528_a1-L294_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
@@ -31757,7 +31757,7 @@
     "image": "Oe_1_Bu_9454_0529_a2-L295_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -31862,7 +31862,7 @@
     "image": "Oe_1_Bu_9454_0534_a-L297_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 15,
@@ -31967,11 +31967,11 @@
     "image": "Oe_1_Bu_9454_0536_a2-L299_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
-  "places_named": 7,
+  "places_named": 8,
   "estates": [
    "betsche",
    "kamionno",
@@ -37181,7 +37181,7 @@
     "image": "Oe_1_Bu_9454_0546_a2-L303_09.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 21,

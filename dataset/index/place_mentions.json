@@ -6753,7 +6753,7 @@
    },
    {
     "uid": "oe1bu9454-27",
-    "surface": "Trąbczyn",
+    "surface": "Trąpczin",
     "page": 1,
     "page_id": "0047_b",
     "scan": "Oe_1_Bu_9454_0047_b-L27_01.jpg",
@@ -21310,7 +21310,7 @@
  {
   "entity": "konin",
   "display": "Konin",
-  "count": 243,
+  "count": 244,
   "documents": [
    "adwl85-1",
    "adwl85-2",
@@ -21416,6 +21416,7 @@
    "oe1bu9454-213",
    "oe1bu9454-215",
    "oe1bu9454-265b",
+   "oe1bu9454-299",
    "oe1bu9454-59",
    "oe1bu9454-66",
    "oe1bu9454-68",
@@ -23465,6 +23466,15 @@
     "scan": "III_HA_MdA_III_Nr_12765_0007_a2-L4_01.jpg",
     "line": 155,
     "doc_line": 2
+   },
+   {
+    "uid": "oe1bu9454-299",
+    "surface": "Konin",
+    "page": 3,
+    "page_id": "0536_a2",
+    "scan": "Oe_1_Bu_9454_0536_a2-L299_03.jpg",
+    "line": 21342,
+    "doc_line": 98
    },
    {
     "uid": "iiihamdaiiinr12765-15",
@@ -25789,7 +25799,7 @@
  {
   "entity": "posen",
   "display": "Poznań (Posen)",
-  "count": 202,
+  "count": 201,
   "documents": [
    "agad118501169-1",
    "app5314550221-2",
@@ -27486,15 +27496,6 @@
     "scan": "Oe_1_Bu_9454_0536_a2-L299_03.jpg",
     "line": 21339,
     "doc_line": 95
-   },
-   {
-    "uid": "oe1bu9454-299",
-    "surface": "Posen",
-    "page": 3,
-    "page_id": "0536_a2",
-    "scan": "Oe_1_Bu_9454_0536_a2-L299_03.jpg",
-    "line": 21342,
-    "doc_line": 98
    },
    {
     "uid": "oe1bu9454-300",
@@ -29555,10 +29556,11 @@
  {
   "entity": "kamionno",
   "display": "Kamionna (Kaemen)",
-  "count": 168,
+  "count": 170,
   "documents": [
    "agad11740273-2",
    "app5320pozgr1181-1",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3570-1",
    "iharep74nr4680-10",
    "iharep74nr4680-11",
@@ -29592,6 +29594,7 @@
    "oe1bu9454-103",
    "oe1bu9454-119",
    "oe1bu9454-130",
+   "oe1bu9454-131",
    "oe1bu9454-132",
    "oe1bu9454-133",
    "oe1bu9454-134",
@@ -29783,6 +29786,15 @@
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
     "line": 367,
     "doc_line": 316
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Kemen",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
+    "line": 163,
+    "doc_line": 11
    },
    {
     "uid": "oe1bu14525-3",
@@ -29999,6 +30011,15 @@
     "scan": "Oe_1_Bu_9454_0249_a2-L130_01.jpg",
     "line": 9362,
     "doc_line": 12
+   },
+   {
+    "uid": "oe1bu9454-131",
+    "surface": "Kemen",
+    "page": 1,
+    "page_id": "0250_a2",
+    "scan": "Oe_1_Bu_9454_0250_a2-L131_01.jpg",
+    "line": 9403,
+    "doc_line": 13
    },
    {
     "uid": "oe1bu9454-135",
@@ -30515,7 +30536,7 @@
    },
    {
     "uid": "oe1bu9454-27",
-    "surface": "Kaemen",
+    "surface": "Kemen",
     "page": 1,
     "page_id": "0047_b",
     "scan": "Oe_1_Bu_9454_0047_b-L27_01.jpg",
@@ -53145,15 +53166,6 @@
     "doc_line": 24
    },
    {
-    "uid": "oe1bu9454-202",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14500,
-    "doc_line": 34
-   },
-   {
     "uid": "oe1bu9454-186",
     "surface": "Schweinern",
     "page": 1,
@@ -53179,6 +53191,15 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14446,
     "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14500,
+    "doc_line": 34
    },
    {
     "uid": "oe1bu9454-203",

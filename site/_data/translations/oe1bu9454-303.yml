@@ -13,7 +13,7 @@ segments:
 
     4,the Countess Hoym née von Tauenzien,,,,"5,000",,
 
-    5,Mr von Feannert[uncertain],,,,200,,
+    5,Mr von Jeannert,,,,200,,
 
     6,Mr von Czarnetzki,,,,400,,
 
@@ -58,8 +58,8 @@ segments:
   - de: v Tauenzien
     en: von Tauenzien
     kind: person
-  - de: v. Feannert[?]
-    en: von Feannert
+  - de: v. Jeannert
+    en: von Jeannert
     kind: person
   - de: v. Czarnetzki
     en: von Czarnetzki
@@ -139,7 +139,7 @@ segments:
     class="num"></td><td class="num">44,200</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">4</td><td class="name">the Countess Hoym née von Tauenzien</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">5,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">5</td><td class="name">Mr von Feannert[uncertain]</td><td class="num"></td><td class="num"></td><td
+    class="no">5</td><td class="name">Mr von Jeannert</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">200</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">6</td><td
     class="name">Mr von Czarnetzki</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">400</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">7</td><td class="name">The
@@ -885,7 +885,7 @@ segments:
 
     102,Trader Zadik,,,,"8,250",,
 
-    103,to the Mr R. Prubrecht heirs.,,,,"9,400",,'
+    103,to the Mr R. Prubrecht[?] heirs.,,,,"9,400",,'
   names:
   - de: Breslau
     en: Wrocław
@@ -1000,8 +1000,8 @@ segments:
     class="num"></td><td class="num">6,000</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">102</td><td class="name">Trader Zadik</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">8,250</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">103</td><td class="name">to the Mr R. Prubrecht heirs.</td><td class="num"></td><td class="num"></td><td
-    class="num"></td><td class="num">9,400</td><td class="num"></td><td class="num"></td></tr></tbody>
+    class="no">103</td><td class="name">to the Mr R. Prubrecht[?] heirs.</td><td class="num"></td><td
+    class="num"></td><td class="num"></td><td class="num">9,400</td><td class="num"></td><td class="num"></td></tr></tbody>
 
     </table></div>'
 - page: 7
@@ -1168,7 +1168,7 @@ segments:
 
     128,Forester Nerlich,,,,335,,
 
-    129,Glazier Friedrich,,,,119,2,
+    129,Glaßer[?] Friedrich,,,,119,2,
 
     130,Tailor Siebert,,,,155,18,'
   names:
@@ -1251,7 +1251,7 @@ segments:
     Molinari</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">5,199</td><td
     class="num">10</td><td class="num"></td></tr><tr><td class="no">128</td><td class="name">Forester
     Nerlich</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">335</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">129</td><td class="name">Glazier Friedrich</td><td
+    class="num"></td><td class="num"></td></tr><tr><td class="no">129</td><td class="name">Glaßer[?] Friedrich</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">119</td><td class="num">2</td><td
     class="num"></td></tr><tr><td class="no">130</td><td class="name">Tailor Siebert</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">155</td><td class="num">18</td><td class="num"></td></tr></tbody>

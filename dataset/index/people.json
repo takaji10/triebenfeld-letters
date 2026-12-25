@@ -17593,24 +17593,6 @@
     "doc_line": 30
    },
    {
-    "uid": "oe1bu9454-202",
-    "surface": "T[riebenfeld]",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14477,
-    "doc_line": 11
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Triebenfeld",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14499,
-    "doc_line": 33
-   },
-   {
     "uid": "oe1bu9454-200",
     "surface": "Triebenfeld",
     "page": 2,
@@ -17636,6 +17618,24 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14462,
     "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "T[riebenfeld]",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14477,
+    "doc_line": 11
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Triebenfeld",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14499,
+    "doc_line": 33
    },
    {
     "uid": "oe1bu9454-203",
@@ -21683,7 +21683,7 @@
  {
   "entity": "prusimska",
   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
-  "count": 217,
+  "count": 216,
   "documents": [
    "agad1174016-2",
    "agad11740273-1",
@@ -21734,7 +21734,6 @@
    "iiihamdaiiinr12765-3",
    "iiihamdaiiinr12765-4",
    "oe1bu9454-1",
-   "oe1bu9454-116",
    "oe1bu9454-177",
    "oe1bu9454-179a",
    "oe1bu9454-191",
@@ -22057,15 +22056,6 @@
     "scan": "I_HA_Rep_7_C_Nr_3709_0021_a1-L10_02.jpg",
     "line": 575,
     "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-116",
-    "surface": "Dąbska",
-    "page": 2,
-    "page_id": "0233_a1",
-    "scan": "Oe_1_Bu_9454_0233_a1-L116_02.jpg",
-    "line": 8825,
-    "doc_line": 34
    },
    {
     "uid": "oe1bu9454-177",
@@ -27634,24 +27624,6 @@
     "doc_line": 103
    },
    {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14469,
-    "doc_line": 3
-   },
-   {
     "uid": "oe1bu9454-200",
     "surface": "Weigel",
     "page": 1,
@@ -27731,6 +27703,24 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14448,
     "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14469,
+    "doc_line": 3
    },
    {
     "uid": "oe1bu9454-203",
@@ -34125,7 +34115,7 @@
  {
   "entity": "koeckritz",
   "display": "Köckritz",
-  "count": 106,
+  "count": 108,
   "documents": [
    "oe1bu9454-105",
    "oe1bu9454-107",
@@ -34163,6 +34153,7 @@
    "oe1bu9454-60",
    "oe1bu9454-64",
    "oe1bu9454-67",
+   "oe1bu9454-70",
    "oe1bu9454-79",
    "oe1bu9454-84",
    "oe1bu9454-87",
@@ -34759,6 +34750,24 @@
     "scan": "Oe_1_Bu_9454_0039_a1-L23_02.jpg",
     "line": 1487,
     "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-70",
+    "surface": "Köckritz",
+    "page": 3,
+    "page_id": "0137_a2",
+    "scan": "Oe_1_Bu_9454_0137_a2-L70_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-70",
+    "surface": "Köckritz",
+    "page": 3,
+    "page_id": "0137_a2",
+    "scan": "Oe_1_Bu_9454_0137_a2-L70_03.jpg",
+    "line": 5531,
+    "doc_line": 53
    },
    {
     "uid": "oe1bu9454-197",
@@ -53425,7 +53434,7 @@
    },
    {
     "uid": "oe1bu9454-41",
-    "surface": "Stein",
+    "surface": "v Stein",
     "page": 2,
     "page_id": "0076_a1",
     "scan": "Oe_1_Bu_9454_0076_a1-L41_02.jpg",
@@ -60731,7 +60740,7 @@
    },
    {
     "uid": "oe1bu9454-180",
-    "surface": "Echaust",
+    "surface": "Eichaust",
     "page": 1,
     "page_id": "0346_b",
     "scan": "Oe_1_Bu_9454_0346_b-L180_01.jpg",
@@ -66306,7 +66315,7 @@
    },
    {
     "uid": "oe1bu9454-24",
-    "surface": "Haupt",
+    "surface": "Haugt",
     "page": 4,
     "page_id": "0042_a2",
     "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
@@ -67351,7 +67360,7 @@
    },
    {
     "uid": "oe1bu9454-51",
-    "surface": "Bethney",
+    "surface": "Bethusy",
     "page": 2,
     "page_id": "0098_a1",
     "scan": "Oe_1_Bu_9454_0098_a1-L51_02.jpg",
@@ -67360,7 +67369,7 @@
    },
    {
     "uid": "oe1bu9454-51",
-    "surface": "Bethney",
+    "surface": "Bethusy",
     "page": 2,
     "page_id": "0098_a1",
     "scan": "Oe_1_Bu_9454_0098_a1-L51_02.jpg",
@@ -81913,82 +81922,6 @@
   ]
  },
  {
-  "entity": "badenski",
-  "display": "Badeński",
-  "count": 7,
-  "documents": [
-   "oe1bu9454-193",
-   "oe1bu9454-198",
-   "oe1bu9454-22",
-   "oe1bu9454-233"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-22",
-    "surface": "Badenski",
-    "page": 3,
-    "page_id": "0036_a2",
-    "scan": "Oe_1_Bu_9454_0036_a2-L22_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-22",
-    "surface": "Badenski",
-    "page": 3,
-    "page_id": "0036_a2",
-    "scan": "Oe_1_Bu_9454_0036_a2-L22_03.jpg",
-    "line": 1408,
-    "doc_line": 68
-   },
-   {
-    "uid": "oe1bu9454-193",
-    "surface": "Badęski",
-    "page": 2,
-    "page_id": "0370_a1",
-    "scan": "Oe_1_Bu_9454_0370_a1-L193_02.jpg",
-    "line": 14021,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-198",
-    "surface": "Badinski",
-    "page": 1,
-    "page_id": "0376_b",
-    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-198",
-    "surface": "Badinski",
-    "page": 1,
-    "page_id": "0376_b",
-    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
-    "line": 14265,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Badynski",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Badynski",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 17040,
-    "doc_line": 42
-   }
-  ]
- },
- {
   "entity": "rembowski",
   "display": "Rembowski",
   "count": 7,
@@ -83347,7 +83280,7 @@
    },
    {
     "uid": "oe1bu9454-67",
-    "surface": "Lecht Meyer Wolff",
+    "surface": "Liep Meyer Wolff",
     "page": 3,
     "page_id": "0131_a2",
     "scan": "Oe_1_Bu_9454_0131_a2-L67_03.jpg",
@@ -85934,6 +85867,63 @@
     "scan": "Oe_1_Bu_9454_0026_a-L17_01.jpg",
     "line": 939,
     "doc_line": 10
+   }
+  ]
+ },
+ {
+  "entity": "badenski",
+  "display": "Badeński",
+  "count": 5,
+  "documents": [
+   "oe1bu9454-193",
+   "oe1bu9454-198",
+   "oe1bu9454-233"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-193",
+    "surface": "Badęski",
+    "page": 2,
+    "page_id": "0370_a1",
+    "scan": "Oe_1_Bu_9454_0370_a1-L193_02.jpg",
+    "line": 14021,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Badinski",
+    "page": 1,
+    "page_id": "0376_b",
+    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Badinski",
+    "page": 1,
+    "page_id": "0376_b",
+    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
+    "line": 14265,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Badynski",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Badynski",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 17040,
+    "doc_line": 42
    }
   ]
  },

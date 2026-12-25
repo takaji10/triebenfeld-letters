@@ -192,6 +192,17 @@
    "doc_line": 8
   },
   {
+   "entity": "kamionno",
+   "display": "Kamionna (Kaemen)",
+   "kind": "place",
+   "surface": "Kemen",
+   "page": 1,
+   "page_id": "0005_a2",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
+   "line": 163,
+   "doc_line": 11
+  },
+  {
    "entity": "kolno",
    "display": "Kolno (Kulm)",
    "kind": "place",

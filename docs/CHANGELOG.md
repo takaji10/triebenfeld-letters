@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, doubtful readings settled
+
+The editor answered 33 rows of the sheet of doubtful readings; 24 further rows and all the doubtful names were read
+again by two readers and Claude. Among the changes: letter 17 "I am not the cashier"; 202 is dated 30 August; 236,
+15 July; 299 has Triebenfeld travel to "Konin[?]", not Posen (Claude's reading of a short word); 303 the creditor
+"Jeannert". The ordinary doubtful words are still open on the sheet. Details: the holding's `notes.md`.
+
 ## 2026-12-25: Oe 1 Bü 9454, letters 290 to 303 checked; the scan check of the holding is finished
 
 The last 36 pages (Vienna, Posen and Blizanow, May 1815 to January 1816, and the register of the Prince's debts) compared

@@ -705,21 +705,13 @@ person:
           otherwise the minister cannot save him; Asch too is to press him to do so.
         why_de: Auch Asch soll ihn dazu bewegen.
   badenski:
-    total: 4
+    total: 3
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 4
+      n: 3
       items:
-      - links:
-        - url: /documents/oe1bu9454/22/
-          en: 27 January 1810 · HZAN Oe 1 Bü 9454, document 22
-          de: 27. Januar 1810 · HZAN Oe 1 Bü 9454, Dokument 22
-        why_en: He says Stenger is to pursue the matters; he calls Hawich the greatest rogue, and says
-          a Badenski is collecting in all the money.
-        why_de: Stenger soll die Sachen betreiben; Hawich nennt er den größten Spitzbuben, ein Badenski
-          ziehe alle Gelder ein.
       - links:
         - url: /documents/oe1bu9454/193/
           en: 10 April 1810 · HZAN Oe 1 Bü 9454, document 193
@@ -1959,7 +1951,7 @@ person:
           en: 21 April 1809 · HZAN Oe 1 Bü 9454, document 51
           de: 21. April 1809 · HZAN Oe 1 Bü 9454, Dokument 51
         why_en: Bethusy lies gravely ill.
-        why_de: Triebenfeld meldet, die Execution sei aufgehoben, das Eysen aber noch nicht da.
+        why_de: Bethusy liegt schwer krank.
       - links:
         - url: /documents/iiihamdaiiinr12765/22/
           en: 31 January 1820 · III. HA MdA, III Nr. 12765, document 22
@@ -2393,8 +2385,8 @@ person:
         why_de: Michalina Dąbska, geborene Prusimska, bittet in Dresden den Kaiser Napoleon auf Französisch.
       - links:
         - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
           that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
           satisfied and put the whole affair in his hands.
@@ -4965,8 +4957,8 @@ person:
         why_de: Gleichlautend ergeht das Schreiben an Cosmar.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: His son has heard from the medical councillor Cosmar that no creditor of the Prince will
           ever get a single Groschen.
         why_de: Cosmar habe seinem Sohn versichert, kein Gläubiger des Fürsten erhalte je einen Groschen.
@@ -6802,8 +6794,8 @@ person:
           Eysenhardt Gelder aus der Bank-Assignation beziehen soll.
       - links:
         - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
           that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
           satisfied and put the whole affair in his hands.
@@ -11876,8 +11868,8 @@ person:
           en: 27 January 1810 · HZAN Oe 1 Bü 9454, document 22
           de: 27. Januar 1810 · HZAN Oe 1 Bü 9454, Dokument 22
         why_en: He says Stenger is to pursue the matters; he calls Hawich the greatest rogue, and says
-          a Badenski is collecting in all the money.
-        why_de: Stenger soll die Sachen betreiben; Hawich nennt er den größten Spitzbuben, ein Badenski
+          a Dadenski is collecting in all the money.
+        why_de: Stenger soll die Sachen betreiben; Hawich nennt er den größten Spitzbuben, ein Dadenski
           ziehe alle Gelder ein.
       - links:
         - url: /documents/oe1bu9454/68/
@@ -15566,8 +15558,8 @@ person:
           Komornik v. Chomanowski untersuchen.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: He says Sobottendorff can rest easy and that Honrichs is a scoundrel.
         why_de: Sobottendorff könne beruhigt sein, Honrichs sei ein Bösewicht.
     - key: contract
@@ -17983,12 +17975,12 @@ person:
           28. Januar 1806 im Namen des Königs erteilt, auf Kabinettsordres vom 22. Oktober und 7. Dezember
           des Vorjahres.
   koeckritz:
-    total: 50
+    total: 51
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 45
+      n: 46
       items:
       - links:
         - url: /documents/oe1bu9454/79/
@@ -18257,6 +18249,13 @@ person:
           he received he has borne great costs himself, is subject to execution and is ill …
         why_de: Triebenfeld klagt, der Fürst habe seinen Töchtern kein Geld geschickt; er selbst habe
           über die erhaltenen 4300 Rthl hinaus große Kosten getragen, erleide Execution und sei gichtkrank.
+      - links:
+        - url: /documents/oe1bu9454/70/
+          en: 25 March 1810 · HZAN Oe 1 Bü 9454, document 70
+          de: 25. März 1810 · HZAN Oe 1 Bü 9454, Dokument 70
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
+          Prince an advantage in the Trąbczyn lawsuit.
+        why_de: Zu Trąbczyn meldet Triebenfeld einen Vorteil.
       - links:
         - url: /documents/oe1bu9454/197/
           en: 31 May 1810 · HZAN Oe 1 Bü 9454, document 197
@@ -24723,12 +24722,12 @@ person:
         why_en: ''
         why_de: ''
   prusimska:
-    total: 83
+    total: 82
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 48
+      n: 47
       items:
       - links:
         - url: /documents/ihagrrep7cnr1413/14/
@@ -24781,13 +24780,6 @@ person:
         why_en: In January 1802 Michalina Prusimska asked King Friedrich Wilhelm III to hasten her case
           against Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.
         why_de: Michalina Prusimska bittet den König auf Französisch um Beschleunigung.
-      - links:
-        - url: /documents/oe1bu9454/116/
-          en: 11 December 1803 · HZAN Oe 1 Bü 9454, document 116
-          de: 11. Dezember 1803 · HZAN Oe 1 Bü 9454, Dokument 116
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says illness prevents
-          him from coming in person to obtain the Prince's orders about the sale of the estates.
-        why_de: Triebenfeld kann krankheitshalber nicht persönlich Befehle zum Güterverkauf einholen.
       - links:
         - url: /documents/oe1bu9454/177/
           en: 24 September 1805 · HZAN Oe 1 Bü 9454, document 177
@@ -31025,8 +31017,8 @@ person:
         why_de: Triebenfeld drängt auf eine Einigung mit Sobottendorff, dem der Fürst 40000 Rthl schuldet.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: He says Sobottendorff can rest easy and that Honrichs is a scoundrel.
         why_de: Sobottendorff könne beruhigt sein, Honrichs sei ein Bösewicht.
       - links:
@@ -31781,8 +31773,8 @@ person:
           en: 27 January 1810 · HZAN Oe 1 Bü 9454, document 22
           de: 27. Januar 1810 · HZAN Oe 1 Bü 9454, Dokument 22
         why_en: He says Stenger is to pursue the matters; he calls Hawich the greatest rogue, and says
-          a Badenski is collecting in all the money.
-        why_de: Stenger soll die Sachen betreiben; Hawich nennt er den größten Spitzbuben, ein Badenski
+          a Dadenski is collecting in all the money.
+        why_de: Stenger soll die Sachen betreiben; Hawich nennt er den größten Spitzbuben, ein Dadenski
           ziehe alle Gelder ein.
       - links:
         - url: /documents/oe1bu9454/23/
@@ -34688,15 +34680,6 @@ person:
           from T. about the King and Köckritz.
         why_de: Triebenfeld legt einen Brief von T. über den König und Köckritz bei.
       - links:
-        - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
-          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
-          satisfied and put the whole affair in his hands.
-        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
-          ihm die ganze Sache überlassen hat.
-      - links:
         - url: /documents/oe1bu9454/200/
           en: 27 August 1810 · HZAN Oe 1 Bü 9454, document 200
           de: 27. August 1810 · HZAN Oe 1 Bü 9454, Dokument 200
@@ -34721,6 +34704,15 @@ person:
         why_de: Triebenfeld meldet, Weigel wolle die für Zagórów einzuhandelnden Güter (Knobelsdorffsche
           oder Poninskische) annehmen und dafür seine und Stössels Forderungen abrechnen; am 30. will
           er in Świniary konferieren.
+      - links:
+        - url: /documents/oe1bu9454/202/
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
+          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
+          satisfied and put the whole affair in his hands.
+        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
+          ihm die ganze Sache überlassen hat.
       - links:
         - url: /documents/oe1bu9454/203/
           en: 2 September 1810 · HZAN Oe 1 Bü 9454, document 203
@@ -35020,8 +35012,8 @@ person:
           Rthl zu, die er auf Koszęcin anrechnen wolle.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Weigel
           has handed over to him all of his business with the Prince; once Triebenfeld has recovered,
           he is to travel with Weigel to the Prince.
@@ -37349,15 +37341,6 @@ person:
         why_de: Beigefügt ist ein Vorschlag an einen Freund über Knobelsdorffs Güter Biskupice und Molna
           zu 700000 Rthl gegen die Zagórówer Güter und Quittierung der Forderungen Weigelts und Stössels.
       - links:
-        - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
-          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
-          satisfied and put the whole affair in his hands.
-        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
-          ihm die ganze Sache überlassen hat.
-      - links:
         - url: /documents/oe1bu9454/200/
           en: 27 August 1810 · HZAN Oe 1 Bü 9454, document 200
           de: 27. August 1810 · HZAN Oe 1 Bü 9454, Dokument 200
@@ -37383,6 +37366,15 @@ person:
         why_de: Triebenfeld meldet, Weigel wolle die für Zagórów einzuhandelnden Güter (Knobelsdorffsche
           oder Poninskische) annehmen und dafür seine und Stössels Forderungen abrechnen; am 30. will
           er in Świniary konferieren.
+      - links:
+        - url: /documents/oe1bu9454/202/
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
+          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
+          satisfied and put the whole affair in his hands.
+        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
+          ihm die ganze Sache überlassen hat.
       - links:
         - url: /documents/oe1bu9454/203/
           en: 2 September 1810 · HZAN Oe 1 Bü 9454, document 203
@@ -37561,8 +37553,8 @@ person:
           Rthl zu, die er auf Koszęcin anrechnen wolle.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Weigel
           has handed over to him all of his business with the Prince; once Triebenfeld has recovered,
           he is to travel with Weigel to the Prince.
@@ -43777,8 +43769,8 @@ place:
           Abschiedsschmaus manches besprochen wird.
       - links:
         - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
           that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
           satisfied and put the whole affair in his hands.
@@ -49652,7 +49644,7 @@ place:
         why_en: ''
         why_de: ''
   konin:
-    total: 108
+    total: 109
     groups:
     - key: report
       en: Reports
@@ -49857,7 +49849,7 @@ place:
     - key: letter
       en: Letters
       de: Briefe
-      n: 16
+      n: 17
       items:
       - links:
         - url: /documents/oe1bu14525/39/
@@ -49969,6 +49961,15 @@ place:
         why_de: Der Fürst bittet Stein auf Französisch, beim Kaiser eine Entschädigung für Kamionna und
           Trąbczyn zu erwirken, die ihm 1796 verliehen und 1807 vom polnischen Fiskus genommen und Prusimskis
           Tochter zugesprochen wurden.
+      - links:
+        - url: /documents/oe1bu9454/299/
+          en: 16 January 1816 · HZAN Oe 1 Bü 9454, document 299
+          de: 16. Januar 1816 · HZAN Oe 1 Bü 9454, Dokument 299
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, intends in Pszczew
+          to enforce the receipt that has been found with Leixner at Międzyrzecz and to have the debt
+          struck off.
+        why_de: Triebenfeld will in Pszczew mit Leixner in Międzyrzecz die aufgefundene Quittung geltend
+          machen und die Schuld löschen lassen.
       - links:
         - url: /documents/iiihamdaiiinr12765/15/
           en: 26 April 1816 · III. HA MdA, III Nr. 12765, document 15
@@ -53923,12 +53924,12 @@ place:
         why_en: ''
         why_de: ''
   kamionno:
-    total: 69
+    total: 71
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 42
+      n: 44
       items:
       - links:
         - url: /documents/oe1bu14525/39/
@@ -53940,6 +53941,12 @@ place:
         why_de: Der König hat ihm durch Kabinettsordre vom 23. des Monats Kamionna und Kolno, Trąbczyn
           und die übrigen Dörfer im Koniner Kreis sowie Brzyce in Kujawien erblich geschenkt; Hoym betreibt
           die Ausfertigung der Schenkungsurkunde.
+      - links:
+        - url: /documents/ihagrrep7cnr1413/4/
+          en: 10 December 1796 · I. HA GR, Rep. 7 C, Nr. 1413, document 4
+          de: 10. Dezember 1796 · I. HA GR, Rep. 7 C, Nr. 1413, Dokument 4
+        why_en: Hoym to Goldbeck, Wrocław, 10 December 1796.
+        why_de: Hoym an Goldbeck, Breslau, 10. Dezember 1796.
       - links:
         - url: /documents/oe1bu9454/102/
           en: 6 March 1799 · HZAN Oe 1 Bü 9454, document 102
@@ -53974,6 +53981,14 @@ place:
         why_de: Mit M. Bernhard hat er vereinbart, dass er die Sache in Pszczew zustande bringen soll,
           die Güter auf den Namen des Fürsten bleiben und Leixner Kamionna übernehmen will, auf den Namen
           des Fürsten oder Triebenfelds.
+      - links:
+        - url: /documents/oe1bu9454/131/
+          en: 19 May 1804 · HZAN Oe 1 Bü 9454, document 131
+          de: 19. Mai 1804 · HZAN Oe 1 Bü 9454, Dokument 131
+        why_en: He means to return to Frankfurt an der Oder on the 20th, to conclude matters with Leixner
+          over Kamionna and to secure the funds needed for Koszęcin, the Prince's estate in Upper Silesia.
+        why_de: Er will am 20. nach Frankfurt zurück, mit Leixner wegen Kamionna abschließen und die für
+          Koszęcin nötigen Gelder sichern.
       - links:
         - url: /documents/oe1bu9454/135/
           en: 22 May 1804 · HZAN Oe 1 Bü 9454, document 135
@@ -62423,8 +62438,8 @@ place:
           Rthl zu, die er auf Koszęcin anrechnen wolle.
       - links:
         - url: /documents/oe1bu9454/236/
-          en: 11 July 1812 · HZAN Oe 1 Bü 9454, document 236
-          de: 11. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
+          en: 15 July 1812 · HZAN Oe 1 Bü 9454, document 236
+          de: 15. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 236
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Weigel
           has handed over to him all of his business with the Prince; once Triebenfeld has recovered,
           he is to travel with Weigel to the Prince.
@@ -63729,15 +63744,6 @@ place:
         why_de: Er will eilig nach Zagórów, hofft seine Mühle in Świniary für 6000 Rthl zu verkaufen und
           Rückstände von seinen Untertanen einzuziehen.
       - links:
-        - url: /documents/oe1bu9454/202/
-          en: 20 August 1810 · HZAN Oe 1 Bü 9454, document 202
-          de: 20. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
-          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
-          satisfied and put the whole affair in his hands.
-        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
-          ihm die ganze Sache überlassen hat.
-      - links:
         - url: /documents/oe1bu9454/186/
           en: 29 August 1810 · HZAN Oe 1 Bü 9454, document 186
           de: 29. August 1810 · HZAN Oe 1 Bü 9454, Dokument 186
@@ -63753,6 +63759,15 @@ place:
         why_de: Triebenfeld meldet, Weigel wolle die für Zagórów einzuhandelnden Güter (Knobelsdorffsche
           oder Poninskische) annehmen und dafür seine und Stössels Forderungen abrechnen; am 30. will
           er in Świniary konferieren.
+      - links:
+        - url: /documents/oe1bu9454/202/
+          en: 30 August 1810 · HZAN Oe 1 Bü 9454, document 202
+          de: 30. August 1810 · HZAN Oe 1 Bü 9454, Dokument 202
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells a friend
+          that old Weigel, one of the Prince's largest creditors, has visited him at Świniary, left well
+          satisfied and put the whole affair in his hands.
+        why_de: Der Schreiber meldet einem Freund, dass Vater Weigel nach einem Besuch zufrieden ist und
+          ihm die ganze Sache überlassen hat.
       - links:
         - url: /documents/oe1bu9454/203/
           en: 2 September 1810 · HZAN Oe 1 Bü 9454, document 203

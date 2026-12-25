@@ -1374,7 +1374,7 @@ kolonia-wrabczyn:
   span: ''
   letters: []
 konin:
-  docs: 108
+  docs: 109
   span: 1280–1936
   letters:
   - id: '6'
@@ -1881,6 +1881,11 @@ konin:
     uid: iiihamdaiiinr12765-4
     url: /documents/iiihamdaiiinr12765/4/
     unit_label: III. HA MdA, III Nr. 12765
+    n: 1
+  - id: '299'
+    uid: oe1bu9454-299
+    url: /documents/oe1bu9454/299/
+    unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '15'
     uid: iiihamdaiiinr12765-15
@@ -9031,7 +9036,7 @@ jena:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kamionno:
-  docs: 63
+  docs: 65
   span: 1784–1820
   letters:
   - id: '1'
@@ -9054,6 +9059,11 @@ kamionno:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 7
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '3'
     uid: oe1bu14525-3
     url: /documents/oe1bu14525/3/
@@ -9102,6 +9112,11 @@ kamionno:
   - id: '130'
     uid: oe1bu9454-130
     url: /documents/oe1bu9454/130/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '131'
+    uid: oe1bu9454-131
+    url: /documents/oe1bu9454/131/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '135'
@@ -12304,7 +12319,7 @@ posen:
     uid: oe1bu9454-299
     url: /documents/oe1bu9454/299/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 3
+    n: 2
   - id: '300'
     uid: oe1bu9454-300
     url: /documents/oe1bu9454/300/
@@ -14685,11 +14700,6 @@ schweinern:
     url: /documents/oe1bu9454/199/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
-  - id: '202'
-    uid: oe1bu9454-202
-    url: /documents/oe1bu9454/202/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
   - id: '186'
     uid: oe1bu9454-186
     url: /documents/oe1bu9454/186/
@@ -14700,6 +14710,11 @@ schweinern:
     url: /documents/oe1bu9454/201/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
+  - id: '202'
+    uid: oe1bu9454-202
+    url: /documents/oe1bu9454/202/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '203'
     uid: oe1bu9454-203
     url: /documents/oe1bu9454/203/

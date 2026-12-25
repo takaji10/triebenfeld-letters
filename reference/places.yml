@@ -339,7 +339,7 @@ places:
     kind: estate
     not_in:
     - app53640kalisztab21-1
-    match: Kamionn\w*|Kamienno\b|Kamiono\b|Komiono\b|(?<!\[)(?:Ka(?:e|eh|h)men\w*|Keemen\w*|Klemen\b)|(?<=Güter
+    match: Kamionn\w*|Kamienno\b|Kamiono\b|Komiono\b|(?<!\[)(?:Ka(?:e|eh|h)men\w*|Keemen\w*|Klemen\b|Kemen\b)|(?<=Güter
       )K[aä]men\b|(?<=und )Kamen\b|(?<=Was )Kämen\b|Kamener\b|Kemener\b|Kaedmener\b
     tier: Book-confirmed
     variants:

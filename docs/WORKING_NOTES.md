@@ -7444,3 +7444,11 @@ list the rows whose word occurs twice in the letter and anchor the wrong ones to
 containing "/" (the sums, "112/m") must not be split into alternatives; the answer key is letter and readings, not
 a line number, so editing the list does not move saved answers.
 
+## After a pass that changes names, compare the indexes (2026-12-25)
+
+Before committing the rebuild, compare `dataset/index/people.json` and `place_mentions.json` with HEAD, entity by
+entity (count and documents). A changed spelling can silently drop a tag: the editor's "Kemen" in letter 27 of
+Oe 1 Bü 9454 lost its link to Kamionna until the form was added to the place's `match`. Every gained or lost
+document should be explained by a reading that changed. `pipeline/review/uncanonical_names.py --unit <slug>`
+checks the English spellings.
+
