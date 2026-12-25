@@ -147,6 +147,24 @@ SETTLED.update({
 })
 
 
+# Draft pages, batch D2 (2026-12-25): the drafts of 23 December 1835, 19 January and May 1836
+SETTLED.update({
+    '0083_a2': [(27, 'de novo', 'de Novo')],
+    '0084_a1': [(12, '15t ', '15tn '), (21, '14t vor. Mts.', '14tn vor Mts.'), (31, 'che an', 'che an,'),
+                (34, '15t ', '15tn ')],
+    '0049_a2': [(10, '150000', '180000'), (44, 'betrl.', 'betrf.'), (51, '[Ftg.?]', '[Stz.?]'), (53, 'p.', 'p:'),
+                (60, '[ium?]', '[?]'), (61, '[Ent.?]', '[Jnb.?]')],
+    # 0050: short cross strokes delete "speziellen" and "sonst dazu geeignet erscheinen"; the margin note
+    # "solches gestatten" takes their place (lines 32-33 are dropped below)
+    '0050_a1': [(2, 'speziellen Verh\u00e4ltni\u00dfe sonst dazu', 'Verh\u00e4ltni\u00dfe solches gestatten,'),
+                (3, 'geeignet erscheinen, ', ''), (37, '[Gf.?]', '[Pf?].')],
+    '0043_a2': [(1, 'Hochwohlgebohren', 'Hochwohlgebohrn'), (16, '150000', '180000'), (24, 'dar\u00fcber', '\u00fcber'),
+                (39, 'Hochwohlgebohren', 'Hochwohlgebohrn'), (46, '[K\u00f6nigs?]', 'K\u00f6nigl.'), (60, '[Grf.?]', '[Jnb.?]')],
+    '0044_a1': [(29, 'Betreff', 'betreff')],
+    '0044_a2': [(11, 'berichtigt ', 'berichtiget '), (30, '[Gr.?] [23?]/12', '[Gr?]. 23/12'), (32, 'F. 23/12.', '[Pf?]. 23/12.')],
+})
+DROP.update({'0050_a1': [32, 33]})
+
 LATER = {
     # 0014 to 0032: the integrity check (2026-12-25)
     '0014_a2': [('[5853?]', '5853')],

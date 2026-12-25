@@ -35,6 +35,11 @@ The text stands as given until decided.
 | 0081_a1 | biger[n?] | Gläubiger | main text, "angesetzten Gläubiger[n]" |
 | 0081_a2 | Slawentzit[zsch?] | Slawentzitz | main text |
 | 0082_a2 | 27tn May 1818 | 27tn März | the day the negotiations broke off |
+| 0043_a2, 0049_a2 | 180000 | 150000 | the second figure has the shape of the 8 in the year date on the same page; both readers of 0049 and one of 0043 read a 5 |
+| 0050_a1 | die Verhältniße solches gestatten | die speziellen Verhältniße sonst dazu geeignet erscheinen | short cross strokes through words, taken as deletion; the margin note stands for them |
+| 0043_a2 | über welches | darüber welches | a stroke through "ob dar" seems to take the first letters of "darüber" |
+| 0044_a2 | Freih[rn?] v Altenstein | Freih. | the raised ending |
+| 0049_a2 | [Stz.?] / [Wd?] / [eventuell?] / [Jnb.?] | not read for certain | office notes in the margin; the last is a pencil note, also on 0043 |
 
 ## The spot sheet, answered 2026-12-23
 

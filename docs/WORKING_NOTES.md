@@ -7315,6 +7315,10 @@ corrected English (the editor asked, 2026-12-24).
 - To enlarge a word, take the pixel position on the column image as shown and crop that same file. The
   column images of a right-hand page and a left-hand page differ in width (1643 and 1833), so a box
   carried from one page to the next misses.
+- **In this clerk's hand 8 looks like a 5** (batch D2: both readers of 0049_a2 wrote 150000 for 180000).
+  Compare a doubtful figure with the 8 of the year date on the same page before settling a sum.
+- Short cross strokes through letters of successive words are a deletion, with the replacement in the margin
+  (0050_a1); one reader took them for blots and kept both versions.
 
 ## Settling a blind reading's differences (III. HA MdA 12368, 2026-12-25)
 

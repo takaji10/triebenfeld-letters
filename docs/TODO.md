@@ -21,10 +21,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: say when to go on with the draft pages** (`t1015-nr12368-integrity`, task). Six of the 39 draft pages (the ministry's letter to the consul Niederstetter of 4 May
-      1836) are transcribed. Claude goes on, a few pages at a time, each time at your
-      word; the spot sheet of the doubtful readings is still to be made. Say "continue
-      Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
+- [ ] **Nr. 12368: say when to go on with the draft pages** (`t1015-nr12368-integrity`, task). Thirteen of the 39 draft pages (the ministry's letters of 23 December 1835, 19 January
+      and 4 May 1836) are transcribed. Claude goes on, a few pages at a time, each time
+      at your word; the spot sheet of the doubtful readings is still to be made. Say
+      "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
 
 - [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
       1834 to May 1836) is being transcribed; your page splits are applied. Send the
