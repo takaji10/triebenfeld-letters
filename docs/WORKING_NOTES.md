@@ -7316,6 +7316,8 @@ corrected English (the editor asked, 2026-12-24).
 - To crop a word seen on a half-page image, cut it from the full page by the half image's own coordinates
   (scale page width / 1500; the second half starts 2150 px down); guessing page fractions for `zoom.py`
   misses again and again.
+- A page added a second time to a table of `intake/settle.py` silently replaces the first entry: extend
+  the entry that is there, and read the diff page by page against what was meant to change.
 - The scan folder's default in `intake/holding.py` named the other PC; it is now under the home folder of
   whoever runs it, and `NR12368_SCANS` still overrides it.
 

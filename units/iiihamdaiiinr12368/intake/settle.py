@@ -136,7 +136,6 @@ LATER = {
     # 0042 to 0052: the integrity check (2026-12-25)
     '0042_a2': [('No 90187.', 'No 90,187.'), ('und 32. Folus', 'und [32?]. Folus')],
     '0043_a1': [('in Hinsicht ihres', 'in Rücksicht ihres'), ('Orłowski.', '[Orłowski?].')],
-    '0045_a2': [('20000. Rthlr:', '20000. Rrthlr:'), ('N. 11 B pr 2', 'N. 11 B p d 2')],
     '0047_a2': [('4/16t', '4/[16?]t'), ('N. 166 B pr 7', 'N. 166 B p d 7')],
     '0052_a2': [('N. 3783 B pr 6', 'N. 3783 B p d 6')],
     '0005_a2': [('pr. 1e Januar', 'pr. 1[2?] Januar')],
@@ -144,7 +143,8 @@ LATER = {
     '0009_a2': [('[Niderstetter?]', 'Niderstetter'), ('Hochwohlgeboren.', 'Hochwohlgeborn.'),
                 ('Euer Hochwohlgeboren Schrei', 'Euer Hochwohlgeborn Schrei')],
     '0010_a2': [('Acten und w.', 'Acten und ev.')],
-    '0045_a2': [('[Altmann?]', 'Altmann')],
+    '0045_a2': [('[Altmann?]', 'Altmann'), ('20000. Rthlr:', '20000. Rrthlr:'),
+                ('N. 11 B pr 2', 'N. 11 B p d 2')],
     '0054_a2': [('[Ps.?] pr:', 'B. pr:'), ('[e. a.?] vol. III', 'e. a. vol. III'),
                 ('[Miaczinska?] — [?]', 'Miączinska — [Interess:?] Polen: 23.')],
     '0057_a2': [('[873?]', '873')],
