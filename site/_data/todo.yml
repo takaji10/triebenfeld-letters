@@ -27,19 +27,19 @@ groups:
 - name: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
   items:
   - id: t1015-nr12368-integrity
-    title: 'Nr. 12368: say when to go on with the draft pages'
+    title: 'Nr. 12368: say when to make the spot sheet of doubtful readings'
     kind: task
-    text: Thirty-three of the 39 draft pages (the ministry's letters of October and December 1835, 19
-      January and 4 May 1836) are transcribed. Claude goes on, a few pages at a time, each time at your
-      word; the spot sheet of the doubtful readings is still to be made. Say "continue Nr. 12368"; the
-      steps are in docs/NR12368_PLAN.md.
+    text: All the pages of the file are transcribed, the 39 draft pages among them, and the differences
+      of the integrity check are settled. Next is one spot sheet of the doubtful readings for you to rule
+      on; Claude makes and serves it at your word. Say "make the Nr. 12368 spot sheet"; the steps are
+      in docs/NR12368_PLAN.md.
     points: []
     options: []
     links: []
     nc: ''
     note: ''
     editor_note: ''
-    h: 023a82f2
+    h: c203f416
   - id: t1013-nr12368-page-splits
     title: 'Nr. 12368: send the unit''s metadata'
     kind: task

@@ -234,8 +234,8 @@ German follows the editor's English layout").
   **74 pages transcribed: every clean copy and the cover** (2026-12-23). The spot sheet is answered
   and applied, and the editor approved 18 documents (the plan). Then the editor ruled that **the 39
   draft pages are transcribed too** (they are the ministry's own letters; no clean copy of them is
-  in the file), in small batches from the end, each on the editor's word to continue. **First settle
-  the 204 differences of the integrity check** (the plan, "Integrity check"); waiting on the
+  in the file). **All are transcribed and the 204 differences of the integrity check are settled**
+  (2026-12-25). Next: a spot sheet of the doubtful readings, at the editor's word; waiting on the
   editor's metadata. Plan: `docs/NR12368_PLAN.md`.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug

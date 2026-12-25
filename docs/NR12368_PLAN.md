@@ -121,7 +121,7 @@ most three pages** (with six, both readers of D1 ran past their image budget).
 | D2 | 0083_a2, 0084_a1, 0049_a2, 0050_a1, 0043_a2-0044_a2 | transcribed 2026-12-25 |
 | D3 | 0035_a2-0040_a2 (the drafts of 5 December 1835 to Lottum and Altenstein) | transcribed 2026-12-25 |
 | D4 | 0025_a2-0027_a2, 0033_a2-0035_a1 (the drafts of October and December 1835 on the Lichnowsky claim) | transcribed 2026-12-25 |
-| D5 | the rest, 0006_a2 to 0022_a1 | |
+| D5 | the rest, 0006_a2 to 0022_a1 | transcribed 2026-12-25 |
 
 Draft pages are read from coded images (`intake/draft_seal.py make`: image 1 the margin, 2 to 6 the writing
 column), two readers, three pages each; `draft_seal.py take` rejects a reading whose codes are wrong and

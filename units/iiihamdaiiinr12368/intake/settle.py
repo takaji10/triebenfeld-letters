@@ -206,6 +206,21 @@ SETTLED.update({
                 (28, 'er und', 'er ud')],
 })
 
+# Draft pages, batch D5 (2026-12-25): the last six, 0006_a2 to 0022_a1
+SETTLED.update({
+    '0006_a2': [(34, '[mdg?]/[1?]:', '[md H?]:'), (41, '[H\u2026?]', '[\u2026?]'), (42, '& folg.', '& [jung?].'),
+                (46, '[Im III/7?]', '[En?] III/7')],
+    '0016_a2': [(1, '11ten September 1831', '11sten September 1834'), (44, 'ferzert?', 'Herz[\u2026?]'),
+                (45, '[wersch.?] [Lin?] d.', 'warsch. [Liq?]. S.')],
+    '0017_a1': [(15, 'Wunsche', 'W\u00fcnsche[n?]')],
+    '0017_a2': [(3, 'neralKonsuls', 'neralConsuls')],
+    '0021_a2': [(11, 'GeneralKonsul', 'GeneralConsul'), (15, '[?]', '[jen?]'), (19, 'in der in', 'in der, in'),
+                (36, '[Ft?]', '[Jkt?]'), (51, 'vorgeleg[t?]', 'vorgelegt')],
+    '0022_a1': [(15, '[Kn?]', '[En?]')],
+})
+# the cross strokes under a finished draft and a single paraph stroke are not words
+DROP.update({'0006_a2': [47], '0017_a1': [9]})
+
 LATER = {
     # 0014 to 0032: the integrity check (2026-12-25)
     '0014_a2': [('[5853?]', '5853')],

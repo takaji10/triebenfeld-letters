@@ -7495,3 +7495,6 @@ checks the English spellings.
   transcript. Readers share the scratchpad, so tell each to use file names with its own prefix (batch D4:
   one reader's crop came back showing another's page).
 - `intake/settle.py` opens a page file before checking its changes, so a wrong line number leaves that file empty, and `python settle.py | tail` hides the failure from a following `&& git commit`. Use `set -o pipefail`, and run `find transcriptions -empty` before committing (batch D4: 0035_a1 was committed empty, then written).
+- A quickly written 4 in this office hand looks like a 1: both readers took the year of the draft on
+  0016_a2 as 1831 (one corrected to 183[4?]). Enlarged, the crossbar shows, and the sister draft of the
+  same day (to Lichnowsky) and the later reference to it settle 1834 (batch D5).

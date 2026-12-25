@@ -48,6 +48,11 @@ The text stands as given until decided.
 | 0033_a2 | [darinen?]; paraphs [Rlch?], [IB?], d 10 [?] | line 10, margin | |
 | 0034_a1 | [worden?] after vorgelegt is inked over and may be struck | line 8 | |
 | 0034_a2 | [frag.?] inserted after Forderung; [g…?] a blotted word after Warschau, possibly struck | lines 7, 21 | |
+| 0006_a2 | [md H?]: ; […?] Stelle ; [ß?] 263, & [jung?]. ; [Polen?] 23 ; [En?] III/7 | margin notes, the archive's pencil note and an initial | |
+| 0016_a2 | Herz[…?] / warsch. [Liq?]. S. | the office's filing note in the margin | |
+| 0017_a1 | Wünsche[n?] | an ink blot covers the end of the word | |
+| 0021_a2 | [jen?] ; md: [Jkt?]: ; one diagonal stroke crosses "K. d. S." and "Herz." in the filing note, which is kept | line 15 and the margin | |
+| 0022_a1 | [En?] 28/11 | an initial with a date | |
 | 0036_a2 | [Verlaufes?] | Verlaufes | written small over the struck "Ganges" |
 | 0036_a2 | fiat [Adjung.?] [wp?]. dr | fiat A… jung. | the office note in the margin |
 | 0036_a2, 0037_a2 | (red crayon brackets) | | they enclose the passage that the copyist is told on 0039_a2 to insert into the letter to Altenstein; the draft does not write it out again |
