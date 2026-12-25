@@ -7320,6 +7320,9 @@ corrected English (the editor asked, 2026-12-24).
   the entry that is there, and read the diff page by page against what was meant to change.
 - The scan folder's default in `intake/holding.py` named the other PC; it is now under the home folder of
   whoever runs it, and `NR12368_SCANS` still overrides it.
+- **Take each batch's pages from the list of differences itself, never from the pages already in hand.** Page
+  0054 (6 differences) fell out of batch 3, and the running total was wrong by 6 until the pages were
+  recounted from `intake/sealed_differences.txt` (2026-12-25).
 
 ## The editor's photographs and the site's design (2026-12-24)
 
