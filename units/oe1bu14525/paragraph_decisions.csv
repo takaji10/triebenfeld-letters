@@ -29,7 +29,7 @@
 2,239,break,high,short_line,0.67,28,42,czyn eingetragen worden ist.,Außer vorstehenden Posten ist auf dem
 2,250,break,high,short_line,0.46,9,20,ertheilt.,Urkundlich unter der Königlichen Südpreußischen
 2,254,break,high,short_line,0.51,10,20,July 1800.,Reuß[?]
-2,255,run,review,short_line,0.36,7,20,Reuß[?],Von Dangelin[?]
+2,255,break,held,short_line,0.36,7,20,Reuß[?],Von Dangelin[?]
 2,257,break,held,short_line,0.41,8,20,Reg Rath,Hypothequen-Schein
 2,259,run,held,short_line,0.15,3,20,Für,seiner Durchlaucht des regierenden Fürsten
 2,264,run,held,short_line,0.41,8,20,Schlegel,Canzley Director
@@ -44,7 +44,7 @@
 3,347,run,held,short_line+column,0.51,19,37,"Schenkungs-Urkunde,",für den
 3,348,run,held,short_line,0.19,7,37,für den,"Regierenden Fürsten Hohenlohe, Ingel¬"
 3,357,break,high,short_line,0.54,20,37,Zubehör in Cujavien.,Die gleichlautende Uebereinstimmung vorstehender A
-3,363,break,high,short_line+column,0.19,7,37,Richter,Gouvernements Audit[or]
+3,363,run,held,short_line+column,0.19,7,37,Richter,Gouvernements Audit[or]
 4,368,break,high,short_line,0.49,22,45,König zu Preussen. pp.,"Urkunden, und erklären vermittelst dieses Unsers"
 4,399,break,high,short_line,0.31,14,45,zu übereignen.,"Wir thun auch solches hiermit, und in Kraft dieses"
 4,446,break,high,short_line,0.51,22,43,licher harter Ahndung.,Des zu Urkund haben Wir gegenwärtig
@@ -268,7 +268,7 @@
 20,2426,break,high,short_line+column,0.2,9,45,Meuser[?],An
 20,2427,run,held,short_line+column,0.04,2,45,An,Den fuerstlich Hohenlohschen
 20,2428,run,held,short_line+column,0.62,28,45,Den fuerstlich Hohenlohschen,Bau und Oeconomie Rath
-21,2433,run,review,short_line,0.43,15,35,Wyciąg Urzędowy,Das in der Provinz Süd Preußen (teraz zas
+21,2433,break,held,short_line,0.43,15,35,Wyciąg Urzędowy,Das in der Provinz Süd Preußen (teraz zas
 21,2436,run,review,short_line+column,0.54,19,35,ner Kreise belegene,Stadt Zagorowo
 21,2437,run,held,short_line,0.4,14,35,Stadt Zagorowo,hat der regierende Fürst zu Hohenlohe
 21,2447,break,high,rubric+short_line,0.66,23,35,Darauf sind eingetragen,I. Onera perpetua und Einschränkun¬
