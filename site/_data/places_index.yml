@@ -822,8 +822,8 @@ tier1:
 - slug: posada
   name: Posada
   name_de: Posada
-  kind_en: Place
-  kind_de: Ort
+  kind_en: Field
+  kind_de: Flur
   german: ''
   historical: true
 - slug: potaszniki

@@ -2,8 +2,8 @@ slug: posada
 heading: Posada
 register: null
 status: historical
-kind: null
-kind_text: null
+kind: field
+kind_text: Field
 location:
   text: null
   relation: null
@@ -31,5 +31,4 @@ footnotes:
     link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448
     status: linked
   note: null
-review:
-- 'kind: no kind word in the entry (it begins "Location unknown.")'
+review: []

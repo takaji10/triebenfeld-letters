@@ -7520,3 +7520,8 @@ Two blind readers given a word cut close agreed on "weigern" where the sentence 
 told the editor it was confirmed before reading the sentence. For a word in running text give the readers the
 whole sentence, and read it oneself before reporting anything. A blind reading is good evidence against a wrong
 signature (all three excluded "Renk", "Diener", "Münling"), weaker for which name it is.
+
+## When a ruling answers a to-do item, close it then (2026-12-26, t966)
+
+The rulings of 2026-12-17 on place types answered t966, which stayed open for nine days with old counts until
+the editor asked whether anything was left. After a ruling, search reference/todo.yml for the item it answers.

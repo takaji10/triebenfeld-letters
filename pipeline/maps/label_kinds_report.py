@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).parent))
 
 # As in label_page.py and import_labels.py.
-KIND2SHOWS = {'cemetery': 'cemetery', 'mill': 'mill', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'hamlet',
+KIND2SHOWS = {'cemetery': 'cemetery', 'mill': 'mill', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'settlement',
               'isolated-dwellings': 'hamlet', 'oleder-settlement': 'oleder-settlement', 'folwark': 'folwark',
               'tavern': 'tavern', 'school': 'school', 'water-mill': 'mill', 'windmill': 'mill', 'windmills': 'mill', 'forest': 'forest',
               'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'hill',
@@ -166,7 +166,7 @@ document.getElementById("copy").onclick=()=>{const t=document.getElementById("ou
     h = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
          '<title>Label types against the gazetteer</title>', f'<style>{css}</style>',
          '<h1>Map label types against the gazetteer</h1>',
-         f'<p>The label list has no separate type for settlements or isolated dwellings (it counts both as hamlet), so those groups also ask whether to add them. '
+         f'<p>The label list has no separate type for isolated dwellings (it counts them as hamlet), so those groups also ask whether to add them. '
          f'<b>{len(rows)} labels</b> differ from the gazetteer’s kind, in '
          f'{len(pairs)} groups below, and <b>{len(odd)} gazetteer entries</b> have a kind that is missing or looks wrong. '
          'Nothing is changed in your gazetteer or your labels without your answer. Answers save in this browser as you go; '
