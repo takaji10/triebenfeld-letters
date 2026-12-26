@@ -4,6 +4,12 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-26: Oe 1 Bü 14525, the spot sheet of doubtful readings
+
+The editor answered it; Claude and two blind readers read the signatures they could not settle. 18 lines of the
+transcription changed and the English follows. Signatures now read "Reuß", "Dangelin", "Quinny", "Schmekel" and
+"Schmalen", all still marked doubtful. Details: the holding's `notes.md`.
+
 ## 2026-12-25: III. HA MdA, III. Nr. 12368 added and published
 
 The third volume of the Miączyńska claim file, 1834-1836: 30 documents on 119 page parts, with English, summaries in

@@ -22,21 +22,6 @@ items:
     label: Studzianka
   nc: ''
   audit_note: ''
-- id: t1012-oe1bu14525-doubtful-readings
-  group: Oe 1 Bü 14525 - doubtful readings (2026-12-23)
-  title: 'Oe 1 Bü 14525: answer the spot sheet of doubtful readings'
-  kind: task
-  text: 'The check of the royal grants to Prince Hohenlohe-Ingelfingen against the scans left 41 words in
-    doubt, most of them signatures and names. The spot sheet shows each word on its page with the possible
-    readings. Answer on the sheet, press Export answers there, and hand over the file; then mark this item
-    done. Until then the words stand as transcribed.'
-  options: []
-  links:
-  - type: sheet
-    slug: oe1bu14525
-    label: The spot sheet
-  nc: ''
-  audit_note: ''
 - id: t1016-oe1bu9454-scan-check-rest
   group: The holdings (found 2026-12-01)
   title: Rule on the doubtful readings of Oe 1 Bü 9454
@@ -637,6 +622,12 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1012-oe1bu14525-doubtful-readings
+  title: 'Oe 1 Bü 14525: answer the spot sheet of doubtful readings'
+  date: '2026-12-26'
+  answer: Answered
+  note: The answers are in the text and the English. The words still in doubt, mostly signatures, stay marked;
+    the holding's notes list them.
 - id: t1013-nr12368-page-splits
   title: 'Nr. 12368: say whether to publish'
   date: '2026-12-25'

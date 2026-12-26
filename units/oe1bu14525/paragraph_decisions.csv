@@ -28,8 +28,8 @@
 2,230,break,high,rubric+short_line,0.46,19,42,eingetragen worden.,"2., Eine Protestation pro salvando iure et"
 2,239,break,high,short_line,0.67,28,42,czyn eingetragen worden ist.,Außer vorstehenden Posten ist auf dem
 2,250,break,high,short_line,0.46,9,20,ertheilt.,Urkundlich unter der Königlichen Südpreußischen
-2,254,break,high,short_line,0.51,10,20,July 1800.,Renk[?]
-2,255,break,held,short_line,0.36,7,20,Renk[?],Von Rangeler[?]
+2,254,break,high,short_line,0.51,10,20,July 1800.,Reuß[?]
+2,255,run,review,short_line,0.36,7,20,Reuß[?],Von Dangelin[?]
 2,257,break,held,short_line,0.41,8,20,Reg Rath,Hypothequen-Schein
 2,259,run,held,short_line,0.15,3,20,Für,seiner Durchlaucht des regierenden Fürsten
 2,264,run,held,short_line,0.41,8,20,Schlegel,Canzley Director
@@ -44,7 +44,7 @@
 3,347,run,held,short_line+column,0.51,19,37,"Schenkungs-Urkunde,",für den
 3,348,run,held,short_line,0.19,7,37,für den,"Regierenden Fürsten Hohenlohe, Ingel¬"
 3,357,break,high,short_line,0.54,20,37,Zubehör in Cujavien.,Die gleichlautende Uebereinstimmung vorstehender A
-3,363,run,held,short_line+column,0.19,7,37,Richter,Gouvernements Audit[or?]
+3,363,break,high,short_line+column,0.19,7,37,Richter,Gouvernements Audit[or]
 4,368,break,high,short_line,0.49,22,45,König zu Preussen. pp.,"Urkunden, und erklären vermittelst dieses Unsers"
 4,399,break,high,short_line,0.31,14,45,zu übereignen.,"Wir thun auch solches hiermit, und in Kraft dieses"
 4,446,break,high,short_line,0.51,22,43,licher harter Ahndung.,Des zu Urkund haben Wir gegenwärtig
@@ -101,7 +101,7 @@
 7,803,break,high,short_line,0.55,17,31,Pertinenz=Stücke.,Urkundlich ist diese beglaubte Abschrift Be¬
 7,814,break,high,short_line+column,0.26,7,27,(L. S.),Schultz
 7,815,break,held,short_line,0.26,7,27,Schultz,Titulus possessionis von
-7,825,run,held,short_line+column,0.15,4,27,Beda,Ingrossator.
+7,825,run,held,short_line+column,0.15,4,27,Meda,Ingrossator.
 7,826,break,high,short_line,0.44,12,27,Ingrossator.,Schleyer
 7,827,break,held,short_line,0.3,8,27,Schleyer,Das in der Provinz Süd-Preußen und
 7,831,run,held,short_line+column,0.1,4,40,Guth,Swięcia wozu das Vorwerk
@@ -268,7 +268,7 @@
 20,2426,break,high,short_line+column,0.2,9,45,Meuser[?],An
 20,2427,run,held,short_line+column,0.04,2,45,An,Den fuerstlich Hohenlohschen
 20,2428,run,held,short_line+column,0.62,28,45,Den fuerstlich Hohenlohschen,Bau und Oeconomie Rath
-21,2433,break,held,short_line,0.43,15,35,Wyciąg Urzędowy,[Das?] in der Provinz Süd Preußen (teraz zas
+21,2433,run,review,short_line,0.43,15,35,Wyciąg Urzędowy,Das in der Provinz Süd Preußen (teraz zas
 21,2436,run,review,short_line+column,0.54,19,35,ner Kreise belegene,Stadt Zagorowo
 21,2437,run,held,short_line,0.4,14,35,Stadt Zagorowo,hat der regierende Fürst zu Hohenlohe
 21,2447,break,high,rubric+short_line,0.66,23,35,Darauf sind eingetragen,I. Onera perpetua und Einschränkun¬
@@ -400,7 +400,7 @@
 23,3200,break,held,short_line,0.37,10,27,May 180[?],Gerichtliche Ausfer[...]
 23,3205,break,held,short_line+column,0.44,12,27,Stempel 6 gg,Cop. 2 rtlr
 23,3206,break,held,short_line+column,0.41,11,27,Cop. 2 rtlr,Schlegel
-24,3214,run,held,short_line,0.41,9,22,in Sub[?],wegen Verlautbarung des Erbpacht Contracts
+24,3214,run,held,short_line,0.27,6,22,in Sub,wegen Verlautbarung des Erbpacht Contracts
 24,3216,run,held,short_line,0.18,4,22,über,Batkowo u. Slupi
 25,3225,run,review,short_line+column,0.62,15,24,Dem Dorfe Stoki,Dem Dorfe Lowin
 25,3226,run,held,short_line+column,0.62,15,24,Dem Dorfe Lowin,Dem Dorfe Głażewo
@@ -492,7 +492,7 @@
 34,3691,run,held,short_line+column,0.04,2,52,An,den Fürstl. Hohenlohschen Bau und
 34,3693,run,held,short_line+column,0.4,21,52,Oeconomie Rath Glenck,zu Breslau
 35,3706,break,high,short_line,0.58,24,42,Euch mit Gnaden gewogen.,Posen den 20 Februar 1802
-35,3709,break,high,short_line+column,0.24,10,42,Münling[?],An
+35,3709,break,high,short_line+column,0.27,11,42,Schmalen[?],An
 35,3710,run,held,short_line,0.05,2,42,An,den Fürstlich Hohenlohischen Bau
 36,3717,break,high,short_line,0.6,31,52,allergnädigster König und Herr!,Schon vor geraumer Zeit hat eine Königliche Regierung zu
 36,3732,break,held,short_line+column,0.27,14,52,ster Ehrfurcht,Euer Königlichen Majestät
@@ -548,8 +548,8 @@
 42,4073,run,held,short_line+column,0.04,2,46,An,des Fürsten von Hohen¬
 42,4075,run,held,short_line+column,0.35,16,46,lohe Ingelfingen,p: C. Lucas alhier.
 43,4079,break,held,short_line+column,0.11,5,47,Copia,pr. d. 9ten Januar 1799
-43,4099,break,high,short_line+column,0.23,11,47,Danckelmann,Enge[r?]
-43,4100,break,high,short_line+column,0.17,8,47,Enge[r?],An
+43,4099,break,high,short_line+column,0.23,11,47,Danckelmann,Enger
+43,4100,break,high,short_line+column,0.11,5,47,Enger,An
 43,4101,run,held,short_line+column,0.04,2,47,An,des Fürsten von Hohenlohe
 44,4106,break,high,short_line,0.48,20,42,pr. d. 20t Febr. 99.,von Gottes Gnaden Friedrich Wilhelm Koenig
 44,4108,break,high,short_line,0.4,17,42,von Preußen p. p.,Unsere Königliche Gnade und geneigten Willen
@@ -557,5 +557,5 @@
 44,4128,break,high,short_line,0.12,5,42,1799.,Danckelmann[?]
 44,4129,break,high,short_line+column,0.33,14,42,Danckelmann[?],An
 44,4130,run,held,short_line+column,0.05,2,42,An,des Fürsten von Hohenlohe
-44,4132,break,high,short_line+column,0.45,19,42,Ingelfingen Liebden,Enge[r?]
+44,4132,break,high,short_line+column,0.45,19,42,Ingelfingen Liebden,Enger
 38,3784,run,held,hand,0,0,0,Posen den 25. Januar,1802

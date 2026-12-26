@@ -7514,3 +7514,9 @@ checks the English spellings.
 - **Never run `make_scan_derivatives.py --prune`** on a machine that lacks other holdings' page images: it deleted
   17 tracked web images of another holding (restored with git checkout).
 
+## Blind readers on doubtful words: show the sentence (2026-12-26, Oe 1 Bü 14525)
+
+Two blind readers given a word cut close agreed on "weigern" where the sentence asks for "ereignen", and Claude
+told the editor it was confirmed before reading the sentence. For a word in running text give the readers the
+whole sentence, and read it oneself before reporting anything. A blind reading is good evidence against a wrong
+signature (all three excluded "Renk", "Diener", "Münling"), weaker for which name it is.

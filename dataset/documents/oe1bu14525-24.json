@@ -22,7 +22,7 @@
  "recipient": "",
  "line_start": 3207,
  "line_end": 3216,
- "uncertainty_count": 3,
+ "uncertainty_count": 1,
  "has_damage": 0,
  "rough_transcription": 0,
  "language": "de",
@@ -34,8 +34,8 @@
  "is_missing": 0,
  "n_lines": 8,
  "n_pages": 1,
- "text": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
- "text_reading": "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
+ "text": "Supplet zu inliegender\nVollmacht des v. Zurski\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+ "text_reading": "Supplet zu inliegender Vollmacht des v. Zurski [?] Justitzraths Melzer vom 18ten April 1803 in Sub wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
  "pages": [
   {
    "page": 1,
@@ -43,11 +43,11 @@
    "line_start": 3209,
    "line_end": 3216,
    "n_lines": 8,
-   "diplomatic": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
-   "transcription": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
-   "reading": "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
+   "diplomatic": "Supplet zu inliegender\nVollmacht des v. Zurski\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+   "transcription": "Supplet zu inliegender\nVollmacht des v. Zurski\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+   "reading": "Supplet zu inliegender Vollmacht des v. Zurski [?] Justitzraths Melzer vom 18ten April 1803 in Sub wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
    "paragraphs": [
-    "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"
+    "Supplet zu inliegender Vollmacht des v. Zurski [?] Justitzraths Melzer vom 18ten April 1803 in Sub wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"
    ],
    "sideways_lines": [],
    "sideways_paragraphs": [],

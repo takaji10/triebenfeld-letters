@@ -1174,3 +1174,15 @@ corrections:
 - {pad: oe1bu14525-016, page: 2, find: "ever had, enjoyed", replace: "held, enjoyed", why: "inne gehabt"}
 - {pad: oe1bu14525-017, page: 7, find: "[uncertain: possession]", replace: "possession", why: "Besitz der Dörffer Betschen: read without doubt"}
 - {pad: oe1bu14525-041, page: 1, find: "most conscientiously ordered", replace: "most strictly ordered", why: "gemessenst verfügt (was read gewissenst)"}
+# Oe 1 Bü 14525, the editor's spot sheet of 2026-12-26.
+- {pad: oe1bu14525-002, page: 3, find: "Renk[illegible]", replace: "Reuß [uncertain]", why: "signature read again"}
+- {pad: oe1bu14525-002, page: 3, find: "Von Rangeler[uncertain: Rangeler]", replace: "Von Dangelin [uncertain]", why: "signature read again"}
+- {pad: oe1bu14525-003, page: 3, find: "Government Audit[uncertain: or]", replace: "Government Audit[or]", why: "editor, spot sheet"}
+- {pad: oe1bu14525-007, page: 7, find: "Beda, Ingrossator.", replace: "Meda, Ingrossator.", why: "editor, spot sheet: Meda"}
+- {pad: oe1bu14525-014, page: 1, find: "Carl Anton Diener [uncertain]", replace: "Carl Anton Quinny [uncertain]", why: "signature read again"}
+- {pad: oe1bu14525-014, page: 1, find: "Joh. Jacob Schmerck", replace: "Joh. Jacob Schmekel [uncertain]", why: "signature read again"}
+- {pad: oe1bu14525-024, page: 1, find: "von Zurski [uncertain: Zurski]", replace: "von Zurski", why: "editor, spot sheet"}
+- {pad: oe1bu14525-024, page: 1, find: "in Sub [uncertain: Sub]", replace: "in Sub", why: "editor, spot sheet"}
+- {pad: oe1bu14525-035, page: 1, find: "Münling[uncertain: Münling]", replace: "Schmalen [uncertain]", why: "signature read again"}
+- {pad: oe1bu14525-043, page: 1, find: "Enge[uncertain: r]", replace: "Enger", why: "signature read again"}
+- {pad: oe1bu14525-044, page: 1, find: "Enge[uncertain: r]", replace: "Enger", why: "signature read again"}

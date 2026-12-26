@@ -370,3 +370,18 @@ cited for the three dates of the 1797 grant (discrepancies.yml), Kamionna's form
 estates of documents 5 and 18 (rulings.yml), and the holding's description, which called a certified copy the
 original grant. The German summaries and pages were not changed (the editor, the same day: "skip the German"):
 those of 24, 38 and 41 and the German holding page still say what the English said before.
+
+**The spot sheet answered** (the editor, 2026-12-26). The editor confirmed or corrected the words they could
+read and left 22 rows unsure, most of them signatures; the 40 unsure or changed places are in
+`transcription_decisions.csv` where the text changed. Editor: "Meda" (document 7, line 824; on 2026-09-15 it
+had been standardised to "Beda", and the other signatures of the registrar stay "Beda"), "Kemen", "und
+erklären", "Das", "pro residuo" (only line 2541; "prae residuo" stands at three other places), "Titulis".
+The unsure ones were read again on larger cuts by Claude and two blind Sonnet readers. Changed on their
+reading, still marked doubtful where they are: "Renk" is "Reuß"; "Rangeler" is "Dangelin" (initial D or V
+or W; the flourish before it may be "Frey" rather than "Von"); "Diener" is "Quinny" (or Zinny, Zimny);
+"Schmerck" is "Schmekel"; "Münling" is "Schmalen" (the ending is not read). Marks removed: "Enger"
+(documents 43 and 44) and "Sie an Competentz" (41). Left as they were: "Meuser" (the two readers lean to
+"Meeser"), "Danckelmann" in document 44 (the two readers, who saw only the signature, read "Raumer"; document
+43, the same order, has "Danckelmann" clearly), "ereignen" in 41 (the readers, without the sentence, read
+"weigern"; "dieser ... sich ereignen" refers back to "kein Fall"), "strum" (38), "alterirt", "Ek", "Grü",
+"v Braunschweig", "19ten" (9), "180[?]".

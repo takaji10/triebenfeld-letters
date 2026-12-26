@@ -284,13 +284,13 @@
   name: "Beda"
   heading: "Beda"
   heading_de: "Beda"
-  count: 6
+  count: 5
   docs: 5
   eras: ["hohenlohe"]
   bio: "Registrar of the mortgage books at the South Prussian Government in Kalisz, who signed entries for the Prince's estates of Szetlewek, Swięcia and Zagórów between 1799 and 1805."
   bio_de: "Ingrossator der Hypothekenbücher bei der südpreußischen Regierung in Kalisch, der zwischen 1799 und 1805 Eintragungen für die Güter Szetlewek, Swięcia und Zagórów des Fürsten unterschrieb."
   span: "1799–1805"
-  letters: [{id: "2", uid: "oe1bu14525-2", url: "/documents/oe1bu14525/2/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "1", uid: "oe1bu14525-1", url: "/documents/oe1bu14525/1/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "7", uid: "oe1bu14525-7", url: "/documents/oe1bu14525/7/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "2", uid: "iharep162nr295-2", url: "/documents/iharep162nr295/2/", unit_label: "I. HA Rep. 162, Nr. 295", n: 1}, {id: "3", uid: "iharep162nr295-3", url: "/documents/iharep162nr295/3/", unit_label: "I. HA Rep. 162, Nr. 295", n: 1}]
+  letters: [{id: "2", uid: "oe1bu14525-2", url: "/documents/oe1bu14525/2/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "1", uid: "oe1bu14525-1", url: "/documents/oe1bu14525/1/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "7", uid: "oe1bu14525-7", url: "/documents/oe1bu14525/7/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "2", uid: "iharep162nr295-2", url: "/documents/iharep162nr295/2/", unit_label: "I. HA Rep. 162, Nr. 295", n: 1}, {id: "3", uid: "iharep162nr295-3", url: "/documents/iharep162nr295/3/", unit_label: "I. HA Rep. 162, Nr. 295", n: 1}]
 - slug: "beguelin"
   name: "Beguelin"
   heading: "Beguelin, Heinrich von"
