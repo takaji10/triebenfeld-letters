@@ -37,7 +37,7 @@ sw.35437 Teki Dworzaczka, Regesty: Księgi grodzkie pyzdrskie, cz. 1: 2152 (Nr 1
 <div class="lit-en" lang="en" markdown="1">
 
 ## Nr 137 (1614)
-sw.35437 Teki Dworzaczka, Regests: Księgi grodzkie pyzdrskie (the castellany court books of Pyzdry), part 1: 2152 (Nr 137) 1614: Stanisław Trąmpczyński, son of Wojciech Otha Trąmpczyński, gives Jan Słonecki, son of Marcin, an undertaking that after his marriage to Anna Słonecka, Jan's daughter, born of Elżbieta Chwalibowska, the daughter of the late Stanisław Chwalibowski, pantler of Kalisz, he will secure to her on half his estates 7,000 zł of dowry and as much again of dower (f. 255)
+sw.35437 Teki Dworzaczka, Regests: Księgi grodzkie pyzdrskie (the castellany court books of Pyzdry), part 1: 2152 (Nr 137) 1614: Stanisław Trąmpczyński, son of the late Wojciech Otha Trąmpczyński, gives Jan Słonecki, son of the late Marcin, an undertaking that after his marriage to Anna Słonecka, Jan's daughter, born of Elżbieta Chwalibowska, the daughter of the late Stanisław Chwalibowski, pantler of Kalisz, he will secure to her on half his estates 7,000 zł of dowry and as much again of dower (f. 255)
 
 </div>
 </section>
@@ -56,7 +56,7 @@ Stanisł. Otta Trąmpczyński wsie: Trąmpczyn, Nowawieś, Łazy, Ossiny p. kon.
 ## Nr. 1420 (1642)
 Castellany and land courts > Poznań > Resignations > 17th century > Part 1  
 10285 (Nr. 1420) 1642  
-Stanisław Otta Trąmpczyński [makes over] the villages Trąmpczyn, Nowawieś, Łazy and Ossiny, in the district of Konin, to Maciej Debrzyński, son of Wojciech D[ebrzyński], for 20,000 złp., wyd. [wyderkaf, a sale the seller may redeem] (f. 1174). Anna of Słonczyce, his wife, acknowledged [it].
+Stanisław Otta Trąmpczyński [makes over] the villages Trąmpczyn, Nowawieś, Łazy and Ossiny, in the district of Konin, to Maciej Debrzyński, son of the late Wojciech D[ebrzyński], for 20,000 złp., wyd. [wyderkaf, a sale the seller may redeem] (f. 1174). Anna of Słonczyce, his wife, acknowledged [it].
 
 </div>
 </section>
@@ -75,7 +75,7 @@ Anna Bojanowska, c. o. Mikoł., ż. Władysława Trąmpczyńskiego w tow. Stefan
 ## Nr. 1425 (1663)
 Castellany and land courts > Poznań > Resignations > 17th century > Part 1  
 415 (Nr. 1425) 1663  
-Anna Bojanowska, daughter of Mikołaj, wife of Władysław Trąmpczyński, together with Stefan and Samuel, her paternal cousins, the B[ojanowski]s, sold Baworówko in the district of Poznań for 15,000 złp. to Krzysztof Kierski (f. 83); and Władysław T[rąmpczyński] recorded her dowry on half of the estates Trąmpczyn, Łazy, Osiny and the mill Drzazgi, in the voivodeship of Kalisz, to the sum of 15,000 złp. (f. 86)
+Anna Bojanowska, daughter of the late Mikołaj, wife of Władysław Trąmpczyński, together with Stefan and Samuel, her paternal cousins, the B[ojanowski]s, sold Baworówko in the district of Poznań for 15,000 złp. to Krzysztof Kierski (f. 83); and Władysław T[rąmpczyński] recorded her dowry on half of the estates Trąmpczyn, Łazy, Osiny and the mill Drzazgi, in the voivodeship of Kalisz, to the sum of 15,000 złp. (f. 86)
 
 </div>
 </section>
@@ -94,7 +94,7 @@ Jan Trąmpczyński, s. o. Władysława Tr., na 1/2 dóbr ż. Teresie Prusimskiej
 ## Nr. 1123 IV (1692)
 Castellany and land courts > Poznań > Inscriptions > 17th/18th century  
 14143 (Nr. 1123 IV) 1692  
-Jan Trąmpczyński, son of Władysław Tr[ąmpczyński], records to his wife Teresa Prusimska, daughter of Jan of Kolno Br. [so printed; the decree of 1775 names him Prusimski] by the late Teresa Gajewska, 6,000 złp. of dowry and as much again of dower, on half his estates (f. 73)
+Jan Trąmpczyński, son of the late Władysław Tr[ąmpczyński], records to his wife Teresa Prusimska, daughter of Jan of Kolno Br. [so printed; the decree of 1775 names him Prusimski] by the late Teresa Gajewska, 6,000 złp. of dowry and as much again of dower, on half his estates (f. 73)
 
 </div>
 </section>
@@ -139,7 +139,7 @@ sw.36203 Teki Dworzaczka, Regesty: Księgi grodzkie wschowskie, cz. 1: 3556 (Nr.
 <div class="lit-en" lang="en" markdown="1">
 
 ## Nr. 68 (1673)
-sw.36203 Teki Dworzaczka, Regests: Księgi grodzkie wschowskie (the castellany court books of Wschowa), part 1: 3556 (Nr. 68) 1673: Jan of Kolno Prusimski, son of Krzysztof P[rusimski] by the late Teresa Grudzińska, gives a quittance to Apolinara Opalińska of Bnin, widow of the late Wojciech Gajewski of Błociszewo, castellan of Rogoźno, and to Łukasz and Franciszek Gaj[ewski], the castellan's sons, for 12,000 zł, the rest of the 40,000 zł of dowry for his wife Teresa G[ajewska], the castellan of Rogoźno's daughter (f. 720v)
+sw.36203 Teki Dworzaczka, Regests: Księgi grodzkie wschowskie (the castellany court books of Wschowa), part 1: 3556 (Nr. 68) 1673: Jan of Kolno Prusimski, son of the late Krzysztof P[rusimski] by the late Teresa Grudzińska, gives a quittance to Apolinara Opalińska of Bnin, widow of the late Wojciech Gajewski of Błociszewo, castellan of Rogoźno, and to Łukasz and Franciszek Gaj[ewski], the castellan's sons, for 12,000 zł, the rest of the 40,000 zł of dowry for his wife Teresa G[ajewska], the castellan of Rogoźno's daughter (f. 720v)
 
 </div>
 </section>
@@ -154,7 +154,7 @@ sw.33939 Teki Dworzaczka, Regesty: Księgi grodzkie i ziemskie kościańskie, se
 <div class="lit-en" lang="en" markdown="1">
 
 ## Nr. 309 (1706, 8831)
-sw.33939 Teki Dworzaczka, Regests: Księgi grodzkie i ziemskie kościańskie (the castellany and land court books of Kościan), Inskrypcje series: 8831 (Nr. 309) 1706: Sebastian Prusimski, son of Jan of Kolno Prus[imski] by the late Teresa Gajewska, having raised the sum of 50,000 zł recorded to himself this year, will settle it as dower on his wife Zofia Gurowska, daughter of Melchior G[urowski], castellan of Poznań, by Krystyna Przybyszewska (p. 335)
+sw.33939 Teki Dworzaczka, Regests: Księgi grodzkie i ziemskie kościańskie (the castellany and land court books of Kościan), Inskrypcje series: 8831 (Nr. 309) 1706: Sebastian Prusimski, son of the late Jan of Kolno Prus[imski] by the late Teresa Gajewska, having raised the sum of 50,000 zł recorded to himself this year, will settle it as dower on his wife Zofia Gurowska, daughter of the late Melchior G[urowski], castellan of Poznań, by Krystyna Przybyszewska (p. 335)
 
 </div>
 </section>
@@ -184,7 +184,7 @@ sw.250025 Teki Dworzaczka, Regesty: Księgi grodzkie poznańskie, seria Inskrypc
 <div class="lit-en" lang="en" markdown="1">
 
 ## Nr. 1176 (1720)
-sw.250025 Teki Dworzaczka, Regests: Księgi grodzkie poznańskie (the castellany court books of Poznań), Inskrypcje series, 17th-18th century: 14988 (Nr. 1176) 1720: Krzysztof Prusimski, son of Jan of Kolno Pr[usimski] by the late Teresa Gajewska, by the brothers' divisions of 1700 between him and his full brothers Sebastian and the late Ludwik, written under a penalty of 700,000 złp., and by the second division after the childless death of Ludwik, written at Kamionna on 23 July 1708 under a penalty of 223,000 złp., sold the whole estates of Goraj, Słodzona, Nowiny, the manor Wiejce, Nowe Olędry otherwise Stary Krobielów, Rozenthal otherwise Rozy, Marienwald formerly Gołgowa Krynica, Krobielewko, Piła Krobielewska and the mill there, in the district of Poznań, from the first divisions, and Popowo and Debrzno from the second, after the late Ludwik, to his full brother Sebastian P[rusimski] the younger for 350,000 złp. (f. 24v); and Sebastian P[rusimski] sold the estates of Trąpczyn, Nowa Wieś, Łazy and Osiny in the district of Konin, and Wierzbno and Brzezno, Żerniki, Kunino, Świątniki and Jaryszki in the district of Poznań, which had fallen to him by the first divisions, [and] the town of Kamionna and Kolno by the second, to Krzysztof P[rusimski], his elder brother, for 350,000 złp. (f. 26)
+sw.250025 Teki Dworzaczka, Regests: Księgi grodzkie poznańskie (the castellany court books of Poznań), Inskrypcje series, 17th-18th century: 14988 (Nr. 1176) 1720: Krzysztof Prusimski, son of the late Jan of Kolno Pr[usimski] by the late Teresa Gajewska, by the brothers' divisions of 1700 between him and his full brothers Sebastian and the late Ludwik, written under a penalty of 700,000 złp., and by the second division after the childless death of Ludwik, written at Kamionna on 23 July 1708 under a penalty of 223,000 złp., sold the whole estates of Goraj, Słodzona, Nowiny, the manor Wiejce, Nowe Olędry otherwise Stary Krobielów, Rozenthal otherwise Rozy, Marienwald formerly Gołgowa Krynica, Krobielewko, Piła Krobielewska and the mill there, in the district of Poznań, from the first divisions, and Popowo and Debrzno from the second, after the late Ludwik, to his full brother Sebastian P[rusimski] the younger for 350,000 złp. (f. 24v); and Sebastian P[rusimski] sold the estates of Trąpczyn, Nowa Wieś, Łazy and Osiny in the district of Konin, and Wierzbno and Brzezno, Żerniki, Kunino, Świątniki and Jaryszki in the district of Poznań, which had fallen to him by the first divisions, [and] the town of Kamionna and Kolno by the second, to Krzysztof P[rusimski], his elder brother, for 350,000 złp. (f. 26)
 
 </div>
 </section>

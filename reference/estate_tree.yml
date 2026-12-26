@@ -398,6 +398,14 @@ people:
       cite:
       - source: konin145
         page: doc 1, p. 0677_a2
+    - type: DEAT
+      date: BET 1595 AND 1614
+      note: Called "the late" in the regest of 1614.
+      cite:
+      - source: konin145
+        page: doc 1
+      - source: tek_c01
+        page: regest Nr 137 (1614)
     notes:
     - Brother of Jan the elder; the guardian of Jan's sons.
   T009:
@@ -417,7 +425,7 @@ people:
     - type: EVEN
       label: Promised Anna Słonecka's dowry on half his estates
       date: '1614'
-      note: Before the wedding; the regest calls him "son of Wojciech Otha Trąmpczyński".
+      note: Before the wedding; the regest calls him "son of the late Wojciech Otha Trąmpczyński".
       cite:
       - source: tek_c01
         page: regest Nr 137 (1614)
@@ -539,7 +547,7 @@ people:
       - source: konin145
         page: doc 1
     notes:
-    - Son of Wojciech Debrzyński (the regest of 1642).
+    - Son of the late Wojciech Debrzyński (the regest of 1642).
   T018:
     given: Władysław
     surname: Otto-Trąmpczyński
@@ -576,7 +584,7 @@ people:
     - type: EVEN
       label: Her dowry of 15,000 złp recorded on half of Trąbczyn
       date: '1663'
-      note: Daughter of Mikołaj Bojanowski; with her cousins Stefan and Samuel Bojanowski she sold Baworówko that year.
+      note: Daughter of the late Mikołaj Bojanowski; with her cousins Stefan and Samuel Bojanowski she sold Baworówko that year.
       cite:
       - source: tek_c03
         page: regest Nr 1425 (1663)
@@ -676,7 +684,7 @@ people:
     - type: EVEN
       label: Sold Trąbczyn to his father-in-law
       date: '1698'
-      note: With his brother Andrzej and their mother; the regest of 1692 calls him son of Władysław.
+      note: With his brother Andrzej and their mother; the regest of 1692 calls him son of the late Władysław.
       cite:
       - source: konin145
         page: doc 1, pp. 0686_a2-0687_a1
@@ -768,8 +776,16 @@ people:
       cite:
       - source: konin145
         page: doc 1, pp. 0686_a2-0687_a1
+    - type: DEAT
+      date: BET 1698 AND 1706
+      note: Alive in 1698, when he bought Trąbczyn; called "the late" in the regest of 1706.
+      cite:
+      - source: konin145
+        page: doc 1, pp. 0686_a2-0687_a1
+      - source: teki1706
+        page: regest Nr 309 (1706, 8831)
     notes:
-    - No source states the date of his death; his sons divided his estates among themselves in 1700 and 1708.
+    - His sons divided his estates among themselves in 1700 and 1708.
     - Very probably the "Johann von Prusimski" whose inscription of 1673 charged the market town of Kolno with 1,500 złoty for the parish church of Kamionna (the Prussian mortgage certificate of Kolno, 1801-1803).
   T032:
     given: Teresa

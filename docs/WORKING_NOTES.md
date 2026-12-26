@@ -4164,8 +4164,9 @@ styling**, and in any include use `include.<name>` for every parameter.
   regest goes at the end (c05...) so the keys already cited stay put.
   `reference/sources/` is for the glossary's sources; person pages
   resolve only "work/passage", a document uid, or "editor".
-- **In the Teki Dworzaczka, "s. o." is not "the late"**: the same regests
-  write "ol." for that. Infer no death from "s. o.".
+- **In the Teki Dworzaczka, "s. o." is "son of the late"** (corrected 2026-12-26; the opposite stood here):
+  the files' own list has "o. lub ol.: olim". A living parent has no "o." ("s. Stef.", "c. Jana"). So "s. o."
+  gives a death bound. Read a work's own list of abbreviations before ruling on one.
 - **A regest's "ż." dates a settlement, not a wedding**: "Anna Bojanowska
   ... ż. Władysława" in 1663 means she was already his wife.
 - **Check a tree's generations against the dates before anything else**:
@@ -4194,9 +4195,7 @@ styling**, and in any include use `include.<name>` for every parameter.
 - **The database's Uwagi quote Teki Dworzaczka regests**: bring each one a
   fact rests on into `literature/tekidworzaczka` (appended, c05...), so the
   tree cites the regest, not the database.
-- **"s. o." again**: a sub-agent read it as "son of the late" twice (a
-  death "before 1706" for a man the regest does not call dead). Check every
-  death bound drawn from a regest against "ol.".
+- **"s. o." again**: a sub-agent read it as "son of the late", rightly, and was overruled (see above).
 - **A newspaper's issue date is not the event's date**: the edition carried
   Włodzimierz Miączyński's death as 20 December 1879, the date of the paper
   that printed "died on the 18th".
@@ -7525,3 +7524,16 @@ signature (all three excluded "Renk", "Diener", "Münling"), weaker for which na
 
 The rulings of 2026-12-17 on place types answered t966, which stayed open for nine days with old counts until
 the editor asked whether anything was left. After a ruling, search reference/todo.yml for the item it answers.
+
+## Reading the court-book lists and scans (2026-12-26)
+
+- A fonds' whole file list on Szukaj: the fonds page's address with `?_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_delta=200` (read it in the editor's browser).
+- Skanoteka's court books are on sadowe.genealodzy.pl; a fonds is `/id<n>` (Konin municipal court `/id2098`).
+- `regenerate.py` takes no `--help`: any argument it does not know is ignored and **every** holding is rebuilt, which
+  rewrites decision files in holdings nobody touched. Rebuild one with `--unit <slug>`; after a stray full run,
+  `git checkout` the unit files that were clean before it.
+- Blind readers of a formula word can agree and be wrong: both read "personaliter vero" for "personaliter veniens",
+  which the parallel entries settle. Of a word outside a formula, an ending all readers see is evidence.
+- `check_quotes.py` now accepts a guide expansion of a word the transcription writes out (`Lab[orio]sus`), and `|` for
+  a line's end.
+- A bare `|` in a Markdown paragraph turns it into a table: write `\|`. No check sees it; look at the built page.

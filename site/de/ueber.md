@@ -6,7 +6,7 @@ lang: de
 alt_url: /about/
 ---
 
-<p class="standfirst"><strong><a href="{{ '/guide/court-books/' | relative_url }}">Reading the Latin court books of Greater Poland</a></strong>: ein Leitfaden in englischer Sprache, in Kapiteln, zu den Einträgen der Burg- und Landgerichte von Konin, Kalisch, Pyzdry und Posen, zum Aufbau jeder Art von Eintrag und zu ihren Abkürzungen und Formeln.</p>
+<p class="standfirst"><strong><a href="{{ '/guide/court-books/' | relative_url }}">Reading the Latin court books of Greater Poland</a></strong>: ein Leitfaden in englischer Sprache: wo die Scans zu finden sind, wie man in einem Band einen Eintrag findet und sein Datum liest und wie man die Abkürzungen auflöst.</p>
 
 ## Die Dokumente
 

@@ -74,3 +74,10 @@ day of the month it states, which checks the readings; where an entry's date
 was a month or a year, it is now the day of its sitting.
 
 - Document 2 was "the end of 1786"; its sitting is 5 October 1786.
+
+## Document 1, two words (2026-12-26)
+
+Read again on enlarged crops for the court-books guide by Claude and two blind Sonnet readers. The man's name is
+"Andreas" in the body (the first line has "Andraeas"), and the abbreviated word before "praeterito" ends in -e:
+"proxime praeterito" ("last"), not "proximo". Both corrected; the English does not change. The raised sign after 1785
+in the heading, probably the ending of the Latin number, is not read.

@@ -1186,3 +1186,7 @@ corrections:
 - {pad: oe1bu14525-035, page: 1, find: "Münling[uncertain: Münling]", replace: "Schmalen [uncertain]", why: "signature read again"}
 - {pad: oe1bu14525-043, page: 1, find: "Enge[uncertain: r]", replace: "Enger", why: "signature read again"}
 - {pad: oe1bu14525-044, page: 1, find: "Enge[uncertain: r]", replace: "Enger", why: "signature read again"}
+
+# Titles (the editor, 2026-12-26).
+- {pad: app53170koningr120-001, page: 1, find: "Coming personally, Laboriosus Andreas Kinos", replace: "Coming personally, the Hard-working Andreas Kinos", why: "Laboriosus: the title was left in Latin; the heading has it in English"}
+- {pad: app53170koningr120-001, page: 1, find: "by Right Honourable Martinus Sarzyński", replace: "by the Honourable Martinus Sarzyński", why: "per Generosum Martinum Sarzyński: Generosus is the Honourable, Magnificus the Right Honourable"}

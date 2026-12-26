@@ -191,6 +191,7 @@ layout: default
 
     {% assign tr = site.data.translations[page.pad] %}
 
+    {% include guide-link.html unit=page.unit %}
     <div class="viewbar" role="group" aria-label="Text view">
       <button type="button" class="vbtn is-on" data-show="diplomatic" data-i18n="view_diplomatic">{{ t.view_diplomatic }}</button>
       <button type="button" class="vbtn" data-show="reading" data-i18n="view_reading">{{ t.view_reading }}</button>

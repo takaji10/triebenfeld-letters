@@ -5,7 +5,7 @@ permalink: /about/
 lang: en
 ---
 
-<p class="standfirst"><strong><a href="{{ '/guide/court-books/' | relative_url }}">Reading the Latin court books of Greater Poland</a></strong>: a guide in chapters to the entries of the municipal and land courts of Konin, Kalisz, Pyzdry and Poznań, the way each kind of entry is built, and its abbreviations and formulas.</p>
+<p class="standfirst"><strong><a href="{{ '/guide/court-books/' | relative_url }}">Reading the Latin court books of Greater Poland</a></strong>: where to find the scans, how to find an entry in a volume and read its date, and how to work out the abbreviations.</p>
 
 ## Documents
 

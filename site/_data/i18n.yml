@@ -293,6 +293,7 @@ en:
   gl_lang_de_fr: German, from French
   hint_translation_none: "Not yet translated."
   related_h: Related documents
+  guide_link: How to read court records
   related_show: Show
   related_hide: Hide
   refs_h: References (%d)
@@ -874,6 +875,7 @@ de:
   gl_lang_de_fr: Deutsch, aus dem Französischen
   hint_translation_none: "Noch nicht übersetzt."
   related_h: Verwandte Dokumente
+  guide_link: Gerichtsbücher lesen (auf Englisch)
   related_show: Anzeigen
   related_hide: Ausblenden
   refs_h: Verweise (%d)

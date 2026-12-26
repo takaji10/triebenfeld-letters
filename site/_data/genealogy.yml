@@ -876,7 +876,7 @@ people:
       note: co-heir of Trąbczyn; his sons shared it with their uncle Wojciech
     - name: Wojciech Otto-Trąmpczyński
       link: wojciech-otto-trampczynski
-      dates: documented 1584–1595
+      dates: d. 1595–1614
       note: co-heir of Trąbczyn, Jan's brother and his sons' guardian
     - name: Stanisław Otto-Trąmpczyński
       link: stanislaw-otto-trampczynski
@@ -960,8 +960,10 @@ people:
     standalone: true
     heading: Wojciech Otto-Trąmpczyński
     heading_de: Wojciech Otto-Trąmpczyński
-    life: documented 1584–1595
-    life_de: belegt 1584–1595
+    life: d. 1595–1614
+    life_de: gest. 1595–1614
+    died: between 1595 and 1614
+    died_source: app53170koningr145-1; tekidworzaczka/c01
     bio: Wojciech (Albertus) Otto-Trąmpczyński, co-heir of a part of Trąbczyn in the late sixteenth century,
       brother of Jan the elder and, after Jan's death, guardian of Jan's sons, who held the estate with
       him. In 1589 he sued the heirs of Łukom, Tomasz and Stanisław Łukomski and Barbara Brodzyńska among
@@ -970,7 +972,7 @@ people:
       1592, while his nephews were suing him for their share, became the chief evidence of the Łukom side
       in the boundary suit of the 1770s; the heir of Trąbczyn objected that Wojciech had held only a part
       of the estate and had acted without his wards. In 1591 the nephews, come of age, divided Trąbczyn
-      with him. His son Stanisław carried his line at Trąbczyn.
+      with him. He was dead by 1614. His son Stanisław carried his line at Trąbczyn.
     bio_de: Wojciech (Albertus) Otto-Trąmpczyński, Miterbe eines Teils von Trąbczyn im späten 16. Jahrhundert,
       Bruder Jans des Älteren und nach Jans Tod Vormund von dessen Söhnen, die das Gut mit ihm besaßen.
       1589 verklagte er die Erben von Łukom, darunter Tomasz und Stanisław Łukomski und Barbara Brodzyńska,
@@ -979,7 +981,8 @@ people:
       eintragen ließ, als seine Neffen ihn um ihren Anteil verklagten, wurde im Grenzprozess der 1770er
       Jahre das wichtigste Beweisstück der Seite Łukom; der Erbe von Trąbczyn wandte ein, Wojciech habe
       nur einen Teil des Guts besessen und ohne seine Mündel gehandelt. 1591 teilten die Neffen, volljährig
-      geworden, Trąbczyn mit ihm. Sein Sohn Stanisław setzte seine Linie auf Trąbczyn fort.
+      geworden, Trąbczyn mit ihm. 1614 war er tot. Sein Sohn Stanisław setzte seine Linie auf Trąbczyn
+      fort.
     marriages:
     - name: Anna Cerekwicka
       source: minakowska2026ottotrampczynski/c01
@@ -992,8 +995,8 @@ people:
     children:
     - name: Stanisław
       link: stanislaw-otto-trampczynski
-      note: son of 'Wojciech Otha Trąmpczyński' in the record of his marriage settlement of 1614; among
-        the heirs of Trąbczyn in 1616 as son of Wojciech
+      note: son of the late 'Wojciech Otha Trąmpczyński' in the record of his marriage settlement of 1614;
+        among the heirs of Trąbczyn in 1616 as son of Wojciech
       source: tekidworzaczka/c01; app53170koningr145-1
       sources_en:
       - text: Teki Dworzaczka, Nr 137 (1614)
@@ -1008,6 +1011,16 @@ people:
     literature_passages:
     - minakowska2026ottotrampczynski/c01
     - tekidworzaczka/c01
+    died_sources_en:
+    - text: 53/17/0/-/Konin Gr.145, document 1
+      url: /documents/app53170koningr145/1/
+    - text: Teki Dworzaczka, Nr 137 (1614)
+      url: /literature/tekidworzaczka/#p-c01
+    died_sources_de:
+    - text: 53/17/0/-/Konin Gr.145, Dokument 1
+      url: /documents/app53170koningr145/1/
+    - text: Teki Dworzaczka, Nr 137 (1614)
+      url: /de/literatur/tekidworzaczka/#p-c01
     literature_en:
     - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
       url: /literature/minakowska2026ottotrampczynski/#p-c01
@@ -1207,11 +1220,11 @@ people:
         url: /documents/app536036/1/
     marriages:
     - name: Anna née Bojanowska
-      note: daughter of Mikołaj Bojanowski; his wife by 1663, when with her cousins Stefan and Samuel
-        Bojanowski she sold Baworówko and he recorded her dowry; his widow by 1671, married then to Jan
-        Łoś Goliński, son of Stefan, burgrave of Konin, and by him mother of Paweł Goliński and Apollonia
-        Golińska (his daughter Teresa by Konstancja Krusińska married Krzysztof Prusimski); a widow again
-        by 1698, when she and her sons sold Trąbczyn
+      note: daughter of Mikołaj Bojanowski, who was dead by 1663; his wife by 1663, when with her cousins
+        Stefan and Samuel Bojanowski she sold Baworówko and he recorded her dowry; his widow by 1671,
+        married then to Jan Łoś Goliński, son of Stefan, burgrave of Konin, and by him mother of Paweł
+        Goliński and Apollonia Golińska (his daughter Teresa by Konstancja Krusińska married Krzysztof
+        Prusimski); a widow again by 1698, when she and her sons sold Trąbczyn
       source: tekidworzaczka/c03; tekidworzaczka/c06; app53170koningr145-1; app5320pozgr1181-1
       sources_en:
       - text: Teki Dworzaczka, Nr. 1425 (1663)
@@ -1373,8 +1386,10 @@ people:
     standalone: true
     heading: Jan na Kolno Prusimski
     heading_de: Jan na Kolno Prusimski
-    life: documented 1673–1698
-    life_de: belegt 1673–1698
+    life: d. 1698–1706
+    life_de: gest. 1698–1706
+    died: between 1698 and 1706
+    died_source: app53170koningr145-1; tekidworzaczka/c08
     bio: Jan na Kolno Prusimski, of the Prusimski family of Kolno and Kamionna in the district of Poznań,
       who bought Trąbczyn from the Trąmpczyńskis in 1698 and so brought it to the family that held it
       until Antoni Prusimski's flight in 1794. He was very probably the "Johann von Prusimski" whose inscription
@@ -1382,9 +1397,9 @@ people:
       the Prussian mortgage register still carried in 1801; the same year he gave a quittance for the
       rest of his wife Teresa Gajewska's dowry. In 1676 Wierzbno and Brzezno were made over to him. His
       daughter Teresa married Jan Trąmpczyński in 1692, and in 1698 he bought Trąbczyn from his son-in-law,
-      the son-in-law's brother Andrzej and their mother. His sons Sebastian, Krzysztof and Ludwik divided
-      his estates in 1700 and 1708, and Trąbczyn fell to Sebastian, who in 1720 sold it, with Kamionna
-      and Kolno, to Krzysztof, the grandfather of the Starost Antoni.
+      the son-in-law's brother Andrzej and their mother. He was dead by 1706. His sons Sebastian, Krzysztof
+      and Ludwik divided his estates in 1700 and 1708, and Trąbczyn fell to Sebastian, who in 1720 sold
+      it, with Kamionna and Kolno, to Krzysztof, the grandfather of the Starost Antoni.
     bio_de: Jan na Kolno Prusimski, aus der Familie Prusimski auf Kolno und Kamionna im Kreis Posen, der
       Trąbczyn 1698 von den Trąmpczyńskis kaufte und es so an die Familie brachte, der es bis zur Flucht
       Antoni Prusimskis 1794 gehörte. Sehr wahrscheinlich war er der „Johann von Prusimski“, dessen Inskription
@@ -1392,9 +1407,9 @@ people:
       Last, die das preußische Hypothekenbuch noch 1801 führte; im selben Jahr quittierte er den Rest
       der Mitgift seiner Frau Teresa Gajewska. 1676 wurden ihm Wierzbno und Brzezno übertragen. Seine
       Tochter Teresa heiratete 1692 Jan Trąmpczyński, und 1698 kaufte er Trąbczyn von seinem Schwiegersohn,
-      dessen Bruder Andrzej und ihrer Mutter. Seine Söhne Sebastian, Krzysztof und Ludwik teilten seine
-      Güter 1700 und 1708, und Trąbczyn fiel an Sebastian, der es 1720 mit Kamionna und Kolno an Krzysztof
-      verkaufte, den Großvater des Starosten Antoni.
+      dessen Bruder Andrzej und ihrer Mutter. 1706 war er tot. Seine Söhne Sebastian, Krzysztof und Ludwik
+      teilten seine Güter 1700 und 1708, und Trąbczyn fiel an Sebastian, der es 1720 mit Kamionna und
+      Kolno an Krzysztof verkaufte, den Großvater des Starosten Antoni.
     parents:
     - name: Krzysztof Prusimski
       note: dead by 1658
@@ -1513,8 +1528,19 @@ people:
     - tekidworzaczka/c04
     - tekidworzaczka/c05
     - tekidworzaczka/c07
+    - tekidworzaczka/c08
     - tekidworzaczka/c10
     - minakowska2026prusimski/c02
+    died_sources_en:
+    - text: 53/17/0/-/Konin Gr.145, document 1
+      url: /documents/app53170koningr145/1/
+    - text: Teki Dworzaczka, Nr. 309 (1706, 8831)
+      url: /literature/tekidworzaczka/#p-c08
+    died_sources_de:
+    - text: 53/17/0/-/Konin Gr.145, Dokument 1
+      url: /documents/app53170koningr145/1/
+    - text: Teki Dworzaczka, Nr. 309 (1706, 8831)
+      url: /de/literatur/tekidworzaczka/#p-c08
     literature_en:
     - text: Teki Dworzaczka, Nr. 1123 IV (1692)
       url: /literature/tekidworzaczka/#p-c04
@@ -1522,6 +1548,8 @@ people:
       url: /literature/tekidworzaczka/#p-c05
     - text: Teki Dworzaczka, Nr. 68 (1673)
       url: /literature/tekidworzaczka/#p-c07
+    - text: Teki Dworzaczka, Nr. 309 (1706, 8831)
+      url: /literature/tekidworzaczka/#p-c08
     - text: Teki Dworzaczka, Nr. 1176 (1720)
       url: /literature/tekidworzaczka/#p-c10
     - text: Minakowska (2026, Antoni Prusimski), Ancestors
@@ -1533,6 +1561,8 @@ people:
       url: /de/literatur/tekidworzaczka/#p-c05
     - text: Teki Dworzaczka, Nr. 68 (1673)
       url: /de/literatur/tekidworzaczka/#p-c07
+    - text: Teki Dworzaczka, Nr. 309 (1706, 8831)
+      url: /de/literatur/tekidworzaczka/#p-c08
     - text: Teki Dworzaczka, Nr. 1176 (1720)
       url: /de/literatur/tekidworzaczka/#p-c10
     - text: Minakowska (2026, Antoni Prusimski), Vorfahren

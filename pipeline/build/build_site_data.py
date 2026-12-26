@@ -1338,6 +1338,7 @@ def main():
                 'mill': 'Mill', 'locale': 'Locale', 'river': 'River',
                 'stream': 'Stream', 'mound': 'Mound', 'mounds': 'Mounds',
                 'field': 'Field', 'hill': 'Hill', 'windmills': 'Windmills',
+                'foresters-house': "Forester's house",
                 'cemetery': 'Cemetery', 'unknown': 'Place'}
     _KIND_DE = {'village': 'Dorf', 'estate': 'Gut', 'town': 'Stadt',
                 'city': 'Stadt', 'country': 'Land', 'region': 'Region',
@@ -1350,6 +1351,7 @@ def main():
                 'mill': 'Mühle', 'locale': 'Örtlichkeit', 'river': 'Fluss',
                 'stream': 'Bach', 'mound': 'Hügel', 'mounds': 'Hügel',
                 'field': 'Flur', 'hill': 'Hügel', 'windmills': 'Windmühlen',
+                'foresters-house': 'Försterhaus',
                 'cemetery': 'Friedhof', 'unknown': 'Ort'}
 
     def _kind_pair(_slug):

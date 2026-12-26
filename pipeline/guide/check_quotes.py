@@ -13,7 +13,8 @@ Every quotation in site/guide/court-books/*.md that is
 must stand in the Latin (or Polish) text of a document of dataset/letters.json, or in the original
 text of a work of the literature (literature/<slug>/original.md). Before comparing,
 both sides lose everything in square brackets (the guide's added expansions and the transcription's
-own supplied letters and expansions, so "Cit[at]os" reads "Citos") and the tilde, and runs of space are made one; a quotation with "..." is split
+own supplied letters and expansions, so "Cit[at]os" reads "Citos"; a quotation is also tried with the
+bracketed letters kept, for a word the transcription writes out in full) and the tilde, and runs of space are made one; a quotation with "..." is split
 there and each piece looked up on its own. A piece of fewer than three words is not checked. The
 documents looked in are those the chapter links to first; failing them, any document of the
 edition (a formula quoted from one named document must be found in that document: the report says
@@ -31,8 +32,14 @@ BQ = re.compile(r"^>\s*\*(.+)\*\s*$")
 INLINE = re.compile(r"(?<![\*\w])\*([^*\n]+?)\*(?![\*\w])")
 
 
-def norm(t):
-    t = re.sub(r"\[[^\]]*\]", "", t)
+def norm(t, keep=False):
+    """keep: the bracketed letters stay (a guide expansion of a word the transcription writes out)."""
+    # | marks a line's end in the guide; the transcription's ¬ breaks a word
+    t = re.sub(r"¬\s*", "", t)
+    t = t.replace('\\|', '|')
+    t = re.sub(r"\s\|\s", " ", t).replace('|', '')
+    t = t.replace('æ', 'ae').replace('Æ', 'Ae').replace('ij', 'ii')
+    t = re.sub(r"[\[\]]" if keep else r"\[[^\]]*\]", "", t)
     t = t.replace('~', '')
     t = re.sub(r"[,.;:]", " ", t)
     # the doubled consonant of the plural and the participle is the abbreviation's own sign, and the
@@ -47,7 +54,7 @@ def main():
     docs = json.load(io.open(os.path.join(ROOT, 'dataset', 'letters.json'), encoding='utf-8'))
     texts = {}
     for d in docs:
-        texts[d['uid']] = ' ' + norm(d.get('text') or '') + ' '
+        texts[d['uid']] = ' ' + norm(d.get('text') or '') + ' \n ' + norm(d.get('text') or '', keep=True) + ' '
     # the literature the guide cites directly (Paciorkowski on boundary procedure: the editor,
     # 2026-11-29): its original text, by work, page marks and all
     lit = os.path.join(ROOT, 'literature')
@@ -75,15 +82,17 @@ def main():
             # an English placeholder ("[the plaintiff]") is a gap, like "..."; other brackets are
             # dropped before the split, so a "..." inside them does not split the quotation
             q = re.sub(r"\[(?:the|a|an) [^\]]*\]", " ... ", q)
-            q = re.sub(r"\[[^\]]*\]", "", q)
             for piece in re.split(r"\s*\.\.\.\s*|\s*…\s*", q):
                 p = norm(piece)
                 if len(p.split()) < 3:
                     continue
-                key = ' ' + p + ' '
-                where = [u for u in linked if key in texts.get(u, '')]
+                # each bracketed part may stand in the transcription or not, one by one
+                marked = norm(piece.replace('[', '\x01').replace(']', '\x02'))
+                rx = re.escape(marked).replace('\x01', '(?:').replace('\x02', ')?')
+                rx = re.compile(r'(?<!\w)' + rx.replace('\\(?:', '(?:').replace('\\)?', ')?') + r'(?!\w)')
+                where = [u for u in linked if rx.search(texts.get(u, ''))]
                 if not where:
-                    where = [u for u, t in texts.items() if key in t][:3]
+                    where = [u for u, t in texts.items() if rx.search(t)][:3]
                     tag = 'elsewhere' if where else 'MISSING'
                 else:
                     tag = 'linked'

@@ -1,0 +1,9 @@
+{%- comment -%}
+  The link to the guide to the Latin court books (the editor, 2026-12-26), one wording everywhere. Shown on the
+  document pages and the page of every holding filed as court records whose documents are in Latin, so a new court
+  book gets it by its unit.yml. include.unit: the holding's slug.
+{%- endcomment -%}
+{%- assign gl = site.data.units | where: "slug", include.unit | first -%}
+{%- if gl.types contains "court-records" and gl.languages contains "la" %}
+<p class="guide-link"><a data-i18n="guide_link" href="{{ '/guide/court-books/' | relative_url }}">{{ t.guide_link }}</a></p>
+{%- endif -%}

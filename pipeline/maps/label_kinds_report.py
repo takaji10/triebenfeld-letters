@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 KIND2SHOWS = {'cemetery': 'cemetery', 'mill': 'mill', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'settlement',
               'isolated-dwellings': 'hamlet', 'oleder-settlement': 'oleder-settlement', 'folwark': 'folwark',
               'tavern': 'tavern', 'school': 'school', 'water-mill': 'mill', 'windmill': 'mill', 'windmills': 'mill', 'forest': 'forest',
-              'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'hill',
+              'forest-precinct': 'forest', 'foresters-house': 'foresters-house', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'hill',
               'mound': 'hill', 'mounds': 'hill', 'unknown': 'unknown'}
 LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'city': 'town',
                 'road': 'other', 'church': 'other', 'unsure': 'unknown'}

@@ -4,6 +4,19 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-26: "s. o." in the Teki Dworzaczka is "son of the late"
+
+The files' own list of abbreviations says so, against the reading kept since 2026-11-12. The English of seven
+regests, two person pages (Wojciech Otto-Trąmpczyński dead by 1614, Jan na Kolno Prusimski dead by 1706) and the
+owners' family tree follow. Also two titles in the English of Konin Gr.120, document 1.
+
+## 2026-12-26: The court-books guide is one page
+
+The guide to reading the court books is now one page with pictures of the writing, in place of the planned fifteen
+chapters. The two finished chapters are kept in `docs/archive/court_books_guide/`, and their addresses forward to the
+page. "How to read court records" links to it from every Latin court document, the pages of their holdings and the
+Sources menu (`site/_includes/guide-link.html`). Two words of Konin Gr.120, document 1, corrected on the way ("Andreas", "proxime praeterito").
+
 ## 2026-12-26: Oe 1 Bü 14525, the spot sheet of doubtful readings
 
 The editor answered it; Claude and two blind readers read the signatures they could not settle. 18 lines of the

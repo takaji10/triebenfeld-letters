@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR estate_tree.yml
 2 NAME build_estate.py
-1 DATE 21 DEC 2026
+1 DATE 26 DEC 2026
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -136,6 +136,13 @@
 2 DATE 1591
 2 SOUR @S_konin145@
 3 PAGE doc 1, p. 0677_a2
+1 DEAT
+2 DATE BET 1595 AND 1614
+2 NOTE Called "the late" in the regest of 1614.
+2 SOUR @S_konin145@
+3 PAGE doc 1
+2 SOUR @S_tek_c01@
+3 PAGE regest Nr 137 (1614)
 1 NOTE Brother of Jan the elder; the guardian of Jan's sons.
 1 WWW /people/wojciech-otto-trampczynski/
 1 FAMC @F022@
@@ -155,7 +162,7 @@
 1 EVEN
 2 TYPE Promised Anna Słonecka's dowry on half his estates
 2 DATE 1614
-2 NOTE Before the wedding; the regest calls him "son of Wojciech Otha Trąmpczyński".
+2 NOTE Before the wedding; the regest calls him "son of the late Wojciech Otha Trąmpczyński".
 2 SOUR @S_tek_c01@
 3 PAGE regest Nr 137 (1614)
 1 EVEN
@@ -268,7 +275,7 @@
 3 PAGE regest Nr 1420 (1642)
 2 SOUR @S_konin145@
 3 PAGE doc 1
-1 NOTE Son of Wojciech Debrzyński (the regest of 1642).
+1 NOTE Son of the late Wojciech Debrzyński (the regest of 1642).
 1 FAMS @F006@
 0 @T018@ INDI
 1 NAME Władysław /Otto-Trąmpczyński/
@@ -306,7 +313,7 @@
 1 EVEN
 2 TYPE Her dowry of 15,000 złp recorded on half of Trąbczyn
 2 DATE 1663
-2 NOTE Daughter of Mikołaj Bojanowski; with her cousins Stefan and Samuel Bojanowski she sold Baworówko that year.
+2 NOTE Daughter of the late Mikołaj Bojanowski; with her cousins Stefan and Samuel Bojanowski she sold Baworówko that year.
 2 SOUR @S_tek_c03@
 3 PAGE regest Nr 1425 (1663)
 1 EVEN
@@ -399,7 +406,7 @@
 1 EVEN
 2 TYPE Sold Trąbczyn to his father-in-law
 2 DATE 1698
-2 NOTE With his brother Andrzej and their mother; the regest of 1692 calls him son of Władysław.
+2 NOTE With his brother Andrzej and their mother; the regest of 1692 calls him son of the late Władysław.
 2 SOUR @S_konin145@
 3 PAGE doc 1, pp. 0686_a2-0687_a1
 1 NOTE The database makes this Jan a son of the younger Władysław; the regest of 1692 and the partition of 1693 make him Władysław's son and the younger Władysław's brother, and the edition keeps to them.
@@ -489,7 +496,14 @@
 2 NOTE From Anna Bojanowska and her sons Jan and Andrzej, on the Monday after St Margaret 1698, under a penalty of 90,000 złp. Trąbczyn passed to the Prusimskis in one hand.
 2 SOUR @S_konin145@
 3 PAGE doc 1, pp. 0686_a2-0687_a1
-1 NOTE No source states the date of his death; his sons divided his estates among themselves in 1700 and 1708.
+1 DEAT
+2 DATE BET 1698 AND 1706
+2 NOTE Alive in 1698, when he bought Trąbczyn; called "the late" in the regest of 1706.
+2 SOUR @S_konin145@
+3 PAGE doc 1, pp. 0686_a2-0687_a1
+2 SOUR @S_teki1706@
+3 PAGE regest Nr 309 (1706, 8831)
+1 NOTE His sons divided his estates among themselves in 1700 and 1708.
 1 NOTE Very probably the "Johann von Prusimski" whose inscription of 1673 charged the market town of Kolno with 1,500 złoty for the parish church of Kamionna (the Prussian mortgage certificate of Kolno, 1801
 2 CONC -1803).
 1 WWW /people/jan-prusimski-kolno/

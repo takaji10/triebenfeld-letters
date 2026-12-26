@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 4 decision, 4 task, 14 claude, 8 waiting.
+30 open: 4 decision, 3 task, 15 claude, 8 waiting.
 
 ## The site as a visitor meets it (2026-12-24)
 
@@ -21,11 +21,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The holdings (found 2026-12-01)
 
-- [ ] **Rule on the doubtful readings of Oe 1 Bü 9454** (`t1016-oe1bu9454-scan-check-rest`, task). Peter Friedrich von Triebenfeld's letters to Prince Hohenlohe-Ingelfingen were compared
-      with the scans, and 413 places could not be settled: dates, figures, names and
-      words. The page on which you can rule on them is ready. Say "open the 9454 sheet"
-      and Claude will serve it and give you its address.
-      - Answer as many rows as you like, the dates and figures first; an unanswered row stays as the text has it
+- [ ] **Oe 1 Bü 9454: about 220 doubtful readings still to be read by Claude** (`t1016-oe1bu9454-scan-check-rest`, claude). Comparing Peter Friedrich von Triebenfeld's letters to Prince Hohenlohe-Ingelfingen with
+      the scans left 413 places unsettled. As of 2026-12-26: you answered 33, all 136
+      doubtful names have been read again, and so has the first of 16 batches of the
+      other words, figures and dates; these are on the site. About 220 words, figures
+      and dates of batches 2 to 16 have not been read again, nor one name of letter 27
+      (Hof, Hoyt or Höst), which was matched to the wrong word. They stand as
+      transcribed. Claude reads them when you say so (two Sonnet readers for each
+      batch); no answer on a sheet is needed from you.
       Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 - [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never
@@ -88,16 +91,16 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The reading guide to the court books
 
-- [ ] **Read chapters 3 and 4 of the court-books guide and rule on their voice** (`t940-guide-voice-chapters-3-4`, decision). The guide to reading the Latin court books (docs/COURT_RECORDS_GUIDE_PLAN.md) now has
-      two chapters on the site: chapter 3, the court summoner's report, and chapter 4,
-      the protest (/guide/court-books/). The plan asks for your ruling on the voice of
-      the pilot chapter before the rest are written; chapter 4 was written in the same
-      voice at the word "continue". Each chapter sets out how its kind of entry is
-      built, part by part, with the Latin in italics and the English after it, then
-      reads one whole entry and gives a second to try, the answer folded. Your ruling
-      decides how chapters 2, 5-7 and 8-15 are written.
-      Options: Keep this voice and go on with the other chapters / Shorter chapters, fewer parts explained / More history of the courts and the quarrel, less grammar
-      Concerns: [Konin Gr.119, the report read in chapter 3](/documents/app53170koningr119/4/), [Konin Gr.115, the protest read in chapter 4](/documents/app53170koningr115/9/)
+- [ ] **Read the new one-page guide to the court books** (`t940-guide-one-page-review`, decision). The guide at /guide/court-books/ is now one page (your word, 2026-12-26) in place of the
+      planned fifteen chapters. It says where the books are (Szukaj w Archiwach,
+      Skanoteka, the Teki Dworzaczka), what the titles of the volumes mean, how to find
+      an entry and read its date, what kinds of entry there are, and how to work out the
+      abbreviations, each example with a picture of the writing. One thing you asked for
+      is not in it: that the land court named the sitting judges before its rulings. No
+      heading you have transcribed names them, and the scans of other sessions have not
+      been looked at.
+      Options: The page is good as it is / Good, but look for the judges in the land court scans first / Changes wanted (say which in the note)
+      Concerns: [Konin Gr.120, the entry the page reads in full](/documents/app53170koningr120/1/)
 
 ## Prusimski-era court books, 1589-1788
 

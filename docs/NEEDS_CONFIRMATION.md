@@ -339,7 +339,7 @@ What rests on Claude's reading rather than a document's statement:
   not named in Szczęsna's settlement of 1596 with Rachwał, Walenty and
   Stanisław.
 - **Wojciech of 1589 = the father of the Stanisław of 1614.** The decree
-  of 1775 does not say so; the regest of 1614 ("s. o. Wojc. Otha Tr.") and
+  of 1775 does not say so; the regest of 1614 ("s. o. Wojc. Otha Tr.", son of the late) and
   the term of 1616 ("Stanisław od Wojciecha" among the heirs) make it
   near-certain.
 - **"wyd." in the regest of 1642** read as wyderkaf (a redeemable sale);

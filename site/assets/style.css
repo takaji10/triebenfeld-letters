@@ -1014,6 +1014,17 @@ img.scan {
 }
 .prose blockquote p { margin: .3rem 0; }
 
+.guide-link { margin: 0 0 .7rem; font-family: var(--sans); font-size: .85rem; }
+.unit-head .guide-link { margin: 1rem 0 0; }
+
+/* The court-books guide: a crop of the writing, with its transcription under it. */
+.guide-fig { margin: 1.2rem 0 .8rem; }
+.guide-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.guide-page { max-width: 30rem; }
+.guide-mid { max-width: 34rem; }
+.prose td img[src*="/guide/"] { display: block; width: 11rem; max-width: none; height: auto; }
+@media (max-width: 40rem) { .prose td img[src*="/guide/"] { width: 7rem; } }
+
 /* Pull-quote. Short lines lifted out of the letters to break up the narrative
    and let the correspondents speak in their own voice. Larger and set on a
    narrower measure than the body text, with no left rule, so it reads as a

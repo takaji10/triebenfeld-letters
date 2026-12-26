@@ -61,10 +61,14 @@ the end as c05, so the keys already cited do not move.
 The English expands the abbreviations; where a reading is Claude's it is
 said here:
 
-- **"s. o.", "c. o."** ("s. o. Wojc. Otha Tr.", "c. o. Mikoł.", "s. o.
-  Władysława Tr."): read "son of", "daughter of". The same regests write
-  "ol." for "the late" ("ol. Stanisł. Chw.", "ol. Teresy Gajewskiej"), so
-  "o." is not read as "the late", and **no death is inferred from it**.
+- **"s. o.", "c. o."** ("s. o. Wojc. Otha Tr.", "c. o. Mikoł."): "son of the late", "daughter of the late".
+  The files' own list of abbreviations (https://tekidworzaczka.bkpan.pl/skroty.php, read 2026-12-26) gives
+  "o. lub ol.: olim (niegdyś czyli nieżyjący)", with the example "Jan Kowalski, s. o. Adam K. z ol. Anny
+  Szołdrskiej". A living parent has no "o.": "s. Stef." (c06), "c. Jana z Kolna" (c04, 1692; Jan bought
+  Trąbczyn in 1698). Until 2026-12-26 these notes read "o." as "of" and inferred no death from it; that was
+  wrong. Every regest agrees with the documents: Krzysztof Prusimski is "ol." in 1658 (c05) and his son
+  "s. o." in 1673 (c07). New from it: Wojciech Otto-Trąmpczyński dead by 1614 (c01), Jan na Kolno Prusimski
+  dead by 1706 (c08).
 - **"pos. i t. w."**: posag i tyleż wiana, the dowry and as much again of
   dower, the usual form of a marriage settlement.
 - **"wyd."** (c02, "za 20.000 złp. wyd."): read as wyderkaf, a sale the
