@@ -372,8 +372,8 @@ original grant. The German summaries and pages were not changed (the editor, the
 those of 24, 38 and 41 and the German holding page still say what the English said before.
 
 **The spot sheet answered** (the editor, 2026-12-26). The editor confirmed or corrected the words they could
-read and left 22 rows unsure, most of them signatures; the 40 unsure or changed places are in
-`transcription_decisions.csv` where the text changed. Editor: "Meda" (document 7, line 824; on 2026-09-15 it
+read and left 22 rows unsure, most of them signatures. Each change to the text is recorded in
+`transcription_decisions.csv`. Editor: "Meda" (document 7, line 824; on 2026-09-15 it
 had been standardised to "Beda", and the other signatures of the registrar stay "Beda"), "Kemen", "und
 erklären", "Das", "pro residuo" (only line 2541; "prae residuo" stands at three other places), "Titulis".
 The unsure ones were read again on larger cuts by Claude and two blind Sonnet readers. Changed on their
