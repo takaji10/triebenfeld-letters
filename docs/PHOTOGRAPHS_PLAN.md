@@ -1,6 +1,6 @@
 # Plan: the photographs
 
-Status: **the pilot, 53/968/0/-/249, built 2026-12-27; waiting for the editor's look, not published. 246 follows.** The editor: "I want to add a new type of source to the project -
+Status: **three units built 2026-12-27 (53/968/0/-/246, -/249 and -/715); waiting for the editor's look, not published.** The editor: "I want to add a new type of source to the project -
 Photographs." The first two units, both from Albert Breyer's papers in the State Archive in Poznań, are in the
 editor's Downloads folder (read only: never moved, changed or deleted).
 
@@ -145,4 +145,4 @@ The agents receive contact sheets and cuttings, not 97 full-size pictures: that 
 
 **Kept and left out, 249** (Claude, 2026-12-27): 08 kept, 14 left out (same negative; 08 is the more contrasty and its small
 script easier to read). 16 kept as the whole picture, with the close-up 26b, the larger of the two, on the same page;
-16b left out. **Still to choose, 246**: 01-A-02 or 01-B-14; 02-B-13 or 03-A-08; 04-A-14 or 04-C-12.
+16b left out. **246**: 01-A-02, 03-A-08 and 04-A-14 kept; 01-B-14, 02-B-13 and 04-C-12 left out.

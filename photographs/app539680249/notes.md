@@ -36,3 +36,11 @@ two far hearts in 26b.
 - 21: the surname may be Söhn or Sohn.
 - 31: "cheisich" stands so on the sign; its meaning is open and the English leaves it out as [...].
 - 32: the word after "Weiland" looks like "Ehefrau".
+
+## The drawings of 53/968/0/-/715 (2026-12-27)
+Photograph 15 shows the board of drawing 2 and photographs 18 and 22 that of drawing 4 (`../app539680715/notes.md` says
+how this was settled, and where it differs from the editor's message). The archive's title of that unit names the cemetery
+of Łazińsk, so the three photographs have that place.
+
+Title and dates (1930-1939) from the archive's catalogue. The whole unit is on Skanoteka, and the page links to it
+(the editor, 2026-12-27).

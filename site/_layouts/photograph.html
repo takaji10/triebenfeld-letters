@@ -52,6 +52,16 @@ layout: default
         {%- endif %}
       </figure>
       {%- endif %}
+      {%- if p.complements %}
+      <ul class="ph-complements">
+        {%- for c in p.complements %}
+        {%- if lang == 'de' -%}{%- assign c_text = c.de -%}{%- else -%}{%- assign c_text = c.en -%}{%- endif %}
+        <li><a href="{{ u_photos | append: c.unit | append: '/' | append: c.id | append: '/' | relative_url }}">
+          <img src="{{ site.photos_base }}{{ c.small }}"{% if c.w %} width="{{ c.w }}" height="{{ c.h }}"{% endif %} alt="" loading="lazy">
+          <span>{{ c_text | escape }}</span></a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
     </div>
 
     <div class="ph-text">
@@ -96,7 +106,7 @@ layout: default
         {%- if p.photographer %}
         <div><dt>{{ t.ph_photographer }}</dt><dd>{{ p.photographer | escape }}</dd></div>
         {%- endif %}
-        <div><dt>{{ t.ph_reference }}</dt><dd>{% if u_archive != "" %}{{ u_archive }}, {% endif %}{% if u.ref %}{{ u.ref }}, {% endif %}{{ t.ph_number | replace: '%s', p.id }}{% if p.detail %}, {{ t.ph_number | replace: '%s', p.detail.id }}{% endif %}</dd></div>
+        <div><dt>{{ t.ph_reference }}</dt><dd>{% if u_archive != "" %}{{ u_archive }}, {% endif %}{% if u.ref %}{{ u.ref }}, {% endif %}{% if u.kind == 'drawings' %}{{ t.ph_drawing_number | replace: '%s', p.id }}{% else %}{{ t.ph_number | replace: '%s', p.id }}{% endif %}{% if p.detail %}, {{ t.ph_number | replace: '%s', p.detail.id }}{% endif %}</dd></div>
       </dl>
 
       {%- if p.see %}

@@ -31,6 +31,13 @@ layout: default
     {%- if u_account %}
     <div class="ph-account">{{ u_account | markdownify }}</div>
     {%- endif %}
+    {%- if u.full_set or u.catalogue %}
+    <p class="ph-links">
+      {%- if u.full_set %}<a href="{{ u.full_set }}">{{ t.ph_full_set }}</a>{% endif %}
+      {%- if u.full_set and u.catalogue %} &middot; {% endif %}
+      {%- if u.catalogue %}<a href="{{ u.catalogue }}">{{ t.ph_catalogue }}</a>{% endif -%}
+    </p>
+    {%- endif %}
   </header>
 
   <ul class="ph-grid">

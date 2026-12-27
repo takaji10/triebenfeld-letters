@@ -10,12 +10,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The photographs (2026-12-27)
 
-- [ ] **Look at the first photographs and say whether to publish them** (`t1020-photographs-pilot`, decision). The first unit of the new Photographs section is built: 19 photographs from Albert
-      Breyer's papers (53/968/0/-/249), most of them graves with German inscriptions.
-      Claude straightened, cropped and sharpened them, and transcribed and translated
-      what can be read. The second unit, the photographs of the German population
-      (53/968/0/-/246), will be made in the same way once these are approved.
-      Options: Publish them, and go on to 246 / Go on to 246, and publish both together / Change something first (say what in the note)
+- [ ] **Look at the three units of photographs and say whether to publish them** (`t1020-photographs-pilot`, decision). The Photographs section has three units from Albert Breyer's papers in the State Archive
+      in Poznań: 72 photographs of the German population (53/968/0/-/246), 19 of graves
+      and other monuments (53/968/0/-/249) and four drawings of wooden grave boards at
+      Łazińsk (53/968/0/-/715). One link differs from your message: photographs 18 and
+      22 of 249 are linked to the drawing cleaned_Image00023, not Image00020, because
+      the board in the photographs has the four turned spindles and the pierced side
+      strips of Image00023.
+      Options: Publish all three / Link 18 and 22 to Image00020 after all, then publish / Change something first (say what in the note)
 
 ## The site as a visitor meets it (2026-12-24)
 

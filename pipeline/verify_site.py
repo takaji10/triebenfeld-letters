@@ -103,6 +103,20 @@ def check_photographs():
                 built = html.unescape(f.read())
             if any(s in built for s in private):
                 fail(f'photographs: {rel} names the folder of the originals')
+            if os.path.basename(os.path.dirname(page)) == slug:
+                for key in ('full_set', 'catalogue'):
+                    if col.get(key) and f'href="{col[key]}"' not in built:
+                        fail(f'photographs: {rel} has no link to {col[key]}')
+        # the complements (the same thing in another picture) are linked
+        for p in photos:
+            for c in p.get('complements') or []:
+                for b in bases:
+                    page = os.path.join(SITE, b, slug, str(p['id']), 'index.html')
+                    want = f"/{b.replace(os.sep, '/')}/{c.get('unit', slug)}/{c['id']}/"
+                    if os.path.isfile(page):
+                        with io.open(page, encoding='utf-8') as f:
+                            if want not in f.read():
+                                fail(f"photographs: {slug} {p['id']} has no link to {want}")
         for p in photos:
             n += 1
             if p.get('see') and str(p['see']) not in ids:

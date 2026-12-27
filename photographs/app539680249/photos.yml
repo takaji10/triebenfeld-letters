@@ -76,6 +76,9 @@
 - id: "15"
   file: 15.jpeg
   stamp: "„Foto-Poznański“ Grudziądz"
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  complements:
+    - {unit: app539680715, id: "2", en: "The same board, drawn in 1932", de: "Dieselbe Tafel, 1932 gezeichnet"}
   title_en: A wooden grave board with a verse
   title_de: Hölzerne Grabtafel mit einem Spruch
   description_en: >-
@@ -167,9 +170,10 @@
 - id: "18"
   file: 18.jpeg
   stamp: "„Foto-Poznański“ Grudziądz"
-  see: "22"
-  same_en: The same board from the front
-  same_de: Dieselbe Tafel von vorn
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  complements:
+    - {id: "22", en: "The same board from the front", de: "Dieselbe Tafel von vorn"}
+    - {unit: app539680715, id: "4", en: "The same board, drawn in 1932", de: "Dieselbe Tafel, 1932 gezeichnet"}
   title_en: A carved grave board by a fence, from the side
   title_de: Geschnitzte Grabtafel am Zaun, von der Seite
   description_en: >-
@@ -246,9 +250,10 @@
 - id: "22"
   file: 22.jpeg
   stamp: "„Foto-Poznański“ Grudziądz"
-  see: "18"
-  same_en: The same board from the side
-  same_de: Dieselbe Tafel von der Seite
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  complements:
+    - {id: "18", en: "The same board from the side", de: "Dieselbe Tafel von der Seite"}
+    - {unit: app539680715, id: "4", en: "The same board, drawn in 1932", de: "Dieselbe Tafel, 1932 gezeichnet"}
   title_en: A carved grave board by a fence, from the front
   title_de: Geschnitzte Grabtafel am Zaun, von vorn
   description_en: >-

@@ -1583,6 +1583,7 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .ph-unit, .ph-item { max-width: 96rem; }
 .ph-unit .letter-nav, .ph-item .letter-nav { margin-bottom: 1.4rem; }
 .ph-account { max-width: var(--measure); margin-top: 1rem; }
+.ph-links { font-family: var(--sans); font-size: .85rem; }
 .ph-grid { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem;
            grid-template-columns: repeat(auto-fill, minmax(min(10rem, 100%), 1fr)); }
 .ph-grid li { min-width: 0; }
@@ -1606,6 +1607,11 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .ph-big { display: block; max-width: 100%; height: auto; max-height: 85vh;
           width: min(100%, calc(85vh * var(--ar, 1))); }
 .ph-pics figcaption { margin-top: .4rem; font-family: var(--sans); font-size: .8rem; color: var(--ink-soft); }
+.ph-complements { list-style: none; margin: 1.2rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+.ph-complements a { display: flex; align-items: center; gap: .8rem; padding: .5rem; max-width: 20rem; border: 1px solid var(--rule);
+  border-radius: 3px; font-family: var(--sans); font-size: .85rem; line-height: 1.4; }
+.ph-complements a:hover, .ph-complements a:focus-visible { border-color: var(--accent); }
+.ph-complements img { width: 6rem; height: 7rem; object-fit: contain; flex: none; }
 .ph-text { min-width: 0; max-width: var(--measure); overflow-wrap: anywhere; }
 .ph-text > p:first-child { margin-top: 0; }
 .ph-text h2 { margin: 1.4rem 0 .4rem; font-size: 1.05rem; }

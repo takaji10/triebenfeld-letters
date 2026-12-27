@@ -7560,3 +7560,12 @@ Plan: `docs/PHOTOGRAPHS_PLAN.md`; trial scripts: `scratch/photographs/` (on the 
 - Two readers of a faint inscription agree on what is clear and differ on what is not: print only what the image
   bears out, `[...]` for the rest.
 - An index sheet shows prints that have no single photograph in the folder: list them in the unit's notes.
+- **Send readers to the full set** (the editor, 2026-12-27): a unit that is on Skanoteka (skanoteka.genealodzy.pl) gets
+  `full_set:` in its `collection.yml`, and the archive's catalogue entry goes in `catalogue:`. The page shows both links.
+- The same thing in two pictures, also across units: `complements:` on both entries of `photos.yml` (the generator stops
+  when one side is missing). Compare the two pictures before linking: the editor's match of 18 and 22 of 249 to
+  Image00020 did not hold against the pictures (they show Image00023), and was reported, not silently changed.
+- The unit numbers in Szukaj w Archiwach's addresses run in the order of the signatures as text (246 is 1242038, 249 is
+  1242041, 250 is 1242043): open the page and read the signature before using an address.
+- A caption often stands on another print of the same picture: read the back of every print, not only the first.
+- Cut one image per print for the readers. Several prints side by side came out too wide to read.

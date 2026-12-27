@@ -1,0 +1,795 @@
+# One entry per photograph, in the order of the numbers of its scan (docs/PHOTOGRAPHS_PLAN.md).
+# Captions as in ../app539680249/photos.yml; struck-out words are left out. How each was settled: notes.md.
+- id: "01-A-02"
+  file: 01-A-02.jpeg
+  title_en: "A family by a garden fence"
+  title_de: "Familie an einem Gartenzaun"
+  description_en: >-
+    A woman, two girls, two boys and a man stand under a fruit tree in front of a picket fence.
+  description_de: >-
+    Eine Frau, zwei Mädchen, zwei Jungen und ein Mann stehen unter einem Obstbaum vor einem Lattenzaun.
+- id: "01-A-09"
+  file: 01-A-09.jpeg
+  title_en: "A family in front of a thatched house"
+  title_de: "Familie vor einem strohgedeckten Haus"
+  description_en: >-
+    Ten people in two rows in front of a house with a thatched roof: an older couple with a boy and a girl on the
+    bench, the others standing behind them.
+  description_de: >-
+    Zehn Personen in zwei Reihen vor einem strohgedeckten Haus: ein älteres Paar mit einem Jungen und einem Mädchen
+    auf der Bank, die übrigen stehen dahinter.
+  place: {en: "Nałęcin, Gostynin district", de: "Nałęcin, Kreis Gostynin"}
+  back: |
+    Nałęcin, Kr. Gostynin
+    Pommern
+  back_lang: de
+  back_en: "Nałęcin, Gostynin district. Pomeranians."
+  stamp: "Labor. Foto. [.]. WIĘCKOWSKI[?], Poznań, Zwierzyniecka [...]"
+- id: "01-A-13"
+  file: 01-A-13.jpeg
+  title_en: "An old man and a woman beside a house"
+  title_de: "Alter Mann und Frau neben einem Haus"
+  description_en: >-
+    An old man sits with his hands on a stick. A woman stands beside him, her arm on his shoulder. Tall hollyhocks
+    grow against the wall.
+  description_de: >-
+    Ein alter Mann sitzt, die Hände auf einen Stock gestützt. Eine Frau steht neben ihm, den Arm auf seiner
+    Schulter. An der Hauswand wachsen hohe Stockrosen.
+- id: "01-A-16"
+  file: 01-A-16.jpeg
+  title_en: "Village children at Maślaki"
+  title_de: "Dorfkinder in Maślaki"
+  description_en: >-
+    Children of different ages, several of the boys in caps, stand in front of a brick building with a man in a dark
+    coat.
+  description_de: >-
+    Kinder verschiedenen Alters, mehrere Jungen mit Mützen, stehen mit einem Mann in dunklem Mantel vor einem
+    Backsteingebäude.
+  place: {en: "Maślaki", de: "Maślaki"}
+  back: |
+    Maślaki,
+    „Butterholland“
+  back_lang: de
+  back_en: "Maślaki, “Butterholland”."
+- id: "01-B-03"
+  file: 01-B-03.jpeg
+  title_en: "A family with a baby"
+  title_de: "Familie mit Säugling"
+  description_en: >-
+    Three women on a bench, one with a baby in white on her lap, with two boys; two men stand behind them.
+  description_de: >-
+    Drei Frauen auf einer Bank, eine mit einem weiß gekleideten Säugling auf dem Schoß, dazu zwei Jungen; hinter
+    ihnen stehen zwei Männer.
+- id: "01-B-04"
+  file: 01-B-04.jpeg
+  title_en: "A couple at Wilhelm Grunwld's door"
+  title_de: "Paar an der Haustür von Wilhelm Grunwld"
+  description_en: >-
+    A woman in a headscarf and a man in braces stand laughing in a doorway. A plate on the wall carries the house
+    number and the owner's name; a small sign on the other side shows a bucket.
+  description_de: >-
+    Eine Frau mit Kopftuch und ein Mann mit Hosenträgern stehen lachend in einer Haustür. Ein Schild an der Wand
+    trägt die Hausnummer und den Namen des Besitzers, ein kleines Schild auf der anderen Seite zeigt einen Eimer.
+  inscriptions:
+    - label_en: On the house
+      label_de: Am Haus
+      lang: de
+      text: |
+        No [.]4
+        WILHELM
+        GRUNWLD
+- id: "01-B-05"
+  file: 01-B-05.jpeg
+  title_en: "Two girls in a farmyard"
+  title_de: "Zwei Mädchen auf einem Hof"
+  description_en: >-
+    Two girls in summer dresses stand in the yard of a timber house with a thatched roof; a hen runs past.
+  description_de: >-
+    Zwei Mädchen in Sommerkleidern stehen auf dem Hof eines strohgedeckten Holzhauses; ein Huhn läuft vorbei.
+- id: "01-B-06"
+  file: 01-B-06.jpeg
+  title_en: "A family on the bench of a timber house"
+  title_de: "Familie auf der Bank vor einem Holzhaus"
+  description_en: >-
+    Six people sit along the wall of a timber house, among them an old couple. Two young men in caps stand beside
+    them.
+  description_de: >-
+    Sechs Personen sitzen an der Wand eines Holzhauses, unter ihnen ein altes Paar. Zwei junge Männer mit Mützen
+    stehen daneben.
+  stamp: "Labor. Foto. [.]. WIĘCKOWSKI[?], Poznań, Zwierzyniecka [...]"
+- id: "01-B-18"
+  file: 01-B-18.jpeg
+  title_en: "A farm cart with one horse"
+  title_de: "Einspänniger Bauernwagen"
+  description_en: >-
+    A man sits with his back to the camera on a long cart loaded with sacks or cloths, drawn by one horse. Behind
+    the trees is a thatched roof.
+  description_de: >-
+    Ein Mann sitzt mit dem Rücken zur Kamera auf einem langen, mit Säcken oder Tüchern beladenen Wagen, den ein
+    Pferd zieht. Hinter den Bäumen ist ein Strohdach zu sehen.
+- id: "01-B-19"
+  file: 01-B-19.jpeg
+  title_en: "Young people on a field track"
+  title_de: "Junge Leute auf einem Feldweg"
+  description_en: >-
+    Three young men and a boy stand on a grassy track across open fields. A larger group comes up behind them.
+  description_de: >-
+    Drei junge Männer und ein Junge stehen an einem grasbewachsenen Weg im offenen Feld. Hinter ihnen kommt eine
+    größere Gruppe.
+- id: "01-C-01"
+  file: 01-C-01.jpeg
+  title_en: "Two farmers, Neubauer and Schmidt"
+  title_de: "Zwei Wirte, Neubauer und Schmidt"
+  description_en: >-
+    Two men sit side by side against a wall of broad boards, the older one with a stick. The carved bench end at the
+    left has a heart cut into it.
+  description_de: >-
+    Zwei Männer sitzen nebeneinander vor einer Wand aus breiten Brettern, der ältere mit einem Stock. In die
+    geschnitzte Bankwange links ist ein Herz geschnitten.
+  back: |
+    Tumidaj[?], gm. Ostrowite[?], Kr. Konin
+    Neubauer u. Schmidt,
+    2 Wirte, Kirchsp. Maślaki
+  back_lang: de
+  back_en: "Tumidaj[?], commune of Ostrowite[?], Konin district. Neubauer and Schmidt, two farmers, parish of Maślaki."
+- id: "01-C-03"
+  file: 01-C-03.jpeg
+  title_en: "A young couple at Wilhelm Cylke's door"
+  title_de: "Junges Paar an der Haustür von Wilhelm Cylke"
+  description_en: >-
+    A young man in a work jacket and a young woman in a flowered apron stand in the door of a timber house. A plate
+    on the beam above carries the house number and the owner's name.
+  description_de: >-
+    Ein junger Mann in Arbeitsjacke und eine junge Frau in geblümter Schürze stehen in der Tür eines Holzhauses. Ein
+    Schild am Balken darüber trägt die Hausnummer und den Namen des Besitzers.
+  place: {en: "Biele", de: "Biele"}
+  inscriptions:
+    - label_en: On the house
+      label_de: Am Haus
+      lang: de
+      text: |
+        No 4[?]
+        Cylke Wilhelm.
+  back: |
+    P. 996
+    Biele
+    Cylke Wilh.
+  back_lang: de
+  back_en: "P. 996. Biele. Cylke, Wilhelm."
+- id: "01-C-04"
+  file: 01-C-04.jpeg
+  title_en: "German children from Michałki, with a woman"
+  title_de: "Deutsche Kinder aus Michałki mit einer Frau"
+  description_en: >-
+    A woman in a headscarf leans on the wheel of a cart. Three girls and two boys stand and sit beside it.
+  description_de: >-
+    Eine Frau mit Kopftuch lehnt am Rad eines Wagens. Drei Mädchen und zwei Jungen stehen und sitzen daneben.
+  place: {en: "Michałki, Dobrzyń Land", de: "Michałki, Dobriner Land"}
+  back: |
+    Dt. Kindergruppe
+    aus Mijalki[?] (Michałki)
+    Dobriner Land
+  back_lang: de
+  back_en: "Group of German children from Mijalki[?] (Michałki), Dobrzyń Land."
+- id: "01-C-05"
+  file: 01-C-05.jpeg
+  title_en: "A family in front of a white house"
+  title_de: "Familie vor einem weißen Haus"
+  description_en: >-
+    Three men in white shirts and two women in headscarves sit on a bench against the wall of a house. A woman with
+    a girl and a young man stand at the ends.
+  description_de: >-
+    Drei Männer in weißen Hemden und zwei Frauen mit Kopftüchern sitzen auf einer Bank an der Hauswand. Eine Frau
+    mit einem Mädchen und ein junger Mann stehen an den Seiten.
+- id: "01-C-09"
+  file: 01-C-09.jpeg
+  title_en: "Three boys"
+  title_de: "Drei Jungen"
+  description_en: >-
+    Two boys in dark jackets and ties, and between them a smaller boy in an open shirt.
+  description_de: >-
+    Zwei Jungen in dunklen Jacken mit Krawatte, zwischen ihnen ein kleinerer in offenem Hemd.
+- id: "01-C-10"
+  file: 01-C-10.jpeg
+  title_en: "Two women with children in a doorway"
+  title_de: "Zwei Frauen mit Kindern in der Haustür"
+  description_en: >-
+    Two women, one holding a baby, stand in a doorway with three small boys and an older child in a checked shirt. A
+    name is painted on the wall beside the door.
+  description_de: >-
+    Zwei Frauen, eine mit einem Säugling auf dem Arm, stehen mit drei kleinen Jungen und einem größeren Kind in
+    kariertem Hemd in einer Haustür. Neben der Tür steht ein Name an der Wand.
+  inscriptions:
+    - label_en: On the house
+      label_de: Am Haus
+      lang: de
+      text: |
+        No 28
+        KAROL[?]
+        [.]UDENDORF
+- id: "01-C-12"
+  file: 01-C-12.jpeg
+  title_en: "A man and two women"
+  title_de: "Ein Mann und zwei Frauen"
+  description_en: >-
+    A man in a white shirt and peaked cap, a woman in an apron and an older woman in a dark headscarf stand in front
+    of a white house.
+  description_de: >-
+    Ein Mann in weißem Hemd und Schirmmütze, eine Frau in Schürze und eine ältere Frau mit dunklem Kopftuch stehen
+    vor einem weißen Haus.
+- id: "01-C-14"
+  file: 01-C-14.jpeg
+  title_en: "A girl with a baby"
+  title_de: "Mädchen mit Säugling"
+  description_en: >-
+    A girl with a plait, in a checked dress, sits against a cracked wall with a baby in her arms.
+  description_de: >-
+    Ein Mädchen mit Zopf und kariertem Kleid sitzt mit einem Säugling im Arm vor einer rissigen Wand.
+- id: "01-C-15"
+  file: 01-C-15.jpeg
+  title_en: "Two children in front of a carved door"
+  title_de: "Zwei Kinder vor einer verzierten Tür"
+  description_en: >-
+    A curly-haired child in a white shirt and an older boy in a dark jacket stand in the shade beside a door with
+    boards set in a diamond pattern.
+  description_de: >-
+    Ein lockiges Kind in weißem Hemd und ein älterer Junge in dunkler Jacke stehen im Schatten neben einer Tür,
+    deren Bretter ein Rautenmuster bilden.
+- id: "01-C-17"
+  file: 01-C-17.jpeg
+  title_en: "A large family in a farmyard"
+  title_de: "Große Familie auf einem Hof"
+  description_en: >-
+    Men, women and children stand in a row in front of a thatched farm building. Two of the women hold small
+    children on their arms.
+  description_de: >-
+    Männer, Frauen und Kinder stehen in einer Reihe vor einem strohgedeckten Hofgebäude. Zwei der Frauen halten
+    kleine Kinder auf dem Arm.
+  stamp: "Labor. Foto. [.]. WIĘCKOWSKI[?], Poznań, Zwierzyniecka [...]"
+- id: "01-D-01"
+  file: 01-D-01.jpeg
+  title_en: "A family of five in a garden"
+  title_de: "Fünfköpfige Familie im Garten"
+  description_en: >-
+    An old woman, a younger woman and a man with a moustache sit in front of a garden; a girl and a young man in a
+    suit stand behind them.
+  description_de: >-
+    Eine alte Frau, eine jüngere Frau und ein Mann mit Schnurrbart sitzen vor einem Garten; ein Mädchen und ein
+    junger Mann im Anzug stehen hinter ihnen.
+- id: "01-D-03"
+  file: 01-D-03.jpeg
+  title_en: "A wagon and horses in front of a thatched farm building"
+  title_de: "Pferdewagen vor einem strohgedeckten Hofgebäude"
+  description_en: >-
+    Several people sit in a long wagon with wicker sides, drawn by dark horses.
+  description_de: >-
+    Mehrere Personen sitzen in einem langen Wagen mit geflochtenen Seiten, vor den dunkle Pferde gespannt sind.
+  place: {en: "Warta lowland", de: "Wartheniederung"}
+  back: |
+    Wartheniederung
+  back_lang: de
+  back_en: "The Warta lowland."
+- id: "01-D-06"
+  file: 01-D-06.jpeg
+  title_en: "A man with three children"
+  title_de: "Mann mit drei Kindern"
+  description_en: >-
+    A man in a waistcoat and cap, a girl in a striped apron and two small boys stand in front of a whitewashed
+    house.
+  description_de: >-
+    Ein Mann in Weste und Mütze, ein Mädchen in gestreifter Schürze und zwei kleine Jungen stehen vor einem weiß
+    getünchten Haus.
+- id: "01-D-07"
+  file: 01-D-07.jpeg
+  title_en: "A large group in a farmyard"
+  title_de: "Große Gruppe auf einem Hof"
+  description_en: >-
+    About twenty people, men, women and children, sit and stand in rows in front of a wooden barn.
+  description_de: >-
+    Etwa zwanzig Personen, Männer, Frauen und Kinder, sitzen und stehen in Reihen vor einer Holzscheune.
+- id: "01-D-08"
+  file: 01-D-08.jpeg
+  title_en: "Four people on a farm wagon"
+  title_de: "Vier Personen auf einem Bauernwagen"
+  description_en: >-
+    Two men and two women sit on an open wagon drawn by two horses, under tall trees.
+  description_de: >-
+    Zwei Männer und zwei Frauen sitzen unter hohen Bäumen auf einem offenen, zweispännigen Wagen.
+  place: {en: "Warta marshes", de: "Warthebruch"}
+  back: |
+    Warthebruch
+  back_lang: de
+  back_en: "The Warta marshes."
+- id: "01-D-12"
+  file: 01-D-12.jpeg
+  title_en: "A couple with a boy and a girl"
+  title_de: "Paar mit Jungen und Mädchen"
+  description_en: >-
+    A man in a dark suit and bow tie, a woman in a spotted dress, a fair-haired boy and a girl in a white dress
+    stand by a house wall.
+  description_de: >-
+    Ein Mann in dunklem Anzug mit Fliege, eine Frau in getupftem Kleid, ein blonder Junge und ein Mädchen in weißem
+    Kleid stehen an einer Hauswand.
+- id: "01-D-18"
+  file: 01-D-18.jpeg
+  title_en: "An elderly couple in front of their house"
+  title_de: "Älteres Paar vor seinem Haus"
+  description_en: >-
+    A woman in a long flowered dress and a man in a dark coat and bow tie stand at the door of a timber house. A
+    large stone serves as the step.
+  description_de: >-
+    Eine Frau in langem geblümtem Kleid und ein Mann in dunklem Rock mit Fliege stehen an der Tür eines Holzhauses.
+    Ein großer Stein dient als Stufe.
+  back: |
+    Enkel einer alten Lehrersfamilie
+    Pensionist.
+  back_lang: de
+  back_en: "Grandson of an old family of teachers. Pensioner."
+- id: "01-D-19"
+  file: 01-D-19.jpeg
+  title_en: "Bathers at a lake"
+  title_de: "Badende an einem See"
+  description_en: >-
+    Three people sit on the bank under a leaning tree and one stands in the water.
+  description_de: >-
+    Drei Personen sitzen unter einem schräg gewachsenen Baum am Ufer, eine steht im Wasser.
+- id: "01-E-03"
+  file: 01-E-03.jpeg
+  title_en: "Two young women by a lake"
+  title_de: "Zwei junge Frauen an einem See"
+  description_en: >-
+    They sit on a blanket on the bank, under a tree that leans out over the water.
+  description_de: >-
+    Sie sitzen auf einer Decke am Ufer, unter einem Baum, der sich über das Wasser neigt.
+- id: "01-E-04"
+  file: 01-E-04.jpeg
+  title_en: "A couple beside a rick"
+  title_de: "Paar neben einer Miete"
+  description_en: >-
+    A woman in a headscarf sits, and a man in a cap and checked jacket stands, on straw beside a large rick. Both
+    are barefoot.
+  description_de: >-
+    Eine Frau mit Kopftuch sitzt, ein Mann mit Mütze und karierter Jacke steht auf Stroh neben einer großen Miete.
+    Beide sind barfuß.
+- id: "02-A-23"
+  file: 02-A-23.jpeg
+  title_en: "A woman in glasses and a headscarf"
+  title_de: "Frau mit Brille und Kopftuch"
+  description_en: >-
+    She wears round glasses, a checked headscarf and a patterned blouse.
+  description_de: >-
+    Sie trägt eine runde Brille, ein kariertes Kopftuch und eine gemusterte Bluse.
+- id: "02-A-29"
+  file: 02-A-29.jpeg
+  title_en: "A Silesian woman from Borowiec"
+  title_de: "Schlesierin aus Borowiec"
+  description_en: >-
+    A woman in a dark dress stands in a garden. She wears a white bonnet, tied under the chin with a wide lace bow.
+  description_de: >-
+    Eine Frau in dunklem Kleid steht in einem Garten. Sie trägt eine weiße Haube, die unter dem Kinn mit einer
+    breiten Spitzenschleife gebunden ist.
+  place: {en: "Borowiec, Konin district", de: "Borowiec, Kreis Konin"}
+  back: |
+    Borowiec, Kr. Konin
+    Schlesierin
+  back_lang: de
+  back_en: "Borowiec, Konin district. Silesian woman."
+- id: "02-B-03"
+  file: 02-B-03.jpeg
+  title_en: "A young woman in a white headscarf"
+  title_de: "Junge Frau mit weißem Kopftuch"
+  description_en: >-
+    A close view of her face, with a wooden fence behind her.
+  description_de: >-
+    Nahaufnahme ihres Gesichts, dahinter ein Holzzaun.
+  place: {en: "Genowefa, Konin district", de: "Genowefa, Kreis Konin"}
+  back: |
+    Genowefa, Kr. Konin
+  back_lang: de
+  back_en: "Genowefa, Konin district."
+- id: "02-B-06"
+  file: 02-B-06.jpeg
+  title_en: "An old woman with a book"
+  title_de: "Alte Frau mit einem Buch"
+  description_en: >-
+    An old woman in dark clothes, with a long dark shawl over her head, holds a thick book in her hands.
+  description_de: >-
+    Eine alte Frau in dunkler Kleidung, ein langes dunkles Tuch über dem Kopf, hält ein dickes Buch in den Händen.
+  place: {en: "Gawrony, Konin district", de: "Gawrony, Kreis Konin"}
+  back: |
+    Gawrony, Kr. Konin
+  back_lang: de
+  back_en: "Gawrony, Konin district."
+- id: "02-B-08"
+  file: 02-B-08.jpeg
+  title_en: "A woman in a cornfield"
+  title_de: "Frau im Kornfeld"
+  description_en: >-
+    A woman in a white headscarf and striped dress stands in ripe corn with a bunch of ears in her hand.
+  description_de: >-
+    Eine Frau mit weißem Kopftuch und gestreiftem Kleid steht im reifen Korn, ein Büschel Ähren in der Hand.
+- id: "02-B-11"
+  file: 02-B-11.jpeg
+  title_en: "A young woman with a wooden wheelbarrow"
+  title_de: "Junge Frau mit einer Holzkarre"
+  description_en: >-
+    The barrow is made entirely of wood, with a solid wheel. Behind it is a fence of upright poles.
+  description_de: >-
+    Die Karre ist ganz aus Holz, mit einem Scheibenrad. Dahinter ein Zaun aus aufrecht stehenden Stangen.
+- id: "02-B-17"
+  file: 02-B-17.jpeg
+  title_en: "A farmer's wife from Drożynek"
+  title_de: "Bauersfrau aus Drożynek"
+  description_en: >-
+    An older woman in a patterned headscarf stands in front of a timber building.
+  description_de: >-
+    Eine ältere Frau mit gemustertem Kopftuch steht vor einem Holzgebäude.
+  place: {en: "Drożynek, Konin district", de: "Drożynek, Kreis Konin"}
+  back: |
+    Dt. Bauersfrau
+    aus
+    Drożynek-Holl.
+    Kr. Konin
+  back_lang: de
+  back_en: "German farmer’s wife from Drożynek Holland, Konin district."
+  stamp: "FOTO-PIPPEL, ŁÓDŹ, ul. Nawrot 2"
+- id: "02-B-18"
+  file: 02-B-18.jpeg
+  title_en: "Two young women in headscarves"
+  title_de: "Zwei junge Frauen mit Kopftüchern"
+  description_en: >-
+    They stand laughing in a garden, in front of two heavy beams.
+  description_de: >-
+    Sie stehen lachend in einem Garten vor zwei dicken Balken.
+  stamp: "„Foto-Poznański“ Grudziądz"
+- id: "02-B-19"
+  file: 02-B-19.jpeg
+  title_en: "A girl with fair hair"
+  title_de: "Mädchen mit hellem Haar"
+  description_en: >-
+    A small girl in a light dress stands in a yard with a finger to her mouth.
+  description_de: >-
+    Ein kleines Mädchen in hellem Kleid steht auf einem Hof, einen Finger am Mund.
+- id: "02-B-20"
+  file: 02-B-20.jpeg
+  title_en: "An old woman in a chair"
+  title_de: "Alte Frau in einem Stuhl"
+  description_en: >-
+    An old woman in black, her head covered with a dark scarf, sits in a wooden chair in front of a house wall.
+  description_de: >-
+    Eine alte Frau in Schwarz, ein dunkles Tuch um den Kopf, sitzt auf einem Holzstuhl vor einer Hauswand.
+- id: "02-B-21"
+  file: 02-B-21.jpeg
+  title_en: "A girl at a barn door"
+  title_de: "Mädchen an einem Scheunentor"
+  description_en: >-
+    A small girl in a dress and a dark headscarf leans against a wooden door. White hens can be seen in the yard
+    behind her.
+  description_de: >-
+    Ein kleines Mädchen in Kleid und dunklem Kopftuch lehnt an einem Holztor. Hinter ihm sind auf dem Hof weiße
+    Hühner zu sehen.
+- id: "02-B-22"
+  file: 02-B-22.jpeg
+  title_en: "A girl looking to the side"
+  title_de: "Mädchen mit seitlichem Blick"
+  description_en: >-
+    A girl with straight fair hair to her shoulders, in a dark top, looks away from the camera.
+  description_de: >-
+    Ein Mädchen mit glattem, schulterlangem hellem Haar und dunklem Oberteil blickt zur Seite.
+- id: "02-B-24"
+  file: 02-B-24.jpeg
+  title_en: "A young woman under birches"
+  title_de: "Junge Frau unter Birken"
+  description_en: >-
+    A young woman in a white headscarf and dark dress leans against a birch tree.
+  description_de: >-
+    Eine junge Frau mit weißem Kopftuch und dunklem Kleid lehnt an einer Birke.
+- id: "03-A-02"
+  file: 03-A-02.jpeg
+  title_en: "An old colonist from Karolew"
+  title_de: "Alter Kolonist aus Karolew"
+  description_en: >-
+    A bearded man in high boots and a cap sits by a wheel in front of a pile of logs, a hand at his mouth.
+  description_de: >-
+    Ein bärtiger Mann mit hohen Stiefeln und Mütze sitzt neben einem Rad vor einem Holzstapel, eine Hand am Mund.
+  place: {en: "Karolew, Grójec district", de: "Karolew, Kreis Grójec"}
+  back: |
+    Stary kolonista
+    niemiecki
+    ze wsi Karolew,
+    pow. Grójecki.
+
+    Alter deutscher
+    Landmann
+    aus Karolew,
+    Kreis Grójec.
+
+    Alter Knie.
+  back_lang: pl
+  back_en: "Old German colonist from the village of Karolew, Grójec district. (The same again in German.) Old Knie."
+  back_de: "Alter deutscher Kolonist aus dem Dorf Karolew, Kreis Grójec. (Dasselbe noch einmal auf Deutsch.) Alter Knie."
+- id: "03-A-03"
+  file: 03-A-03.jpeg
+  title_en: "The rye harvest at Karolew, 1934"
+  title_de: "Roggenernte in Karolew, 1934"
+  description_en: >-
+    Men and women gather the cut corn into sheaves. Behind them two horses draw a reaper with upright arms.
+  description_de: >-
+    Männer und Frauen binden das geschnittene Korn zu Garben. Hinter ihnen ziehen zwei Pferde eine Mähmaschine mit
+    hochstehenden Flügeln.
+  place: {en: "Karolew (Karlshof)", de: "Karolew (Karlshof)"}
+  back: |
+    Bei Herrn Gust. Haug[?] Landwirtschaftsbild,
+    bei der Roggenernte 1934
+    in Karlshof (Karolew)
+  back_lang: de
+  back_en: "Farming picture at Mr Gustav Haug’s[?], at the rye harvest of 1934 in Karlshof (Karolew)."
+- id: "03-A-04"
+  file: 03-A-04.jpeg
+  title_en: "A woman reading in front of a thatched house"
+  title_de: "Lesende Frau vor einem strohgedeckten Haus"
+  description_en: >-
+    A woman in a headscarf and striped apron sits on a bench by the door and looks into a book.
+  description_de: >-
+    Eine Frau mit Kopftuch und gestreifter Schürze sitzt auf einer Bank neben der Tür und blickt in ein Buch.
+- id: "03-A-05"
+  file: 03-A-05.jpeg
+  title_en: "A farmer with a flail"
+  title_de: "Bauer mit Dreschflegel"
+  description_en: >-
+    A man with a moustache stands on straw at the open door of a barn, a flail in his hands.
+  description_de: >-
+    Ein Mann mit Schnurrbart steht auf Stroh am offenen Scheunentor, einen Dreschflegel in den Händen.
+- id: "03-A-07"
+  file: 03-A-07.jpeg
+  title_en: "A man with a horse"
+  title_de: "Mann mit Pferd"
+  description_en: >-
+    A man with a moustache holds a horse by the bridle.
+  description_de: >-
+    Ein Mann mit Schnurrbart hält ein Pferd am Zaum.
+  back: |
+    Deutsch-Jotschki[?]
+    Neg. 73[.]
+    Aufn. A. Kiss
+  back_lang: de
+  back_en: "Deutsch-Jotschki[?]. Negative 73[.]. Photograph by A. Kiss."
+  stamp: "Alle Rechte vorbehalten"
+  photographer: "A. Kiss"
+- id: "03-A-08"
+  file: 03-A-08.jpeg
+  title_en: "A woman making butter"
+  title_de: "Frau beim Buttern"
+  description_en: >-
+    A woman in a white headscarf stands in front of a timber house and works the plunger of a wooden churn.
+  description_de: >-
+    Eine Frau mit weißem Kopftuch steht vor einem Holzhaus und bewegt den Stößel eines hölzernen Butterfasses.
+- id: "03-A-09"
+  file: 03-A-09.jpeg
+  title_en: "A young woman with a milk can"
+  title_de: "Junge Frau mit Milchkanne"
+  description_en: >-
+    She stands in a farmyard with her hand on a large metal can.
+  description_de: >-
+    Sie steht auf einem Hof, die Hand an einer großen Metallkanne.
+- id: "03-A-12"
+  file: 03-A-12.jpeg
+  title_en: "A woman spinning at Lipiny"
+  title_de: "Spinnerin in Lipiny"
+  description_en: >-
+    A woman in a white bonnet sits spinning by a house wall.
+  description_de: >-
+    Eine Frau mit weißer Haube sitzt an einer Hauswand und spinnt.
+  place: {en: "Lipiny", de: "Lipiny"}
+  back: |
+    Spinnerin
+    in Lipiny
+    Neg. 759
+    Aufn. A. Kiss
+  back_lang: de
+  back_en: "Woman spinning at Lipiny. Negative 759. Photograph by A. Kiss."
+  stamp: "Alle Rechte vorbehalten"
+  photographer: "A. Kiss"
+- id: "03-A-14"
+  file: 03-A-14.jpeg
+  title_en: "A couple on a bench"
+  title_de: "Paar auf einer Bank"
+  description_en: >-
+    A woman in a checked blouse and a man in a suit and tie sit in front of a timber house. The boards of the door
+    beside them form a diamond pattern.
+  description_de: >-
+    Eine Frau in karierter Bluse und ein Mann in Anzug und Krawatte sitzen vor einem Holzhaus. Die Bretter der Tür
+    neben ihnen bilden ein Rautenmuster.
+- id: "03-B-02"
+  file: 03-B-02.jpeg
+  title_en: "A German farmer from Łazińsk"
+  title_de: "Deutscher Bauer aus Łazińsk"
+  description_en: >-
+    A man in a waistcoat, checked shirt and patched trousers leans on a long handle in front of the wheels and shaft
+    of a cart.
+  description_de: >-
+    Ein Mann in Weste, kariertem Hemd und geflickter Hose stützt sich auf einen langen Stiel, hinter ihm Räder und
+    Deichsel eines Wagens.
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  back: |
+    Dt. Bauer
+    aus Łazinsk.
+    Kr. Konin
+  back_lang: de
+  back_en: "German farmer from Łazińsk, Konin district."
+  stamp: "„Foto-Poznański“ Grudziądz"
+- id: "04-A-02"
+  file: 04-A-02.jpeg
+  title_en: "A farmer of 82 from the Dobrzyń Land"
+  title_de: "82-jähriger Bauer aus dem Dobriner Land"
+  description_en: >-
+    A close view of an old man in a rough jacket in front of a panelled door.
+  description_de: >-
+    Nahaufnahme eines alten Mannes in grober Jacke vor einer Kassettentür.
+  place: {en: "Dobrzyń Land", de: "Dobriner Land"}
+  back: |
+    82-jähriger
+    Dt. Bauer
+    aus dem
+    Dobriner Lande.
+  back_lang: de
+  back_en: "German farmer, 82 years old, from the Dobrzyń Land."
+- id: "04-A-10"
+  file: 04-A-10.jpeg
+  title_en: "A man at a well"
+  title_de: "Mann am Brunnen"
+  description_en: >-
+    A man in a cap and waistcoat holds the pole of a well, with a metal bucket on the rim.
+  description_de: >-
+    Ein Mann mit Mütze und Weste hält die Stange eines Brunnens, auf dem Rand steht ein Metalleimer.
+- id: "04-A-11"
+  file: 04-A-11.jpeg
+  title_en: "A young man in a cap"
+  title_de: "Junger Mann mit Mütze"
+  description_en: >-
+    He sits in an open jacket in front of a pile of brushwood and a picket fence.
+  description_de: >-
+    Er sitzt in offener Jacke vor einem Reisighaufen und einem Lattenzaun.
+- id: "04-A-13"
+  file: 04-A-13.jpeg
+  title_en: "A man with a moustache on a bench"
+  title_de: "Mann mit Schnurrbart auf einer Bank"
+  description_en: >-
+    A man in a cap, jacket and waistcoat sits under a tree with his hands folded.
+  description_de: >-
+    Ein Mann mit Mütze, Jacke und Weste sitzt mit gefalteten Händen unter einem Baum.
+- id: "04-A-14"
+  file: 04-A-14.jpeg
+  title_en: "An old man in a peaked cap"
+  title_de: "Alter Mann mit Schirmmütze"
+  description_en: >-
+    An old man with a grey moustache, in a waistcoat and white shirt sleeves, sits in a garden.
+  description_de: >-
+    Ein alter Mann mit grauem Schnurrbart, in Weste und weißen Hemdsärmeln, sitzt in einem Garten.
+  stamp: "Labor. Foto. [.]. WIĘCKOWSKI[?], Poznań, Zwierzyniecka [...]"
+- id: "04-A-16"
+  file: 04-A-16.jpeg
+  title_en: "Two men with flails"
+  title_de: "Zwei Männer mit Dreschflegeln"
+  description_en: >-
+    Two old men stand in front of a wooden barn, each with a flail.
+  description_de: >-
+    Zwei alte Männer stehen vor einer Holzscheune, jeder mit einem Dreschflegel.
+- id: "04-A-17"
+  file: 04-A-17.jpeg
+  title_en: "A man in a sheepskin coat"
+  title_de: "Mann im Schafpelz"
+  description_en: >-
+    A man in a long, heavy coat and a fur cap stands among bare bushes with a stick.
+  description_de: >-
+    Ein Mann in langem, schwerem Mantel und Pelzmütze steht mit einem Stock zwischen kahlen Sträuchern.
+- id: "04-A-18"
+  file: 04-A-18.jpeg
+  title_en: "An old farmer from Karolew with a book"
+  title_de: "Alter Landmann aus Karolew mit einem Buch"
+  description_en: >-
+    An old man in a long dark coat stands in a garden with a book in his hand.
+  description_de: >-
+    Ein alter Mann in langem dunklem Rock steht in einem Garten, ein Buch in der Hand.
+  place: {en: "Karolew, Koło district", de: "Karolew, Kreis Koło"}
+  back: |
+    Deutscher Landmann
+    aus Karolew,
+    Kreis Koło.
+  back_lang: de
+  back_en: "German farmer from Karolew, Koło district."
+- id: "04-B-09"
+  file: 04-B-09.jpeg
+  title_en: "An old man in a doorway"
+  title_de: "Alter Mann in einer Haustür"
+  description_en: >-
+    An old man in a dark double-breasted coat stands at a carved wooden door.
+  description_de: >-
+    Ein alter Mann in dunklem, zweireihigem Rock steht an einer geschnitzten Holztür.
+- id: "04-B-11"
+  file: 04-B-11.jpeg
+  title_en: "A man in a fur cap beside a painted chest"
+  title_de: "Mann mit Pelzmütze neben einer bemalten Truhe"
+  description_en: >-
+    A man in a dark coat stands in a farmyard. Beside him, in the open, is a chest painted with flowers.
+  description_de: >-
+    Ein Mann in dunklem Mantel steht auf einem Hof. Neben ihm steht im Freien eine mit Blumen bemalte Truhe.
+- id: "04-B-14"
+  file: 04-B-14.jpeg
+  title_en: "A man in the door of a house"
+  title_de: "Mann in der Haustür"
+  description_en: >-
+    A man with a moustache, in a waistcoat and a checked shirt, stands in front of an open door.
+  description_de: >-
+    Ein Mann mit Schnurrbart, in Weste und kariertem Hemd, steht vor einer offenen Haustür.
+  place: {en: "Przystronie", de: "Przystronie"}
+  back: |
+    P. 1015
+    Przystronie
+    Cr.
+  back_lang: de
+  back_en: "P. 1015. Przystronie. Cr."
+- id: "04-C-13"
+  file: 04-C-13.jpeg
+  title_en: "An old man in a checked jacket"
+  title_de: "Alter Mann in karierter Jacke"
+  description_en: >-
+    An old man with glasses and a white moustache, seen from below under a fruit tree.
+  description_de: >-
+    Ein alter Mann mit Brille und weißem Schnurrbart, von unten gesehen, unter einem Obstbaum.
+- id: "04-C-14"
+  file: 04-C-14.jpeg
+  title_en: "A man in a mended work jacket"
+  title_de: "Mann in geflickter Arbeitsjacke"
+  description_en: >-
+    A man with a moustache and a leather cap stands under a tree with his arm on a fence.
+  description_de: >-
+    Ein Mann mit Schnurrbart und Ledermütze steht unter einem Baum, den Arm auf einem Zaun.
+- id: "04-C-15"
+  file: 04-C-15.jpeg
+  title_en: "A man with a beard and scarf"
+  title_de: "Mann mit Bart und Halstuch"
+  description_en: >-
+    A close view of a man in a worn jacket in front of a house.
+  description_de: >-
+    Nahaufnahme eines Mannes in abgetragener Jacke vor einem Haus.
+- id: "04-C-16"
+  file: 04-C-16.jpeg
+  title_en: "A man leaning on a garden gate"
+  title_de: "Mann an einem Gartentor"
+  description_en: >-
+    A man in a light jacket with a breast pocket leans smiling on a wooden gate under a vine.
+  description_de: >-
+    Ein Mann in heller Jacke mit Brusttasche lehnt lächelnd an einem Holztor unter Weinlaub.
+- id: "04-C-17"
+  file: 04-C-17.jpeg
+  title_en: "A man hammering a scythe"
+  title_de: "Mann beim Dengeln einer Sense"
+  description_en: >-
+    A man in a waistcoat sits in front of a timber building and hammers the edge of a blade.
+  description_de: >-
+    Ein Mann in Weste sitzt vor einem Holzgebäude und hämmert die Schneide einer Klinge.
+- id: "04-D-03"
+  file: 04-D-03.jpeg
+  title_en: "A young man in braces"
+  title_de: "Junger Mann mit Hosenträgern"
+  description_en: >-
+    A young man in a cap and light shirt stands in a garden with his hands behind his back.
+  description_de: >-
+    Ein junger Mann mit Mütze und hellem Hemd steht in einem Garten, die Hände auf dem Rücken.
+- id: "04-D-15"
+  file: 04-D-15.jpeg
+  title_en: "Two men in riding boots"
+  title_de: "Zwei Männer in Reitstiefeln"
+  description_en: >-
+    Two men, one in a buttoned jacket and one in a waistcoat, stand under trees in high boots.
+  description_de: >-
+    Zwei Männer, der eine in geschlossener Jacke, der andere in Weste, stehen in hohen Stiefeln unter Bäumen.
+- id: "04-D-17"
+  file: 04-D-17.jpeg
+  title_en: "A man in a dark waistcoat"
+  title_de: "Mann in dunkler Weste"
+  description_en: >-
+    A man in a striped shirt without a collar stands in front of a timber house.
+  description_de: >-
+    Ein Mann in gestreiftem, kragenlosem Hemd steht vor einem Holzhaus.

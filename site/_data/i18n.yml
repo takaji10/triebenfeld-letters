@@ -475,6 +475,10 @@ en:
   ph_photographer: "Photographer"
   ph_reference: "Reference"
   ph_see: "See photograph %s"
+  ph_drawings: "Drawings"
+  ph_full_set: "See all the photographs of this unit on Skanoteka"
+  ph_catalogue: "The archive's catalogue entry"
+  ph_drawing_number: "drawing %s"
   sources_lit_h2: Literature
   sources_lit_go: Read the works
   sources_maps_h2: Maps
@@ -1070,6 +1074,10 @@ de:
   ph_photographer: "Fotograf"
   ph_reference: "Signatur"
   ph_see: "Siehe Fotografie %s"
+  ph_drawings: "Zeichnungen"
+  ph_full_set: "Alle Fotografien dieser Einheit auf Skanoteka ansehen"
+  ph_catalogue: "Eintrag im Katalog des Archivs"
+  ph_drawing_number: "Zeichnung %s"
   sources_lit_h2: Literatur
   sources_lit_go: Die Werke lesen
   sources_maps_h2: Karten

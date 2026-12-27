@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-27: Photographs: 53/968/0/-/715 and 53/968/0/-/246
+
+Two more units of the Photographs section: four drawings of 1932 of wooden grave boards in the cemetery of Łazińsk (715),
+and 72 photographs of the German population of central Poland (246), with the captions on their backs in the original and
+in translation. The drawings and the photographs of the same boards in 249 link to each other. The three units have the
+archive's dates and a link to its catalogue; 246 and 249 also link to Skanoteka, which has every picture of both.
+
 ## 2026-12-27: a Photographs section, begun with 53/968/0/-/249
 
 A new kind of source, beside the archival documents, the literature, the newspapers and the maps. The first unit has 19

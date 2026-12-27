@@ -1,0 +1,79 @@
+# One entry per drawing, in the order of the sketchbook. Inscriptions as in ../app539680249/photos.yml.
+- id: "1"
+  file: cleaned_Image00020.jpg
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  title_en: A grave board with zigzag strips
+  title_de: Grabtafel mit gezackten Leisten
+  description_en: >-
+    A board on a post, with a cross and two urns on top, a row of beads under the ledge and zigzag strips above and beside
+    the writing. Only the first and last words of the inscription were copied.
+  description_de: >-
+    Eine Tafel auf einem Pfosten, bekrönt von einem Kreuz und zwei Urnen, mit einer Perlenreihe unter dem Sims und
+    gezackten Leisten über und neben der Schrift. Nur die ersten und die letzten Worte der Inschrift sind abgeschrieben.
+  inscriptions:
+    - lang: de
+      text: |
+        Hier ruhen Die Gebeine des
+        [...]
+        Ruhe in Frieden in deinem Grabe
+        Amen.
+      en: |
+        Here rest the bones of
+        [...]
+        Rest in peace in your grave
+        Amen.
+- id: "2"
+  file: cleaned_Image00021.jpg
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  complements:
+    - {unit: app539680249, id: "15", en: "The same board in a photograph", de: "Dieselbe Tafel auf einer Fotografie"}
+  title_en: A grave board with a cross and two balls
+  title_de: Grabtafel mit Kreuz und zwei Kugeln
+  description_en: >-
+    A board behind a picket fence, with a cross between two balls. Two wheels and a half wheel are drawn on the scrolled
+    beam above the writing, with notes of their colours: yellow and green.
+  description_de: >-
+    Eine Tafel hinter einem Lattenzaun, mit einem Kreuz zwischen zwei Kugeln. Auf dem geschwungenen Balken über der Schrift
+    sind zwei Räder und ein halbes Rad gezeichnet, dazu ihre Farben: gelb und grün.
+  inscriptions:
+    - label_en: On the board
+      label_de: Auf der Tafel
+      lang: de
+      text: |
+        Hier ruhen im Herrn
+        die Gebeine des selig ver
+        storbenen [...]
+      en: |
+        Here rest in the Lord
+        the bones of the blessed
+        departed [...]
+    - label_en: Notes of the colours
+      label_de: Angaben zu den Farben
+      lang: de
+      text: "gelb, grün"
+      en: "yellow, green"
+- id: "3"
+  file: cleaned_Image00022.jpg
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  title_en: A grave board with a curved top
+  title_de: Grabtafel mit geschwungenem Abschluss
+  description_en: >-
+    A board on a post, under a curved rail with a tall cross. Small turned knobs stand in the opening above it, and
+    zigzag strips run down both sides. The writing was not copied.
+  description_de: >-
+    Eine Tafel auf einem Pfosten unter einer geschwungenen Leiste mit hohem Kreuz. In der Öffnung darüber stehen kleine
+    gedrechselte Knäufe, an beiden Seiten laufen gezackte Leisten herab. Die Schrift ist nicht abgeschrieben.
+- id: "4"
+  file: cleaned_Image00023.jpg
+  place: {en: "Łazińsk", de: "Łazińsk", slug: lazinskie-oledry}
+  complements:
+    - {unit: app539680249, id: "22", en: "The same board in a photograph, from the front", de: "Dieselbe Tafel auf einer Fotografie, von vorn"}
+    - {unit: app539680249, id: "18", en: "The same board in a photograph, from the side", de: "Dieselbe Tafel auf einer Fotografie, von der Seite"}
+  title_en: A grave board with pierced side strips
+  title_de: Grabtafel mit durchbrochenen Seitenteilen
+  description_en: >-
+    A framed board on a post, with a cross and two urns on top, four turned spindles under the ledge, notched rails beside
+    the writing and pierced strips at the sides. The writing was not copied.
+  description_de: >-
+    Eine gerahmte Tafel auf einem Pfosten, bekrönt von einem Kreuz und zwei Urnen, mit vier gedrechselten Stäben unter dem
+    Sims, gekerbten Leisten neben der Schrift und durchbrochenen Seitenteilen. Die Schrift ist nicht abgeschrieben.

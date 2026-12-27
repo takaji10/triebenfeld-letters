@@ -20,6 +20,6 @@
     {%- capture u_src -%}{% if u_archive != "" %}{{ u_archive }} &middot; {% endif %}{{ u.ref }}{%- endcapture -%}
     {%- assign u_thumb = nil -%}
     {%- if u.cover -%}{%- assign u_thumb = site.photos_base | append: u.cover -%}{%- endif -%}
-    {% include source-card.html id=u.slug href=u_page az=u_title date_key=u.year thumb=u_thumb alt=u_title title=u_title original=u.archive_title source=u_src desc=u_desc photos=u.count date=u_date %}
+    {% include source-card.html id=u.slug href=u_page az=u_title date_key=u.year thumb=u_thumb alt=u_title title=u_title original=u.archive_title source=u_src desc=u_desc photos=u.count photos_kind=u.kind date=u_date %}
   {% endfor %}
 </div>

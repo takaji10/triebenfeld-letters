@@ -36,7 +36,7 @@ THUMB = 480     # the long side of <id>-480.jpg
 # What of each file goes on the site; anything not named here stays out.
 UNIT_FIELDS = ('ref', 'repository', 'fonds', 'archive_title', 'title_en', 'title_de',
                'account_en', 'account_de', 'brief_en', 'brief_de',
-               'date_en', 'date_de', 'year')
+               'date_en', 'date_de', 'year', 'kind', 'full_set', 'catalogue')
 PHOTO_FIELDS = ('title_en', 'title_de', 'description_en', 'description_de',
                 'back', 'back_lang', 'back_en', 'back_de', 'stamp', 'photographer',
                 'same_en', 'same_de', 'see')
@@ -103,7 +103,7 @@ def main():
     rights = load(os.path.join(SITE, '_data', 'rights.yml'), {})
     archives = {a['slug']: a for a in rights.get('archives', [])}
 
-    units = []
+    units, linked = [], {}
     for slug in sorted(os.listdir(SRC)) if os.path.isdir(SRC) else []:
         d = os.path.join(SRC, slug)
         if not os.path.isfile(os.path.join(d, 'collection.yml')):
@@ -132,6 +132,7 @@ def main():
             if det:
                 p['detail'] = (picture(slug, str(det['id']), sizes)
                                | pick(det, ('caption_en', 'caption_de')))
+            p['_complements'] = linked[(slug, pid)] = e.get('complements') or []
             photos.append(p)
         # previous and next, in the order of the file
         for i, p in enumerate(photos):
@@ -146,6 +147,20 @@ def main():
             unit['cover'] = chosen['small']
         unit['photos'] = photos
         units.append(unit)
+    # the complements: another picture of the same thing, in this unit or another
+    # (photos.yml, complements: [{unit, id, en, de}]; no unit = this one)
+    by = {(u['slug'], p['id']): (u, p) for u in units for p in u['photos']}
+    for (slug, pid), (u, p) in by.items():
+        for c in p.pop('_complements', []):
+            key = (c.get('unit', slug), str(c['id']))
+            if key not in by:
+                sys.exit(f'{slug} {pid}: no picture {key[1]} in {key[0]}')
+            v, q = by[key]
+            if not any(d.get('unit', key[0]) == slug and str(d['id']) == pid for d in linked[key]):
+                sys.exit(f'{key[0]} {key[1]}: no link back to {slug} {pid}')
+            p.setdefault('complements', []).append(
+                {'unit': key[0], 'id': key[1], 'small': q['small'], 'w': q.get('small_w'), 'h': q.get('small_h')}
+                | pick(c, ('en', 'de')))
     units.sort(key=lambda u: (str(u.get('year', '')), u.get('ref', u['slug'])))
 
     for folder, _, _ in BASES.values():

@@ -13,6 +13,7 @@
     title, original, source, desc  the lines
     docs, pages, date            the facts (a count of 0 or none is not shown)
     photos                       the number of photographs (a unit of photographs only)
+    photos_kind                  'drawings' where the unit holds drawings
     scale                        a map's scale as printed (maps only; left out where not known)
     types                        the document-type slugs (manuscripts)
     caveat                       true: the summary-only line
@@ -42,7 +43,7 @@
       <div><dt>{{ t.sources_pages }}</dt><dd>{{ include.pages }}</dd></div>
       {%- endif %}
       {%- if include.photos > 0 %}
-      <div><dt>{{ t.sources_photos_h2 }}</dt><dd>{{ include.photos }}</dd></div>
+      <div><dt>{% if include.photos_kind == 'drawings' %}{{ t.ph_drawings }}{% else %}{{ t.sources_photos_h2 }}{% endif %}</dt><dd>{{ include.photos }}</dd></div>
       {%- endif %}
       {%- if include.scale and include.scale != "" %}
       <div><dt>{{ t.sources_scale }}</dt><dd>{{ include.scale }}</dd></div>
