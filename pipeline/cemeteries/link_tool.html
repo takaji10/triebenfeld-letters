@@ -63,6 +63,10 @@
   .rowitem:hover { background:#fff; }
   .rowitem.on { background:#fff; border-color:var(--accent); border-radius:3px; }
   .rowitem .meta { color:var(--soft); font-size:.72rem; white-space:nowrap; }
+  .rowitem .born, .dates { color:var(--ink); font-weight:600; }
+  .rowitem .datesline { display:block; color:var(--soft); font-size:.75rem; }
+  .sug .item .datesline { display:block; color:var(--soft); font-size:.76rem; margin-top:.1rem; }
+  .sug .item .datesline .born, .sug .item .datesline .died, .cardhead .born, .cardhead .died { color:var(--ink); font-weight:600; }
   #rowList { max-height:45vh; overflow:auto; margin-bottom:.6rem; }
   .msg { margin-top:.5rem; color:var(--accent); font-size:.82rem; }
   .progress { font-size:.8rem; color:var(--soft); }
@@ -116,6 +120,12 @@ function getHeadstone(row) {
   if (!CEM) return null;
   return CEM.headstones.find(h => h.row === Number(row)) || null;
 }
+function dateHtml(born, died) {
+  const parts = [];
+  if (born) parts.push('<span class="born">Born ' + esc(born) + '</span>');
+  if (died) parts.push('<span class="died">Died ' + esc(died) + '</span>');
+  return parts.join(' · ');
+}
 function statusLabel(st) {
   return {unassigned:'Unassigned', linked:'Linked to headstone', view:'General view', hidden:'Hidden'}[st] || st;
 }
@@ -150,7 +160,7 @@ function cardHtml(h, inPhoto) {
     encodeURIComponent(h.person) + '/" target="_blank" rel="noopener">' + esc(h.person) + '</a>' : '';
   let html = '<div class="card" data-row="' + h.row + '">';
   html += '<div class="cardhead"><b>' + esc(h.name) + '</b>';
-  if (h.born || h.died) html += '<span class="dates">' + esc([h.born, h.died].filter(Boolean).join(' – ')) + '</span>';
+  if (h.born || h.died) html += '<span class="dates">' + dateHtml(h.born, h.died) + '</span>';
   if (inPhoto && inCurrent) html += '<button class="small" data-remove="' + h.row + '">Remove from photo</button>';
   else if (!inPhoto && CEM.photos.length) {
     html += inCurrent
@@ -221,8 +231,9 @@ function renderStage() {
       if (!q) { box.innerHTML = ''; return; }
       const matches = CEM.headstones.filter(h => fold([h.name, h.born, h.died, h.note].join(' ')).includes(q)).slice(0, 15);
       box.innerHTML = matches.length ? matches.map(h =>
-        '<button class="item" data-hsrow="' + h.row + '"><span><b>' + esc(h.name) + '</b> ' +
-        esc([h.born, h.died].filter(Boolean).join(' – ')) + (h.note ? ' — ' + esc(h.note) : '') +
+        '<button class="item" data-hsrow="' + h.row + '"><span><b>' + esc(h.name) + '</b>' +
+        ((h.born || h.died) ? '<span class="datesline">' + dateHtml(h.born, h.died) + '</span>' : '') +
+        (h.note ? '<span class="datesline">' + esc(h.note) + '</span>' : '') +
         '</span><span class="meta">row ' + h.row + (h.gid ? ' · ' + esc(h.gid) : '') +
         (h.photo_ids.length ? ' · ' + h.photo_ids.length + ' photo(s)' : '') + '</span></button>'
       ).join('') : '<div class="empty">No headstone matches.</div>';
@@ -240,7 +251,9 @@ function renderRowList() {
   const list = CEM.headstones.filter(h => !q || fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q));
   document.getElementById('rowList').innerHTML = list.length ? list.map(h =>
     '<button class="rowitem' + (h.row === selectedRow ? ' on' : '') + '" data-pickrow="' + h.row + '">' +
-    '<span><b>' + esc(h.name) + '</b></span><span class="meta">row ' + h.row +
+    '<span><b>' + esc(h.name) + '</b>' +
+    ((h.born || h.died) ? '<span class="datesline">' + dateHtml(h.born, h.died) + '</span>' : '') +
+    '</span><span class="meta">row ' + h.row +
     (h.photo_ids.length ? ' · ' + h.photo_ids.length + ' photo' : '') +
     (h.gid ? ' · ' + esc(h.gid) : '') + (h.person ? ' · person' : '') + '</span></button>'
   ).join('') : '<div class="empty">No headstone matches.</div>';
@@ -341,16 +354,22 @@ function renderPersonSug(card, data, h) {
   const fixed = h.gid_source === 'headstones';
   let html = '';
   if (data.zelmer && data.zelmer.length) {
-    html += '<div class="grp">Zelmer tree</div>' + data.zelmer.map(z =>
-      '<button class="item" data-zid="' + esc(z.id) + '"' + (fixed ? ' disabled title="This row already has a gid in headstones.yml"' : '') +
-      '><span><b>' + esc(z.name) + '</b>' + (z.life ? ' · ' + esc(z.life) : '') +
-      '</span><span class="meta">' + esc(z.id) + '</span></button>'
-    ).join('');
+    html += '<div class="grp">Zelmer tree</div>' + data.zelmer.map(z => {
+      const d = [];
+      if (z.born) d.push('<span class="born">Born ' + esc(z.born) + '</span>');
+      if (z.died) d.push('<span class="died">Died ' + esc(z.died) + '</span>');
+      return '<button class="item" data-zid="' + esc(z.id) + '"' + (fixed ? ' disabled title="This row already has a gid in headstones.yml"' : '') +
+        '><span><b>' + esc(z.name) + '</b>' +
+        (d.length ? '<span class="datesline">' + d.join(' · ') + '</span>' :
+          (z.life ? '<span class="datesline">' + esc(z.life) + '</span>' : '')) +
+        '</span><span class="meta">' + esc(z.id) + '</span></button>';
+    }).join('');
   }
   if (data.edition && data.edition.length) {
     html += '<div class="grp">Edition people</div>' + data.edition.map(e =>
       '<button class="item" data-edslug="' + esc(e.slug) + '"><span><b>' + esc(e.heading) + '</b>' +
-      (e.life ? ' · ' + esc(e.life) : '') + (e.docs ? ' · ' + e.docs + ' document(s)' : '') +
+      (e.life ? '<span class="datesline">' + esc(e.life) + '</span>' : '') +
+      (e.docs ? '<span class="datesline">' + e.docs + ' document(s)</span>' : '') +
       '</span><span class="meta">' + esc(e.slug) + '</span></button>'
     ).join('');
   }

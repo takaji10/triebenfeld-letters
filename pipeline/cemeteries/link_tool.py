@@ -48,6 +48,36 @@ def years(s):
     return [int(y) for y in re.findall(r'(?:1[6-9]\d\d|20\d\d)', str(s or ''))]
 
 
+_MONTHS = {'JAN': 'Jan', 'FEB': 'Feb', 'MAR': 'Mar', 'APR': 'Apr', 'MAY': 'May', 'JUN': 'Jun',
+           'JUL': 'Jul', 'AUG': 'Aug', 'SEP': 'Sep', 'OCT': 'Oct', 'NOV': 'Nov', 'DEC': 'Dec'}
+
+
+def pretty_date(raw):
+    """Readable form of a Gramps date string: '23 MAY 1933' -> '23 May 1933'."""
+    s = ' '.join(str(raw or '').split())
+    if not s:
+        return ''
+    s = re.sub(r'\bBET\s+(\S+)\s+AND\s+(\S+)\b', lambda m: m.group(1) + '–' + m.group(2), s)
+    words = []
+    for w in s.split():
+        u = w.upper()
+        if u in _MONTHS:
+            words.append(_MONTHS[u])
+        elif u == 'ABT':
+            words.append('about')
+        elif u == 'EST':
+            words.append('est.')
+        elif u == 'BEF':
+            words.append('before')
+        elif u == 'AFT':
+            words.append('after')
+        elif u == 'CAL' or u == 'CIRCA':
+            words.append('circa')
+        else:
+            words.append(w)
+    return ' '.join(words)
+
+
 def load_people():
     if 'people' not in _cache:
         with open(PEOPLE_YML, encoding='utf-8') as f:
@@ -70,6 +100,7 @@ def load_zelmer():
             with open(os.path.join(PEOPLE_DIR, fn), encoding='utf-8') as f:
                 p = json.load(f)
             by = dy = None
+            born = died = ''
             for ev in p.get('events') or []:
                 d = ev.get('date') or {}
                 y = d.get('y')
@@ -77,17 +108,22 @@ def load_zelmer():
                     y = int(y) if y is not None else None
                 except (TypeError, ValueError):
                     y = None
-                if ev.get('tag') == 'BIRT' and y:
-                    by = y
-                elif ev.get('tag') == 'DEAT' and y:
-                    dy = y
-            life = (f'{by}–{dy}' if by and dy else f'b. {by}' if by else f'd. {dy}' if dy
-                    else 'living' if p.get('living') else '')
+                if ev.get('tag') == 'BIRT':
+                    born = pretty_date(d.get('raw') or '')
+                    if y and not by:
+                        by = y
+                elif ev.get('tag') == 'DEAT':
+                    died = pretty_date(d.get('raw') or '')
+                    if y and not dy:
+                        dy = y
+            life = (f'b. {born}' if born else '') + (' · ' if born and died else '') + (f'd. {died}' if died else '')
+            if not life and p.get('living'):
+                life = 'living'
             rec = {
                 'id': p.get('id'), 'name': p.get('name') or '',
                 'surname': p.get('surname') or '', 'given': p.get('given') or '',
                 'sex': p.get('sex') or '', 'living': bool(p.get('living')),
-                'by': by, 'dy': dy, 'life': life,
+                'by': by, 'dy': dy, 'born': born, 'died': died, 'life': life,
                 'norm': norm(' '.join(x or '' for x in (p.get('name'), p.get('surname'), p.get('given')))),
                 'nsur': norm(p.get('surname')), 'ngiven': norm(p.get('given')),
             }
@@ -482,6 +518,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(code)
         self.send_header('Content-Type', ctype)
         self.send_header('Content-Length', str(len(body)))
+        if extra is None and ctype.startswith('application/json'):
+            extra = {'Cache-Control': 'no-store'}
         if extra:
             for k, v in extra.items():
                 self.send_header(k, v)
@@ -502,7 +540,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if u.path in ('/', '/index.html'):
                 with open(UI, encoding='utf-8') as f:
-                    self._send(200, f.read(), 'text/html; charset=utf-8')
+                    self._send(200, f.read(), 'text/html; charset=utf-8',
+                               {'Cache-Control': 'no-store'})
             elif u.path == '/api/overview':
                 self._send(200, overview())
             elif u.path == '/api/cemetery':
