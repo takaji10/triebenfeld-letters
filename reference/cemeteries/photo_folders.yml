@@ -1,0 +1,39 @@
+# The editor's cemetery photographs (docs/CEMETERY_PHOTOS_PLAN.md).
+# The folders on J: as visited on 8 April 2023, mapped to the cemetery
+# sections of the edition. `excluded` files stay untouched on the drive and
+# never enter the site. `source_dir` can be overridden with
+# TRIEBENFELD_CEMETERIES.
+source_dir: "J:/Documents/Archive/Genealogy/References/Cemeteries/Trąbczyn & Zagórów area, Poland"
+folders:
+  Anielewo:
+    cemetery: anielewo
+  Friedrichsfeld:
+    cemetery: friedrichsfeld
+    excluded:
+      - IMG_5422.CR2
+  Huta Łazińska:
+    cemetery: huta-lazinska
+  Łazińsk Pierwszy:
+    cemetery: lazinsk-pierwszy
+    excluded:
+      - IMG_5549.CR2
+      - IMG_5550.CR2
+  Michalinów Oleśnica:
+    cemetery: michalinow-olesnicki
+  Michalinów Trąbczyńskie:
+    cemetery: michalinow-trabczynski
+    excluded:
+      - IMG_5485.CR2
+  Orlina Duża:
+    cemetery: orlina-duza
+  Wrąbczynkowskie Holendry:
+    cemetery: wrabczynkowskie-holendry
+skipped:
+  - folder: Cemetery (unlikely) near Przybysław
+    reason: skipped by the editor
+  - folder: Stawiszyn
+    reason: skipped by the editor
+  - folder: Trąbczyn & Zagórów
+    reason: the Lightroom catalogue and its backups, no photographs
+  - folder: Łyczyn
+    reason: skipped by the editor

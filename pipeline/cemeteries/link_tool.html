@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cemetery photographs — linking tool</title>
+<style>
+  :root { --ink:#222; --soft:#666; --rule:#d8d2c6; --paper:#faf8f3; --accent:#8a2b1d; --ok:#2f6b3a; --view:#2c5d8a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color:var(--ink); background:#ece8df; font-size:14px; }
+  header.top { position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:1rem; padding:.6rem 1rem; background:#fff; border-bottom:1px solid var(--rule); flex-wrap:wrap; }
+  header.top strong { font-size:1.05rem; }
+  header.top select { font:inherit; padding:.35rem .5rem; max-width:28rem; }
+  .hint { color:var(--soft); font-size:.8rem; }
+  .app { display:grid; grid-template-columns: 230px minmax(0, 1fr) 400px; height:calc(100vh - 52px); }
+  .pane { overflow:auto; padding:1rem; border-right:1px solid var(--rule); background:var(--paper); }
+  .pane.stage { background:#f5f2ea; }
+  .pane.rows { border-right:0; }
+  .thumbs { display:grid; grid-template-columns:1fr 1fr; gap:.45rem; }
+  .th { position:relative; display:flex; flex-direction:column; gap:.2rem; padding:.25rem; border:2px solid transparent; border-radius:4px; background:#fff; cursor:pointer; text-align:left; font:inherit; color:inherit; }
+  .th.on { border-color:var(--accent); }
+  .th img { width:100%; aspect-ratio:3/2; object-fit:cover; display:block; border-radius:2px; background:#ddd; }
+  .th span { font-size:.7rem; color:var(--soft); }
+  .th i { font-style:normal; font-size:.65rem; color:var(--soft); }
+  .th.s-linked i { color:var(--ok); font-weight:600; }
+  .th.s-view i { color:var(--view); font-weight:600; }
+  .th.s-hidden { opacity:.45; }
+  .th.s-hidden i { color:#999; }
+  .bar { display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; margin-bottom:.5rem; }
+  .bar button, .statusrow button, .caps button, .card button.small { font:inherit; padding:.25rem .55rem; cursor:pointer; border:1px solid var(--rule); background:#fff; border-radius:3px; }
+  .bar button:hover, .statusrow button:hover, .caps button:hover, .card button.small:hover { border-color:var(--accent); }
+  .pid { color:var(--soft); font-size:.8rem; margin-left:auto; }
+  .pic img { display:block; max-width:100%; max-height:62vh; width:auto; height:auto; margin:0 auto; background:#000; box-shadow:0 1px 5px rgba(0,0,0,.25); }
+  .statusrow { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; margin:.7rem 0 .4rem; }
+  .statusrow button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .statnote { color:var(--soft); font-size:.82rem; margin-left:.4rem; }
+  .caps { background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.5rem; margin:.4rem 0; display:flex; gap:.6rem; align-items:end; flex-wrap:wrap; }
+  .caps label { display:flex; flex-direction:column; gap:.15rem; font-size:.75rem; color:var(--soft); flex:1 1 12rem; }
+  .caps input, .findbox input, .personSearch, #rowFilter { font:inherit; padding:.35rem .45rem; width:100%; border:1px solid var(--rule); border-radius:3px; background:#fff; }
+  .findbox { margin-top:.8rem; background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.6rem; }
+  .findbox label { display:block; font-size:.78rem; color:var(--soft); margin-bottom:.25rem; }
+  h2.side { margin:.2rem 0 .5rem; font-size:.95rem; }
+  .sug { display:flex; flex-direction:column; gap:.2rem; margin-top:.3rem; max-height:260px; overflow:auto; }
+  .sug .item { display:flex; justify-content:space-between; gap:.6rem; text-align:left; padding:.3rem .4rem; border:1px solid var(--rule); background:#fff; border-radius:3px; cursor:pointer; font:inherit; color:inherit; }
+  .sug .item:hover:not(:disabled) { border-color:var(--accent); background:#fffaf5; }
+  .sug .item:disabled { opacity:.5; cursor:not-allowed; }
+  .sug .item b { font-weight:600; }
+  .sug .meta { color:var(--soft); font-size:.75rem; white-space:nowrap; }
+  .sug .grp { margin-top:.4rem; font-size:.7rem; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); font-weight:700; }
+  .sug .mention { padding:.25rem .35rem; border-left:2px solid var(--rule); font-size:.78rem; line-height:1.35; overflow-wrap:anywhere; }
+  .sug .mention a { color:var(--accent); }
+  .sug .empty, .empty { color:var(--soft); font-size:.8rem; padding:.3rem; }
+  .card { background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.6rem; margin-top:.6rem; }
+  .cardhead { display:flex; align-items:baseline; gap:.5rem; flex-wrap:wrap; }
+  .cardhead b { font-size:.95rem; }
+  .cardhead .dates { color:var(--soft); font-size:.8rem; }
+  .cardhead button.small { margin-left:auto; font-size:.72rem; }
+  .card .note { color:var(--soft); font-size:.8rem; margin-top:.2rem; }
+  .linksrow { display:flex; flex-wrap:wrap; gap:.4rem 1rem; margin:.4rem 0; font-size:.8rem; }
+  .linksrow a { color:var(--accent); }
+  .muted { color:var(--soft); }
+  .rowitem { display:flex; justify-content:space-between; gap:.5rem; width:100%; text-align:left; padding:.3rem .4rem; border:1px solid transparent; border-bottom-color:var(--rule); background:transparent; cursor:pointer; font:inherit; color:inherit; }
+  .rowitem:hover { background:#fff; }
+  .rowitem.on { background:#fff; border-color:var(--accent); border-radius:3px; }
+  .rowitem .meta { color:var(--soft); font-size:.72rem; white-space:nowrap; }
+  #rowList { max-height:45vh; overflow:auto; margin-bottom:.6rem; }
+  .msg { margin-top:.5rem; color:var(--accent); font-size:.82rem; }
+  .progress { font-size:.8rem; color:var(--soft); }
+  @media (max-width: 1100px) { .app { grid-template-columns: 160px minmax(0,1fr) 320px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <strong>Cemetery photographs</strong>
+  <select id="cemSel"></select>
+  <span id="progress" class="progress"></span>
+  <span class="hint">Every change is saved immediately.</span>
+</header>
+<main class="app">
+  <aside class="pane photos"><div id="photoList" class="thumbs"></div></aside>
+  <section class="pane stage" id="stage"></section>
+  <aside class="pane rows" id="rowsPane">
+    <h2 class="side">Headstones</h2>
+    <input id="rowFilter" placeholder="Filter headstones">
+    <div id="rowList"></div>
+    <div id="rowDetail"></div>
+  </aside>
+</main>
+<script>
+let overviewData = [];
+let CEM = null;
+let currentId = null;
+let selectedRow = null;
+const searchTimers = new WeakMap();
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function fold(s) {
+  return String(s == null ? '' : s).toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l');
+}
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+  return d;
+}
+function getPhoto() {
+  if (!CEM) return null;
+  return CEM.photos.find(p => p.id === currentId) || null;
+}
+function getHeadstone(row) {
+  if (!CEM) return null;
+  return CEM.headstones.find(h => h.row === Number(row)) || null;
+}
+function statusLabel(st) {
+  return {unassigned:'Unassigned', linked:'Linked to headstone', view:'General view', hidden:'Hidden'}[st] || st;
+}
+function counts() {
+  const c = {unassigned:0, linked:0, view:0, hidden:0};
+  for (const p of CEM.photos) c[p.status] = (c[p.status] || 0) + 1;
+  return c;
+}
+function updateProgress() {
+  if (!CEM) return;
+  const c = counts();
+  document.getElementById('progress').textContent =
+    CEM.photos.length + ' photographs: ' + c.linked + ' linked, ' + c.view + ' views, ' +
+    c.hidden + ' hidden, ' + c.unassigned + ' unassigned · ' + CEM.headstones.length + ' headstones';
+}
+function renderPhotoList() {
+  const el = document.getElementById('photoList');
+  el.innerHTML = CEM.photos.map(p =>
+    '<button class="th s-' + p.status + (p.id === currentId ? ' on' : '') + '" data-pid="' + esc(p.id) +
+    '" title="' + esc(p.id + ' — ' + statusLabel(p.status)) + '">' +
+    '<img src="/img/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) + '-480.jpg" loading="lazy" alt="">' +
+    '<span>' + esc(p.id) + '</span><i>' + esc(statusLabel(p.status).toLowerCase()) + '</i></button>'
+  ).join('');
+}
+function cardHtml(h, inPhoto) {
+  const p = getPhoto();
+  const fixed = h.gid_source === 'headstones';
+  const inCurrent = p && p.status === 'linked' && p.headstones.includes(h.row);
+  const zlink = h.gid ? '<a href="https://takaji10.github.io/triebenfeld-letters/genealogy/zelmer/#/person/' +
+    encodeURIComponent(h.gid) + '" target="_blank" rel="noopener">' + esc(h.gid) + '</a>' : '';
+  const plink = h.person ? '<a href="https://takaji10.github.io/triebenfeld-letters/people/' +
+    encodeURIComponent(h.person) + '/" target="_blank" rel="noopener">' + esc(h.person) + '</a>' : '';
+  let html = '<div class="card" data-row="' + h.row + '">';
+  html += '<div class="cardhead"><b>' + esc(h.name) + '</b>';
+  if (h.born || h.died) html += '<span class="dates">' + esc([h.born, h.died].filter(Boolean).join(' – ')) + '</span>';
+  if (inPhoto && inCurrent) html += '<button class="small" data-remove="' + h.row + '">Remove from photo</button>';
+  else if (!inPhoto && CEM.photos.length) {
+    html += inCurrent
+      ? '<button class="small" data-remove="' + h.row + '">Remove from photo</button>'
+      : '<button class="small" data-addrow="' + h.row + '">Add to current photo</button>';
+  }
+  html += '</div>';
+  if (h.note) html += '<div class="note">' + esc(h.note) + '</div>';
+  html += '<div class="linksrow">';
+  if (h.gid) {
+    html += '<span>Zelmer tree: ' + zlink + (fixed ? ' <span class="muted">(fixed in headstones.yml)</span>' :
+      ' <button class="small" data-cleargid="' + h.row + '">clear</button>') + '</span>';
+  } else html += '<span class="muted">No Zelmer-tree person linked</span>';
+  if (h.person) {
+    html += '<span>Edition person: ' + plink + ' <button class="small" data-clearperson="' + h.row + '">clear</button></span>';
+  }
+  html += '</div>';
+  html += '<input class="personSearch" data-row="' + h.row + '" autocomplete="off" placeholder="Find person for ' +
+    esc(h.name.split(',')[0]) + ' (Zelmer tree, edition people, documents)">';
+  html += '<div class="personSug"></div></div>';
+  return html;
+}
+function renderStage() {
+  const stage = document.getElementById('stage');
+  const p = getPhoto();
+  if (!p) { stage.innerHTML = '<p>No photograph.</p>'; return; }
+  const idx = CEM.photos.findIndex(x => x.id === p.id);
+  const statusBtns = ['unassigned','view','hidden'].map(st =>
+    '<button data-st="' + st + '" class="' + (p.status === st ? 'on' : '') + '">' +
+    (st === 'unassigned' ? 'Unassigned' : st === 'view' ? 'General view' : 'Do not show') + '</button>'
+  ).join('');
+  let html = '<div class="bar">' +
+    '<button id="prevBtn"' + (idx <= 0 ? ' disabled' : '') + '>← Prev</button>' +
+    '<span>' + (idx + 1) + ' / ' + CEM.photos.length + '</span>' +
+    '<button id="nextBtn"' + (idx >= CEM.photos.length - 1 ? ' disabled' : '') + '>Next →</button>' +
+    '<a href="/full/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) +
+    '" target="_blank" rel="noopener">Open full-size camera preview</a>' +
+    '<span class="pid">' + esc(p.id) + ' · ' + p.width + '×' + p.height + (p.taken ? ' · ' + esc(p.taken) : '') + '</span></div>';
+  html += '<div class="pic"><img src="/img/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) +
+    '.jpg" alt="' + esc(p.id) + '"></div>';
+  html += '<div class="statusrow">' + statusBtns +
+    '<span class="statnote">' + esc(statusLabel(p.status)) +
+    (p.status === 'linked' ? ' (' + p.headstones.length + ')' : '') + '</span></div>';
+  if (p.status === 'view') {
+    html += '<div class="caps"><label>Caption (English; leave empty for “View of the cemetery”)' +
+      '<input id="capEn" value="' + esc(p.caption_en) + '"></label>' +
+      '<label>Caption (German; leave empty for “Ansicht des Friedhofs”)' +
+      '<input id="capDe" value="' + esc(p.caption_de) + '"></label>' +
+      '<button id="saveCap">Save caption</button></div>';
+  }
+  html += '<div class="findbox"><label>Link this photograph to a headstone in ' + esc(CEM.title) +
+    '</label><input id="findHs" autocomplete="off" placeholder="Type a name, e.g. Hoh">' +
+    '<div id="hsSug" class="sug"></div></div>';
+  if (p.status === 'linked' && p.headstones.length) {
+    html += '<div id="linkedCards">' + p.headstones.map(r => {
+      const h = getHeadstone(r);
+      return h ? cardHtml(h, true) : '';
+    }).join('') + '</div>';
+  } else if (p.status === 'linked') {
+    html += '<div class="msg">This photograph is marked linked but has no headstone row; choose one above or mark it Unassigned.</div>';
+  }
+  stage.innerHTML = html;
+  const find = document.getElementById('findHs');
+  if (find) {
+    find.addEventListener('input', function () {
+      const q = fold(find.value.trim());
+      const box = document.getElementById('hsSug');
+      if (!q) { box.innerHTML = ''; return; }
+      const matches = CEM.headstones.filter(h => fold([h.name, h.born, h.died, h.note].join(' ')).includes(q)).slice(0, 15);
+      box.innerHTML = matches.length ? matches.map(h =>
+        '<button class="item" data-hsrow="' + h.row + '"><span><b>' + esc(h.name) + '</b> ' +
+        esc([h.born, h.died].filter(Boolean).join(' – ')) + (h.note ? ' — ' + esc(h.note) : '') +
+        '</span><span class="meta">row ' + h.row + (h.gid ? ' · ' + esc(h.gid) : '') +
+        (h.photo_ids.length ? ' · ' + h.photo_ids.length + ' photo(s)' : '') + '</span></button>'
+      ).join('') : '<div class="empty">No headstone matches.</div>';
+    });
+  }
+  const prev = document.getElementById('prevBtn');
+  const next = document.getElementById('nextBtn');
+  if (prev) prev.onclick = () => stepPhoto(-1);
+  if (next) next.onclick = () => stepPhoto(1);
+}
+function renderRowList() {
+  if (!CEM) return;
+  const filterInput = document.getElementById('rowFilter');
+  const q = fold(filterInput.value.trim());
+  const list = CEM.headstones.filter(h => !q || fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q));
+  document.getElementById('rowList').innerHTML = list.length ? list.map(h =>
+    '<button class="rowitem' + (h.row === selectedRow ? ' on' : '') + '" data-pickrow="' + h.row + '">' +
+    '<span><b>' + esc(h.name) + '</b></span><span class="meta">row ' + h.row +
+    (h.photo_ids.length ? ' · ' + h.photo_ids.length + ' photo' : '') +
+    (h.gid ? ' · ' + esc(h.gid) : '') + (h.person ? ' · person' : '') + '</span></button>'
+  ).join('') : '<div class="empty">No headstone matches.</div>';
+  const detail = document.getElementById('rowDetail');
+  if (selectedRow) {
+    const h = getHeadstone(selectedRow);
+    detail.innerHTML = h ? cardHtml(h, false) : '';
+  } else {
+    detail.innerHTML = '<div class="empty">Pick a headstone above to link a person.</div>';
+  }
+}
+function renderAll() {
+  if (!CEM) return;
+  updateProgress();
+  renderPhotoList();
+  renderStage();
+  renderRowList();
+  const sel = document.getElementById('cemSel');
+  const opt = sel.querySelector('option[value="' + CEM.slug + '"]');
+  if (opt) {
+    const c = counts();
+    opt.textContent = CEM.title + ' — ' + CEM.photos.length + ' photos, ' + c.linked + ' linked';
+  }
+}
+async function loadCemetery(slug) {
+  CEM = await api('/api/cemetery?slug=' + encodeURIComponent(slug));
+  if (!CEM.photos.some(p => p.id === currentId)) {
+    const p = CEM.photos.find(x => x.status === 'unassigned') || CEM.photos[0];
+    currentId = p ? p.id : null;
+  }
+  selectedRow = null;
+  localStorage.setItem('cemSlug', slug);
+  renderAll();
+}
+function selectPhoto(id) {
+  currentId = id;
+  renderPhotoList();
+  renderStage();
+}
+function stepPhoto(delta) {
+  if (!CEM || !CEM.photos.length) return;
+  const i = CEM.photos.findIndex(p => p.id === currentId);
+  const j = Math.max(0, Math.min(CEM.photos.length - 1, i + delta));
+  if (j !== i) selectPhoto(CEM.photos[j].id);
+}
+async function savePhoto(patch) {
+  const p = getPhoto();
+  if (!p) return;
+  const body = {
+    cemetery: CEM.slug, id: p.id,
+    status: patch.status !== undefined ? patch.status : p.status,
+    headstones: patch.headstones !== undefined ? patch.headstones : p.headstones,
+    caption_en: patch.caption_en !== undefined ? patch.caption_en : p.caption_en,
+    caption_de: patch.caption_de !== undefined ? patch.caption_de : p.caption_de,
+  };
+  try {
+    const r = await api('/api/photo', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    CEM = r.data;
+    renderAll();
+  } catch (err) { alert(err.message); }
+}
+async function saveLink(row, patch) {
+  const h = getHeadstone(row);
+  if (!h) return;
+  const body = {
+    cemetery: CEM.slug, row: Number(row),
+    gid: patch.gid !== undefined ? patch.gid : h.gid,
+    person: patch.person !== undefined ? patch.person : h.person,
+  };
+  try {
+    const r = await api('/api/link', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    CEM = r.data;
+    renderAll();
+  } catch (err) { alert(err.message); }
+}
+async function setStatus(st) {
+  const p = getPhoto();
+  if (!p) return;
+  if (p.status === 'linked' && p.headstones.length && st !== 'linked') {
+    if (!confirm('Remove the headstone links from this photograph?')) return;
+  }
+  await savePhoto({status: st, headstones: st === 'linked' ? p.headstones : [],
+    caption_en: p.caption_en, caption_de: p.caption_de});
+}
+async function linkHeadstone(row) {
+  const p = getPhoto();
+  if (!p) return;
+  let rows = p.status === 'linked' ? p.headstones.slice() : [];
+  if (!rows.includes(Number(row))) rows.push(Number(row));
+  rows.sort((a,b) => a - b);
+  await savePhoto({status:'linked', headstones: rows});
+  selectedRow = Number(row);
+  renderRowList();
+}
+function renderPersonSug(card, data, h) {
+  const box = card.querySelector('.personSug');
+  if (!box) return;
+  const fixed = h.gid_source === 'headstones';
+  let html = '';
+  if (data.zelmer && data.zelmer.length) {
+    html += '<div class="grp">Zelmer tree</div>' + data.zelmer.map(z =>
+      '<button class="item" data-zid="' + esc(z.id) + '"' + (fixed ? ' disabled title="This row already has a gid in headstones.yml"' : '') +
+      '><span><b>' + esc(z.name) + '</b>' + (z.life ? ' · ' + esc(z.life) : '') +
+      '</span><span class="meta">' + esc(z.id) + '</span></button>'
+    ).join('');
+  }
+  if (data.edition && data.edition.length) {
+    html += '<div class="grp">Edition people</div>' + data.edition.map(e =>
+      '<button class="item" data-edslug="' + esc(e.slug) + '"><span><b>' + esc(e.heading) + '</b>' +
+      (e.life ? ' · ' + esc(e.life) : '') + (e.docs ? ' · ' + e.docs + ' document(s)' : '') +
+      '</span><span class="meta">' + esc(e.slug) + '</span></button>'
+    ).join('');
+  }
+  const ment = data.mentions || {};
+  if (ment.docs && ment.docs.length) {
+    html += '<div class="grp">In the documents</div>' + ment.docs.map(m =>
+      '<div class="mention"><a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.uid) + '</a> — ' +
+      esc(m.snippet) + '</div>'
+    ).join('');
+  }
+  if (ment.lit && ment.lit.length) {
+    html += '<div class="grp">In the literature</div>' + ment.lit.map(m =>
+      '<div class="mention"><a href="' + esc(m.url) + '" target="_blank" rel="noopener">' +
+      esc(m.cite) + (m.label ? ', ' + esc(m.label) : '') + '</a> — ' + esc(m.snippet) + '</div>'
+    ).join('');
+  }
+  box.innerHTML = html || '<div class="empty">No matches.</div>';
+}
+function onCardInput(e) {
+  const t = e.target;
+  if (t.matches('.personSearch')) {
+    const card = t.closest('.card');
+    const row = Number(card.dataset.row);
+    const q = t.value.trim();
+    const box = card.querySelector('.personSug');
+    if (q.length < 2) { box.innerHTML = ''; return; }
+    clearTimeout(searchTimers.get(t));
+    searchTimers.set(t, setTimeout(async () => {
+      try {
+        const data = await api('/api/search?q=' + encodeURIComponent(q) + '&cemetery=' +
+          encodeURIComponent(CEM.slug) + '&row=' + row);
+        if (t.value.trim() === q) renderPersonSug(card, data, getHeadstone(row));
+      } catch (err) { box.innerHTML = '<div class="empty">' + esc(err.message) + '</div>'; }
+    }, 260));
+  }
+}
+async function onCardClick(e) {
+  const t = e.target.closest('button');
+  if (!t) return;
+  if (t.dataset.pid) { selectPhoto(t.dataset.pid); return; }
+  if (t.dataset.st) { await setStatus(t.dataset.st); return; }
+  if (t.id === 'saveCap') {
+    const p = getPhoto();
+    await savePhoto({status:'view', caption_en: document.getElementById('capEn').value, caption_de: document.getElementById('capDe').value});
+    return;
+  }
+  if (t.dataset.hsrow) { await linkHeadstone(Number(t.dataset.hsrow)); return; }
+  const card = t.closest('.card');
+  if (t.dataset.remove) {
+    const p = getPhoto();
+    const row = Number(t.dataset.remove);
+    const rows = (p.headstones || []).filter(r => r !== row);
+    await savePhoto({status: rows.length ? 'linked' : 'unassigned', headstones: rows});
+    return;
+  }
+  if (t.dataset.addrow) { await linkHeadstone(Number(t.dataset.addrow)); return; }
+  if (t.dataset.cleargid) { await saveLink(Number(t.dataset.cleargid), {gid: ''}); return; }
+  if (t.dataset.clearperson) { await saveLink(Number(t.dataset.clearperson), {person: ''}); return; }
+  if (t.dataset.pickrow) {
+    const row = Number(t.dataset.pickrow);
+    selectedRow = selectedRow === row ? null : row;
+    renderRowList();
+    return;
+  }
+  if (card && (t.dataset.zid || t.dataset.edslug)) {
+    const row = Number(card.dataset.row);
+    const h = getHeadstone(row);
+    if (t.dataset.zid) await saveLink(row, {gid: t.dataset.zid, person: h.person});
+    else if (t.dataset.edslug) await saveLink(row, {gid: h.gid, person: t.dataset.edslug});
+    return;
+  }
+}
+async function init() {
+  overviewData = await api('/api/overview');
+  const sel = document.getElementById('cemSel');
+  sel.innerHTML = overviewData.map(c =>
+    '<option value="' + esc(c.slug) + '">' + esc(c.title) + ' — ' + c.total + ' photos, ' + c.linked + ' linked</option>'
+  ).join('');
+  const last = localStorage.getItem('cemSlug');
+  const pick = overviewData.find(c => c.slug === last) || overviewData.find(c => c.unassigned > 0) || overviewData[0];
+  if (!pick) { document.getElementById('stage').textContent = 'No photographs.'; return; }
+  sel.value = pick.slug;
+  sel.addEventListener('change', () => loadCemetery(sel.value));
+  document.getElementById('rowFilter').addEventListener('input', renderRowList);
+  document.getElementById('stage').addEventListener('click', onCardClick);
+  document.getElementById('stage').addEventListener('input', onCardInput);
+  document.getElementById('rowsPane').addEventListener('click', onCardClick);
+  document.getElementById('rowsPane').addEventListener('input', onCardInput);
+  document.addEventListener('keydown', function (e) {
+    if (e.target.matches('input, textarea, select')) return;
+    if (e.key === 'ArrowLeft') stepPhoto(-1);
+    else if (e.key === 'ArrowRight') stepPhoto(1);
+  });
+  await loadCemetery(pick.slug);
+}
+init().catch(err => {
+  document.getElementById('stage').innerHTML = '<p class="msg">' + esc(err.message) + '</p>';
+});
+</script>
+</body>
+</html>

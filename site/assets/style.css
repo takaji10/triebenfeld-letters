@@ -1342,6 +1342,11 @@ body[data-related="off"] .lit-related { display: none; }
 .cem-sources ul { list-style: none; padding: 0; margin: .4rem 0 0;
   font-size: .9rem; color: var(--ink-soft); }
 .cem-sources li { margin-bottom: .35rem; }
+.cem-photos { margin: 1.6rem 0 0; }
+.cem-photos .ph-grid { margin-top: .8rem; max-width: 62rem; }
+.cem-photo-grid li:target a { border-color: var(--accent); }
+.cem-photo-ref { font-family: var(--mono); font-size: .85em; text-decoration: none; }
+.cem-gid.cem-person { font-family: var(--sans); font-size: .7em; }
 
 /* ---- the place pages (docs/PLACES_PLAN.md, section 8) ---- */
 /* The map frame renders the embed at twice the shown size and scales it

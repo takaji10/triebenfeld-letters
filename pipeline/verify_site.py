@@ -675,7 +675,98 @@ def main():
             cems = yaml.safe_load(f) or {}
         print('checking the cemeteries...')
         cem_root = os.path.join(ROOT, 'cemeteries')
+        photo_repo = os.path.join(os.path.dirname(ROOT), 'triebenfeld-photos')
+        people_path = os.path.join(ROOT, 'site', '_data', 'people.yml')
+        people_slugs = set()
+        if os.path.isfile(people_path):
+            with io.open(people_path, encoding='utf-8') as f:
+                people_slugs = {p['slug'] for p in (yaml.safe_load(f) or [])}
+        zelmer_dir = os.path.join(ROOT, 'site', 'genealogy', 'zelmer', 'data', 'people')
+        excluded_by_slug = {}
+        mf = os.path.join(ROOT, 'reference', 'cemeteries', 'photo_folders.yml')
+        if os.path.isfile(mf):
+            with io.open(mf, encoding='utf-8') as f:
+                pm = yaml.safe_load(f) or {}
+            for folder, cfg in (pm.get('folders') or {}).items():
+                excluded_by_slug[cfg['cemetery']] = [os.path.splitext(x)[0] for x in (cfg.get('excluded') or [])]
+        n_cem_photos = 0
         for slug, c in cems.items():
+            hs_path = os.path.join(cem_root, slug, 'headstones.yml')
+            rows = []
+            if os.path.isfile(hs_path):
+                with io.open(hs_path, encoding='utf-8') as f:
+                    rows = yaml.safe_load(f) or []
+            pp = os.path.join(cem_root, slug, 'photos.yml')
+            photos = []
+            if os.path.isfile(pp):
+                with io.open(pp, encoding='utf-8') as f:
+                    photos = yaml.safe_load(f) or []
+            lp = os.path.join(cem_root, slug, 'links.yml')
+            links = {}
+            if os.path.isfile(lp):
+                with io.open(lp, encoding='utf-8') as f:
+                    raw_links = yaml.safe_load(f) or {}
+                for k, v in (raw_links.get('headstones') or {}).items():
+                    try:
+                        links[int(k)] = v or {}
+                    except (TypeError, ValueError):
+                        fail(f'cemetery: {slug}/links.yml has a bad row key {k!r}')
+                for k in links:
+                    if not 1 <= k <= len(rows):
+                        fail(f'cemetery: {slug}/links.yml row {k} is outside 1..{len(rows)}')
+            seen_ids = set()
+            excluded = set(excluded_by_slug.get(slug) or [])
+            for p in photos:
+                pid = str(p.get('id') or '')
+                if not pid:
+                    fail(f'cemetery: {slug}/photos.yml has an entry without an id')
+                    continue
+                if pid in seen_ids:
+                    fail(f'cemetery: {slug}/photos.yml repeats the id {pid}')
+                seen_ids.add(pid)
+                if pid in excluded:
+                    fail(f'cemetery: {slug}/photos.yml carries the excluded file {pid}')
+                st = str(p.get('status') or 'unassigned')
+                if st not in ('unassigned', 'linked', 'view', 'hidden'):
+                    fail(f'cemetery: {slug}/{pid} has the bad status {st!r}')
+                if st == 'linked':
+                    hs_list = p.get('headstones') or []
+                    if not hs_list:
+                        fail(f'cemetery: {slug}/{pid} is linked but names no headstone')
+                    for r in hs_list:
+                        try:
+                            ri = int(r)
+                        except (TypeError, ValueError):
+                            fail(f'cemetery: {slug}/{pid} has a bad headstone row {r!r}')
+                            continue
+                        if not 1 <= ri <= len(rows):
+                            fail(f'cemetery: {slug}/{pid} names headstone row {r}, outside 1..{len(rows)}')
+                if os.path.isdir(photo_repo):
+                    for fn in (pid + '.jpg', pid + '-480.jpg'):
+                        if not os.path.isfile(os.path.join(photo_repo, 'cemeteries', slug, fn)):
+                            fail(f'cemetery: the picture repository has no cemeteries/{slug}/{fn}')
+            effective_gids = {}
+            for idx, h in enumerate(rows, 1):
+                g1 = str(h.get('gid') or '')
+                g2 = str(links.get(idx, {}).get('gid') or '')
+                if g1 and g2 and g1 != g2:
+                    fail(f'cemetery: {slug} row {idx} has two gids ({g1} and {g2})')
+                gid = g1 or g2
+                if gid:
+                    if not re.fullmatch(r'I\d+', gid):
+                        fail(f'cemetery: {slug} row {idx} has a malformed gid {gid}')
+                    elif os.path.isdir(zelmer_dir) and not os.path.isfile(os.path.join(zelmer_dir, gid + '.json')):
+                        fail(f'cemetery: {slug} row {idx} names {gid}, not in the Zelmer tree')
+                    effective_gids[idx] = gid
+            for idx, lk in links.items():
+                person = str(lk.get('person') or '')
+                if person and person not in people_slugs:
+                    fail(f'cemetery: {slug} row {idx} names the person {person}, which has no people page')
+                gid = str(lk.get('gid') or '')
+                if gid and not re.fullmatch(r'I\d+', gid):
+                    fail(f'cemetery: {slug} row {idx} has a malformed gid {gid}')
+            shown = [(i, p) for i, p in enumerate(photos, 1) if str(p.get('status') or '') in ('linked', 'view')]
+            n_cem_photos += len(shown)
             for base in ('places', os.path.join('de', 'orte')):
                 page = os.path.join(SITE, base, c['place'], 'index.html')
                 if not os.path.isfile(page):
@@ -686,22 +777,46 @@ def main():
                 if 'id="cemetery"' not in built:
                     fail(f'cemetery: {base}/{c["place"]}/ has no cemetery section')
                     continue
-                acct = 'account_de' if base.startswith('de') else 'account_en'
+                lang = 'de' if base.startswith('de') else 'en'
+                acct = 'account_de' if lang == 'de' else 'account_en'
                 if (c.get(acct) or '')[:60] not in built:
                     fail(f'cemetery: {base}/{c["place"]}/ does not carry the account of {slug}')
-                hs_path = os.path.join(cem_root, slug, 'headstones.yml')
-                if os.path.isfile(hs_path):
-                    with io.open(hs_path, encoding='utf-8') as f:
-                        rows = yaml.safe_load(f) or []
-                    for h in rows:
-                        if h.get('name') and h['name'] not in built:
-                            fail(f'cemetery: {base}/{c["place"]}/ does not carry the headstone {h["name"]}')
+                for h in rows:
+                    if h.get('name') and h['name'] not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ does not carry the headstone {h["name"]}')
+                for ex in sorted(excluded):
+                    if ex in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ names the excluded file {ex}')
+                for idx, gid in effective_gids.items():
+                    if f'#/person/{gid}' not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ has no link to the Zelmer person {gid}')
+                for idx, lk in links.items():
+                    person = str(lk.get('person') or '')
+                    if person:
+                        want = f'/{"de/personen" if lang == "de" else "people"}/{person}/'
+                        if want not in built:
+                            fail(f'cemetery: {base}/{c["place"]}/ has no link to the person page {want}')
+                for n, p in shown:
+                    pid = str(p['id'])
+                    if f'id="photo-{pid}"' not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ does not carry the photograph {pid}')
+                    if f'/cemeteries/{slug}/{pid}-480.jpg' not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ has no thumbnail address for {pid}')
+                    if f'/cemeteries/{slug}/{pid}.jpg' not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ has no large address for {pid}')
+                    if str(p.get('status')) == 'linked':
+                        if f'href="#photo-{pid}"' not in built:
+                            fail(f'cemetery: {base}/{c["place"]}/ has no headstone link to {pid}')
+                    else:
+                        cap = str(p.get('caption_de' if lang == 'de' else 'caption_en') or '')
+                        if cap and cap not in built:
+                            fail(f'cemetery: {base}/{c["place"]}/ does not carry the caption of {pid}')
             # the addresses the cemetery had keep working
             for old in (os.path.join('places', 'cemeteries', slug), os.path.join('de', 'orte', 'friedhoefe', slug),
                         os.path.join('cemeteries', slug), os.path.join('de', 'friedhoefe', slug)):
                 if not os.path.isfile(os.path.join(SITE, old, 'index.html')):
                     fail(f'cemetery: the old address /{old}/ does not redirect')
-        print(f'  {len(cems)} cemetery sections')
+        print(f'  {len(cems)} cemetery sections, {n_cem_photos} photographs shown')
 
     # The maps in the edition (docs/MAPS_SITE_PLAN.md): every map with
     # in_project: true has its viewer page in both languages and carries its

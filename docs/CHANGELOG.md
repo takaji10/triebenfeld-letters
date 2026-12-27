@@ -4,6 +4,15 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-27: Cemetery photographs: preparation and linking tool
+
+The editor's 241 photographs of eight surveyed cemeteries (visit of 8 April 2023) are prepared from the CR2s'
+embedded JPEGs with the Photographs section's levels and sharpening (`pipeline/cemeteries/prepare_photos.py`),
+stored in `triebenfeld-photos/cemeteries/<slug>/` and listed in `cemeteries/<slug>/photos.yml`. A local linking
+tool (`pipeline/cemeteries/link_tool.py`) lets the editor link each photograph to its headstone row (or mark a
+general view/hidden) and link headstone rows to Zelmer-tree people and edition person pages; the place pages
+render the galleries and links. Plan: `docs/CEMETERY_PHOTOS_PLAN.md`.
+
 ## 2026-12-27: Photographs: 53/968/0/-/715 and 53/968/0/-/246
 
 Two more units of the Photographs section: four drawings of 1932 of wooden grave boards in the cemetery of Łazińsk (715),

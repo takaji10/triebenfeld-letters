@@ -44,7 +44,34 @@ def load_all():
             if not h.get('name'):
                 raise SystemExit(f'cemeteries/{slug}/headstones.yml: row {i + 1} has no name (an unreadable stone is name: "?")')
         c['headstones'] = hs
-        c['has_gid'] = any(h.get('gid') for h in hs)
+        # The editor's links and photographs (docs/CEMETERY_PHOTOS_PLAN.md).
+        pp = os.path.join(d, 'photos.yml')
+        photos = []
+        if os.path.isfile(pp):
+            with open(pp, encoding='utf-8') as f:
+                photos = yaml.safe_load(f) or []
+        lp = os.path.join(d, 'links.yml')
+        raw_links = {}
+        if os.path.isfile(lp):
+            with open(lp, encoding='utf-8') as f:
+                raw_links = yaml.safe_load(f) or {}
+        links = {}
+        for k, v in (raw_links.get('headstones') or {}).items():
+            try:
+                links[int(k)] = v or {}
+            except (TypeError, ValueError):
+                raise SystemExit(f'cemeteries/{slug}/links.yml: bad headstone row {k!r}')
+        for k in links:
+            if not 1 <= k <= len(hs):
+                raise SystemExit(f'cemeteries/{slug}/links.yml: row {k} is outside 1..{len(hs)}')
+        for idx, h in enumerate(hs, 1):
+            g1 = str(h.get('gid') or '')
+            g2 = str(links.get(idx, {}).get('gid') or '')
+            if g1 and g2 and g1 != g2:
+                raise SystemExit(f'cemeteries/{slug}: headstones.yml and links.yml give two gids for row {idx}')
+        c['photos'] = photos
+        c['links'] = links
+        c['has_gid'] = any(h.get('gid') for h in hs) or any(v.get('gid') for v in links.values())
         out.append(c)
     out.sort(key=lambda c: c.get('order') or 0)
     return out
@@ -79,24 +106,74 @@ def section_lines(c, lang):
     for p in _paras(account):
         L.append('<p>' + html.escape(p, quote=False) + '</p>')
         L.append('')
+    photos = c.get('photos') or []
+    links = c.get('links') or {}
+    shown = [(n, p) for n, p in enumerate(photos, 1) if str(p.get('status') or '') in ('linked', 'view')]
+    row_photos = {}
+    for n, p in shown:
+        if str(p.get('status') or '') == 'linked':
+            for r in p.get('headstones') or []:
+                try:
+                    row_photos.setdefault(int(r), []).append((n, str(p['id'])))
+                except (TypeError, ValueError):
+                    pass
+    if shown:
+        L += ['<div class="cem-photos" id="cem-photos">',
+              '<h3>{{ t.cem_photos_h2 }}</h3>',
+              '<ul class="ph-grid cem-photo-grid">']
+        for n, p in shown:
+            pid = html.escape(str(p['id']))
+            base = "{{ site.photos_base }}/cemeteries/" + html.escape(c['slug']) + "/" + pid
+            if str(p.get('status')) == 'linked':
+                names = [c['headstones'][int(r) - 1]['name'] for r in (p.get('headstones') or [])
+                         if isinstance(r, int) and 1 <= r <= len(c['headstones'])]
+                cap = html.escape('; '.join(names), quote=True)
+            else:
+                custom = p.get('caption_de' if de else 'caption_en')
+                cap = html.escape(str(custom), quote=True) if custom else '{{ t.cem_view_caption }}'
+            w = p.get('width') or 1600
+            h = p.get('height') or 1067
+            L.append(f'<li id="photo-{pid}"><a href="{base}.jpg">'
+                     f'<span class="ph-tile-pic"><img src="{base}-480.jpg" width="{w}" height="{h}" '
+                     f'alt="{cap}" loading="lazy"></span>'
+                     f'<span class="ph-tile-cap">{cap}</span></a></li>')
+        L += ['</ul>', '</div>', '']
     if c['headstones']:
+        has_photo_col = bool(row_photos)
         L += ['<div class="cem-table-wrap">',
               '<h3>{{ t.cem_names_h2 }}</h3>',
               '',
               '<table class="cem-table">',
-              '<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th>'
+              '<thead><tr><th>{{ t.cem_th_name }}</th>'
+              + ('<th>{{ t.cem_th_photo }}</th>' if has_photo_col else '')
+              + '<th>{{ t.cem_th_born }}</th>'
               '<th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>',
               '<tbody>']
-        for h in c['headstones']:
+        people_base = '/de/personen/' if de else '/people/'
+        for idx, h in enumerate(c['headstones'], 1):
             name = h['name']
-            if h.get('gid'):
-                gid = html.escape(str(h['gid']), quote=False)
-                if re.fullmatch(r'I\d+', str(h['gid'])):
+            link_entry = links.get(idx) or {}
+            gid_value = h.get('gid') or link_entry.get('gid')
+            if gid_value:
+                gid = html.escape(str(gid_value), quote=False)
+                if re.fullmatch(r'I\d+', str(gid_value)):
                     # the Gramps ID of the person, linked to their page in the Zelmer tree
-                    href = "{{ '/genealogy/zelmer/#/person/" + h['gid'] + "' | relative_url }}"
+                    href = "{{ '/genealogy/zelmer/#/person/" + str(gid_value) + "' | relative_url }}"
                     gid = f'<a href="{href}" title="{{{{ t.cem_gid_link }}}}">{gid}</a>'
                 name += f'<sup class="cem-gid">{gid}</sup>'
-            cells = [name, h.get('born', ''), h.get('died', ''), h.get('note', '')]
+            person = link_entry.get('person')
+            if person:
+                pslug = html.escape(str(person), quote=True)
+                href = "{{ '" + people_base + pslug + "/' | relative_url }}"
+                name += (f'<sup class="cem-gid cem-person"><a href="{href}" '
+                         f'title="{{{{ t.cem_person_link }}}}">{{{{ t.cem_person_short }}}}</a></sup>')
+            cells = [name]
+            if has_photo_col:
+                plinks = row_photos.get(idx) or []
+                cells.append(', '.join(
+                    f'<a class="cem-photo-ref" href="#photo-{html.escape(pid)}" '
+                    f'title="{{{{ t.cem_photo_link }}}}">{pnum}</a>' for pnum, pid in plinks))
+            cells += [h.get('born', ''), h.get('died', ''), h.get('note', '')]
             if h.get('source'):
                 cells[-1] += ' — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a>'
             L.append('<tr>' + ''.join(f'<td>{v}</td>' for v in cells) + '</tr>')

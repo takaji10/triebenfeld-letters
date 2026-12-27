@@ -7569,3 +7569,24 @@ Plan: `docs/PHOTOGRAPHS_PLAN.md`; trial scripts: `scratch/photographs/` (on the 
   1242041, 250 is 1242043): open the page and read the signature before using an address.
 - A caption often stands on another print of the same picture: read the back of every print, not only the first.
 - Cut one image per print for the readers. Several prints side by side came out too wide to read.
+
+## Cemetery photographs: embedded preview orientation and links (2026-12-27)
+
+Plan: `docs/CEMETERY_PHOTOS_PLAN.md`; the editor's visit of 8 April 2023, 241 kept CR2s in eight folders.
+
+- **The CR2 embedded JPEG is already upright.** Its preview is always 5184 x 3456 and carries no EXIF orientation;
+  the CR2 IFD0 orientation tag (1, 6 or 8) is for raw converters. Applying it (or an exif transpose) turns upright
+  cemetery photographs sideways. Checked against the pictures: 5610 (tag 6) and 5617 (tag 8) are upright as stored.
+  The earlier contact-sheet thumbnails were upright for the same reason.
+- The editor used Lightroom for organisation only, no develop edits; the XMP sidecars hold nothing to apply.
+- Levels use the Photographs section's finish: darkest/lightest half per cent to black and white, light sharpening,
+  no crop/straightening for these scene photographs; write 1600 and 480 px JPEGs (quality 86/80) into
+  `../triebenfeld-photos/cemeteries/<slug>/`.
+- `reference/cemeteries/photo_folders.yml` holds the folder-to-cemetery map and exclusions (four CR2s, skipped
+  folders); `prepare_photos.py` keeps existing status/headstone/caption fields when rerun.
+- The linking tool (`pipeline/cemeteries/link_tool.py`, port 4180) writes `photos.yml` and `links.yml` directly.
+  A `gid` in `headstones.yml` is fixed; links.yml only adds a gid where none exists and optional `person` slugs.
+  The tool's mention search reads `dataset/text/*.txt` and `site/assets/search-literature-en.json`; links point to
+  the live site addresses (documents `/<unit>/<num>/`, literature `/#p-...`).
+- Verify checks the photo files in the sibling repository and both language place pages; `photos.yml` keeps the
+  original CR2 name but the site shows only the id (never the drive path).
