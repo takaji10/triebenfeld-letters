@@ -34,6 +34,8 @@
   .statusrow { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; margin:.7rem 0 .4rem; }
   .statusrow button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
   .statnote { color:var(--soft); font-size:.82rem; margin-left:.4rem; }
+  .rotbtns { display:inline-flex; gap:.35rem; margin-left:auto; }
+  .rotbtns button:disabled { opacity:.5; }
   .caps { background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.5rem; margin:.4rem 0; display:flex; gap:.6rem; align-items:end; flex-wrap:wrap; }
   .caps label { display:flex; flex-direction:column; gap:.15rem; font-size:.75rem; color:var(--soft); flex:1 1 12rem; }
   .caps input, .findbox input, .personSearch, #rowFilter { font:inherit; padding:.35rem .45rem; width:100%; border:1px solid var(--rule); border-radius:3px; background:#fff; }
@@ -152,7 +154,8 @@ function renderPhotoList() {
   el.innerHTML = CEM.photos.map(p =>
     '<button class="th s-' + p.status + (p.id === currentId ? ' on' : '') + '" data-pid="' + esc(p.id) +
     '" title="' + esc(p.id + ' — ' + statusLabel(p.status)) + '">' +
-    '<img src="/img/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) + '-480.jpg" loading="lazy" alt="">' +
+    '<img src="/img/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) + '-480.jpg?v=' +
+    (p.rotate || 0) + '" loading="lazy" alt="">' +
     '<span>' + esc(p.id) + '</span><i>' + esc(statusLabel(p.status).toLowerCase()) + '</i></button>'
   ).join('');
 }
@@ -201,10 +204,16 @@ function renderStage() {
     '" target="_blank" rel="noopener">Open full-size camera preview</a>' +
     '<span class="pid">' + esc(p.id) + ' · ' + p.width + '×' + p.height + (p.taken ? ' · ' + esc(p.taken) : '') + '</span></div>';
   html += '<div class="pic"><img src="/img/' + encodeURIComponent(CEM.slug) + '/' + encodeURIComponent(p.id) +
-    '.jpg" alt="' + esc(p.id) + '"></div>';
+    '.jpg?v=' + (p.rotate || 0) + '" alt="' + esc(p.id) + '"></div>';
   html += '<div class="statusrow">' + statusBtns +
     '<span class="statnote">' + esc(statusLabel(p.status)) +
-    (p.status === 'linked' ? ' (' + p.headstones.length + ')' : '') + '</span></div>';
+    (p.status === 'linked' ? ' (' + p.headstones.length + ')' : '') +
+    (p.rotate ? ' · turned ' + p.rotate + '°' : '') + '</span>' +
+    '<span class="rotbtns">' +
+    '<button data-rot="-90" title="Turn 90° to the left">↺ Rotate left</button>' +
+    '<button data-rot="90" title="Turn 90° to the right">Rotate right ↻</button>' +
+    (p.rotate ? '<button data-rot="reset" title="Return to the camera orientation">Reset</button>' : '') +
+    '</span></div>';
   if (p.status === 'view') {
     html += '<div class="caps"><label>Caption (English; leave empty for “View of the cemetery”)' +
       '<input id="capEn" value="' + esc(p.caption_en) + '"></label>' +
@@ -327,6 +336,7 @@ async function savePhoto(patch) {
     headstones: patch.headstones !== undefined ? patch.headstones : p.headstones,
     caption_en: patch.caption_en !== undefined ? patch.caption_en : p.caption_en,
     caption_de: patch.caption_de !== undefined ? patch.caption_de : p.caption_de,
+    rotate: patch.rotate !== undefined ? patch.rotate : (p.rotate || 0),
   };
   try {
     const r = await api('/api/photo', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
@@ -440,6 +450,16 @@ async function onCardClick(e) {
   }
   if (t.dataset.pid) { selectPhoto(t.dataset.pid); return; }
   if (t.dataset.st) { await setStatus(t.dataset.st); return; }
+  if (t.dataset.rot) {
+    const p = getPhoto();
+    if (!p) return;
+    let rot;
+    if (t.dataset.rot === 'reset') rot = 0;
+    else rot = ((Number(p.rotate || 0) + Number(t.dataset.rot)) % 360 + 360) % 360;
+    t.disabled = true;
+    await savePhoto({rotate: rot});
+    return;
+  }
   if (t.id === 'saveCap') {
     const p = getPhoto();
     await savePhoto({status:'view', caption_en: document.getElementById('capEn').value, caption_de: document.getElementById('capDe').value});

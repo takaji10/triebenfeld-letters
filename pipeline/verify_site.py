@@ -729,6 +729,8 @@ def main():
                 st = str(p.get('status') or 'unassigned')
                 if st not in ('unassigned', 'linked', 'view', 'hidden'):
                     fail(f'cemetery: {slug}/{pid} has the bad status {st!r}')
+                if p.get('rotate') not in (None, 0, 90, 180, 270):
+                    fail(f'cemetery: {slug}/{pid} has the bad rotation {p.get("rotate")!r}')
                 if st == 'linked':
                     hs_list = p.get('headstones') or []
                     if not hs_list:

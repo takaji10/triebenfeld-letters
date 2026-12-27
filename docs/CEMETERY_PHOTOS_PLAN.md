@@ -55,6 +55,9 @@ editor's decisions:
   - `linked` (`headstones: [row numbers]`; shown, caption from the linked headstone names),
   - `view` (a general cemetery view; shown, optional `caption_en` / `caption_de`, else "View of the cemetery"),
   - `hidden` (not shown; kept for the record).
+  - An optional `rotate` (90, 180 or 270 clockwise; absent for upright) records the editor's turn of a photograph
+    whose camera preview lay sideways; `prepare_photos.py` applies it when rendering the 1600 and 480 px copies and
+    the linking tool's full-size preview shows the turned picture.
 - `cemeteries/<slug>/links.yml`: `headstones: {<row>: {gid: I####, person: <people slug>}}`. A `gid` is a person
   in the Zelmer tree; a `person` is a page in the edition's people section. A `gid` already in `headstones.yml`
   (7 rows exist, editor-confirmed) is shown as fixed and never overwritten.

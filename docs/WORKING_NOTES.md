@@ -7584,6 +7584,9 @@ Plan: `docs/CEMETERY_PHOTOS_PLAN.md`; the editor's visit of 8 April 2023, 241 ke
   `../triebenfeld-photos/cemeteries/<slug>/`.
 - `reference/cemeteries/photo_folders.yml` holds the folder-to-cemetery map and exclusions (four CR2s, skipped
   folders); `prepare_photos.py` keeps existing status/headstone/caption fields when rerun.
+- A photograph the editor turns stores `rotate: 90|180|270` (clockwise) in `photos.yml`; `prepare_photos.py`
+  applies it to both web copies and swaps `width`/`height`, and the tool's full-size preview applies it too.
+  Rotate left/right in the tool re-renders that one photo from the CR2 and writes `photos.yml`.
 - The linking tool (`pipeline/cemeteries/link_tool.py`, port 4180) writes `photos.yml` and `links.yml` directly.
   A `gid` in `headstones.yml` is fixed; links.yml only adds a gid where none exists and optional `person` slugs.
   The tool's mention search reads `dataset/text/*.txt` and `site/assets/search-literature-en.json`; links point to

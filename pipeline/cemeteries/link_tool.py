@@ -351,6 +351,7 @@ def cemetery_json(slug):
         'photos': [{
             'id': str(p['id']), 'file': p.get('file') or '', 'taken': p.get('taken') or '',
             'width': p.get('width') or 1600, 'height': p.get('height') or 1067,
+            'rotate': prepare_photos.normalize_rotate(p.get('rotate')),
             'status': str(p.get('status') or 'unassigned'),
             'headstones': [int(x) for x in (p.get('headstones') or [])],
             'caption_en': p.get('caption_en') or '', 'caption_de': p.get('caption_de') or '',
@@ -487,6 +488,29 @@ def save_photo(body):
     else:
         hit.pop('caption_en', None)
         hit.pop('caption_de', None)
+    old_rot = prepare_photos.normalize_rotate(hit.get('rotate'))
+    if 'rotate' in body:
+        try:
+            rot = int(body.get('rotate') or 0) % 360
+        except (TypeError, ValueError):
+            raise ValueError('bad rotation')
+        if rot not in (0, 90, 180, 270):
+            raise ValueError('rotation must be 0, 90, 180 or 270')
+    else:
+        rot = old_rot
+    if rot:
+        hit['rotate'] = rot
+    else:
+        hit.pop('rotate', None)
+    if rot != old_rot:
+        path, _ = cr2_for(slug, pid)
+        if not path or not os.path.isfile(path):
+            raise ValueError('the original CR2 was not found; the photograph cannot be rotated')
+        out_base = os.path.join(prepare_photos.REPO, 'cemeteries', slug, pid)
+        (w, h), taken = prepare_photos.make(path, out_base, rot)
+        hit['width'], hit['height'] = w, h
+        if taken:
+            hit['taken'] = taken
     prepare_photos.dump_photos(slug, photos)
 
 
@@ -498,13 +522,14 @@ def cr2_for(slug, pid):
             folder = name
             break
     if not folder:
-        return None
+        return None, 0
     with open(os.path.join(CEM, slug, 'photos.yml'), encoding='utf-8') as f:
         photos = yaml.safe_load(f) or []
-    fn = next((p.get('file') for p in photos if str(p.get('id')) == pid), None)
-    if not fn:
-        return None
-    return os.path.join(base, folder, fn)
+    hit = next((p for p in photos if str(p.get('id')) == pid), None)
+    if not hit or not hit.get('file'):
+        return None, 0
+    return (os.path.join(base, folder, hit['file']),
+            prepare_photos.normalize_rotate(hit.get('rotate')))
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -584,10 +609,11 @@ class Handler(BaseHTTPRequestHandler):
                 slug, pid = parts[2], parts[3]
                 if not re.fullmatch(r'[a-z0-9-]+', slug) or not re.fullmatch(r'IMG_\d+', pid):
                     return self._send(404, {'error': 'not found'})
-                path = cr2_for(slug, pid)
+                path, rot = cr2_for(slug, pid)
                 if not path or not os.path.isfile(path):
                     return self._send(404, {'error': 'not found'})
                 jpg, _, _ = prepare_photos.cr2_info(path)
+                jpg = prepare_photos.rotate_jpeg(jpg, rot)
                 self._send(200, jpg, 'image/jpeg', {'Cache-Control': 'no-store'})
             else:
                 self._send(404, {'error': 'not found'})
