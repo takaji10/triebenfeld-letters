@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-27: a Photographs section, begun with 53/968/0/-/249
+
+A new kind of source, beside the archival documents, the literature, the newspapers and the maps. The first unit has 19
+photographs from Albert Breyer's papers, straightened, cropped and sharpened, with their inscriptions in the original and
+in English. The pictures are in a repository of their own, `triebenfeld-photos`. The editor: the archive's permission
+covers all the photographs, and one print of each picture is kept.
+
 ## 2026-12-26: "s. o." in the Teki Dworzaczka is "son of the late"
 
 The files' own list of abbreviations says so, against the reading kept since 2026-11-12. The English of seven

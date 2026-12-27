@@ -1,0 +1,3 @@
+# Local preview only: the pictures from a server of triebenfeld-photos on this
+# machine. jekyll serve --config _config.yml,_config_local.yml
+photos_base: "http://localhost:4010"

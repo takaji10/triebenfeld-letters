@@ -6,18 +6,20 @@
 
 {%- comment -%}
   The Sources page as an overview of what the edition is built from (the
-  editor, 2026-10-27): four kinds of source, each a tile that is one link
+  editor, 2026-10-27): the kinds of source, each a tile that is one link
   (2026-11-24; the stretched .source-link of the holding cards): the kind's
   icon, its name, a one-line description and its count. The manuscripts'
   full list lives at /sources/archive/ (the holding pages themselves stay at
   /sources/<slug>/); the other three kinds keep their own pages
-  (/newspapers/, /literature/, /maps/). The icon's look is a parameter of the
+  (/newspapers/, /photographs/, /literature/, /maps/). The icon's look is a parameter of the
   include (variant a, b or c, default c; see sources-icon.html).
 {%- endcomment -%}
 {%- assign lit_held = site.data.units | where: "listed_in", "literature" -%}
 {%- assign lit_held_size = lit_held | size -%}
 {%- assign arch_n = site.data.units | where_exp: "x", "x.listed_in != 'literature'" | size -%}
 {%- assign lit_n = site.data.literature | size | plus: lit_held_size -%}
+{%- assign photo_n = 0 -%}
+{%- for x in site.data.photographs -%}{%- assign photo_n = photo_n | plus: x.count -%}{%- endfor -%}
 <div class="src-tiles">
   <section class="src-tile" id="archival">
     {% include sources-icon.html kind="parchment" variant=include.variant %}
@@ -34,6 +36,15 @@
       <h2><a class="source-link" href="{{ u_np | relative_url }}">{{ t.sources_np_h2 }}</a></h2>
       <p class="src-desc">{{ t.sources_np_desc }}</p>
       <p class="src-count">{{ site.data.newspapers | size }} {{ t.sources_kind_items }}</p>
+    </div>
+  </section>
+
+  <section class="src-tile" id="photographs">
+    {% include sources-icon.html kind="photograph" variant=include.variant %}
+    <div class="src-tile-body">
+      <h2><a class="source-link" href="{{ u_photos | relative_url }}">{{ t.sources_photos_h2 }}</a></h2>
+      <p class="src-desc">{{ t.sources_photos_desc }}</p>
+      <p class="src-count">{{ photo_n }} {{ t.sources_kind_photographs }}</p>
     </div>
   </section>
 

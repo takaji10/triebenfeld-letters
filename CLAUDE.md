@@ -229,6 +229,11 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
+- **The Photographs section** (begun 2026-12-27, **not published**; plan `docs/PHOTOGRAPHS_PLAN.md`): archival
+  photographs, their own section, the pictures in the repository `triebenfeld-photos`. The pilot is APP 53/968/0/-/249
+  (slug `app539680249`, 19 photographs); it waits for the editor's look (to-do t1020), then 53/968/0/-/246 follows.
+  Read `photographs/app539680249/notes.md` first, and WORKING_NOTES, "Photographs from the archive".
+
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23, **published 2026-12-25**): the third volume of the Miączyńska claim file, 1834-1836, 30 documents on 119 page parts (the
   drafts each their own document: editor). Transcribed, translated, summarised, claim-checked; status
   `translated`. It shows Weigel was paid (settlement of 25 July 1832). Catalogue title, link and

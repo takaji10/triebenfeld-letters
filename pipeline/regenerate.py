@@ -76,6 +76,10 @@ MERGED = [
     # newspapers/index.yml (a new item).
     ('pipeline/newspapers/newspapers_index.py --check', 'newspapers index',
      'site/_data/newspapers_mentions.yml - the items naming a person or estate'),
+    # The photographs (docs/PHOTOGRAPHS_PLAN.md): archival photographs, their
+    # own section beside the newspapers, not counted among the documents.
+    ('pipeline/photographs/photographs_site.py', 'photograph pages',
+     'site/_photographs*/ and site/_data/photographs.yml'),
     # The places section (docs/PLACES_PLAN.md): sources about one place,
     # neither holdings nor literature nor newspapers, run over by the same
     # people and places index (the editor's ruling of 2026-12-01, to-do

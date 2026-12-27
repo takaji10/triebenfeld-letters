@@ -1,19 +1,18 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1019-photographs-plan
-  group: Photographs (2026-12-27)
-  title: 'Decide how the archival photographs are shown on the site'
+- id: t1020-photographs-pilot
+  group: The photographs (2026-12-27)
+  title: 'Look at the first photographs and say whether to publish them'
   kind: decision
-  text: 'Claude has written a plan (docs/PHOTOGRAPHS_PLAN.md) for the photographs in Albert Breyer''s papers in the
-    State Archive in Poznań: 75 of the German population of central Poland (53/968/0/-/246) and 22 files of graves,
-    monuments and household objects (53/968/0/-/249). Most of the people shown lived outside the Konin district,
-    their faces are recognisable, and some prints are stamped with a photographer''s copyright. The answer settles
-    which pictures readers see.'
+  text: 'The first unit of the new Photographs section is built: 19 photographs from Albert Breyer''s papers (53/968/0/-/249),
+    most of them graves with German inscriptions. Claude straightened, cropped and sharpened them, and transcribed and
+    translated what can be read. The second unit, the photographs of the German population (53/968/0/-/246), will be made
+    in the same way once these are approved.'
   options:
-  - All of them, except prints with a rights stamp until the archive has been asked
-  - All of them
-  - Only those from the Konin district, and the graves
+  - Publish them, and go on to 246
+  - Go on to 246, and publish both together
+  - Change something first (say what in the note)
   links: []
   nc: ''
   audit_note: ''
@@ -607,6 +606,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1019-photographs-plan
+  title: Decide how the archival photographs are shown on the site
+  date: '2026-12-27'
+  how: 'The editor in chat: the archive''s permission covers all of them; one print of each picture; their own section and
+    their own picture repository (docs/PHOTOGRAPHS_PLAN.md, section 6).'
 - id: t966-map-label-types-against-gazetteer
   title: Rule on the map labels whose type differs from the gazetteer
   date: '2026-12-26'

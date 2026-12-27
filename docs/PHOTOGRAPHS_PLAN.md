@@ -1,6 +1,6 @@
 # Plan: the photographs
 
-Status: **planned 2026-12-27, nothing built.** The editor: "I want to add a new type of source to the project -
+Status: **the pilot, 53/968/0/-/249, built 2026-12-27; waiting for the editor's look, not published. 246 follows.** The editor: "I want to add a new type of source to the project -
 Photographs." The first two units, both from Albert Breyer's papers in the State Archive in Poznań, are in the
 editor's Downloads folder (read only: never moved, changed or deleted).
 
@@ -97,8 +97,10 @@ photographs/<slug>/          app539680246, app539680249
 pipeline/photographs/        prepare.py, match_index.py, cut_backs.py, photographs_site.py
 ```
 
-**The picture files go into `triebenfeld-maps-2`**, not here. The built site measures 947 MB on 2026-12-27 and GitHub
-Pages allows 1 GB. The 97 pictures need about 40 MB (estimate from the trial: 26 MB at 1400 pixels).
+**The picture files go into their own repository, `triebenfeld-photos`** (the editor, 2026-12-27: "Please make a new
+photos repo, don't place it in the maps one, since I'll be adding more photos"), beside this one on the desktop and
+published at https://takaji10.github.io/triebenfeld-photos/. The built site itself measures 947 MB on 2026-12-27 and
+GitHub Pages allows 1 GB. The 20 pictures of the pilot take 8.7 MB.
 
 **On the site** (the recommendation):
 
@@ -107,7 +109,7 @@ Pages allows 1 GB. The 97 pictures need about 40 MB (estimate from the trial: 26
 - A page per archival unit: a short account, then the pictures as a grid. A click opens one large, with its caption
   as written, the English, any inscription, and the archive's reference with the print's number. Each picture has
   its own address, so it can be cited and linked.
-- Two prints of one picture are shown once, with both numbers.
+- One print of each picture only (section 6).
 - A photograph whose caption names a place of the edition also appears on that place's page (first: Łazińsk).
 - `verify_site.py` checks that every photograph has its files, both languages and its reference.
 
@@ -130,12 +132,17 @@ Order: 249 first as the pilot (22 files, all the graves), through every step to 
 
 The agents receive contact sheets and cuttings, not 97 full-size pictures: that is where most of the saving is.
 
-## 6. What the editor decides
+## 6. The editor's rulings (2026-12-27)
 
-1. **Which photographs of 246 go on the site**: all 75, or only those of the Konin district and the estate? Most show
-   other parts of central Poland. Recommended: all, because the unit is small, with the ones captioned from the
-   Konin district first.
-2. **People and rights.** The faces are recognisable, and children of the 1930s may still be living. Some backs are
-   stamped "Alle Rechte vorbehalten" (A. Kiss) or "Copyright by Waldemar Rode". Recommended: prepare everything, and
-   keep back from the site any picture with a rights stamp until the archive has been asked.
-3. **Where the section stands**: its own section in the menu (recommended), or two holdings on the Sources page.
+1. **No duplicates.** Where the archive has two prints of one picture, or photographed one twice, the better one is kept
+   and the other is not brought in. The editor on 08 and 14 of 249: "given to you twice in case one was clearer than
+   the other - no need to keep both, so choose the best one to keep. Same with the others". Two photographs of one
+   stone from different sides are not duplicates.
+2. **Rights are cleared**: the editor has the archive's permission to use all of them. Nothing is held back for a
+   photographer's stamp.
+3. **Photographs is its own section** of the site.
+4. **The pilot is 249**, then 246.
+
+**Kept and left out, 249** (Claude, 2026-12-27): 08 kept, 14 left out (same negative; 08 is the more contrasty and its small
+script easier to read). 16 kept as the whole picture, with the close-up 26b, the larger of the two, on the same page;
+16b left out. **Still to choose, 246**: 01-A-02 or 01-B-14; 02-B-13 or 03-A-08; 04-A-14 or 04-C-12.

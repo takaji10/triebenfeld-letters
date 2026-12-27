@@ -8,15 +8,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 31 open: 5 decision, 3 task, 15 claude, 8 waiting.
 
-## Photographs (2026-12-27)
+## The photographs (2026-12-27)
 
-- [ ] **Decide how the archival photographs are shown on the site** (`t1019-photographs-plan`, decision). Claude has written a plan (docs/PHOTOGRAPHS_PLAN.md) for the photographs in Albert
-      Breyer's papers in the State Archive in Poznań: 75 of the German population of
-      central Poland (53/968/0/-/246) and 22 files of graves, monuments and household
-      objects (53/968/0/-/249). Most of the people shown lived outside the Konin
-      district, their faces are recognisable, and some prints are stamped with a
-      photographer's copyright. The answer settles which pictures readers see.
-      Options: All of them, except prints with a rights stamp until the archive has been asked / All of them / Only those from the Konin district, and the graves
+- [ ] **Look at the first photographs and say whether to publish them** (`t1020-photographs-pilot`, decision). The first unit of the new Photographs section is built: 19 photographs from Albert
+      Breyer's papers (53/968/0/-/249), most of them graves with German inscriptions.
+      Claude straightened, cropped and sharpened them, and transcribed and translated
+      what can be read. The second unit, the photographs of the German population
+      (53/968/0/-/246), will be made in the same way once these are approved.
+      Options: Publish them, and go on to 246 / Go on to 246, and publish both together / Change something first (say what in the note)
 
 ## The site as a visitor meets it (2026-12-24)
 

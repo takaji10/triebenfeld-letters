@@ -7549,3 +7549,14 @@ Plan: `docs/PHOTOGRAPHS_PLAN.md`; trial scripts: `scratch/photographs/` (on the 
 - A white border and a pale sky look alike to a script: compare opposite borders before cutting.
 - Do not measure folders with `du` in Git Bash here: over the site and the tile repositories it ran past two minutes.
   Python's `os.scandir` measured `site/_site` (947 MB, near GitHub Pages' 1 GB) in seconds.
+- **To add or change a unit of photographs**: `photographs/<slug>/collection.yml` and `photos.yml`; then
+  `pipeline/photographs/prepare.py <slug> --propose` (crops) and `prepare.py <slug>` (pictures, into
+  `../triebenfeld-photos/<slug>/`); then `pipeline/photographs/photographs_site.py`. **Push `triebenfeld-photos`
+  before the site**, or the live pages have no pictures.
+- To look at the pages on this PC: serve `triebenfeld-photos` on port 4010 and build with
+  `--config _config.yml,_config_local.yml -d ../cache/site_local`. Run `verify_site.py` on a normal build only.
+- Descriptions and stamps are written with the picture open. On 2026-12-27 Claude first wrote some from its own notes:
+  the check against the pictures found a fire that is not there and bottles where there is one.
+- Two readers of a faint inscription agree on what is clear and differ on what is not: print only what the image
+  bears out, `[...]` for the rest.
+- An index sheet shows prints that have no single photograph in the folder: list them in the unit's notes.

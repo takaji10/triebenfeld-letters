@@ -57,6 +57,67 @@ def fail(msg):
     print('  FAIL ' + msg)
 
 
+def check_photographs():
+    import yaml
+    src = os.path.join(ROOT, 'photographs')
+    repo = os.path.join(os.path.dirname(ROOT), 'triebenfeld-photos')
+    n = n_units = 0
+    bases = ('photographs', os.path.join('de', 'fotografien'))
+    for base in bases:
+        if not os.path.isfile(os.path.join(SITE, base, 'index.html')):
+            fail(f'photographs: no list page at {base}/')
+    for slug in sorted(os.listdir(src)) if os.path.isdir(src) else []:
+        d = os.path.join(src, slug)
+        if not os.path.isfile(os.path.join(d, 'collection.yml')):
+            continue
+        n_units += 1
+        with io.open(os.path.join(d, 'collection.yml'), encoding='utf-8') as f:
+            col = yaml.safe_load(f) or {}
+        with io.open(os.path.join(d, 'photos.yml'), encoding='utf-8') as f:
+            photos = yaml.safe_load(f) or []
+        sizes = {}
+        if os.path.isfile(os.path.join(d, 'sizes.json')):
+            with io.open(os.path.join(d, 'sizes.json'), encoding='utf-8') as f:
+                sizes = json.load(f)
+        ids = [str(p['id']) for p in photos]
+        files = ids + [str(p['detail']['id']) for p in photos if p.get('detail')]
+        for i, c in Counter(files).items():
+            if c > 1:
+                fail(f'photographs: {slug} has the id {i} {c} times')
+        for i in files:
+            if i not in sizes:
+                fail(f'photographs: {slug}/sizes.json has no size for {i}')
+            if os.path.isdir(repo):
+                for fn in (f'{i}.jpg', f'{i}-480.jpg'):
+                    if not os.path.isfile(os.path.join(repo, slug, fn)):
+                        fail(f'photographs: the picture repository has no {slug}/{fn}')
+        pages = [os.path.join(SITE, b, slug, 'index.html') for b in bases]
+        pages += [os.path.join(SITE, b, slug, i, 'index.html') for b in bases for i in ids]
+        private = [s for s in (col.get('raw_dir'), 'Downloads') if s]
+        for page in pages:
+            rel = os.path.relpath(page, SITE)
+            if not os.path.isfile(page):
+                fail(f'photographs: no page {rel}')
+                continue
+            with io.open(page, encoding='utf-8') as f:
+                built = html.unescape(f.read())
+            if any(s in built for s in private):
+                fail(f'photographs: {rel} names the folder of the originals')
+        for p in photos:
+            n += 1
+            if p.get('see') and str(p['see']) not in ids:
+                fail(f"photographs: {slug} {p['id']} sees {p['see']}, which is not there")
+            place = (p.get('place') or {}).get('slug')
+            if place:
+                for b in ('places', os.path.join('de', 'orte')):
+                    if not os.path.isfile(os.path.join(SITE, b, place, 'index.html')):
+                        fail(f"photographs: {slug} {p['id']} names the place {place}, "
+                             f'which has no page under {b}/')
+    print(f'  {n} photographs in {n_units} units with pages in both languages')
+    if not os.path.isdir(repo):
+        print('  the picture files were not checked: no triebenfeld-photos beside this repository')
+
+
 def main():
     # Read the per-document files, which are what the dataset is. Verifying
     # against the merged array would leave the primary form unchecked.
@@ -274,11 +335,19 @@ def main():
         # map view of the place. Everything else stays local.
         ext = Counter({u: n for u, n in ext.items()
                        if 'openstreetmap.org/export/embed.html' not in u})
+    # The photographs' pictures are the edition's own, published from its
+    # picture repository (photos_base in _config.yml).
+    import yaml
+    with io.open(os.path.join(SITE_SRC, '_config.yml'), encoding='utf-8') as f:
+        photos_base = (yaml.safe_load(f).get('photos_base') or '').rstrip('/')
+    if photos_base:
+        ext = Counter({u: n for u, n in ext.items()
+                       if not u.startswith(photos_base + '/')})
     if ext:
         for url, n in ext.most_common():
             fail(f'external resource fetched ({n}x): {url}')
     print(f'  {len(ext)} external resources fetched (want 0; '
-          'the OSM map embeds are ruled)')
+          'the OSM map embeds and the photographs are ruled)')
     print(f'  {len(links)} outbound citation links (fine)')
 
     # ---- URLs a script builds, which the link check cannot see -------------
@@ -459,6 +528,14 @@ def main():
             fail(f'newspapers: the text of an item not to be shown appears on the site: {where}')
         print(f'  {len(np_shown)} items with pages in both languages, '
               f'{len(np_hidden)} kept off the site (summary only)')
+
+    # ---- the photographs (docs/PHOTOGRAPHS_PLAN.md) -----------------------
+    # Every photograph has its page in both languages, its size, and (where
+    # the picture repository is beside this one) its two files; ids are not
+    # repeated, `see` and a place's slug resolve, and no page says where on the
+    # editor's machine the originals came from.
+    print('checking the photographs...')
+    check_photographs()
 
     # The people who have their own page (docs/LITERATURE_PLAN.md, section
     # 22): every block of reference/genealogy.yml has its page in both
@@ -750,8 +827,8 @@ def main():
             continue
         with io.open(page, encoding='utf-8') as f:
             ov = html.unescape(f.read())
-        for anchor in ('id="archival"', 'id="newspapers"', 'id="literature"',
-                       'id="maps"'):
+        for anchor in ('id="archival"', 'id="newspapers"', 'id="photographs"',
+                       'id="literature"', 'id="maps"'):
             if anchor not in ov:
                 fail(f'sources: /{base}/ has no {anchor[3:]} section')
 

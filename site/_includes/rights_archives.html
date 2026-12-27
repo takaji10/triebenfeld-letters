@@ -7,13 +7,18 @@
 <dl class="credits">
 {%- for a in site.data.rights.archives -%}
   {%- assign held = site.data.units | where: "repository", a.slug -%}
-  {%- if held.size > 0 -%}
+  {%- assign photos = site.data.photographs | where: "repository", a.slug -%}
+  {%- if held.size > 0 or photos.size > 0 -%}
   {%- comment -%} An archive with no website of its own (the Diocesan Archive in Włocławek) is named without a link. {%- endcomment -%}
   <dt>{% if a.url != "" %}<a href="{{ a.url }}" rel="noopener">{% endif %}{% if lang == "de" %}{{ a.name_de }}{% else %}{{ a.name_en }}{% endif %}{% if a.url != "" %}</a>{% endif %}</dt>
   <dd>
     <ul>
     {%- for u in held -%}
       <li><a href="{{ u_sources | append: u.slug | append: '/' | relative_url }}">{{ u.ref }}</a><br>
+        <span class="credit-line">{{ a.credit }}, {{ u.ref }}</span></li>
+    {%- endfor -%}
+    {%- for u in photos -%}
+      <li><a href="{{ u_photos | append: u.slug | append: '/' | relative_url }}">{{ u.ref }}</a><br>
         <span class="credit-line">{{ a.credit }}, {{ u.ref }}</span></li>
     {%- endfor -%}
     </ul>
