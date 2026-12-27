@@ -322,7 +322,8 @@ async function savePhoto(patch) {
     const r = await api('/api/photo', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
     CEM = r.data;
     renderAll();
-  } catch (err) { alert(err.message); }
+    return true;
+  } catch (err) { alert(err.message); return false; }
 }
 async function saveLink(row, patch) {
   const h = getHeadstone(row);
@@ -355,9 +356,8 @@ async function linkHeadstone(row) {
   if (!rows.includes(Number(row))) rows.push(Number(row));
   rows.sort((a,b) => a - b);
   selectedRow = null;
-  await savePhoto({status:'linked', headstones: rows});
-  const input = document.querySelector('#linkedCards .card[data-row="' + row + '"] .personSearch');
-  if (input) input.focus();
+  const ok = await savePhoto({status:'linked', headstones: rows});
+  if (ok) stepPhoto(1);
 }
 function renderPersonSug(card, data, h) {
   const box = card.querySelector('.personSug');
