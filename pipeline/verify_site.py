@@ -767,6 +767,8 @@ def main():
                 gid = str(lk.get('gid') or '')
                 if gid and not re.fullmatch(r'I\d+', gid):
                     fail(f'cemetery: {slug} row {idx} has a malformed gid {gid}')
+                if 'name' in lk and not str(lk.get('name') or '').strip():
+                    fail(f'cemetery: {slug} row {idx} has an empty name override')
             shown = [(i, p) for i, p in enumerate(photos, 1) if str(p.get('status') or '') in ('linked', 'view')]
             n_cem_photos += len(shown)
             for base in ('places', os.path.join('de', 'orte')):
@@ -783,9 +785,11 @@ def main():
                 acct = 'account_de' if lang == 'de' else 'account_en'
                 if (c.get(acct) or '')[:60] not in built:
                     fail(f'cemetery: {base}/{c["place"]}/ does not carry the account of {slug}')
-                for h in rows:
-                    if h.get('name') and h['name'] not in built:
-                        fail(f'cemetery: {base}/{c["place"]}/ does not carry the headstone {h["name"]}')
+                for idx, h in enumerate(rows, 1):
+                    lk = links.get(idx) or {}
+                    want_name = str(lk.get('name') or h.get('name') or '')
+                    if want_name and want_name not in built:
+                        fail(f'cemetery: {base}/{c["place"]}/ does not carry the headstone {want_name}')
                 for ex in sorted(excluded):
                     if ex in built:
                         fail(f'cemetery: {base}/{c["place"]}/ names the excluded file {ex}')

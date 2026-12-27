@@ -91,6 +91,12 @@ def _paras(text):
     return [p.strip() for p in str(text).strip().split('\n\n') if p.strip()]
 
 
+def display_name(h, link=None):
+    """The name the site shows: the editor's correction in links.yml if given, else the survey reading."""
+    override = str((link or {}).get('name') or '').strip()
+    return override or str(h.get('name') or '')
+
+
 def section_lines(c, lang):
     """The cemetery's section on its place's page, as lines of HTML."""
     de = lang == 'de'
@@ -125,7 +131,8 @@ def section_lines(c, lang):
             pid = html.escape(str(p['id']))
             base = "{{ site.photos_base }}/cemeteries/" + html.escape(c['slug']) + "/" + pid
             if str(p.get('status')) == 'linked':
-                names = [c['headstones'][int(r) - 1]['name'] for r in (p.get('headstones') or [])
+                names = [display_name(c['headstones'][int(r) - 1], links.get(int(r)))
+                         for r in (p.get('headstones') or [])
                          if isinstance(r, int) and 1 <= r <= len(c['headstones'])]
                 cap = html.escape('; '.join(names), quote=True)
             else:
@@ -151,8 +158,8 @@ def section_lines(c, lang):
               '<tbody>']
         people_base = '/de/personen/' if de else '/people/'
         for idx, h in enumerate(c['headstones'], 1):
-            name = h['name']
             link_entry = links.get(idx) or {}
+            name = html.escape(display_name(h, link_entry), quote=False)
             gid_value = h.get('gid') or link_entry.get('gid')
             if gid_value:
                 gid = html.escape(str(gid_value), quote=False)

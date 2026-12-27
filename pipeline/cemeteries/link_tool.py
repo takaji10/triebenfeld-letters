@@ -9,8 +9,9 @@ nothing. The originals on the drive are only read. Nothing on the live site is
 changed until the site is rebuilt and published.
 
 Photos:   status unassigned | linked (headstones: [row numbers]) | view | hidden
-Links:    links.yml, headstones: {<row>: {gid: I####, person: <people slug>}}
-          A gid already in headstones.yml is shown and never overwritten.
+Links:    links.yml, headstones: {<row>: {gid: I####, person: <people slug>, name: <display name>}}
+          A gid already in headstones.yml is shown and never overwritten. A name here is
+          the editor's correction; the survey reading in headstones.yml stays untouched.
 """
 import argparse, io, json, os, re, struct, sys, tempfile, unicodedata
 from difflib import SequenceMatcher
@@ -339,8 +340,11 @@ def cemetery_json(slug):
         hgid = str(h.get('gid') or '')
         lgid = str(lk.get('gid') or '')
         gid = hgid or lgid
+        original = str(h.get('name') or '')
+        override = str(lk.get('name') or '')
         rows.append({
-            'row': i, 'name': h.get('name') or '', 'born': h.get('born') or '',
+            'row': i, 'name': override or original, 'original_name': original,
+            'name_edited': bool(override), 'born': h.get('born') or '',
             'died': h.get('died') or '', 'note': h.get('note') or '',
             'gid': gid, 'gid_source': 'headstones' if hgid else ('links' if lgid else ''),
             'person': lk.get('person') or '', 'photo_ids': photo_map.get(i, []),
@@ -389,6 +393,7 @@ def write_links(slug, links):
         '# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in',
         '# headstones.yml (1-based); written by pipeline/cemeteries/link_tool.py.',
         '# A gid already in headstones.yml stays there and is not repeated here.',
+        "# A name is the editor's correction of the displayed name; headstones.yml stays untouched.",
     ]
     if not links:
         lines.append('headstones: {}')
@@ -396,13 +401,15 @@ def write_links(slug, links):
         lines.append('headstones:')
         for row in sorted(links):
             v = links[row]
-            if not v.get('gid') and not v.get('person'):
+            if not v.get('gid') and not v.get('person') and not v.get('name'):
                 continue
             lines.append(f'  {row}:')
             if v.get('gid'):
                 lines.append(f'    gid: {json.dumps(str(v["gid"]))}')
             if v.get('person'):
                 lines.append(f'    person: {json.dumps(str(v["person"]))}')
+            if v.get('name'):
+                lines.append(f'    name: {json.dumps(str(v["name"]), ensure_ascii=False)}')
     path = os.path.join(CEM, slug, 'links.yml')
     tmp = path + '.tmp'
     with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
@@ -419,6 +426,7 @@ def save_link(body):
     gid = str(body.get('gid') or '').strip()
     person = str(body.get('person') or '').strip()
     h = hs[row - 1]
+    original_name = str(h.get('name') or '')
     hgid = str(h.get('gid') or '')
     if gid:
         if not re.fullmatch(r'I\d+', gid):
@@ -441,12 +449,19 @@ def save_link(body):
         cur['person'] = person
     else:
         cur.pop('person', None)
+    if 'name' in body:
+        name = ' '.join(str(body.get('name') or '').split())
+        if not name or name == original_name:
+            cur.pop('name', None)
+        else:
+            cur['name'] = name
     if cur:
         links[row] = cur
     else:
         links.pop(row, None)
     # clean rows gone
-    links = {k: v for k, v in links.items() if v.get('gid') or v.get('person')}
+    links = {k: v for k, v in links.items()
+             if v.get('gid') or v.get('person') or v.get('name')}
     write_links(slug, links)
 
 

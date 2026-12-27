@@ -58,9 +58,11 @@ editor's decisions:
   - An optional `rotate` (90, 180 or 270 clockwise; absent for upright) records the editor's turn of a photograph
     whose camera preview lay sideways; `prepare_photos.py` applies it when rendering the 1600 and 480 px copies and
     the linking tool's full-size preview shows the turned picture.
-- `cemeteries/<slug>/links.yml`: `headstones: {<row>: {gid: I####, person: <people slug>}}`. A `gid` is a person
-  in the Zelmer tree; a `person` is a page in the edition's people section. A `gid` already in `headstones.yml`
-  (7 rows exist, editor-confirmed) is shown as fixed and never overwritten.
+- `cemeteries/<slug>/links.yml`: `headstones: {<row>: {gid: I####, person: <people slug>, name: <display name>}}`.
+  A `gid` is a person in the Zelmer tree; a `person` is a page in the edition's people section. A `gid` already
+  in `headstones.yml` (7 rows exist, editor-confirmed) is shown as fixed and never overwritten. An optional `name`
+  is the editor's correction of the displayed headstone name: the place page's headstone list and linked-photo
+  captions use it, while the survey reading in `headstones.yml` stays untouched.
 
 No identity is inferred: the editor confirms every link, and a mention in a document or the literature is shown
 as evidence, not turned into a claim.
@@ -73,7 +75,8 @@ the background; the editor only opens the address (as with the spot sheets). It 
 - cemetery selector and photographic strip with status;
 - large preview, full-size camera preview, keyboard left/right;
 - status buttons (Unassigned / General view / Do not show) and view captions;
-- **Find headstone** autocomplete over the current cemetery's table;
+- **Find headstone** autocomplete over the current cemetery's table, and **Edit name** on each headstone card
+  (the correction is saved in `links.yml` and updates the place page's headstone list);
 - **Find person** autocomplete over the Zelmer tree (4,021 people, tolerant of spelling variants and ranked by
   dates), the edition's people (462 entries) and mentions in documents and literature with links to the source;
 - immediate saving to `photos.yml` / `links.yml` (UTF-8, LF, atomic), so a closed tab loses nothing.
