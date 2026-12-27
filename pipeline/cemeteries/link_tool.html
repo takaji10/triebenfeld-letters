@@ -306,6 +306,10 @@ function renderAll() {
     opt.textContent = CEM.title + ' — ' + CEM.photos.length + ' photos, ' + c.linked + ' linked';
   }
 }
+function clearRowFilter() {
+  const el = document.getElementById('rowFilter');
+  if (el) el.value = '';
+}
 async function loadCemetery(slug) {
   CEM = await api('/api/cemetery?slug=' + encodeURIComponent(slug));
   if (!CEM.photos.some(p => p.id === currentId)) {
@@ -313,13 +317,16 @@ async function loadCemetery(slug) {
     currentId = p ? p.id : null;
   }
   selectedRow = null;
+  clearRowFilter();
   localStorage.setItem('cemSlug', slug);
   renderAll();
 }
 function selectPhoto(id) {
   currentId = id;
+  clearRowFilter();
   renderPhotoList();
   renderStage();
+  renderRowList();
 }
 function stepPhoto(delta) {
   if (!CEM || !CEM.photos.length) return;
@@ -485,6 +492,7 @@ async function onCardClick(e) {
     else if (t.dataset.edslug) ok = await saveLink(row, {gid: h.gid, person: t.dataset.edslug});
     if (ok) {
       selectedRow = null;
+      clearRowFilter();
       renderRowList();
       stepPhoto(1);
     }
