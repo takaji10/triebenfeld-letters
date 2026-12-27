@@ -454,6 +454,7 @@ async function init() {
   sel.value = pick.slug;
   sel.addEventListener('change', () => loadCemetery(sel.value));
   document.getElementById('rowFilter').addEventListener('input', renderRowList);
+  document.getElementById('photoList').addEventListener('click', onCardClick);
   document.getElementById('stage').addEventListener('click', onCardClick);
   document.getElementById('stage').addEventListener('input', onCardInput);
   document.getElementById('rowsPane').addEventListener('click', onCardClick);
