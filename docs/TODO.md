@@ -6,7 +6,17 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 4 decision, 3 task, 15 claude, 8 waiting.
+31 open: 5 decision, 3 task, 15 claude, 8 waiting.
+
+## Photographs (2026-12-27)
+
+- [ ] **Decide how the archival photographs are shown on the site** (`t1019-photographs-plan`, decision). Claude has written a plan (docs/PHOTOGRAPHS_PLAN.md) for the photographs in Albert
+      Breyer's papers in the State Archive in Poznań: 75 of the German population of
+      central Poland (53/968/0/-/246) and 22 files of graves, monuments and household
+      objects (53/968/0/-/249). Most of the people shown lived outside the Konin
+      district, their faces are recognisable, and some prints are stamped with a
+      photographer's copyright. The answer settles which pictures readers see.
+      Options: All of them, except prints with a rights stamp until the archive has been asked / All of them / Only those from the Konin district, and the graves
 
 ## The site as a visitor meets it (2026-12-24)
 

@@ -7537,3 +7537,15 @@ the editor asked whether anything was left. After a ruling, search reference/tod
 - `check_quotes.py` now accepts a guide expansion of a word the transcription writes out (`Lab[orio]sus`), and `|` for
   a line's end.
 - A bare `|` in a Markdown paragraph turns it into a table: write `\|`. No check sees it; look at the built page.
+
+## Photographs from the archive: index sheets and trial crops (2026-12-27)
+
+Plan: `docs/PHOTOGRAPHS_PLAN.md`; trial scripts: `scratch/photographs/` (on the editor's PC only).
+
+- The backs on an index sheet (`...v`) lie in the same places as the fronts (`...r`), but a file's number does not
+  always give its place (02-A runs one ahead by number 23). Match the pictures, then read the back at that place.
+- OpenCV 5's `minAreaRect` gives angles near -90 as well as near 0: fold both to the nearest right angle, or the
+  print is turned on its side.
+- A white border and a pale sky look alike to a script: compare opposite borders before cutting.
+- Do not measure folders with `du` in Git Bash here: over the site and the tile repositories it ran past two minutes.
+  Python's `os.scandir` measured `site/_site` (947 MB, near GitHub Pages' 1 GB) in seconds.

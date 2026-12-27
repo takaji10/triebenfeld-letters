@@ -1,6 +1,22 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1019-photographs-plan
+  group: Photographs (2026-12-27)
+  title: 'Decide how the archival photographs are shown on the site'
+  kind: decision
+  text: 'Claude has written a plan (docs/PHOTOGRAPHS_PLAN.md) for the photographs in Albert Breyer''s papers in the
+    State Archive in Poznań: 75 of the German population of central Poland (53/968/0/-/246) and 22 files of graves,
+    monuments and household objects (53/968/0/-/249). Most of the people shown lived outside the Konin district,
+    their faces are recognisable, and some prints are stamped with a photographer''s copyright. The answer settles
+    which pictures readers see.'
+  options:
+  - All of them, except prints with a rights stamp until the archive has been asked
+  - All of them
+  - Only those from the Konin district, and the graves
+  links: []
+  nc: ''
+  audit_note: ''
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'
