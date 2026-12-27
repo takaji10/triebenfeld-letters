@@ -84,7 +84,8 @@
   <aside class="pane photos"><div id="photoList" class="thumbs"></div></aside>
   <section class="pane stage" id="stage"></section>
   <aside class="pane rows" id="rowsPane">
-    <h2 class="side">Headstones</h2>
+    <h2 class="side">Headstones without a photograph</h2>
+    <div id="rowProgress" class="progress"></div>
     <input id="rowFilter" placeholder="Filter headstones">
     <div id="rowList"></div>
     <div id="rowDetail"></div>
@@ -246,17 +247,24 @@ function renderStage() {
 }
 function renderRowList() {
   if (!CEM) return;
+  if (selectedRow) {
+    const sel = getHeadstone(selectedRow);
+    if (!sel || sel.photo_ids.length) selectedRow = null;
+  }
+  const remaining = CEM.headstones.filter(h => !h.photo_ids.length);
   const filterInput = document.getElementById('rowFilter');
   const q = fold(filterInput.value.trim());
-  const list = CEM.headstones.filter(h => !q || fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q));
+  const list = remaining.filter(h => !q || fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q));
+  document.getElementById('rowProgress').textContent =
+    remaining.length + ' of ' + CEM.headstones.length + ' still without a photograph';
   document.getElementById('rowList').innerHTML = list.length ? list.map(h =>
     '<button class="rowitem' + (h.row === selectedRow ? ' on' : '') + '" data-pickrow="' + h.row + '">' +
     '<span><b>' + esc(h.name) + '</b>' +
     ((h.born || h.died) ? '<span class="datesline">' + dateHtml(h.born, h.died) + '</span>' : '') +
     '</span><span class="meta">row ' + h.row +
-    (h.photo_ids.length ? ' · ' + h.photo_ids.length + ' photo' : '') +
     (h.gid ? ' · ' + esc(h.gid) : '') + (h.person ? ' · person' : '') + '</span></button>'
-  ).join('') : '<div class="empty">No headstone matches.</div>';
+  ).join('') : '<div class="empty">' +
+    (remaining.length ? 'No headstone matches the filter.' : 'Every headstone has a photograph.') + '</div>';
   const detail = document.getElementById('rowDetail');
   if (selectedRow) {
     const h = getHeadstone(selectedRow);
@@ -344,9 +352,8 @@ async function linkHeadstone(row) {
   let rows = p.status === 'linked' ? p.headstones.slice() : [];
   if (!rows.includes(Number(row))) rows.push(Number(row));
   rows.sort((a,b) => a - b);
+  selectedRow = null;
   await savePhoto({status:'linked', headstones: rows});
-  selectedRow = Number(row);
-  renderRowList();
 }
 function renderPersonSug(card, data, h) {
   const box = card.querySelector('.personSug');
