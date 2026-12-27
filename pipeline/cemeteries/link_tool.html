@@ -66,6 +66,8 @@
   .rowitem .rowend { display:flex; flex-direction:column; align-items:flex-end; gap:.3rem; }
   .addcheck { width:1.7rem; height:1.7rem; padding:0; border:1px solid var(--accent); border-radius:3px; background:#fff; color:var(--accent); font-size:1rem; line-height:1; cursor:pointer; }
   .addcheck:hover { background:var(--accent); color:#fff; }
+  .rowitem.assigned .rowmain b { color:var(--soft); }
+  .rowitem .photocount { color:var(--ok); font-weight:600; }
   .rowitem .born, .dates { color:var(--ink); font-weight:600; }
   .rowitem .datesline { display:block; color:var(--soft); font-size:.75rem; }
   .sug .item .datesline { display:block; color:var(--soft); font-size:.76rem; margin-top:.1rem; }
@@ -87,9 +89,9 @@
   <aside class="pane photos"><div id="photoList" class="thumbs"></div></aside>
   <section class="pane stage" id="stage"></section>
   <aside class="pane rows" id="rowsPane">
-    <h2 class="side">Headstones without a photograph</h2>
+    <h2 class="side">Headstones</h2>
     <div id="rowProgress" class="progress"></div>
-    <input id="rowFilter" placeholder="Filter headstones">
+    <input id="rowFilter" placeholder="Filter all headstones (also those already placed)">
     <div id="rowList"></div>
     <div id="rowDetail"></div>
   </aside>
@@ -247,25 +249,33 @@ function renderRowList() {
   if (!CEM) return;
   if (selectedRow) {
     const sel = getHeadstone(selectedRow);
-    if (!sel || sel.photo_ids.length) selectedRow = null;
+    if (!sel) selectedRow = null;
   }
   const remaining = CEM.headstones.filter(h => !h.photo_ids.length);
   const filterInput = document.getElementById('rowFilter');
   const q = fold(filterInput.value.trim());
-  const list = remaining.filter(h => !q || fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q));
-  document.getElementById('rowProgress').textContent =
-    remaining.length + ' of ' + CEM.headstones.length + ' still without a photograph';
+  const pool = q ? CEM.headstones : remaining;
+  const list = q ? pool.filter(h => fold([h.name, h.born, h.died, h.note, h.gid, h.person].join(' ')).includes(q)) : pool;
+  document.getElementById('rowProgress').textContent = q
+    ? list.length + ' match' + (list.length === 1 ? '' : 'es') + ' among all ' + CEM.headstones.length +
+      ' headstones (including those already placed)'
+    : remaining.length + ' of ' + CEM.headstones.length +
+      ' still without a photograph — type above to find any headstone, including ones already placed';
   document.getElementById('rowList').innerHTML = list.length ? list.map(h =>
-    '<div class="rowitem' + (h.row === selectedRow ? ' on' : '') + '" data-pickrow="' + h.row + '">' +
+    '<div class="rowitem' + (h.row === selectedRow ? ' on' : '') +
+      (h.photo_ids.length ? ' assigned' : '') + '" data-pickrow="' + h.row + '">' +
     '<span class="rowmain"><b>' + esc(h.name) + '</b>' +
     ((h.born || h.died) ? '<span class="datesline">' + dateHtml(h.born, h.died) + '</span>' : '') +
     '</span><span class="rowend"><span class="meta">row ' + h.row +
+    (h.photo_ids.length ? ' · <span class="photocount">' + h.photo_ids.length + ' photo' +
+      (h.photo_ids.length === 1 ? '' : 's') + '</span>' : '') +
     (h.gid ? ' · ' + esc(h.gid) : '') + (h.person ? ' · person' : '') + '</span>' +
     (h.row === selectedRow ? '<button class="addcheck" data-addrow="' + h.row +
       '" title="Add to the current photograph" aria-label="Add to the current photograph">✓</button>' : '') +
     '</span></div>'
   ).join('') : '<div class="empty">' +
-    (remaining.length ? 'No headstone matches the filter.' : 'Every headstone has a photograph.') + '</div>';
+    (q ? 'No headstone matches the filter.'
+       : remaining.length ? 'No headstone left.' : 'Every headstone has a photograph — type above to find one and add it to another photograph.') + '</div>';
   const detail = document.getElementById('rowDetail');
   if (selectedRow) {
     const h = getHeadstone(selectedRow);
