@@ -229,11 +229,11 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
-- **The Photographs section** (begun 2026-12-27, **not published**; plan `docs/PHOTOGRAPHS_PLAN.md`): archival
+- **The Photographs section** (begun and **published 2026-12-27**; plan `docs/PHOTOGRAPHS_PLAN.md`): archival
   photographs, their own section, the pictures in the repository `triebenfeld-photos`. Three units from Albert Breyer's
   papers: APP 53/968/0/-/249 (`app539680249`, 19 photographs, mostly graves), -/246 (`app539680246`, 72 photographs of
   the German population) and -/715 (`app539680715`, four drawings of grave boards at Łazińsk, linked to the photographs
-  of the same boards in 249). They wait for the editor's look (to-do t1020). Read each unit's
+  of the same boards in 249). Nothing waits on the editor. Read each unit's
   `photographs/<slug>/notes.md` first, and WORKING_NOTES, "Photographs from the archive".
 
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23, **published 2026-12-25**): the third volume of the Miączyńska claim file, 1834-1836, 30 documents on 119 page parts (the

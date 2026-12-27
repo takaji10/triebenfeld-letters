@@ -1,6 +1,6 @@
 # Plan: the photographs
 
-Status: **three units built 2026-12-27 (53/968/0/-/246, -/249 and -/715); waiting for the editor's look, not published.** The editor: "I want to add a new type of source to the project -
+Status: **three units built 2026-12-27 (53/968/0/-/246, -/249 and -/715); published the same day.** The editor: "I want to add a new type of source to the project -
 Photographs." The first two units, both from Albert Breyer's papers in the State Archive in Poznań, are in the
 editor's Downloads folder (read only: never moved, changed or deleted).
 

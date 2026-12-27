@@ -1,22 +1,6 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1020-photographs-pilot
-  group: The photographs (2026-12-27)
-  title: 'Look at the three units of photographs and say whether to publish them'
-  kind: decision
-  text: 'The Photographs section has three units from Albert Breyer''s papers in the State Archive in Poznań: 72 photographs
-    of the German population (53/968/0/-/246), 19 of graves and other monuments (53/968/0/-/249) and four drawings of
-    wooden grave boards at Łazińsk (53/968/0/-/715). One link differs from your message: photographs 18 and 22 of 249 are
-    linked to the drawing cleaned_Image00023, not Image00020, because the board in the photographs has the four turned
-    spindles and the pierced side strips of Image00023.'
-  options:
-  - Publish all three
-  - Link 18 and 22 to Image00020 after all, then publish
-  - Change something first (say what in the note)
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'
@@ -607,6 +591,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1020-photographs-pilot
+  title: Look at the three units of photographs and say whether to publish them
+  date: '2026-12-27'
+  how: 'The editor in chat, after the report on all three units: publish. Photographs 18 and 22 of 53/968/0/-/249 stay
+    linked to the drawing cleaned_Image00023.'
 - id: t1019-photographs-plan
   title: Decide how the archival photographs are shown on the site
   date: '2026-12-27'

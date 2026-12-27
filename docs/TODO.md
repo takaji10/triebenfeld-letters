@@ -6,18 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 5 decision, 3 task, 15 claude, 8 waiting.
-
-## The photographs (2026-12-27)
-
-- [ ] **Look at the three units of photographs and say whether to publish them** (`t1020-photographs-pilot`, decision). The Photographs section has three units from Albert Breyer's papers in the State Archive
-      in Poznań: 72 photographs of the German population (53/968/0/-/246), 19 of graves
-      and other monuments (53/968/0/-/249) and four drawings of wooden grave boards at
-      Łazińsk (53/968/0/-/715). One link differs from your message: photographs 18 and
-      22 of 249 are linked to the drawing cleaned_Image00023, not Image00020, because
-      the board in the photographs has the four turned spindles and the pierced side
-      strips of Image00023.
-      Options: Publish all three / Link 18 and 22 to Image00020 after all, then publish / Change something first (say what in the note)
+30 open: 4 decision, 3 task, 15 claude, 8 waiting.
 
 ## The site as a visitor meets it (2026-12-24)
 
