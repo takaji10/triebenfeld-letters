@@ -7590,6 +7590,10 @@ Plan: `docs/CEMETERY_PHOTOS_PLAN.md`; the editor's visit of 8 April 2023, 241 ke
 - The linking tool (`pipeline/cemeteries/link_tool.py`, port 4180) writes `photos.yml` and `links.yml` directly.
   A `gid` in `headstones.yml` is fixed; links.yml only adds a gid where none exists, optional `person` slugs and
   optional `name` overrides of the displayed headstone name (the survey reading in headstones.yml never changes).
+  The editor can also add a new person entry to a photograph (name, optional born, died and note); it is stored
+  under `added:` in links.yml, appended after the surveyed rows (its row number follows the last row of
+  headstones.yml, and photos link to that number), and its details are editable in the tool. `headstones.yml`
+  never changes; `cemetery_section.py` and `verify_site.py` load added entries after the surveyed rows.
   The tool's mention search reads `dataset/text/*.txt` and `site/assets/search-literature-en.json`; links point to
   the live site addresses (documents `/<unit>/<num>/`, literature `/#p-...`).
 - Verify checks the photo files in the sibling repository and both language place pages; `photos.yml` keeps the

@@ -10,9 +10,10 @@ The editor's 241 photographs of eight surveyed cemeteries (visit of 8 April 2023
 embedded JPEGs with the Photographs section's levels and sharpening (`pipeline/cemeteries/prepare_photos.py`),
 stored in `triebenfeld-photos/cemeteries/<slug>/` and listed in `cemeteries/<slug>/photos.yml`. A local linking
 tool (`pipeline/cemeteries/link_tool.py`) lets the editor link each photograph to its headstone row (or mark a
-general view/hidden), link headstone rows to Zelmer-tree people and edition person pages, and correct a displayed
-headstone name (kept in `links.yml`, never rewriting `headstones.yml`); the place pages render the galleries and
-links. Plan: `docs/CEMETERY_PHOTOS_PLAN.md`.
+general view/hidden), link headstone rows to Zelmer-tree people and edition person pages, correct a displayed
+headstone name (kept in `links.yml`, never rewriting `headstones.yml`), and add a new person entry with birth
+and death dates to a photograph (`added:` in `links.yml`, appended to the place page's headstone table); the
+place pages render the galleries and links. Plan: `docs/CEMETERY_PHOTOS_PLAN.md`.
 
 ## 2026-12-27: Photographs: 53/968/0/-/715 and 53/968/0/-/246
 

@@ -711,6 +711,23 @@ def main():
                         links[int(k)] = v or {}
                     except (TypeError, ValueError):
                         fail(f'cemetery: {slug}/links.yml has a bad row key {k!r}')
+                added_raw = raw_links.get('added') or []
+                if not isinstance(added_raw, list):
+                    fail(f'cemetery: {slug}/links.yml added must be a list')
+                    added_raw = []
+                for ai, a in enumerate(added_raw, 1):
+                    name = (' '.join(str(a.get('name') or '').split())
+                            if isinstance(a, dict) else '')
+                    if not name:
+                        fail(f'cemetery: {slug}/links.yml added entry {ai} has no name')
+                        continue
+                    e = {'name': name,
+                         'born': str(a.get('born') or '').strip(),
+                         'died': str(a.get('died') or '').strip()}
+                    note = str(a.get('note') or '').strip()
+                    if note:
+                        e['note'] = note
+                    rows.append(e)
                 for k in links:
                     if not 1 <= k <= len(rows):
                         fail(f'cemetery: {slug}/links.yml row {k} is outside 1..{len(rows)}')

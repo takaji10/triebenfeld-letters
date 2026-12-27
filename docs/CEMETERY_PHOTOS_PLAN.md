@@ -63,6 +63,10 @@ editor's decisions:
   in `headstones.yml` (7 rows exist, editor-confirmed) is shown as fixed and never overwritten. An optional `name`
   is the editor's correction of the displayed headstone name: the place page's headstone list and linked-photo
   captions use it, while the survey reading in `headstones.yml` stays untouched.
+  `added: [{name, born, died, note}]` holds the editor's new person entries for people the survey does not list:
+  they are appended to the surveyed rows in order (their row numbers follow the last row of `headstones.yml`),
+  appear in the place page's table and linked-photo captions, and can be linked to people or photographs like any
+  other row; `headstones.yml` stays untouched.
 
 No identity is inferred: the editor confirms every link, and a mention in a document or the literature is shown
 as evidence, not turned into a claim.
@@ -77,6 +81,9 @@ the background; the editor only opens the address (as with the spot sheets). It 
 - status buttons (Unassigned / General view / Do not show) and view captions;
 - **Find headstone** autocomplete over the current cemetery's table, and **Edit name** on each headstone card
   (the correction is saved in `links.yml` and updates the place page's headstone list);
+- **Add a new person entry to this photograph** on the photograph's card: name, optional birth and death dates
+  and an optional note. The new entry is appended after the surveyed rows (`added:` in `links.yml`), linked to
+  the current photograph immediately, and its details can later be changed with **Edit details**;
 - **Find person** autocomplete over the Zelmer tree (4,021 people, tolerant of spelling variants and ranked by
   dates), the edition's people (462 entries) and mentions in documents and literature with links to the source;
 - immediate saving to `photos.yml` / `links.yml` (UTF-8, LF, atomic), so a closed tab loses nothing.
@@ -88,7 +95,9 @@ the background; the editor only opens the address (as with the spot sheets). It 
   Person links go to `/people/<slug>/` (German `/de/personen/<slug>/`).
 - `pipeline/verify_site.py` checks: no excluded file appears; ids are unique; statuses and row numbers are valid;
   both files exist in `triebenfeld-photos`; every shown photograph, caption, gid and person link appears on both
-  language place pages; gids and person slugs resolve; no row has two different gids.
+  language place pages; gids and person slugs resolve; no row has two different gids; every added person entry
+  has a name and appears on both language place pages; link rows may refer to added entries after the surveyed
+  rows.
 - Rebuild: `python pipeline/cemeteries/cemetery_pages.py`, `python pipeline/places/place_pages.py`, Jekyll build,
   `python pipeline/verify_site.py`. Commit the main repository and `triebenfeld-photos`; push
   `triebenfeld-photos` before `main`.

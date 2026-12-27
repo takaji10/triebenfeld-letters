@@ -61,6 +61,20 @@ def load_all():
                 links[int(k)] = v or {}
             except (TypeError, ValueError):
                 raise SystemExit(f'cemeteries/{slug}/links.yml: bad headstone row {k!r}')
+        added_raw = raw_links.get('added') or []
+        if not isinstance(added_raw, list):
+            raise SystemExit(f'cemeteries/{slug}/links.yml: added must be a list')
+        for ai, a in enumerate(added_raw, 1):
+            if not isinstance(a, dict) or not ' '.join(str(a.get('name') or '').split()):
+                raise SystemExit(f'cemeteries/{slug}/links.yml: added entry {ai} has no name')
+            e = {'name': ' '.join(str(a.get('name')).split()),
+                 'born': str(a.get('born') or '').strip(),
+                 'died': str(a.get('died') or '').strip(),
+                 '_added': True}
+            note = str(a.get('note') or '').strip()
+            if note:
+                e['note'] = note
+            hs.append(e)
         for k in links:
             if not 1 <= k <= len(hs):
                 raise SystemExit(f'cemeteries/{slug}/links.yml: row {k} is outside 1..{len(hs)}')
@@ -180,7 +194,9 @@ def section_lines(c, lang):
                 cells.append(', '.join(
                     f'<a class="cem-photo-ref" href="#photo-{html.escape(pid)}" '
                     f'title="{{{{ t.cem_photo_link }}}}">{pnum}</a>' for pnum, pid in plinks))
-            cells += [h.get('born', ''), h.get('died', ''), h.get('note', '')]
+            cells += [html.escape(str(h.get('born') or ''), quote=False),
+                      html.escape(str(h.get('died') or ''), quote=False),
+                      html.escape(str(h.get('note') or ''), quote=False)]
             if h.get('source'):
                 cells[-1] += ' — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a>'
             L.append('<tr>' + ''.join(f'<td>{v}</td>' for v in cells) + '</tr>')

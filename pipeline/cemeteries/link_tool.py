@@ -12,6 +12,8 @@ Photos:   status unassigned | linked (headstones: [row numbers]) | view | hidden
 Links:    links.yml, headstones: {<row>: {gid: I####, person: <people slug>, name: <display name>}}
           A gid already in headstones.yml is shown and never overwritten. A name here is
           the editor's correction; the survey reading in headstones.yml stays untouched.
+          added: [{name, born, died, note}] are the editor's new person entries, appended
+          after the surveyed rows; their row numbers follow the last row of headstones.yml.
 """
 import argparse, io, json, os, re, struct, sys, tempfile, unicodedata
 from difflib import SequenceMatcher
@@ -304,6 +306,20 @@ def search_mentions(q, row):
     return {'docs': docs_out, 'lit': lit_out}
 
 
+def added_entries(hs):
+    """The editor's added headstone entries, in row order, taken from the loaded headstone list."""
+    out = []
+    for h in hs:
+        if not h.get('_added'):
+            continue
+        e = {'name': str(h.get('name') or '')}
+        for k in ('born', 'died', 'note'):
+            if h.get(k):
+                e[k] = str(h[k])
+        out.append(e)
+    return out
+
+
 def load_cemetery(slug):
     d = os.path.join(CEM, slug)
     if not os.path.isdir(d):
@@ -324,6 +340,15 @@ def load_cemetery(slug):
             raw = yaml.safe_load(f) or {}
         for k, v in (raw.get('headstones') or {}).items():
             links[int(k)] = v or {}
+        for ai, a in enumerate(raw.get('added') or [], 1):
+            if not isinstance(a, dict) or not ' '.join(str(a.get('name') or '').split()):
+                raise ValueError(f'cemeteries/{slug}/links.yml: added entry {ai} has no name')
+            e = {'name': ' '.join(str(a.get('name')).split()),
+                 'born': str(a.get('born') or ''), 'died': str(a.get('died') or '')}
+            if a.get('note'):
+                e['note'] = str(a.get('note'))
+            e['_added'] = True
+            hs.append(e)
     return c, hs, photos, links
 
 
@@ -342,10 +367,11 @@ def cemetery_json(slug):
         gid = hgid or lgid
         original = str(h.get('name') or '')
         override = str(lk.get('name') or '')
+        added = bool(h.get('_added'))
         rows.append({
             'row': i, 'name': override or original, 'original_name': original,
-            'name_edited': bool(override), 'born': h.get('born') or '',
-            'died': h.get('died') or '', 'note': h.get('note') or '',
+            'name_edited': bool(override) and not added, 'added': added,
+            'born': h.get('born') or '', 'died': h.get('died') or '', 'note': h.get('note') or '',
             'gid': gid, 'gid_source': 'headstones' if hgid else ('links' if lgid else ''),
             'person': lk.get('person') or '', 'photo_ids': photo_map.get(i, []),
         })
@@ -387,13 +413,15 @@ def overview():
     return out
 
 
-def write_links(slug, links):
+def write_links(slug, links, added=None):
     lines = [
         f'# The people linked to the headstones of the cemetery at {slug}',
         '# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in',
-        '# headstones.yml (1-based); written by pipeline/cemeteries/link_tool.py.',
+        '# headstones.yml (1-based, with added entries after those rows); written',
+        '# by pipeline/cemeteries/link_tool.py.',
         '# A gid already in headstones.yml stays there and is not repeated here.',
         "# A name is the editor's correction of the displayed name; headstones.yml stays untouched.",
+        '# added: headstone entries the editor added, appended to the rows of headstones.yml in order.',
     ]
     if not links:
         lines.append('headstones: {}')
@@ -410,6 +438,13 @@ def write_links(slug, links):
                 lines.append(f'    person: {json.dumps(str(v["person"]))}')
             if v.get('name'):
                 lines.append(f'    name: {json.dumps(str(v["name"]), ensure_ascii=False)}')
+    if added:
+        lines.append('added:')
+        for e in added:
+            lines.append(f'  - name: {json.dumps(str(e["name"]), ensure_ascii=False)}')
+            for k in ('born', 'died', 'note'):
+                if e.get(k):
+                    lines.append(f'    {k}: {json.dumps(str(e[k]), ensure_ascii=False)}')
     path = os.path.join(CEM, slug, 'links.yml')
     tmp = path + '.tmp'
     with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
@@ -449,7 +484,21 @@ def save_link(body):
         cur['person'] = person
     else:
         cur.pop('person', None)
-    if 'name' in body:
+    if h.get('_added'):
+        if 'name' in body:
+            name = ' '.join(str(body.get('name') or '').split())
+            if not name:
+                raise ValueError('a person entry needs a name')
+            h['name'] = name
+        for field in ('born', 'died', 'note'):
+            if field in body:
+                val = str(body.get(field) or '').strip()
+                if val:
+                    h[field] = val
+                else:
+                    h.pop(field, None)
+        cur.pop('name', None)
+    elif 'name' in body:
         name = ' '.join(str(body.get('name') or '').split())
         if not name or name == original_name:
             cur.pop('name', None)
@@ -462,7 +511,46 @@ def save_link(body):
     # clean rows gone
     links = {k: v for k, v in links.items()
              if v.get('gid') or v.get('person') or v.get('name')}
-    write_links(slug, links)
+    write_links(slug, links, added_entries(hs))
+
+
+def save_added_person(body):
+    """Add a new person entry after the surveyed rows and link it to the given photograph."""
+    slug = str(body.get('cemetery') or '')
+    if not os.path.isdir(os.path.join(CEM, slug)):
+        raise ValueError(f'unknown cemetery {slug!r}')
+    c, hs, photos, links = load_cemetery(slug)
+    name = ' '.join(str(body.get('name') or '').split())
+    if not name:
+        raise ValueError('a person entry needs a name')
+    born = str(body.get('born') or '').strip()
+    died = str(body.get('died') or '').strip()
+    note = str(body.get('note') or '').strip()
+    pid = str(body.get('photo') or '')
+    hit = next((p for p in photos if str(p.get('id')) == pid), None)
+    if hit is None:
+        raise ValueError(f'no photograph {pid} in {slug}')
+    entry = {'name': name}
+    if born:
+        entry['born'] = born
+    if died:
+        entry['died'] = died
+    if note:
+        entry['note'] = note
+    added = added_entries(hs)
+    added.append(entry)
+    row = len(hs) + 1
+    rows = [int(x) for x in (hit.get('headstones') or [])] if str(hit.get('status')) == 'linked' else []
+    if row not in rows:
+        rows.append(row)
+    rows.sort()
+    hit['status'] = 'linked'
+    hit['headstones'] = rows
+    hit.pop('caption_en', None)
+    hit.pop('caption_de', None)
+    write_links(slug, links, added)
+    prepare_photos.dump_photos(slug, photos)
+    return row
 
 
 def save_photo(body):
@@ -648,6 +736,9 @@ class Handler(BaseHTTPRequestHandler):
                 elif u.path == '/api/link':
                     save_link(body)
                     self._send(200, {'ok': True, 'data': cemetery_json(body['cemetery'])})
+                elif u.path == '/api/add-person':
+                    row = save_added_person(body)
+                    self._send(200, {'ok': True, 'row': row, 'data': cemetery_json(body['cemetery'])})
                 else:
                     self._send(404, {'error': 'not found'})
         except ValueError as e:

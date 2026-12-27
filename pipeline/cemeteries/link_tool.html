@@ -37,6 +37,15 @@
   .rotbtns { display:inline-flex; gap:.35rem; margin-left:auto; }
   .rotbtns button:disabled { opacity:.5; }
   .caps { background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.5rem; margin:.4rem 0; display:flex; gap:.6rem; align-items:end; flex-wrap:wrap; }
+  .addperson { background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.5rem .6rem; margin:.55rem 0; }
+  .addperson summary { cursor:pointer; font-size:.82rem; color:var(--accent); font-weight:600; }
+  .addpersonform { display:grid; grid-template-columns:1fr 1fr; gap:.4rem; margin-top:.45rem; }
+  .addpersonform label { display:flex; flex-direction:column; gap:.15rem; font-size:.72rem; color:var(--soft); }
+  .addpersonform label.wide { grid-column:1 / -1; }
+  .addpersonform input { font:inherit; padding:.35rem .45rem; width:100%; border:1px solid var(--rule); border-radius:3px; background:#fff; }
+  .addpersonform .formbtns { grid-column:1 / -1; display:flex; gap:.4rem; align-items:center; flex-wrap:wrap; }
+  .addpersonform button { font:inherit; padding:.25rem .55rem; cursor:pointer; border:1px solid var(--rule); background:#fff; border-radius:3px; }
+  .addpersonform button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
   .caps label { display:flex; flex-direction:column; gap:.15rem; font-size:.75rem; color:var(--soft); flex:1 1 12rem; }
   .caps input, .findbox input, .personSearch, #rowFilter { font:inherit; padding:.35rem .45rem; width:100%; border:1px solid var(--rule); border-radius:3px; background:#fff; }
   .findbox { margin-top:.8rem; background:#fff; border:1px solid var(--rule); border-radius:4px; padding:.6rem; }
@@ -57,6 +66,7 @@
   .cardhead b { font-size:.95rem; }
   .cardhead .dates { color:var(--soft); font-size:.8rem; }
   .cardhead .editedTag { color:var(--accent); font-size:.7rem; text-transform:uppercase; letter-spacing:.03em; }
+  .addedTag { color:var(--ok); font-size:.7rem; text-transform:uppercase; letter-spacing:.03em; font-weight:600; }
   .cardhead .cardacts { margin-left:auto; display:inline-flex; gap:.35rem; flex-wrap:wrap; }
   .cardhead button.small { font-size:.72rem; }
   .card .note { color:var(--soft); font-size:.8rem; margin-top:.2rem; }
@@ -176,22 +186,35 @@ function cardHtml(h, inPhoto) {
     encodeURIComponent(h.person) + '/" target="_blank" rel="noopener">' + esc(h.person) + '</a>' : '';
   let html = '<div class="card" data-row="' + h.row + '">';
   html += '<div class="cardhead"><b>' + esc(h.name) + '</b>';
+  if (h.added) html += '<span class="addedTag" title="Entry added with the linking tool; stored in links.yml">added</span>';
   if (h.name_edited) html += '<span class="editedTag" title="Original survey reading: ' +
     esc(h.original_name) + '">edited</span>';
   if (h.born || h.died) html += '<span class="dates">' + dateHtml(h.born, h.died) + '</span>';
   html += '<span class="cardacts">';
   if (inPhoto && inCurrent) html += '<button class="small" data-remove="' + h.row + '">Remove from photo</button>';
-  html += '<button class="small" data-editname="' + h.row + '">Edit name</button></span>';
+  html += '<button class="small" data-editname="' + h.row + '">' + (h.added ? 'Edit details' : 'Edit name') + '</button></span>';
   html += '</div>';
   if (editingNameRow === h.row) {
-    html += '<div class="nameedit"><label>Name as it should appear on the place page' +
-      '<input class="nameEditInput" value="' + esc(h.name) + '" autocomplete="off"></label>' +
-      '<div class="nameeditbtns">' +
-      '<button class="small" data-savename="' + h.row + '">Save name</button>' +
-      '<button class="small" data-cancelname="' + h.row + '">Cancel</button>' +
-      (h.name_edited ? '<button class="small" data-resetname="' + h.row + '">Use original: ' +
-        esc(h.original_name) + '</button>' : '') +
-      '</div><div class="hint">The survey reading in headstones.yml stays untouched; this correction is stored in links.yml.</div></div>';
+    if (h.added) {
+      html += '<div class="nameedit"><label>Name as it should appear on the place page' +
+        '<input class="nameEditInput" value="' + esc(h.name) + '" autocomplete="off"></label>' +
+        '<label>Born<input class="bornEditInput" value="' + esc(h.born) + '" autocomplete="off"></label>' +
+        '<label>Died<input class="diedEditInput" value="' + esc(h.died) + '" autocomplete="off"></label>' +
+        '<label>Note<input class="noteEditInput" value="' + esc(h.note) + '" autocomplete="off"></label>' +
+        '<div class="nameeditbtns">' +
+        '<button class="small" data-savename="' + h.row + '">Save details</button>' +
+        '<button class="small" data-cancelname="' + h.row + '">Cancel</button>' +
+        '</div><div class="hint">This person entry you added is stored in links.yml; headstones.yml stays untouched.</div></div>';
+    } else {
+      html += '<div class="nameedit"><label>Name as it should appear on the place page' +
+        '<input class="nameEditInput" value="' + esc(h.name) + '" autocomplete="off"></label>' +
+        '<div class="nameeditbtns">' +
+        '<button class="small" data-savename="' + h.row + '">Save name</button>' +
+        '<button class="small" data-cancelname="' + h.row + '">Cancel</button>' +
+        (h.name_edited ? '<button class="small" data-resetname="' + h.row + '">Use original: ' +
+          esc(h.original_name) + '</button>' : '') +
+        '</div><div class="hint">The survey reading in headstones.yml stays untouched; this correction is stored in links.yml.</div></div>';
+    }
   }
   if (h.note) html += '<div class="note">' + esc(h.note) + '</div>';
   html += '<div class="linksrow">';
@@ -253,6 +276,16 @@ function renderStage() {
   } else if (p.status === 'linked') {
     html += '<div class="msg">This photograph is marked linked but has no headstone row; choose one above or mark it Unassigned.</div>';
   }
+  html += '<details class="addperson"><summary>+ Add a new person entry to this photograph</summary>' +
+    '<div class="addpersonform">' +
+    '<label class="wide">Name as it should appear on the place page' +
+    '<input id="newPersonName" autocomplete="off" placeholder="e.g. Zellmer, Eduard"></label>' +
+    '<label>Born (optional)<input id="newPersonBorn" autocomplete="off" placeholder="e.g. 1850"></label>' +
+    '<label>Died (optional)<input id="newPersonDied" autocomplete="off" placeholder="e.g. 1912"></label>' +
+    '<label class="wide">Note (optional)<input id="newPersonNote" autocomplete="off"></label>' +
+    '<div class="formbtns"><button type="button" class="primary" data-addperson="1">Add person and link to this photo</button>' +
+    '<span class="hint">For a person the survey does not list. The entry is stored in links.yml and appended to the headstone table; headstones.yml stays untouched.</span></div>' +
+    '</div></details>';
   stage.innerHTML = html;
   const find = document.getElementById('findHs');
   if (find) {
@@ -294,7 +327,7 @@ function renderRowList() {
   document.getElementById('rowList').innerHTML = list.length ? list.map(h =>
     '<div class="rowitem' + (h.row === selectedRow ? ' on' : '') +
       (h.photo_ids.length ? ' assigned' : '') + '" data-pickrow="' + h.row + '">' +
-    '<span class="rowmain"><b>' + esc(h.name) + '</b>' +
+    '<span class="rowmain"><b>' + esc(h.name) + '</b>' + (h.added ? ' <span class="addedTag">added</span>' : '') +
     ((h.born || h.died) ? '<span class="datesline">' + dateHtml(h.born, h.died) + '</span>' : '') +
     '</span><span class="rowend"><span class="meta">row ' + h.row +
     (h.photo_ids.length ? ' · <span class="photocount">' + h.photo_ids.length + ' photo' +
@@ -383,6 +416,9 @@ async function saveLink(row, patch) {
     gid: patch.gid !== undefined ? patch.gid : h.gid,
     person: patch.person !== undefined ? patch.person : h.person,
     name: patch.name !== undefined ? patch.name : h.name,
+    born: patch.born !== undefined ? patch.born : (h.born || ''),
+    died: patch.died !== undefined ? patch.died : (h.died || ''),
+    note: patch.note !== undefined ? patch.note : (h.note || ''),
   };
   try {
     const r = await api('/api/link', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
@@ -499,6 +535,36 @@ async function onCardClick(e) {
     return;
   }
   if (t.dataset.hsrow) { await linkHeadstone(Number(t.dataset.hsrow)); return; }
+  if (t.dataset.addperson) {
+    const p = getPhoto();
+    if (!p) return;
+    const nameEl = document.getElementById('newPersonName');
+    const name = nameEl ? nameEl.value.trim() : '';
+    if (!name) {
+      alert('Enter the name of the person.');
+      if (nameEl) nameEl.focus();
+      return;
+    }
+    const body = {
+      cemetery: CEM.slug, photo: p.id, name: name,
+      born: (document.getElementById('newPersonBorn') || {value: ''}).value,
+      died: (document.getElementById('newPersonDied') || {value: ''}).value,
+      note: (document.getElementById('newPersonNote') || {value: ''}).value,
+    };
+    t.disabled = true;
+    try {
+      const r = await api('/api/add-person', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+      CEM = r.data;
+      selectedRow = null;
+      editingNameRow = null;
+      clearRowFilter();
+      renderAll();
+    } catch (err) {
+      t.disabled = false;
+      alert(err.message);
+    }
+    return;
+  }
   if (t.dataset.editname) {
     editingNameRow = Number(t.dataset.editname);
     renderStage();
@@ -516,9 +582,16 @@ async function onCardClick(e) {
   if (t.dataset.savename) {
     const row = Number(t.dataset.savename);
     const card = t.closest('.card');
+    const h = getHeadstone(row);
     const inp = card ? card.querySelector('.nameEditInput') : null;
-    if (!inp) return;
-    const ok = await saveLink(row, {name: inp.value});
+    if (!inp || !h) return;
+    const patch = {name: inp.value};
+    if (h.added) {
+      patch.born = (card.querySelector('.bornEditInput') || {value: ''}).value;
+      patch.died = (card.querySelector('.diedEditInput') || {value: ''}).value;
+      patch.note = (card.querySelector('.noteEditInput') || {value: ''}).value;
+    }
+    const ok = await saveLink(row, patch);
     if (ok) { editingNameRow = null; renderStage(); renderRowList(); }
     return;
   }
