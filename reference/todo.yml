@@ -15,25 +15,6 @@ items:
   links: []
   nc: ''
   audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml.'
-- id: t1022-olchowo-koszelewska-cemetery-survey
-  group: The editor's place photographs (2026-12-28)
-  title: 'Decide whether Olchowo and Koszelewska Łąka cemeteries join the survey'
-  kind: decision
-  text: 'The photographs of the Evangelical cemeteries at Olchowo (66) and Koszelewska Łąka (15 shown) stand on their place pages from 2026-12-28, but neither cemetery is among the ten of your survey: there is no survey account, grave count or headstone table for them. If they are added, the survey needs your account and the headstone readings; if not, the photographs remain on the place pages.'
-  options:
-  - Add both to the cemetery survey
-  - Keep the photographs only on the place pages
-  - Add Olchowo only
-  - Add Koszelewska Łąka only
-  links:
-  - type: place
-    slug: olchowo
-    label: Olchowo
-  - type: place
-    slug: koszelewska-laka
-    label: Koszelewska Łąka
-  nc: ''
-  audit_note: ''
 - id: t1023-place-photographs-rights
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the held photographs of boards, plaques, the wall and the drawn map'
@@ -649,6 +630,10 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1022-olchowo-koszelewska-cemetery-survey
+  title: Add Olchowo and Koszelewska Łąka cemeteries to the survey and the headstone tool
+  date: '2026-12-28'
+  how: 'The editor in chat: "A cemetery section should be added to the place Koszelewska Łąka and photos from /Koszelewska Łąka should be added into the headstone matching tool. I''ll need to add the names myself. Same with /Olchowo cemetery, make a cemetery entry for Olchowo." Created cemeteries/olchowo and cemeteries/koszelewska-laka, moved the 81 shown photographs into the cemetery sections and the tool; the editor adds the names.'
 - id: t1020-photographs-pilot
   title: Look at the three units of photographs and say whether to publish them
   date: '2026-12-27'

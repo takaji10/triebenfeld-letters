@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: Olchowo and Koszelewska Łąka cemeteries added
+
+At the editor's word the two cemeteries photographed on 17 May 2025 are now entries of the cemetery survey: `cemeteries/olchowo` and `cemeteries/koszelewska-laka` (`cemetery.yml`, empty `headstones.yml`, `notes.md`), their 81 shown photographs (66 Olchowo, 15 Koszelewska Łąka) moved from the place-photograph groups into `cemeteries/<slug>/photos.yml` and `triebenfeld-photos/cemeteries/<slug>/`, and their sections rendered on `/places/olchowo/#cemetery` and `/places/koszelewska-laka/#cemetery`. In the photograph tool they now use the headstone-matching workflow; the editor adds the names with the tool. New redirect stubs written; plan `docs/PLACE_PHOTOS_PLAN.md`.
+
 ## 2026-12-28: The editor's own place photographs added
 
 230 photographs in 21 folders from `J:\Documents\Archive\Genealogy\References\Photos` (excluding `Fengler & Flatt`, `Photos` and `Velyka Gluscha, Volhynia`) are prepared with levels, orientation and web copies in `triebenfeld-photos/places/<slug>/`: 165 shown in a new `Photographs` section on their place pages (Czarnybród, Grodziec, Huta Łazińska, Kopojno, Koszelewska Łąka, Ląd, Olchowo, Pyzdry, Studzianka, Stawiszyn, Trąbczyn, Włodzimirów, Wrąbczyn, Zagórów, Łazińsk Pierwszy), and 9 more in the existing cemetery sections (Wrąbczynkowskie Holendry `IMG_4033` linked to Rudolf Celmer, row 5; eight 2025 photographs of Łazińsk Pierwszy cemetery). The photograph tool now also shows the place groups, so the editor can rotate, caption and show or hide every picture. 56 shots stay hidden (kept for later academic texts, rights holds, repeats), tracked in `docs/PLACE_PHOTOS_PLAN.md` and to-dos `t1021`-`t1023` (including Olchowo/Koszelewska cemetery-survey question). Plan: `docs/PLACE_PHOTOS_PLAN.md`.

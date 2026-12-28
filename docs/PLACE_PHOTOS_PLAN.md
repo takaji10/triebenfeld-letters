@@ -60,11 +60,11 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Grodziec` | place `grodziec` | 12 | 11 | 1 | ruined church, portals, walls; `IMG_5285` is a modern information board (rights hold) |
 | `Huta Łazińska` | place `huta-trabczynska` | 2 | 2 | 0 | stone house and brick gable |
 | `Kopoino` | place `kopojno` | 5 | 4 | 1 | ruined estate buildings; `IMG_5417` is a cat in the ruins, not used |
-| `Koszelewska Łąka` | place `koszelewska-laka` | 17 | 15 | 2 | cemetery headstones and clearing, road; `_MG_7171` and `_MG_7174` repeats |
+| `Koszelewska Łąka` | cemetery `koszelewska-laka` | 17 | 15 | 2 | cemetery headstones and clearing, road; `_MG_7171` and `_MG_7174` repeats (added to the cemetery survey 2026-12-28) |
 | `Koszuty Windmills` | `_pending` | 4 | 0 | 4 | wooden windmill and stone relief; no Koszuty place page yet |
 | `Ląd` | place `lad` | 5 | 5 | 0 | abbey church interior, vault, epitaph, monument, organ |
 | `North of Wrąbczyn` | place `wrabczyn` | 3 | 3 | 0 | fields and ruined brick house north of Wrąbczyn |
-| `Olchowo cemetery` | place `olchowo` | 66 | 66 | 0 | Evangelical cemetery: headstones (Henke, Segert, Rentz and others), clearing |
+| `Olchowo cemetery` | cemetery `olchowo` | 66 | 66 | 0 | Evangelical cemetery: headstones (Henke, Segert, Rentz and others), clearing (added to the cemetery survey 2026-12-28) |
 | `Pyzdry` | place `pyzdry` | 5 | 4 | 1 | brick tower windmill, its door and sail; `IMG_5395` is a painted street wall (rights hold) |
 | `Road to Łukom from Studzianka` | place `studzianka` | 4 | 4 | 0 | forest road between Studzianka and Łukom |
 | `Stawiszyn` | place `stawiszyn` | 5 | 5 | 0 | church under scaffolding, tower, door, street view |
@@ -75,7 +75,7 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Zagórów` | place `zagorowo` | 22 | 10 | 12 | church exterior and interior, the 1892 Erdmann tablet; repeats and four rights holds (`IMG_5564` and `IMG_5565` are the drawn Heimatkarte of **Olchowo and Mały Las** and its names list, `IMG_5570` the 1992 plaque, `IMG_5573` the 2019 plaque) |
 | `Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 8 | 8 | 0 | fields, barns, houses, pine wood |
 | `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field beside the cemetery |
-| **Total** | | **230** | **174** | **56** | 165 place photographs + 9 cemetery photographs shown |
+| **Total** | | **230** | **174** | **56** | 84 place photographs + 90 cemetery photographs shown |
 
 ## 4. Not shown now: tracking and the later texts
 
@@ -109,11 +109,13 @@ The full list of unused shots is `docs/TODO.md` items `t1021-place-photographs-t
 
 ## 6. Open questions (also on the to-do page)
 
-1. **Olchowo and Koszelewska Łąka cemeteries**: their photographs are on the
-   place pages, but neither cemetery is in the editor's survey of ten
-   (`docs/CEMETERIES_PLAN.md`): there is no survey account, grave count or
-   headstone table. Should they be added to the survey (`t1022-olchowo-koszelewska-cemetery-survey`)?
-2. **Rights**: the eight held photographs wait on the editor's decision
+1. **Olchowo and Koszelewska Łąka cemeteries (settled 2026-12-28)**: the
+   editor ruled that both get cemetery entries: `cemeteries/olchowo` and
+   `cemeteries/koszelewska-laka` added, their photographs moved into the
+   cemetery sections and the headstone-matching tool; the editor will add
+   the names with the tool. Their grave counts and headstone tables wait on
+   the editor.
+2. **Rights**: the nine held photographs wait on the editor's decision
    (`t1023-place-photographs-rights`); the rules of `SITE_EXPERIENCE_PLAN`,
    section 5, ask for a decision on recent boards, the painted wall and the
    drawn map.

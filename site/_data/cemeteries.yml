@@ -269,3 +269,40 @@ zbiersk-kolonia:
     beschädigt, mit Grabsteinen, die auf der Seite lagen.
   has_gid: false
   sources: null
+olchowo:
+  slug: olchowo
+  order: 11
+  title: Olchowo Lutheran Cemetery
+  title_de: Lutherischer Friedhof in Olchowo
+  place: olchowo
+  place_name: Olchowo
+  place_name_de: Olchowo
+  place_url_en: /places/olchowo/#cemetery
+  place_url_de: /de/orte/olchowo/#cemetery
+  graves: not counted
+  visited: '2025'
+  account_en: The Evangelical cemetery at Olchowo lies in a pine wood. Many gravestones remain among the
+    trees, most of them weathered and overgrown.
+  account_de: Der evangelische Friedhof in Olchowo liegt in einem Kiefernwald. Zahlreiche Grabsteine stehen
+    zwischen den Bäumen, die meisten verwittert und überwachsen.
+  has_gid: false
+  sources: null
+koszelewska-laka:
+  slug: koszelewska-laka
+  order: 12
+  title: Koszelewska Łąka Lutheran Cemetery
+  title_de: Lutherischer Friedhof in Koszelewska Łąka
+  place: koszelewska-laka
+  place_name: Koszelewska Łąka
+  place_name_de: Koszelewska Łąka
+  place_url_en: /places/koszelewska-laka/#cemetery
+  place_url_de: /de/orte/koszelewska-laka/#cemetery
+  graves: not counted
+  visited: '2025'
+  account_en: The remains of the Evangelical cemetery at Koszelewska Łąka lie in a clearing in the wood
+    beside a road. Gravestones and slabs remain among the trees, many overgrown and weathered.
+  account_de: Die Überreste des evangelischen Friedhofs in Koszelewska Łąka liegen auf einer Lichtung
+    im Wald an einer Straße. Zwischen den Bäumen stehen Grabsteine und Platten, viele überwachsen und
+    verwittert.
+  has_gid: false
+  sources: null

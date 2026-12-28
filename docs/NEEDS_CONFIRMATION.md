@@ -2704,10 +2704,12 @@ Thirteen saved files, imported 2026-12-13. Open:
 
 ## The editor's place photographs (2026-12-28)
 
-- **Olchowo and Koszelewska Łąka cemeteries**: their photographs are on the
-  place pages, but neither cemetery is in the survey of ten (no account, grave
-  count or headstone table). Whether to add them is to-do
-  `t1022-olchowo-koszelewska-cemetery-survey`.
+- **Olchowo and Koszelewska Łąka cemeteries (settled 2026-12-28)**: at the
+  editor's word both have cemetery entries now (`cemeteries/olchowo`,
+  `cemeteries/koszelewska-laka`) and their photographs moved into the
+  cemetery sections and the headstone-matching tool; the editor will add the
+  names with the tool. The account is Claude's from the photographs and the
+  gazetteer; the grave count is not yet given.
 - **Rights holds**: nine photographs wait on the editor's decision: the
   Grodziec information board; the painted wall at Pyzdry; the 2015 plaque and
   two history boards at Trąbczyn; and at Zagórów the hand-drawn `Heimatkarte

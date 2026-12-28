@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 6 decision, 4 task, 15 claude, 8 waiting.
+32 open: 5 decision, 4 task, 15 claude, 8 waiting.
 
 ## The editor's place photographs (2026-12-28)
 
@@ -20,14 +20,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Boundary (23): 20 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192 to _MG_7216, five shown); three near Włodzimirów (_MG_7188, _MG_7189, _MG_7190; two shown).
       - Rights holds (9): see t1023-place-photographs-rights.
       - Repeats and non-subject (15): Barn in Łazińsk Pierwszy _MG_7231 and _MG_7234; Czarnybród IMG_5297 and IMG_5308; Kopoino IMG_5417; Koszelewska Łąka _MG_7171 and _MG_7174; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411.
-
-- [ ] **Decide whether Olchowo and Koszelewska Łąka cemeteries join the survey** (`t1022-olchowo-koszelewska-cemetery-survey`, decision). The photographs of the Evangelical cemeteries at Olchowo (66) and Koszelewska Łąka (15
-      shown) stand on their place pages from 2026-12-28, but neither cemetery is among
-      the ten of your survey: there is no survey account, grave count or headstone table
-      for them. If they are added, the survey needs your account and the headstone
-      readings; if not, the photographs remain on the place pages.
-      Options: Add both to the cemetery survey / Keep the photographs only on the place pages / Add Olchowo only / Add Koszelewska Łąka only
-      Concerns: [Olchowo](/places/olchowo/), [Koszelewska Łąka](/places/koszelewska-laka/)
 
 - [ ] **Rule on the held photographs of boards, plaques, the wall and the drawn map** (`t1023-place-photographs-rights`, decision). Nine photographs are kept off the site until you rule on rights: the information board
       at Grodziec, the painted street wall at Pyzdry, the 2015 plaque and two history

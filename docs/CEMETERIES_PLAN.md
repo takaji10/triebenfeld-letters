@@ -1,5 +1,11 @@
 # Plan: the cemeteries
 
+> **Added 2026-12-28 (the editor):** two more cemeteries joined the survey:
+> **Olchowo** (`cemeteries/olchowo`) and **Koszelewska Łąka**
+> (`cemeteries/koszelewska-laka`), from the editor's own 2025 photographs
+> (`docs/PLACE_PHOTOS_PLAN.md`); the headstones wait for the editor's names in
+> the tool. The survey below was the original ten.
+>
 > **Changed 2026-12-16 (the editor: "instead of separate cemetery places, incorporate them into their associated
 > place pages").** A cemetery has no page and no place entry of its own. Its account, headstone table and sources are
 > a **section of the page of the place it belongs to** (address `/places/<place>/#cemetery`, German

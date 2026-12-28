@@ -24,6 +24,14 @@
   place_name: Huta Łazińska
   place_name_de: Huta Łazińska
   graves: '15'
+- slug: koszelewska-laka
+  order: 12
+  title: Koszelewska Łąka Lutheran Cemetery
+  title_de: Lutherischer Friedhof in Koszelewska Łąka
+  place: koszelewska-laka
+  place_name: Koszelewska Łąka
+  place_name_de: Koszelewska Łąka
+  graves: not counted
 - slug: lazinsk-pierwszy
   order: 1
   title: Łazińsk Pierwszy Lutheran Cemetery
@@ -48,6 +56,14 @@
   place_name: Michalinów Trąbczyński
   place_name_de: Michalinów Trąbczyński
   graves: 83, plus some without nameplates
+- slug: olchowo
+  order: 11
+  title: Olchowo Lutheran Cemetery
+  title_de: Lutherischer Friedhof in Olchowo
+  place: olchowo
+  place_name: Olchowo
+  place_name_de: Olchowo
+  graves: not counted
 - slug: orlina-duza
   order: 5
   title: Orlina Duża Lutheran Cemetery

@@ -26,28 +26,6 @@ groups:
       and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml.
     editor_note: ''
     h: 2dd6bced
-  - id: t1022-olchowo-koszelewska-cemetery-survey
-    title: Decide whether Olchowo and Koszelewska Łąka cemeteries join the survey
-    kind: decision
-    text: 'The photographs of the Evangelical cemeteries at Olchowo (66) and Koszelewska Łąka (15 shown)
-      stand on their place pages from 2026-12-28, but neither cemetery is among the ten of your survey:
-      there is no survey account, grave count or headstone table for them. If they are added, the survey
-      needs your account and the headstone readings; if not, the photographs remain on the place pages.'
-    points: []
-    options:
-    - Add both to the cemetery survey
-    - Keep the photographs only on the place pages
-    - Add Olchowo only
-    - Add Koszelewska Łąka only
-    links:
-    - label: Olchowo
-      href: /places/olchowo/
-    - label: Koszelewska Łąka
-      href: /places/koszelewska-laka/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 9e71d536
   - id: t1023-place-photographs-rights
     title: Rule on the held photographs of boards, plaques, the wall and the drawn map
     kind: decision
@@ -713,8 +691,8 @@ groups:
     h: ec7b5874
 counts:
   question: 0
-  decision: 6
+  decision: 5
   task: 4
   claude: 15
   waiting: 8
-total: 33
+total: 32

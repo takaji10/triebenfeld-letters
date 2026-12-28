@@ -7659,8 +7659,16 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
 - Place pages render `place_photos/<slug>/photos.yml` entries with status `view` as `#photos` (same `ph-grid`
   tiles as the cemetery gallery); the `_pending` group is prepared and in the tool but has no page.
 - `verify_site.py` checks the place photographs' files, both language pages, captions and that hidden/unassigned
-  pictures stay off the pages. 2026-12-28: 165 place photographs shown on 15 places, 239 cemetery photographs
-  (230 old + 9 new), all checks passed.
+  pictures stay off the pages. 2026-12-28: 84 place photographs shown on 13 places, 320 cemetery photographs shown
+  (230 old + 90 new), all checks passed.
+- Later the same day the editor ruled that Olchowo and Koszelewska Łąka get cemetery entries ("Same with
+  /Olchowo cemetery, make a cemetery entry for Olchowo"): created `cemeteries/olchowo` and
+  `cemeteries/koszelewska-laka` (`cemetery.yml`, empty `headstones.yml`, `notes.md`), moved their `photos.yml`
+  and web copies from `place_photos/` and `places/` into the cemetery paths, changed the two folders in
+  `reference/photos/photo_folders.yml` to `target: cemetery`, ran `prepare_photos.py --only`, `cemetery_pages.py`
+  and `cemetery_redirects.py` (new redirect stubs for the two slugs). In the tool they now use the normal cemetery
+  workflow; the editor adds the names via the tool's "Add a new person entry", which creates `links.yml` `added:`
+  and makes the headstone table appear on the place's cemetery section (it is hidden while `headstones` is empty).
 - Wrąbczynkowskie Holendry `IMG_4033.JPG` is linked to headstone row 5 (Rudolf Celmer, gid I3246); the stone's
   spelling is Celmer, the tree's person is `Rudolf Zellmer`. Check the headstone spelling against the tree's
   standardised name before linking.
