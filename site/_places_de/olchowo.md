@@ -37,6 +37,14 @@ Village northeast of Zagórów. Originally named *Kolonia Sophienthal* and found
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-Heimatkarte_Olchowo_Maly_Las"><a href="{{ site.photos_base }}/places/olchowo/Heimatkarte_Olchowo_Maly_Las.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/olchowo/Heimatkarte_Olchowo_Maly_Las-480.jpg" width="1469" height="1600" alt="Handgezeichnete Karte von Olchowo und Mały Las (Heimatkarte von Olchowo + Mały-Las), in den 1990er Jahren von früheren Einwohnern der beiden Orte angefertigt" loading="lazy"></span><span class="ph-tile-cap">Handgezeichnete Karte von Olchowo und Mały Las (Heimatkarte von Olchowo + Mały-Las), in den 1990er Jahren von früheren Einwohnern der beiden Orte angefertigt</span></a></li>
+<li id="photo-IMG_5564"><a href="{{ site.photos_base }}/places/olchowo/IMG_5564.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/olchowo/IMG_5564-480.jpg" width="1067" height="1600" alt="Handschriftliche Namensliste zur handgezeichneten Karte von Olchowo und Mały Las mit den Familien der letzten Generation, die dort lebte; die Nummern wurden für die Karte vergeben und sind nicht die amtlichen Hausnummern" loading="lazy"></span><span class="ph-tile-cap">Handschriftliche Namensliste zur handgezeichneten Karte von Olchowo und Mały Las mit den Familien der letzten Generation, die dort lebte; die Nummern wurden für die Karte vergeben und sind nicht die amtlichen Hausnummern</span></a></li>
+</ul>
+</section>
+
 <section class="place-cemetery" id="cemetery">
 <h2>{{ t.place_cemetery_h2 }}</h2>
 <h3>Lutherischer Friedhof in Olchowo</h3>

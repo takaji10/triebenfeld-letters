@@ -629,10 +629,12 @@ grenoble:
 grodziec:
   heading: Grodziec
   heading_de: Grodziec
-  standfirst_en: Village.
-  standfirst_de: Dorf.
-  intro_en: ''
-  intro_de: ''
+  standfirst_en: Village with the ruins of a former Lutheran church and its cemetery.
+  standfirst_de: Dorf mit den Ruinen der ehemaligen lutherischen Kirche und ihrem Friedhof.
+  intro_en: The history of the former Lutheran church and cemetery at Grodziec, after the information
+    board at the ruin.
+  intro_de: Die Geschichte der ehemaligen lutherischen Kirche und ihres Friedhofs in Grodziec, nach der
+    Informationstafel an der Ruine.
   sources: []
 grueneberg:
   heading: Zielona Góra

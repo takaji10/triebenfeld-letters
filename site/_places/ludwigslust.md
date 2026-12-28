@@ -33,6 +33,14 @@ Hamlet south of and belonging to Olchowo. The German colony *Kolonia Ludwigslust
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-Heimatkarte_Olchowo_Maly_Las"><a href="{{ site.photos_base }}/places/ludwigslust/Heimatkarte_Olchowo_Maly_Las.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/ludwigslust/Heimatkarte_Olchowo_Maly_Las-480.jpg" width="1469" height="1600" alt="Hand-drawn map of Olchowo and Mały Las (Heimatkarte von Olchowo + Mały-Las), made in the 1990s by former residents of the two places" loading="lazy"></span><span class="ph-tile-cap">Hand-drawn map of Olchowo and Mały Las (Heimatkarte von Olchowo + Mały-Las), made in the 1990s by former residents of the two places</span></a></li>
+<li id="photo-IMG_5564"><a href="{{ site.photos_base }}/places/ludwigslust/IMG_5564.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/ludwigslust/IMG_5564-480.jpg" width="1067" height="1600" alt="Handwritten names list belonging to the hand-drawn map of Olchowo and Mały Las, listing the families of the last generation to live there; the numbers were assigned for the map, not the official house numbers" loading="lazy"></span><span class="ph-tile-cap">Handwritten names list belonging to the hand-drawn map of Olchowo and Mały Las, listing the families of the last generation to live there; the numbers were assigned for the map, not the official house numbers</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

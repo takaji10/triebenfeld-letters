@@ -7672,3 +7672,29 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
 - Wrąbczynkowskie Holendry `IMG_4033.JPG` is linked to headstone row 5 (Rudolf Celmer, gid I3246); the stone's
   spelling is Celmer, the tree's person is `Rudolf Zellmer`. Check the headstone spelling against the tree's
   standardised name before linking.
+- **The editor's corrections of 2026-12-28** (all in the captions, English edited by the editor, German matched):
+  "bog iron" is the building material of the "stone" houses/barns at Czarnybród, Huta Łazińska and Łazińsk
+  Pierwszy (`_MG_7230`, `_MG_7233`); German `Raseneisenerz-` (Haus, Mauer, Scheune, Mauerwerk). The churches at
+  Grodziec, Stawiszyn and Zagórów are former Lutheran churches; Kopojno is the former manor house; the fields at
+  Łazińsk Pierwszy and `_MG_7204` are highly sandy; `IMG_5562` is chickens, not pine wood.
+- **Manifest features added for the corrections**: `photos:` under a folder redirects one id to another target
+  (`IMG_5576` -> `kolonia-wrabczyn`); top-level `extra_photos:` processes a file from another folder/path for a
+  list of targets (`IMG_5564` and the cleaned `J:/Documents/Archive/Genealogy/Justin Book/Images/Heimatkarte
+  Olchowo & Mały Las.jpg` -> both `olchowo` and `ludwigslust`); curation has an `extra_photos:` map for their
+  first-pass captions. `store.original_for` knows both, so the tool can rotate them from the originals. `IMG_5565`
+  is excluded from the Zagórów folder and its old copies removed; the cleaned map is id `Heimatkarte_Olchowo_Maly_Las`.
+- **Authored place description without a source folder**: `places/grodziec/place.yml` has `text_en`/`text_de`
+  (and `place_pages.py` allows a page with no source folder if it has both, rendering `<section class="place-gaz"
+  id="description">` with `<p>` paragraphs; verify_site expects `class="place-gaz"`). Slugs of the places index
+  (not only estates and gazetteer places) may now be authored pages; Grodziec is a register/tier2 place.
+- **Plaque transcriptions in captions**: `IMG_5570` (1992, Pastor Alexander Gross), `IMG_5571` (1892, Karl Eduard
+  Erdmann), `IMG_5573` (2019, bilingual) carry the transcription in `caption_en`/`caption_de`; read at full
+  resolution with crops (the plaque text uses old spelling "GELIEBET"; `Finolno U.D.S.S.R.` as read). Long captions
+  sit in the photo tile and the tool's one-line caption input, so keep quotes and punctuation plain.
+- **Layout fix for portrait ids and pictures**: the tool's left `.th` thumbnails had no `min-width:0` and long
+  `PXL_...` id text widened the 1fr grid columns (the Trąbczyn thumbnails overflowed); `.th` now has
+  `min-width:0; overflow:hidden` and ids `overflow-wrap:anywhere`. Site `.ph-tile-pic img` is `width:100%;
+  height:100%; object-fit:contain` so portrait photographs cannot overflow square tiles.
+- **Olchowo and Koszelewska Łąka** cemetery entries (order 11 and 12): the editor still has to review their
+  photographs; nothing was changed in them beyond moving them from place photos to the cemetery tool. The
+  headstone table is hidden while `headstones.yml` is `[]`; the tool's added entries in `links.yml` make it appear.

@@ -5,41 +5,50 @@ items:
   group: The editor's place photographs (2026-12-28)
   title: 'Track the place photographs kept for the later academic texts'
   kind: task
-  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md): 174 of 230 are shown on place pages or cemetery sections, and 56 are hidden in the photograph tool. The hidden ones kept for the later academic texts are listed here so that their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
+  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 166 of 230 distinct shots are shown (168 page entries: the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 64 are hidden. The hidden ones kept for the later academic texts are listed here so their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
   points:
   - 'Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills IMG_5620 to IMG_5623 (4).'
-  - 'Boundary (23): 20 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192 to _MG_7216, five shown); three near Włodzimirów (_MG_7188, _MG_7189, _MG_7190; two shown).'
-  - 'Rights holds (9): see t1023-place-photographs-rights.'
-  - 'Repeats and non-subject (15): Barn in Łazińsk Pierwszy _MG_7231 and _MG_7234; Czarnybród IMG_5297 and IMG_5308; Kopoino IMG_5417; Koszelewska Łąka _MG_7171 and _MG_7174; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411.'
+  - 'Boundary (16): 14 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192, _MG_7195, _MG_7196, _MG_7198, _MG_7200, _MG_7201, _MG_7205, _MG_7206, _MG_7207, _MG_7208, _MG_7210, _MG_7211, _MG_7212, _MG_7213; 11 shown); two near Włodzimirów (_MG_7188, _MG_7189; three shown).'
+  - 'Rights holds (4): see t1023-place-photographs-rights.'
+  - 'Other hidden (35): Barn in Łazińsk Pierwszy _MG_7231, _MG_7232, _MG_7234; Czarnybród IMG_5297, IMG_5300, IMG_5301, IMG_5304, IMG_5306, IMG_5308, IMG_5309; Grodziec IMG_5286, IMG_5287, IMG_5292, IMG_5295; Huta Łazińska IMG_5541; Kopojno IMG_5417; Koszelewska Łąka _MG_7171, _MG_7174; Łazińsk Pierwszy IMG_5558; Pyzdry IMG_5392; Road to Łukom IMG_5388, IMG_5389; Stawiszyn IMG_5259, IMG_5262; Wrąbczyn IMG_5575; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411, IMG_5567, IMG_5568.'
   options: []
   links: []
   nc: ''
-  audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml.'
+  audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml. Olchowo and Koszelewska Łąka cemetery photographs wait on the editor''s review.'
 - id: t1023-place-photographs-rights
   group: The editor's place photographs (2026-12-28)
-  title: 'Rule on the held photographs of boards, plaques, the wall and the drawn map'
+  title: 'Rule on the held photographs of the painted wall and the Trąbczyn boards'
   kind: decision
-  text: 'Nine photographs are kept off the site until you rule on rights: the information board at Grodziec, the painted street wall at Pyzdry, the 2015 plaque and two history boards at Trąbczyn, and at Zagórów the hand-drawn Heimatkarte of Olchowo and Mały Las with its names list and the 1992 and 2019 memorial plaques. The copies are prepared and appear in the photograph tool as hidden. Say for each whether it may be shown on its place page, or stays off.'
+  text: 'Four photographs remain hidden until you rule on rights: the painted street wall at Pyzdry, and the 2015 plaque and two modern history boards at Trąbczyn. (The Grodziec information board, the 1992 and 2019 plaques at Zagórów and the Heimatkarte of Olchowo and Mały Las with its names list were shown and placed at your word on 2026-12-28.) Say whether the remaining four may be shown, or stay off.'
   options:
-  - Use all of them
-  - Keep all of them off the site
-  - Use the older plaques and keep the modern boards, wall and map off
+  - Use all four
+  - Keep all four off the site
+  - Use the Trąbczyn plaque and boards, keep the painted wall off
   - Something else
   links:
-  - type: place
-    slug: grodziec
-    label: Grodziec
   - type: place
     slug: pyzdry
     label: Pyzdry
   - type: place
     slug: trabczyn
     label: Trąbczyn
-  - type: place
-    slug: zagorowo
-    label: Zagórów
   nc: ''
-  audit_note: 'The held files are listed in docs/PLACE_PHOTOS_PLAN.md, section 4; the home folder of the drawn map is Zagórów, but the map and list show Olchowo and Mały Las.'
+  audit_note: 'The held files are listed in docs/PLACE_PHOTOS_PLAN.md, section 4.'
+- id: t1024-heimatkarte-transcription-table
+  group: The editor's place photographs (2026-12-28)
+  title: 'Add the editor''s names and house-number table to the Heimatkarte'
+  kind: waiting
+  text: 'The editor has offered a table with the transcriptions of the names and house numbers on the hand-drawn 1990s Heimatkarte of Olchowo and Mały Las (the names list IMG_5564 and the cleaned map scan, both on the two place pages). When the table is supplied, add it to the pages for Olchowo and Mały Las beside the map photographs.'
+  options: []
+  links:
+  - type: place
+    slug: olchowo
+    label: Olchowo
+  - type: place
+    slug: ludwigslust
+    label: Mały Las
+  nc: ''
+  audit_note: ''
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'

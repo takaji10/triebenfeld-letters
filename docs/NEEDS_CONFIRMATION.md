@@ -2705,21 +2705,24 @@ Thirteen saved files, imported 2026-12-13. Open:
 ## The editor's place photographs (2026-12-28)
 
 - **Olchowo and Koszelewska Łąka cemeteries (settled 2026-12-28)**: at the
-  editor's word both have cemetery entries now (`cemeteries/olchowo`,
+  editor's word both have cemetery entries (`cemeteries/olchowo`,
   `cemeteries/koszelewska-laka`) and their photographs moved into the
-  cemetery sections and the headstone-matching tool; the editor will add the
-  names with the tool. The account is Claude's from the photographs and the
-  gazetteer; the grave count is not yet given.
-- **Rights holds**: nine photographs wait on the editor's decision: the
-  Grodziec information board; the painted wall at Pyzdry; the 2015 plaque and
-  two history boards at Trąbczyn; and at Zagórów the hand-drawn `Heimatkarte
-  von Olchowo + Mały Las`, its names list, and the 1992 and 2019 memorial
-  plaques. To-do `t1023-place-photographs-rights`; plan
-  `docs/PLACE_PHOTOS_PLAN.md`.
-- **Captions**: the first-pass English and German captions are Claude's
-  reading of the visible picture and the folder name; the editor corrects them
-  in the tool. Names on the Olchowo and Koszelewska stones are captions only,
-  not headstone-table readings.
-- **Unused photographs**: 56 of the 230 shots are hidden; the ones kept for the
-  later texts are listed in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
+  cemetery sections and the headstone-matching tool; the editor will review
+  them and add the names. The account is Claude's from the photographs and
+  the gazetteer; the grave count is "not counted".
+- **Rights holds**: four photographs remain hidden: the painted wall at
+  Pyzdry and the 2015 plaque and two history boards at Trąbczyn. The Grodziec
+  information board, the 1992 and 2019 plaques at Zagórów and the
+  `Heimatkarte von Olchowo + Mały Las` with its names list were released and
+  placed at the editor's word, 2026-12-28. To-do
+  `t1023-place-photographs-rights`; plan `docs/PLACE_PHOTOS_PLAN.md`.
+- **Captions**: the editor corrected the English captions on 2026-12-28 and
+  Claude matched the German. The 1992, 1892 and 2019 plaques at Zagórów carry
+  their transcriptions in the captions (`IMG_5570`, `IMG_5571`, `IMG_5573`).
+- **Heimatkarte transcription table**: the editor has offered a table of the
+  names and house numbers of the hand-drawn 1990s map; to-do
+  `t1024-heimatkarte-transcription-table`.
+- **Unused photographs**: 64 of the 230 distinct shots are hidden (168 page
+  entries shown, as the map and names list stand on two pages each); listed
+  in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
   `t1021-place-photographs-tracking`.

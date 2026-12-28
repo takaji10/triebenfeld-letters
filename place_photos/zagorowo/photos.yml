@@ -9,8 +9,8 @@
   width: 1067
   height: 1600
   status: view
-  caption_en: "West front of the church at Zagórów"
-  caption_de: "Westfront der Kirche in Zagórów"
+  caption_en: "West front of the Lutheran church at Zagórów"
+  caption_de: "Westfront der lutherischen Kirche in Zagórów"
 - id: "IMG_5402"
   file: "IMG_5402.CR2"
   taken: "2023:04:08 09:01:55"
@@ -41,8 +41,8 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Church at Zagórów"
-  caption_de: "Kirche in Zagórów"
+  caption_en: "Lutheran church at Zagórów"
+  caption_de: "Lutherische Kirche in Zagórów"
 - id: "IMG_5407"
   file: "IMG_5407.CR2"
   taken: "2023:04:08 09:04:02"
@@ -61,8 +61,8 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Church and rectory at Zagórów"
-  caption_de: "Kirche und Pfarrhaus in Zagórów"
+  caption_en: "Lutheran church and rectory at Zagórów"
+  caption_de: "Lutherische Kirche und Pfarrhaus in Zagórów"
 - id: "IMG_5410"
   file: "IMG_5410.CR2"
   taken: "2023:04:08 09:05:29"
@@ -81,77 +81,69 @@
   width: 1067
   height: 1600
   status: view
-  caption_en: "Tower of the church at Zagórów"
-  caption_de: "Turm der Kirche in Zagórów"
-- id: "IMG_5564"
-  file: "IMG_5564.CR2"
-  taken: "2023:04:08 12:48:43"
-  width: 1067
-  height: 1600
-  status: hidden
-- id: "IMG_5565"
-  file: "IMG_5565.CR2"
-  taken: "2023:04:08 12:48:49"
-  width: 1600
-  height: 1067
-  status: hidden
+  caption_en: "Tower of the Lutheran church at Zagórów"
+  caption_de: "Turm der lutherischen Kirche in Zagórów"
 - id: "IMG_5566"
   file: "IMG_5566.CR2"
   taken: "2023:04:08 12:55:39"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Interior of the church at Zagórów, looking toward the altar"
-  caption_de: "Inneres der Kirche in Zagórów mit Blick zum Altar"
+  caption_en: "Interior of the Lutheran church at Zagórów, looking toward the altar"
+  caption_de: "Inneres der lutherischen Kirche in Zagórów mit Blick zum Altar"
 - id: "IMG_5567"
   file: "IMG_5567.CR2"
   taken: "2023:04:08 12:55:43"
   width: 1067
   height: 1600
-  status: view
-  caption_en: "Altar of the church at Zagórów"
-  caption_de: "Altar der Kirche in Zagórów"
+  status: hidden
+  caption_en: "Altar of the Lutheran church at Zagórów"
+  caption_de: "Altar der lutherischen Kirche in Zagórów"
 - id: "IMG_5568"
   file: "IMG_5568.CR2"
   taken: "2023:04:08 12:56:33"
   width: 1600
   height: 1067
-  status: view
-  caption_en: "Interior of the church at Zagórów with gallery"
-  caption_de: "Inneres der Kirche in Zagórów mit Empore"
+  status: hidden
+  caption_en: "Interior of the Lutheran church at Zagórów with gallery"
+  caption_de: "Inneres der lutherischen Kirche in Zagórów mit Empore"
 - id: "IMG_5569"
   file: "IMG_5569.CR2"
   taken: "2023:04:08 12:57:17"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Interior of the church at Zagórów"
-  caption_de: "Inneres der Kirche in Zagórów"
+  caption_en: "Interior of the Lutheran church at Zagórów"
+  caption_de: "Inneres der lutherischen Kirche in Zagórów"
 - id: "IMG_5570"
   file: "IMG_5570.CR2"
   taken: "2023:04:08 13:00:22"
   width: 1067
   height: 1600
-  status: hidden
+  status: view
+  caption_en: "Memorial plaque of 1992 in the Lutheran church at Zagórów. Transcription: \"Zur Erinnerung an unseren getreuen Hirten Pastor Alexander Gross, Pfarrer in Zagórów von 1923-1945, * 5.5.1895 in Łódź † 1.11.1945 im Lager Finolno U.D.S.S.R. Und wir gedenken aller Opfer im Schatten des Krieges und der Gewalt. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden Joh. 16/33. Gestiftet von ehem. Gemeindegliedern die in den Notjahren nach 1945 - in aller Welt verstreut - mit Gottvertrauen eine neue Heimat gefunden haben. Im August 1992.\""
+  caption_de: "Gedenktafel von 1992 in der lutherischen Kirche in Zagórów. Inschrift: „Zur Erinnerung an unseren getreuen Hirten Pastor Alexander Gross, Pfarrer in Zagórów von 1923-1945, * 5.5.1895 in Łódź † 1.11.1945 im Lager Finolno U.D.S.S.R. Und wir gedenken aller Opfer im Schatten des Krieges und der Gewalt. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden Joh. 16/33. Gestiftet von ehem. Gemeindegliedern die in den Notjahren nach 1945 - in aller Welt verstreut - mit Gottvertrauen eine neue Heimat gefunden haben. Im August 1992.“"
 - id: "IMG_5571"
   file: "IMG_5571.CR2"
   taken: "2023:04:08 13:00:39"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Memorial tablet to Pastor Karl Eduard Erdmann in the church at Zagórów"
-  caption_de: "Gedenktafel für Pastor Karl Eduard Erdmann in der Kirche in Zagórów"
+  caption_en: "Memorial tablet of 1892 to Pastor Karl Eduard Erdmann in the Lutheran church at Zagórów. Transcription: \"ZUM ANDENKEN IHREM GELIEBTEN SEELSORGER KARL EDUARD ERDMANN GEW. PASTOR-ADMINISTRATOR ZU ZAGORÓW GEB. IN GODLEWO D. 7 JULI 1847. GEST. IN GRODZIEC D. 17 OKTOBER 1892. SO SPRICHT DER HERR ICH HABE DICH JE UND JE GELIEBET DARUM HABE ICH DICH ZU MIR GEZOGEN AUS LAUTER GÜTE JER. 31 R. 3. GEWIDMET VON DER DANKBAREN GEMEINDE ZAGORÓW.\""
+  caption_de: "Gedenktafel von 1892 für Pastor Karl Eduard Erdmann in der lutherischen Kirche in Zagórów. Inschrift: „ZUM ANDENKEN IHREM GELIEBTEN SEELSORGER KARL EDUARD ERDMANN GEW. PASTOR-ADMINISTRATOR ZU ZAGORÓW GEB. IN GODLEWO D. 7 JULI 1847. GEST. IN GRODZIEC D. 17 OKTOBER 1892. SO SPRICHT DER HERR ICH HABE DICH JE UND JE GELIEBET DARUM HABE ICH DICH ZU MIR GEZOGEN AUS LAUTER GÜTE JER. 31 R. 3. GEWIDMET VON DER DANKBAREN GEMEINDE ZAGORÓW.“"
 - id: "IMG_5572"
   file: "IMG_5572.CR2"
   taken: "2023:04:08 13:00:47"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Aisle and organ gallery of the church at Zagórów"
-  caption_de: "Seitenschiff und Orgelempore der Kirche in Zagórów"
+  caption_en: "Aisle and organ gallery of the Lutheran church at Zagórów"
+  caption_de: "Seitenschiff und Orgelempore der lutherischen Kirche in Zagórów"
 - id: "IMG_5573"
   file: "IMG_5573.CR2"
   taken: "2023:04:08 13:04:24"
   width: 1067
   height: 1600
-  status: hidden
+  status: view
+  caption_en: "Memorial plaque of 2019 in the Lutheran church at Zagórów, in Polish and German. Transcription: \"Pamięci mieszkańców wyznania ewangelickiego, osadników na tych ziemiach od połowy XVIII wieku. Parafia powołana w 1846 roku wraz z filiałami w okolicznych wsiach gromadziła blisko 4000 wyznawców. Kościół poświęcony w 1882 roku. Zum Gedenken an die evangelischen Einwohner von Zagórów, die hier als Siedler seit der Hälfte des 18. Jahrhunderts lebten. Die Kirchengemeinde wurde 1846 gegründet und zusammen mit ihren Filialkirchen betreute sie beinahe 4000 Gläubige. Die Kirche wurde 1882 eingeweiht. 18.08.2019\""
+  caption_de: "Gedenktafel von 2019 in der lutherischen Kirche in Zagórów, auf Polnisch und Deutsch. Inschrift: „Pamięci mieszkańców wyznania ewangelickiego, osadników na tych ziemiach od połowy XVIII wieku. Parafia powołana w 1846 roku wraz z filiałami w okolicznych wsiach gromadziła blisko 4000 wyznawców. Kościół poświęcony w 1882 roku. Zum Gedenken an die evangelischen Einwohner von Zagórów, die hier als Siedler seit der Hälfte des 18. Jahrhunderts lebten. Die Kirchengemeinde wurde 1846 gegründet und zusammen mit ihren Filialkirchen betreute sie beinahe 4000 Gläubige. Die Kirche wurde 1882 eingeweiht. 18.08.2019“"

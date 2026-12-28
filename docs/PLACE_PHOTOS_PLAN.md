@@ -1,6 +1,7 @@
 # The editor's own photographs of places
 
-Status: **built 2026-12-28.** The editor asked for the photographs in
+Status: **built 2026-12-28; the editor's caption and placement corrections
+worked in the same day.** The editor asked for the photographs in
 `J:\Documents\Archive\Genealogy\References\Photos` to be added to the project,
 excluding the subfolders `Fengler & Flatt`, `Photos` and
 `Velyka Gluscha, Volhynia`. They are the editor's own pictures of the area
@@ -9,26 +10,43 @@ archival prints of `docs/PHOTOGRAPHS_PLAN.md` and not the cemetery survey
 photographs of `docs/CEMETERY_PHOTOS_PLAN.md`. The originals on J: are only
 read; nothing there was moved, changed or deleted.
 
-## 1. The source and the exclusions
+## 1. The source and the destinations
 
 `reference/photos/photo_folders.yml` maps each folder to its destination:
 a place's `Photographs` section (`place_photos/<slug>/photos.yml`, rendered by
-`pipeline/places/place_pages.py` on the place's page) or an existing cemetery
-section (`cemeteries/<slug>/photos.yml`, rendered by
-`pipeline/cemeteries/cemetery_section.py`). The folder `_pending` is a holding
-group for photographs kept for the later academic texts; its copies are made
-and shown in the tool, but no site page renders it.
+`pipeline/places/place_pages.py` on the place's page) or a cemetery section
+(`cemeteries/<slug>/photos.yml`, rendered by
+`pipeline/cemeteries/cemetery_section.py`). A folder may send one photograph
+elsewhere through its `photos:` map (`IMG_5576` of North of Wrąbczyn goes to
+Kolonia Wrąbczyn). `extra_photos:` carries photographs from other folders or
+paths: `IMG_5564` and the cleaned scan
+`J:/Documents/Archive/Genealogy/Justin Book/Images/Heimatkarte Olchowo & Mały Las.jpg`
+(the editor's cleaned version, replacing `IMG_5565`) stand on **both** Olchowo
+and Mały Las (`ludwigslust`). The folder `_pending` is a holding group for
+photographs kept for the later academic texts; its copies are made and shown
+in the tool, but no site page renders it.
 
-Excluded folders (the editor's instruction of 2026-12-28): `Fengler & Flatt`,
-`Photos` (the Lightroom catalogue and previews), and
-`Velyka Gluscha, Volhynia`.
+Excluded folders: `Fengler & Flatt`, `Photos` (the Lightroom catalogue and
+previews) and `Velyka Gluscha, Volhynia`. `IMG_5564.CR2` and `IMG_5565.CR2`
+are excluded from the Zagórów folder (moved as above).
 
-There are 230 different shots in the 21 included folders. A folder holding
+There are 230 distinct shots in the 21 included folders (the cleaned map
+taking the place of IMG_5565); the photograph tool holds 232 entries because
+the map and the names list stand on two place pages each. A folder holding
 both a `.CR2` and a `.JPG` of one shot (the 2025 trip) is one shot; the
 camera's full-size JPEG is used as the source, otherwise the CR2's embedded
-JPEG. `reference/photos/curation.yml` gives the first-pass status and captions;
-after the first run, the editor's status, rotation and captions in the
-`photos.yml` files are kept on every rerun.
+JPEG. `reference/photos/curation.yml` gives the first-pass status and captions
+plus the `extra_photos` entries; after the first run, the editor's status,
+rotation and captions in the `photos.yml` files are kept on every rerun.
+
+**Cemetery entries added 2026-12-28.** At the editor's word Olchowo and
+Koszelewska Łąka have cemetery sections of their own
+(`cemeteries/olchowo`, `cemeteries/koszelewska-laka`, order 11 and 12), their
+photographs moved from `place_photos/` and `triebenfeld-photos/places/` into
+the cemetery paths, with redirect stubs and the empty `headstones.yml` waiting
+for the editor's names (added with the tool's "Add a new person entry", kept
+in `links.yml` `added:`). The editor still has to review these two cemetery
+folders; nothing was changed in their photographs beyond moving them.
 
 ## 2. How the photographs are prepared
 
@@ -48,80 +66,105 @@ section's treatment (`pipeline/photographs/prepare.py`):
 3. **Web copies**: `<id>.jpg` at 1600 px and `<id>-480.jpg` at 480 px on the
    long side, EXIF stripped, written to the sibling repository
    `triebenfeld-photos` under `places/<slug>/` (or `cemeteries/<slug>/` for a
-   cemetery target). The 230 shots add about 130 MB there.
+   cemetery target).
 
-## 3. Where the photographs are used
+## 3. Where the photographs are used (after the editor's pass, 2026-12-28)
 
-| Folder on J: | Destination | Shots | Shown | Not shown | What it shows / why |
+| Folder on J: | Destination | Shots | Shown | Hidden | What it shows / notes |
 |---|---|---:|---:|---:|---|
-| `Barn in Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 5 | 3 | 2 | wooden barn; `_MG_7231` and `_MG_7234` are repeats |
-| `Czarnybród` | place `czarnybrod` | 16 | 14 | 2 | stone and brick houses, walls, field; `IMG_5297` repeat, `IMG_5308` repeat |
-| `Ditch in forest along new Kalisz road` | `_pending` | 5 | 0 | 5 | drainage ditch in the forest, kept for the later texts |
-| `Grodziec` | place `grodziec` | 12 | 11 | 1 | ruined church, portals, walls; `IMG_5285` is a modern information board (rights hold) |
-| `Huta Łazińska` | place `huta-trabczynska` | 2 | 2 | 0 | stone house and brick gable |
-| `Kopoino` | place `kopojno` | 5 | 4 | 1 | ruined estate buildings; `IMG_5417` is a cat in the ruins, not used |
-| `Koszelewska Łąka` | cemetery `koszelewska-laka` | 17 | 15 | 2 | cemetery headstones and clearing, road; `_MG_7171` and `_MG_7174` repeats (added to the cemetery survey 2026-12-28) |
+| `Barn in Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 5 | 2 | 3 | bog iron barn (`_MG_7230`, `_MG_7233`); `_MG_7231`, `_MG_7232`, `_MG_7234` hidden |
+| `Czarnybród` | place `czarnybrod` | 16 | 9 | 7 | bog iron houses and walls, also bog iron with brick; `_MG_5311` the editor's "Piece of a millstone" |
+| `Ditch in forest along new Kalisz road` | `_pending` | 5 | 0 | 5 | drainage ditch, kept for the later texts |
+| `Grodziec` | place `grodziec` | 12 | 8 | 4 | former Lutheran church; the information board `IMG_5285` is shown and its main details are on the place page; 4 hides |
+| `Huta Łazińska` | place `huta-trabczynska` | 2 | 1 | 1 | bog iron house; `IMG_5541` hidden |
+| `Kopoino` | place `kopojno` | 5 | 4 | 1 | the former manor house (ed. 2026-12-28); `IMG_5417` hidden |
+| `Koszelewska Łąka` | cemetery `koszelewska-laka` | 17 | 15 | 2 | cemetery entry; `_MG_7171`, `_MG_7174` hidden; editor to review |
 | `Koszuty Windmills` | `_pending` | 4 | 0 | 4 | wooden windmill and stone relief; no Koszuty place page yet |
 | `Ląd` | place `lad` | 5 | 5 | 0 | abbey church interior, vault, epitaph, monument, organ |
-| `North of Wrąbczyn` | place `wrabczyn` | 3 | 3 | 0 | fields and ruined brick house north of Wrąbczyn |
-| `Olchowo cemetery` | cemetery `olchowo` | 66 | 66 | 0 | Evangelical cemetery: headstones (Henke, Segert, Rentz and others), clearing (added to the cemetery survey 2026-12-28) |
-| `Pyzdry` | place `pyzdry` | 5 | 4 | 1 | brick tower windmill, its door and sail; `IMG_5395` is a painted street wall (rights hold) |
-| `Road to Łukom from Studzianka` | place `studzianka` | 4 | 4 | 0 | forest road between Studzianka and Łukom |
-| `Stawiszyn` | place `stawiszyn` | 5 | 5 | 0 | church under scaffolding, tower, door, street view |
-| `Trąbczyn` | place `trabczyn` | 7 | 4 | 3 | church exterior, interior and 2015 memorial stone; `PXL_20230408_091436573` (2015 plaque), `...091803132` and `...091809250` (modern history boards) are rights holds |
-| `Trąbczyn corner mounds near Studzianka` | place `studzianka` | 25 | 5 | 20 | fields, tracks and wood near the corner mounds; 5 general views shown, 20 kept for the boundary text and walk |
-| `Trąbczyn corner mounds near Włodzimirów` | place `wlodzimirow` | 5 | 2 | 3 | field and track; `_MG_7188` repeat, `_MG_7189` and `_MG_7190` soil close-ups kept for the boundary text |
-| `Wrąbczynkowskie Holendry` | cemetery `wrabczynkowskie-holendry` | 1 | 1 | 0 | `IMG_4033.JPG`: the headstone of Rudolf Celmer, linked to headstone row 5 (`Celmer, Rudolf`, gid `I3246`) |
-| `Zagórów` | place `zagorowo` | 22 | 10 | 12 | church exterior and interior, the 1892 Erdmann tablet; repeats and four rights holds (`IMG_5564` and `IMG_5565` are the drawn Heimatkarte of **Olchowo and Mały Las** and its names list, `IMG_5570` the 1992 plaque, `IMG_5573` the 2019 plaque) |
-| `Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 8 | 8 | 0 | fields, barns, houses, pine wood |
-| `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field beside the cemetery |
-| **Total** | | **230** | **174** | **56** | 84 place photographs + 90 cemetery photographs shown |
+| `North of Wrąbczyn` | place `wrabczyn` (2), place `kolonia-wrabczyn` (1) | 3 | 2 | 1 | `IMG_5574` shown at Wrąbczyn, `IMG_5575` hidden; `IMG_5576` on Kolonia Wrąbczyn (ed. 2026-12-28) |
+| `Olchowo cemetery` | cemetery `olchowo` | 66 | 66 | 0 | cemetery entry; headstones of Henke, Segert, Rentz and others; editor to add names |
+| `extra: Heimatkarte & list (on Olchowo)` | place `olchowo` | 2 | 2 | 0 | `IMG_5564` names list and the cleaned map scan |
+| `extra: Heimatkarte & list (on Mały Las)` | place `ludwigslust` | 2 | 2 | 0 | the same two photographs on the Mały Las page |
+| `Pyzdry` | place `pyzdry` | 5 | 3 | 2 | brick tower windmill; `IMG_5392` hidden, `IMG_5395` painted wall held |
+| `Road to Łukom from Studzianka` | place `studzianka` | 4 | 2 | 2 | forest road; `IMG_5388`, `IMG_5389` hidden |
+| `Stawiszyn` | place `stawiszyn` | 5 | 3 | 2 | former Lutheran church; `IMG_5259`, `IMG_5262` hidden |
+| `Trąbczyn` | place `trabczyn` | 7 | 4 | 3 | church exterior, interior and 2015 memorial stone; 2015 plaque and two history boards held |
+| `Trąbczyn corner mounds near Studzianka` | place `studzianka` | 25 | 11 | 14 | boundary photographs; captions now name the border wall and corner-mound spots |
+| `Trąbczyn corner mounds near Włodzimirów` | place `wlodzimirow` | 5 | 3 | 2 | corner-mound views, soil with glass slag; `_MG_7188`, `_MG_7189` hidden |
+| `Wrąbczynkowskie Holendry` | cemetery `wrabczynkowskie-holendry` | 1 | 1 | 0 | `IMG_4033.JPG`: Rudolf Celmer's headstone, headstone row 5 (`I3246`) |
+| `Zagórów` | place `zagorowo` | 20 | 10 | 10 | Lutheran church exterior and interior, the 1892 Erdmann tablet, the 1992 and 2019 plaques (transcribed in their captions); 8 duplicates and 2 duplicate interiors hidden; `IMG_5564`/`IMG_5565` removed to Olchowo and Mały Las |
+| `Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 8 | 7 | 1 | sandy ploughed fields, barns, free-range chickens by the roadside (`IMG_5562`); `IMG_5558` hidden |
+| `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field |
+| **Total** | | **230 distinct** | **168 entries (166 distinct)** | **64** | 78 place entries + 90 cemetery entries shown |
 
 ## 4. Not shown now: tracking and the later texts
 
-Every photograph prepared by the script is in the tool, whether shown or not;
-the `hidden` status is reversible by the editor there. The photographs kept
-for later academic texts are listed here so that their use can be tracked:
+Every prepared photograph is in the tool whether shown or not; the `hidden`
+status is reversible by the editor there. The 64 hidden shots:
 
-- **`_pending` (9)**: `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221` (5); `Koszuty Windmills` `IMG_5620`-`IMG_5623` (4). To-do `t1021-place-photographs-tracking`.
-- **Boundary photographs (23)**: near Studzianka, 20 hidden of `_MG_7192`-`_MG_7216` (the five shown are `_MG_7193`, `_MG_7197`, `_MG_7204`, `_MG_7208`, `_MG_7216`); near Włodzimirów, `_MG_7188`, `_MG_7189`, `_MG_7190`. Kept for the boundary text/walk (the editor decides which show a mound).
-- **Rights holds (9)**: `Grodziec` `IMG_5285` (information board); `Pyzdry` `IMG_5395` (painted street wall); `Trąbczyn` `PXL_20230408_091436573`, `...091803132`, `...091809250` (2015 plaque and modern history boards); `Zagórów` `IMG_5564`, `IMG_5565` (the hand-drawn `Heimatkarte von Olchowo + Mały Las` and its names list, photographed in Zagórów), `IMG_5570` (1992 memorial plaque), `IMG_5573` (2019 memorial plaque). Kept off the site until the editor rules on rights; to-do `t1023-place-photographs-rights`.
-- **Repeats and non-subject pictures (15)**: `Barn in Łazińsk Pierwszy` `_MG_7231`, `_MG_7234`; `Czarnybród` `IMG_5297`, `IMG_5308`; `Kopoino` `IMG_5417` (cat); `Koszelewska Łąka` `_MG_7171`, `_MG_7174`; `Zagórów` `IMG_5402`-`IMG_5405`, `IMG_5407`, `IMG_5408`, `IMG_5410`, `IMG_5411`. Repeats can be promoted in the tool if wanted.
+- **`_pending` (9)**: `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221`
+  (5); `Koszuty Windmills` `IMG_5620`-`IMG_5623` (4). To-do
+  `t1021-place-photographs-tracking`.
+- **Boundary (16)**: near Studzianka, 14 hidden of `_MG_7192`-`_MG_7216`
+  (`_MG_7192`, `_MG_7195`, `_MG_7196`, `_MG_7198`, `_MG_7200`, `_MG_7201`,
+  `_MG_7205`, `_MG_7206`, `_MG_7207`, `_MG_7208`, `_MG_7210`, `_MG_7211`,
+  `_MG_7212`, `_MG_7213`; 11 shown); near Włodzimirów, `_MG_7188`, `_MG_7189`
+  (3 shown). Kept for the boundary text/walk.
+- **Rights holds (4)**: `Pyzdry` `IMG_5395` (painted street wall); `Trąbczyn`
+  `PXL_20230408_091436573` (2015 plaque), `...091803132` and `...091809250`
+  (modern history boards). To-do `t1023-place-photographs-rights`. (The
+  Grodziec board, the 1992 and 2019 plaques at Zagórów and the Heimatkarte
+  with its list were released and placed at the editor's word, 2026-12-28.)
+- **Other hidden (35)**: repeats, alternative shots and non-subject pictures:
+  `Barn in Łazińsk Pierwszy` `_MG_7231`, `_MG_7232`, `_MG_7234`;
+  `Czarnybród` `IMG_5297`, `IMG_5300`, `IMG_5301`, `IMG_5304`, `IMG_5306`,
+  `IMG_5308`, `IMG_5309`; `Grodziec` `IMG_5286`, `IMG_5287`, `IMG_5292`,
+  `IMG_5295`; `Huta Łazińska` `IMG_5541`; `Kopojno` `IMG_5417` (cat);
+  `Koszelewska Łąka` `_MG_7171`, `_MG_7174`; `Łazińsk Pierwszy` `IMG_5558`;
+  `Pyzdry` `IMG_5392`; `Road to Łukom` `IMG_5388`, `IMG_5389`;
+  `Stawiszyn` `IMG_5259`, `IMG_5262`; `Wrąbczyn` `IMG_5575`; `Zagórów`
+  `IMG_5402`-`IMG_5405`, `IMG_5407`, `IMG_5408`, `IMG_5410`, `IMG_5411`,
+  `IMG_5567`, `IMG_5568`.
 
-The full list of unused shots is `docs/TODO.md` items `t1021-place-photographs-tracking` and `t1023-place-photographs-rights`; the per-photo status and caption remain in the data files.
+## 5. The tool, the pages and the corrections of 2026-12-28
 
-## 5. The tool and the pages
-
-- `pipeline/cemeteries/link_tool.py` (port 4180) now lists the cemeteries and
-  the place groups together; the editor rotates, sets the status and writes the
-  English and German captions. For a cemetery it still links headstones and
-  people as before; for a place group the right-hand pane is hidden and the
-  photograph can be shown (`view`), hidden or left unassigned.
+- `pipeline/cemeteries/link_tool.py` (port 4180) lists the cemeteries and the
+  place groups together; the editor rotates, sets the status and writes the
+  English and German captions. For a cemetery it links headstones and people;
+  for a place group the right-hand pane is hidden. The left thumbnail column
+  was given `min-width:0` and text wrapping so long ids (`PXL_...`) cannot
+  widen its columns (the Trąbczyn thumbnails).
 - The site renders a place group's `view` entries as a `Photographs` section
-  (`/places/<slug>/#photos`, German `/de/orte/<slug>/#photos`), with the same
-  `ph-grid` tiles and 1600/480 px pictures as the cemetery galleries; the
-  480 px tile opens the 1600 px copy.
-- `IMG_4033` is linked to headstone row 5 (Rudolf Celmer, gid `I3246`, the
-  Zelmer tree's `Rudolf Zellmer`, born 12 October 1870, died 22 February 1927)
-  and shows in the Wrąbczynkowskie Holendry cemetery gallery.
-- `verify_site.py` checks both languages, the picture files, the captions and
-  that hidden photographs stay off the pages.
+  (`/places/<slug>/#photos`), and a cemetery's as `#cemetery`. The photo tiles
+  now size the image to the square (`object-fit:contain`).
+- **Grodziec**: the place page is authored (`places/grodziec/place.yml`) with
+  the main details of the information board on `IMG_5285`: the first Lutheran
+  settlers invited by Józef Wężyk in the early 1770s; the parish established
+  January 1797; the church of SS Peter and Paul completed 1803; the new church
+  begun 9 August 1846 and completed September 1866; Karl Köhler of Kalisz and
+  the 1883 organ by Schlag und Söhne of Świdnica; pastors Orive, Karl Eduard
+  Erdmann, Rudolf Busse and Adolf Gustav Ulbrich; nearly 8,000 members in 1937;
+  the Neo-Gothic church destroyed by fire in 2000; the cemetery on the dune
+  and the 2020 tidying under "Pamiętamy o wielokulturowym Grodźcu". The church
+  is captioned as former Lutheran throughout.
+- The editor's English caption edits were carried into the German (Raseneisenerz
+  for every bog iron building; the former Lutheran church at Stawiszyn and
+  Zagórów; of the former manor house at Kopojno; highly sandy soil at Łazińsk
+  Pierwszy and on `_MG_7204`; free-range chickens at `IMG_5562`; the former
+  manor house; the Grodziec board; the Heimatkarte; the 1992, 1892 and 2019
+  plaques transcribed in full in their captions).
+- `IMG_5576` moved to the Kolonia Wrąbczyn place page; `IMG_5564` and the
+  cleaned map scan placed on both Olchowo and Mały Las (`ludwigslust`).
+- `verify_site.py` checks both languages, picture files, captions and hidden
+  photographs staying off.
 
-## 6. Open questions (also on the to-do page)
+## 6. Waiting on the editor
 
-1. **Olchowo and Koszelewska Łąka cemeteries (settled 2026-12-28)**: the
-   editor ruled that both get cemetery entries: `cemeteries/olchowo` and
-   `cemeteries/koszelewska-laka` added, their photographs moved into the
-   cemetery sections and the headstone-matching tool; the editor will add
-   the names with the tool. Their grave counts and headstone tables wait on
-   the editor.
-2. **Rights**: the nine held photographs wait on the editor's decision
-   (`t1023-place-photographs-rights`); the rules of `SITE_EXPERIENCE_PLAN`,
-   section 5, ask for a decision on recent boards, the painted wall and the
-   drawn map.
-3. **Captions**: the first-pass English and German captions are Claude's
-   reading of the visible picture and the folder name; the editor corrects
-   them in the tool. The names on the Olchowo and Koszelewska stones are
-   captions only, not headstone-table readings.
-4. **Unused photographs**: placed on the to-do page for the later texts
-   (`t1021-place-photographs-tracking`).
+1. **Olchowo and Koszelewska Łąka cemeteries**: the sections exist and the
+   photographs are in the headstone tool; the editor will review them and add
+   the names. The accounts are Claude's from the photographs and the gazetteer;
+   the grave counts are "not counted".
+2. **Rights (4)**: to-do `t1023-place-photographs-rights`.
+3. **Heimatkarte transcription table**: the editor has offered a table of the
+   names and house numbers; to-do `t1024-heimatkarte-transcription-table`.
+4. **Unused photographs**: to-do `t1021-place-photographs-tracking`.

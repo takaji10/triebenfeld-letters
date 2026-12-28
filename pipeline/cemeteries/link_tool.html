@@ -19,11 +19,11 @@
   .pane.stage { background:#f5f2ea; }
   .pane.rows { border-right:0; }
   .thumbs { display:grid; grid-template-columns:1fr 1fr; gap:.45rem; }
-  .th { position:relative; display:flex; flex-direction:column; gap:.2rem; padding:.25rem; border:2px solid transparent; border-radius:4px; background:#fff; cursor:pointer; text-align:left; font:inherit; color:inherit; }
+  .th { position:relative; display:flex; flex-direction:column; gap:.2rem; min-width:0; overflow:hidden; padding:.25rem; border:2px solid transparent; border-radius:4px; background:#fff; cursor:pointer; text-align:left; font:inherit; color:inherit; }
   .th.on { border-color:var(--accent); }
-  .th img { width:100%; aspect-ratio:3/2; object-fit:cover; display:block; border-radius:2px; background:#ddd; }
-  .th span { font-size:.7rem; color:var(--soft); }
-  .th i { font-style:normal; font-size:.65rem; color:var(--soft); }
+  .th img { width:100%; max-width:100%; aspect-ratio:3/2; object-fit:cover; display:block; border-radius:2px; background:#ddd; }
+  .th span { font-size:.7rem; color:var(--soft); overflow-wrap:anywhere; word-break:break-word; }
+  .th i { font-style:normal; font-size:.65rem; color:var(--soft); overflow-wrap:anywhere; }
   .th.s-linked i { color:var(--ok); font-weight:600; }
   .th.s-view i { color:var(--view); font-weight:600; }
   .th.s-hidden { opacity:.45; }

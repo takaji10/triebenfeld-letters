@@ -108,20 +108,43 @@ def main():
     a = ap.parse_args()
     manifest = store.load_manifest()
     curation = store.load_curation()
+    extra_cur = store.load_curation_extra()
     base = manifest.get('source_dir')
     folders = manifest.get('folders') or {}
-    # group the folders by target, in manifest order
+    # group every job by its target (kind, slug), in manifest order; a folder
+    # may send one photograph elsewhere through its `photos:` map, and the
+    # top-level `extra_photos` list carries photographs from other folders.
     targets = {}
-    for folder, cfg in folders.items():
-        kind, slug = cfg.get('target'), cfg.get('slug')
+
+    def add_job(kind, slug, job):
         if kind not in ('place', 'cemetery'):
-            sys.exit(f'{folder}: bad target {kind!r}')
+            sys.exit(f'bad target {kind!r} for {job["stem"]}')
         if a.only and slug != a.only:
-            continue
-        targets.setdefault((kind, slug), []).append(folder)
+            return
+        targets.setdefault((kind, slug), []).append(job)
+
+    for folder, cfg in folders.items():
+        src_dir = os.path.join(base, folder)
+        if not os.path.isdir(src_dir):
+            sys.exit('not a folder: ' + src_dir)
+        excluded = set(cfg.get('excluded') or [])
+        for stem, fn in folder_photos(src_dir, excluded):
+            tgt = (cfg.get('photos') or {}).get(stem) or cfg
+            add_job(tgt.get('target'), tgt.get('slug'), {
+                'folder': folder, 'stem': stem, 'fn': fn,
+                'src': os.path.join(src_dir, fn)})
+    for item in manifest.get('extra_photos') or []:
+        stem = str(item['id'])
+        raw = str(item.get('source') or '')
+        src = raw if os.path.isabs(raw) else os.path.join(base, raw)
+        if not os.path.isfile(src):
+            sys.exit('not a file: ' + src)
+        for tgt in item.get('targets') or []:
+            add_job(tgt.get('target'), tgt.get('slug'), {
+                'folder': None, 'stem': stem, 'fn': os.path.basename(raw), 'src': src})
     t0 = time.time()
     total = 0
-    for (kind, slug), folder_list in targets.items():
+    for (kind, slug), jobs in targets.items():
         # existing entries
         if kind == 'place':
             data_dir = os.path.join(store.PLACE_PHOTOS, slug)
@@ -139,33 +162,25 @@ def main():
         os.makedirs(out_dir, exist_ok=True)
         new_entries = {}
 
-        def work(folder, stem, fn):
-            folder_cur = curation.get(folder) or {}
-            cur = (folder_cur.get('photos') or {}).get(stem) or {}
+        def work(job):
+            folder, stem = job['folder'], job['stem']
+            if folder is None:
+                folder_cur = {}
+                cur = extra_cur.get(stem) or {}
+            else:
+                folder_cur = curation.get(folder) or {}
+                cur = (folder_cur.get('photos') or {}).get(stem) or {}
             prev = old_by_id.get(stem) or {}
             rot = store.normalize_rotate(prev.get('rotate'))
-            src = os.path.join(base, folder, fn)
-            (w, h), taken = cpp.make(src, os.path.join(out_dir, stem), rot,
+            (w, h), taken = cpp.make(job['src'], os.path.join(out_dir, stem), rot,
                                      apply_cr2_orientation=True)
-            return folder, stem, fn, w, h, taken, rot, prev, cur, folder_cur
+            return job, w, h, taken, rot, prev, cur, folder_cur
 
-        jobs = []
-        for folder in folder_list:
-            src = os.path.join(base, folder)
-            if not os.path.isdir(src):
-                sys.exit('not a folder: ' + src)
-            cfg = folders[folder]
-            excluded = set(cfg.get('excluded') or [])
-            for stem, fn in folder_photos(src, excluded):
-                jobs.append((folder, stem, fn))
         with ThreadPoolExecutor(a.jobs) as ex:
-            results = list(ex.map(lambda j: work(*j), jobs))
-        for folder, stem, fn, w, h, taken, rot, prev, cur, folder_cur in results:
-            if kind == 'place':
-                new_entries[stem] = make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur)
-            else:
-                # append to the cemetery's list, keeping old entries' order
-                new_entries[stem] = make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur)
+            results = list(ex.map(work, jobs))
+        for job, w, h, taken, rot, prev, cur, folder_cur in results:
+            stem, fn = job['stem'], job['fn']
+            new_entries[stem] = make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur)
         if kind == 'place':
             entries = [new_entries[k] for k in sorted(new_entries)]
             # retain any old entry not generated now (should not happen, but never lose one)
@@ -187,12 +202,12 @@ def main():
             for n in range(0, len(results), 12):
                 page = Image.new('RGB', (2000, 1530), '#d0f')
                 dr = ImageDraw.Draw(page)
-                for i, (folder, stem, fn, *_rest) in enumerate(results[n:n + 12]):
-                    im = Image.open(os.path.join(out_dir, stem + '-480.jpg'))
+                for i, (job, *_rest) in enumerate(results[n:n + 12]):
+                    im = Image.open(os.path.join(out_dir, job['stem'] + '-480.jpg'))
                     im.thumbnail((480, 480))
                     x, y = i % 4 * 500 + 8, i // 4 * 510 + 20
                     page.paste(im, (x, y))
-                    dr.text((x, y - 14), stem, fill='white')
+                    dr.text((x, y - 14), job['stem'], fill='white')
                 safe = slug.replace('/', '_')
                 page.save(os.path.join(a.sheet, f'{safe}_{n // 12}.jpg'), quality=90)
     print(f'{total} photographs in {time.time() - t0:.1f}s')

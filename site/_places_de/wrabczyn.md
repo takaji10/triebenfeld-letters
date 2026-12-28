@@ -63,8 +63,6 @@ Village west of Zagórów. First mentioned as *Wronczino* in a 1240 document whe
 <h2>{{ t.place_photos_h2 }}</h2>
 <ul class="ph-grid place-photo-grid">
 <li id="photo-IMG_5574"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5574.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5574-480.jpg" width="1600" height="1067" alt="Felder nördlich von Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Felder nördlich von Wrąbczyn</span></a></li>
-<li id="photo-IMG_5575"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5575.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5575-480.jpg" width="1600" height="1067" alt="Verfallenes Ziegelhaus nördlich von Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Verfallenes Ziegelhaus nördlich von Wrąbczyn</span></a></li>
-<li id="photo-IMG_5576"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5576.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5576-480.jpg" width="1600" height="1067" alt="Verfallenes Haus zwischen Bäumen nördlich von Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Verfallenes Haus zwischen Bäumen nördlich von Wrąbczyn</span></a></li>
 </ul>
 </section>
 

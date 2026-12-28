@@ -9,8 +9,8 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Ploughed field at Łazińsk Pierwszy"
-  caption_de: "Gepflügtes Feld in Łazińsk Pierwszy"
+  caption_en: "Ploughed field with highly sandy soil at Łazińsk Pierwszy"
+  caption_de: "Gepflügtes Feld mit sehr sandigem Boden in Łazińsk Pierwszy"
 - id: "IMG_5556"
   file: "IMG_5556.CR2"
   taken: "2023:04:08 11:50:27"
@@ -24,7 +24,7 @@
   taken: "2023:04:08 11:52:04"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   caption_en: "Old barn at Łazińsk Pierwszy"
   caption_de: "Alte Scheune in Łazińsk Pierwszy"
 - id: "IMG_5559"
@@ -41,24 +41,24 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Field beside a pine wood at Łazińsk Pierwszy"
-  caption_de: "Feld an einem Kiefernwald in Łazińsk Pierwszy"
+  caption_en: "Ploughed field with highly sandy soil beside a pine wood at Łazińsk Pierwszy"
+  caption_de: "Gepflügtes Feld mit sehr sandigem Boden an einem Kiefernwald in Łazińsk Pierwszy"
 - id: "IMG_5561"
   file: "IMG_5561.CR2"
   taken: "2023:04:08 11:52:40"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Ploughed field at the edge of the wood at Łazińsk Pierwszy"
-  caption_de: "Gepflügtes Feld am Waldrand in Łazińsk Pierwszy"
+  caption_en: "Ploughed field with highly sandy soil at the edge of the wood at Łazińsk Pierwszy"
+  caption_de: "Gepflügtes Feld mit sehr sandigem Boden am Waldrand in Łazińsk Pierwszy"
 - id: "IMG_5562"
   file: "IMG_5562.CR2"
   taken: "2023:04:08 11:53:21"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Pine wood at Łazińsk Pierwszy"
-  caption_de: "Kiefernwald in Łazińsk Pierwszy"
+  caption_en: "Free-range chickens by the roadside at Łazińsk Pierwszy"
+  caption_de: "Freilaufende Hühner am Straßenrand in Łazińsk Pierwszy"
 - id: "IMG_5563"
   file: "IMG_5563.CR2"
   taken: "2023:04:08 11:53:25"
@@ -73,8 +73,8 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Wooden barn at Łazińsk Pierwszy"
-  caption_de: "Holzscheune in Łazińsk Pierwszy"
+  caption_en: "Bog iron barn at Łazińsk Pierwszy"
+  caption_de: "Raseneisenerz-Scheune in Łazińsk Pierwszy"
 - id: "_MG_7231"
   file: "_MG_7231.JPG"
   taken: "2025:05:17 13:50:07"
@@ -86,17 +86,17 @@
   taken: "2025:05:17 13:50:19"
   width: 1600
   height: 1067
-  status: view
-  caption_en: "Gable of the wooden barn at Łazińsk Pierwszy"
-  caption_de: "Giebel der Holzscheune in Łazińsk Pierwszy"
+  status: hidden
+  caption_en: "Gable of the bog iron barn at Łazińsk Pierwszy"
+  caption_de: "Giebel der Raseneisenerz-Scheune in Łazińsk Pierwszy"
 - id: "_MG_7233"
   file: "_MG_7233.JPG"
   taken: "2025:05:17 13:50:51"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Wooden barn at Łazińsk Pierwszy, seen from the side"
-  caption_de: "Holzscheune in Łazińsk Pierwszy, von der Seite"
+  caption_en: "Bog iron barn at Łazińsk Pierwszy, seen from the side"
+  caption_de: "Raseneisenerz-Scheune in Łazińsk Pierwszy, von der Seite"
 - id: "_MG_7234"
   file: "_MG_7234.JPG"
   taken: "2025:05:17 13:50:58"

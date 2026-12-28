@@ -245,3 +245,12 @@ folders:
       _MG_7227: {status: view, caption_en: "Field beside the road at the cemetery of Łazińsk Pierwszy", caption_de: "Feld an der Straße beim Friedhof von Łazińsk Pierwszy"}
       _MG_7228: {status: view, caption_en: "Field beside the cemetery at Łazińsk Pierwszy", caption_de: "Feld beim Friedhof in Łazińsk Pierwszy"}
       _MG_7229: {status: view, caption_en: "Gravestone in the undergrowth at Łazińsk Pierwszy", caption_de: "Grabstein im Unterholz in Łazińsk Pierwszy"}
+extra_photos:
+  IMG_5564:
+    status: view
+    caption_en: "Handwritten names list belonging to the hand-drawn map of Olchowo and Mały Las, listing the families of the last generation to live there; the numbers were assigned for the map, not the official house numbers"
+    caption_de: "Handschriftliche Namensliste zur handgezeichneten Karte von Olchowo und Mały Las mit den Familien der letzten Generation, die dort lebte; die Nummern wurden für die Karte vergeben und sind nicht die amtlichen Hausnummern"
+  Heimatkarte_Olchowo_Maly_Las:
+    status: view
+    caption_en: "Hand-drawn map of Olchowo and Mały Las (Heimatkarte von Olchowo + Mały-Las), made in the 1990s by former residents of the two places"
+    caption_de: "Handgezeichnete Karte von Olchowo und Mały Las (Heimatkarte von Olchowo + Mały-Las), in den 1990er Jahren von früheren Einwohnern der beiden Orte angefertigt"

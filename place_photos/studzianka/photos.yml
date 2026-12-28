@@ -16,7 +16,7 @@
   taken: "2023:04:07 13:30:10"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   caption_en: "Road through the forest between Studzianka and Łukom"
   caption_de: "Waldweg zwischen Studzianka und Łukom"
 - id: "IMG_5389"
@@ -24,7 +24,7 @@
   taken: "2023:04:07 13:30:14"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   caption_en: "Road through the forest between Studzianka and Łukom"
   caption_de: "Waldweg zwischen Studzianka und Łukom"
 - id: "IMG_5390"
@@ -47,14 +47,16 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Ploughed field and track near the corner mounds at Studzianka"
-  caption_de: "Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka"
+  caption_en: "Ploughed field and track near the corner mounds at Studzianka, looking south"
+  caption_de: "Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka, Blick nach Süden"
 - id: "_MG_7194"
   file: "_MG_7194.JPG"
   taken: "2025:05:17 12:29:24"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Ploughed field and track near the corner mounds at Studzianka, looking north"
+  caption_de: "Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka, Blick nach Norden"
 - id: "_MG_7195"
   file: "_MG_7195.JPG"
   taken: "2025:05:17 12:31:10"
@@ -73,8 +75,8 @@
   width: 1600
   height: 1067
   status: view
-  caption_en: "Woodland near the corner mounds at Studzianka"
-  caption_de: "Wald bei den Eckhügeln bei Studzianka"
+  caption_en: "Former border wall between Trąbczyn and Łukom, looking west towards Łukom"
+  caption_de: "Ehemalige Grenzmauer zwischen Trąbczyn und Łukom, Blick nach Westen in Richtung Łukom"
 - id: "_MG_7198"
   file: "_MG_7198.JPG"
   taken: "2025:05:17 12:35:10"
@@ -86,7 +88,9 @@
   taken: "2025:05:17 12:37:07"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Former border wall between Trąbczyn and Łukom, looking north from Studzianka"
+  caption_de: "Ehemalige Grenzmauer zwischen Trąbczyn und Łukom, Blick nach Norden von Studzianka aus"
 - id: "_MG_7200"
   file: "_MG_7200.JPG"
   taken: "2025:05:17 12:37:22"
@@ -104,21 +108,25 @@
   taken: "2025:05:17 12:37:48"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Former border wall between Trąbczyn and Łukom, looking south near Studzianka"
+  caption_de: "Ehemalige Grenzmauer zwischen Trąbczyn und Łukom, Blick nach Süden bei Studzianka"
 - id: "_MG_7203"
   file: "_MG_7203.JPG"
   taken: "2025:05:17 12:40:43"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Former border wall between Trąbczyn and Łukom, looking south near Studzianka"
+  caption_de: "Ehemalige Grenzmauer zwischen Trąbczyn und Łukom, Blick nach Süden bei Studzianka"
 - id: "_MG_7204"
   file: "_MG_7204.JPG"
   taken: "2025:05:17 12:41:02"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Ploughed field near the corner mounds at Studzianka"
-  caption_de: "Gepflügtes Feld bei den Eckhügeln bei Studzianka"
+  caption_en: "Ploughed field with highly sandy soil near the corner mounds at Studzianka"
+  caption_de: "Gepflügtes Feld mit sehr sandigem Boden bei den Eckhügeln bei Studzianka"
 - id: "_MG_7205"
   file: "_MG_7205.JPG"
   taken: "2025:05:17 12:41:04"
@@ -142,7 +150,7 @@
   taken: "2025:05:17 12:46:39"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   caption_en: "Trees and grass near the corner mounds at Studzianka"
   caption_de: "Bäume und Gras bei den Eckhügeln bei Studzianka"
 - id: "_MG_7209"
@@ -150,7 +158,9 @@
   taken: "2025:05:17 12:47:05"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Likely spot of former corner mounds at Studzianka between Trąbczyn, Łukom, and Biskupice, looking west towards Łukom"
+  caption_de: "Wahrscheinliche Stelle der ehemaligen Eckhügel bei Studzianka zwischen Trąbczyn, Łukom und Biskupice, Blick nach Westen in Richtung Łukom"
 - id: "_MG_7210"
   file: "_MG_7210.JPG"
   taken: "2025:05:17 12:47:08"
@@ -175,23 +185,27 @@
   width: 1600
   height: 1067
   status: hidden
+  caption_en: "Likely spot of former corner mounds at Studzianka between Trąbczyn, Łukom, and Biskupice, looking east towards Trąbczyn/Biskupice"
+  caption_de: "Wahrscheinliche Stelle der ehemaligen Eckhügel bei Studzianka zwischen Trąbczyn, Łukom und Biskupice, Blick nach Osten in Richtung Trąbczyn/Biskupice"
 - id: "_MG_7214"
   file: "_MG_7214.JPG"
   taken: "2025:05:17 12:48:21"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
 - id: "_MG_7215"
   file: "_MG_7215.JPG"
   taken: "2025:05:17 12:48:40"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Raised land across the road from the corner mounds of Trąbczyn/Łukom/Biskupice, looking west towards Łukom"
+  caption_de: "Erhöhtes Land gegenüber der Straße von den Eckhügeln von Trąbczyn/Łukom/Biskupice, Blick nach Westen in Richtung Łukom"
 - id: "_MG_7216"
   file: "_MG_7216.JPG"
   taken: "2025:05:17 12:48:53"
   width: 1600
   height: 1067
   status: view
-  caption_en: "Wooded ground near the corner mounds at Studzianka"
-  caption_de: "Bewaldeter Boden bei den Eckhügeln bei Studzianka"
+  caption_en: "Standing before raised land across the road from the corner mounds of Trąbczyn/Łukom/Biskupice, looking south towards Studzianka"
+  caption_de: "Vor erhöhtem Land gegenüber der Straße von den Eckhügeln von Trąbczyn/Łukom/Biskupice stehend, Blick nach Süden in Richtung Studzianka"

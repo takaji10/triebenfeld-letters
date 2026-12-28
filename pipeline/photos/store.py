@@ -45,6 +45,14 @@ def load_curation():
         return (yaml.safe_load(f) or {}).get('folders') or {}
 
 
+def load_curation_extra():
+    p = os.path.join(ROOT, 'reference', 'photos', 'curation.yml')
+    if not os.path.isfile(p):
+        return {}
+    with io.open(p, encoding='utf-8') as f:
+        return (yaml.safe_load(f) or {}).get('extra_photos') or {}
+
+
 def normalize_rotate(value):
     try:
         deg = int(value or 0) % 360
@@ -126,8 +134,22 @@ def original_for(kind, slug, pid, file_name=None):
             return None, False
     m = load_manifest()
     base = os.environ.get('TRIEBENFELD_PHOTOS_SOURCE') or m.get('source_dir')
+    for item in m.get('extra_photos') or []:
+        if str(item.get('id')) != str(pid):
+            continue
+        if not any(t.get('target') == kind and t.get('slug') == slug
+                   for t in (item.get('targets') or [])):
+            continue
+        src = str(item.get('source') or '')
+        path = src if os.path.isabs(src) else os.path.join(base, src)
+        if os.path.isfile(path):
+            return path, True
     for folder, cfg in (m.get('folders') or {}).items():
-        if cfg.get('target') != kind or cfg.get('slug') != slug:
+        over = (cfg.get('photos') or {}).get(str(pid))
+        if over:
+            if over.get('target') != kind or over.get('slug') != slug:
+                continue
+        elif cfg.get('target') != kind or cfg.get('slug') != slug:
             continue
         path = os.path.join(base, folder, str(file_name))
         if os.path.isfile(path):

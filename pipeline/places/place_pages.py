@@ -322,6 +322,15 @@ def main():
         with open(os.path.join(_gz, _fn), encoding='utf-8') as _gf:
             _g = yaml.safe_load(_gf) or {}
         gazetteer.add(_g.get('slug') or _fn[:-4])
+    index_slugs = set()
+    _pi = os.path.join(SITE, '_data', 'places_index.yml')
+    if os.path.isfile(_pi):
+        with open(_pi, encoding='utf-8') as _pf:
+            _pidx = yaml.safe_load(_pf) or {}
+        for _tier in ('tier1', 'tier2'):
+            for _row in _pidx.get(_tier) or []:
+                if _row.get('slug'):
+                    index_slugs.add(_row['slug'])
 
     places = []
     named = {}
@@ -349,12 +358,12 @@ def main():
         if pl.get('slug') != slug:
             raise SystemExit(f'{where}: slug {pl.get("slug")!r} does not '
                              f'match the folder {slug!r}')
-        if slug not in estates and slug not in gazetteer:
+        if slug not in estates and slug not in gazetteer and slug not in index_slugs:
             raise SystemExit(f'{where}: {slug} is neither an estate of the '
-                             'edition nor a place of the gazetteer - the '
-                             'page hangs on the Places page '
-                             '(reference/places.yml, reference/gazetteer/, '
-                             'site/_data/estates.yml)')
+                             'edition nor a place of the gazetteer or the '
+                             'index of places - the page hangs on the Places '
+                             'page (reference/places.yml, '
+                             'reference/gazetteer/, site/_data/estates.yml)')
         for field in ('heading', 'heading_de', 'standfirst_en',
                       'standfirst_de', 'intro_en', 'intro_de'):
             if not pl.get(field):
@@ -389,9 +398,14 @@ def main():
                 'summary_en': sy.get('summary_en', ''),
                 'summary_de': sy.get('summary_de', ''),
             })
-        if not sources:
+        if pl.get('text_en') or pl.get('text_de'):
+            if not (pl.get('text_en') and pl.get('text_de')):
+                raise SystemExit(f'{where}: a place description needs both '
+                                 'text_en and text_de')
+        if not sources and not pl.get('text_en'):
             raise SystemExit(f'{where}: a place page needs at least one '
-                             'source under its folder')
+                             'source under its folder or a description '
+                             '(text_en and text_de)')
         places.append(pl | {'sources': sources})
 
     for lang, (folder, base, other) in BASES.items():
@@ -452,6 +466,13 @@ def main():
                                  render(texts[lg]), '', '</div>']
                 body += ['{% endraw %}', '</blockquote>', '</details>', '',
                          '</section>', '']
+            desc = (pl.get('text_de') if lang == 'de' else pl.get('text_en')) or ''
+            if desc.strip():
+                body += ['<section class="place-gaz" id="description">',
+                         f'<div class="place-desc" lang="{lang}">', '']
+                for para in [x.strip() for x in desc.strip().split('\n\n') if x.strip()]:
+                    body += ['<p>' + html.escape(para, quote=False) + '</p>', '']
+                body += ['</div>', '</section>', '']
             body += place_photo_lines(slug, lang)
             body += cemetery_lines(slug, gaz_entry(slug), lang)
             # the documents that name the place (section 8: every page

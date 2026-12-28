@@ -9104,25 +9104,6 @@ grenoble:
     url: /documents/oe1bu9454/282/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-grodziec:
-  docs: 3
-  span: 1935–1936
-  letters:
-  - id: '8'
-    uid: app539680716-8
-    url: /documents/app539680716/8/
-    unit_label: APP 53/968/0/-/716
-    n: 2
-  - id: '1'
-    uid: app539680669-1
-    url: /documents/app539680669/1/
-    unit_label: APP 53/968/0/-/669
-    n: 2
-  - id: '2'
-    uid: app539680669-2
-    url: /documents/app539680669/2/
-    unit_label: APP 53/968/0/-/669
-    n: 1
 havelberg:
   docs: 2
   span: 1798–1805

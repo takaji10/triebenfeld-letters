@@ -37,8 +37,7 @@ Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marri
 <section class="place-photos" id="photos">
 <h2>{{ t.place_photos_h2 }}</h2>
 <ul class="ph-grid place-photo-grid">
-<li id="photo-IMG_5540"><a href="{{ site.photos_base }}/places/huta-trabczynska/IMG_5540.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/huta-trabczynska/IMG_5540-480.jpg" width="1600" height="1067" alt="Steinhaus in Huta Łazińska" loading="lazy"></span><span class="ph-tile-cap">Steinhaus in Huta Łazińska</span></a></li>
-<li id="photo-IMG_5541"><a href="{{ site.photos_base }}/places/huta-trabczynska/IMG_5541.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/huta-trabczynska/IMG_5541-480.jpg" width="1600" height="1067" alt="Steinhaus mit Ziegelgiebel in Huta Łazińska" loading="lazy"></span><span class="ph-tile-cap">Steinhaus mit Ziegelgiebel in Huta Łazińska</span></a></li>
+<li id="photo-IMG_5540"><a href="{{ site.photos_base }}/places/huta-trabczynska/IMG_5540.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/huta-trabczynska/IMG_5540-480.jpg" width="1600" height="1067" alt="Raseneisenerz-Haus in Huta Łazińska" loading="lazy"></span><span class="ph-tile-cap">Raseneisenerz-Haus in Huta Łazińska</span></a></li>
 </ul>
 </section>
 

@@ -37,6 +37,10 @@ folders:
   "North of Wrąbczyn":
     target: place
     slug: wrabczyn
+    photos:
+      IMG_5576:
+        target: place
+        slug: kolonia-wrabczyn
   "Olchowo cemetery":
     target: cemetery
     slug: olchowo
@@ -64,6 +68,9 @@ folders:
   "Zagórów":
     target: place
     slug: zagorowo
+    excluded:
+      - IMG_5564.CR2
+      - IMG_5565.CR2
   "Łazińsk Pierwszy":
     target: place
     slug: lazinsk-pierwszy
@@ -77,3 +84,17 @@ skipped:
     reason: "excluded by the editor (2026-12-28): the Lightroom catalogue and previews"
   - folder: "Velyka Gluscha, Volhynia"
     reason: excluded by the editor (2026-12-28)
+# Two photographs of the Olchowo and Mały Las Heimatkarte, kept out of the
+# Zagórów folder and placed on both places' pages (the editor, 2026-12-28).
+# IMG_5565 is replaced by the cleaned scan from the editor's Justin Book folder.
+extra_photos:
+  - id: IMG_5564
+    source: "Zagórów/IMG_5564.CR2"
+    targets:
+      - {target: place, slug: olchowo}
+      - {target: place, slug: ludwigslust}
+  - id: Heimatkarte_Olchowo_Maly_Las
+    source: "J:/Documents/Archive/Genealogy/Justin Book/Images/Heimatkarte Olchowo & Mały Las.jpg"
+    targets:
+      - {target: place, slug: olchowo}
+      - {target: place, slug: ludwigslust}
