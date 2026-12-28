@@ -31,7 +31,7 @@
   place: koszelewska-laka
   place_name: Koszelewska Łąka
   place_name_de: Koszelewska Łąka
-  graves: not counted
+  graves: '6'
 - slug: lazinsk-pierwszy
   order: 1
   title: Łazińsk Pierwszy Lutheran Cemetery
@@ -63,7 +63,7 @@
   place: olchowo
   place_name: Olchowo
   place_name_de: Olchowo
-  graves: not counted
+  graves: 21, plus the graves of two children
 - slug: orlina-duza
   order: 5
   title: Orlina Duża Lutheran Cemetery

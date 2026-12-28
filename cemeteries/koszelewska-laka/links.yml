@@ -1,0 +1,17 @@
+# The people linked to the headstones of the cemetery at koszelewska-laka
+# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in
+# headstones.yml (1-based, with added entries after those rows); written
+# by pipeline/cemeteries/link_tool.py.
+# A gid already in headstones.yml stays there and is not repeated here.
+# A name is the editor's correction of the displayed name; headstones.yml stays untouched.
+# added: headstone entries the editor added, appended to the rows of headstones.yml in order.
+headstones: {}
+added:
+  - name: "Schulz, Pauline"
+    born: "1895.06.04"
+    died: "1922.05.16"
+    note: "Caption \"Ruhe wohle in deiner Gruft bis dich Gottes Stimm[e?] r[uf?]t.\""
+  - name: "Filbrich, August"
+    born: "28.08.1850"
+    died: "18.03.1920"
+    note: "Caption \"Ruhe wohl in deine Gruft.\""

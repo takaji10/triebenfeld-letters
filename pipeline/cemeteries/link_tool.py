@@ -385,6 +385,7 @@ def cemetery_json(slug):
             'id': str(p['id']), 'file': p.get('file') or '', 'taken': p.get('taken') or '',
             'width': p.get('width') or 1600, 'height': p.get('height') or 1067,
             'rotate': prepare_photos.normalize_rotate(p.get('rotate')),
+            'straighten': prepare_photos.normalize_straighten(p.get('straighten')),
             'status': str(p.get('status') or 'unassigned'),
             'headstones': [int(x) for x in (p.get('headstones') or [])],
             'caption_en': p.get('caption_en') or '', 'caption_de': p.get('caption_de') or '',
@@ -408,6 +409,7 @@ def place_json(slug):
             'id': str(p['id']), 'file': p.get('file') or '', 'taken': p.get('taken') or '',
             'width': p.get('width') or 1600, 'height': p.get('height') or 1067,
             'rotate': store.normalize_rotate(p.get('rotate')),
+            'straighten': store.normalize_straighten(p.get('straighten')),
             'status': str(p.get('status') or 'unassigned'),
             'caption_en': p.get('caption_en') or '', 'caption_de': p.get('caption_de') or '',
         } for p in photos],
@@ -637,7 +639,8 @@ def save_place_photo(body):
             raise ValueError('the original was not found; the photograph cannot be rotated')
         out_base = os.path.join(store.REPO, 'places', slug, pid)
         (w, h), taken = prepare_photos.make(path, out_base, rot,
-                                            apply_cr2_orientation=apply_orient)
+                                            apply_cr2_orientation=apply_orient,
+                                            straighten=store.normalize_straighten(hit.get('straighten')))
         hit['width'], hit['height'] = w, h
         if taken:
             hit['taken'] = taken
@@ -702,7 +705,8 @@ def save_photo(body):
             raise ValueError('the original was not found; the photograph cannot be rotated')
         out_base = os.path.join(prepare_photos.REPO, 'cemeteries', slug, pid)
         (w, h), taken = prepare_photos.make(path, out_base, rot,
-                                            apply_cr2_orientation=apply_orient)
+                                            apply_cr2_orientation=apply_orient,
+                                            straighten=prepare_photos.normalize_straighten(hit.get('straighten')))
         hit['width'], hit['height'] = w, h
         if taken:
             hit['taken'] = taken
@@ -710,7 +714,7 @@ def save_photo(body):
 
 
 def original_info(kind, slug, pid):
-    """The original file, the stored turn and whether the CR2 orientation tag applies."""
+    """The original file, the stored turn, the straightening and whether the CR2 orientation tag applies."""
     if kind == 'place':
         photos = store.load_place_photos(slug)
     else:
@@ -721,9 +725,10 @@ def original_info(kind, slug, pid):
                 photos = yaml.safe_load(f) or []
     hit = next((x for x in photos if str(x.get('id')) == pid), None)
     if not hit or not hit.get('file'):
-        return None, 0, False
+        return None, 0, 0, False
     path, apply_orient = store.original_for(kind, slug, pid, hit.get('file'))
-    return path, store.normalize_rotate(hit.get('rotate')), apply_orient
+    return (path, store.normalize_rotate(hit.get('rotate')),
+            store.normalize_straighten(hit.get('straighten')), apply_orient)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -817,11 +822,12 @@ class Handler(BaseHTTPRequestHandler):
                 if (not re.fullmatch(r'[a-z0-9_-]+', slug)
                         or not re.fullmatch(r'[A-Za-z0-9_]+', pid)):
                     return self._send(404, {'error': 'not found'})
-                path, rot, apply_orient = original_info(kind, slug, pid)
+                path, rot, st, apply_orient = original_info(kind, slug, pid)
                 if not path or not os.path.isfile(path):
                     return self._send(404, {'error': 'not found'})
                 jpg = prepare_photos.preview_jpeg(path, rot,
-                                                  apply_cr2_orientation=apply_orient)
+                                                  apply_cr2_orientation=apply_orient,
+                                                  straighten=st)
                 self._send(200, jpg, 'image/jpeg', {'Cache-Control': 'no-store'})
             else:
                 self._send(404, {'error': 'not found'})

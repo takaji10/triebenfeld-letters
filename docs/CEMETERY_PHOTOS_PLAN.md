@@ -38,7 +38,9 @@ method follows the Photographs section (`pipeline/photographs/prepare.py`):
    it puts upright stones on their side).
 2. **Brightness (levels)**: the darkest and lightest half per cent are set to black and white, then a light
    sharpening (the same `finish` steps as the Photographs section). Colour is left alone; nothing is retouched.
-   No straightening or cropping is applied to these photographs.
+   No straightening or cropping is applied unless the editor rules a photograph crooked: `photos.yml` then carries
+   `straighten: <degrees clockwise>`, and the web copies are turned by it, the frame kept and the picture zoomed
+   just enough to fill it (first use: `_MG_7172` at Koszelewska Łąka, 4.5° clockwise, editor 2026-12-28).
 3. **Web copies**: `<id>.jpg` at 1600 pixels on the long side and `<id>-480.jpg` at 480, EXIF stripped, written
    to the sibling repository `triebenfeld-photos` under `cemeteries/<slug>/`. The CR2 originals never enter git.
 
@@ -57,7 +59,9 @@ editor's decisions:
   - `hidden` (not shown; kept for the record).
   - An optional `rotate` (90, 180 or 270 clockwise; absent for upright) records the editor's turn of a photograph
     whose camera preview lay sideways; `prepare_photos.py` applies it when rendering the 1600 and 480 px copies and
-    the linking tool's full-size preview shows the turned picture.
+    the linking tool's full-size preview shows the turned picture. An optional `straighten` (clockwise degrees, up
+    to 45) levels a crooked photograph at the editor's ruling, the frame kept and zoomed to fill; the original on
+    the drive is never changed.
 - `cemeteries/<slug>/links.yml`: `headstones: {<row>: {gid: I####, person: <people slug>, name: <display name>}}`.
   A `gid` is a person in the Zelmer tree; a `person` is a page in the edition's people section. A `gid` already
   in `headstones.yml` (7 rows exist, editor-confirmed) is shown as fixed and never overwritten. An optional `name`
@@ -107,6 +111,16 @@ the background; the editor only opens the address (as with the spot sheets). It 
 - The editor's linking pass is done: 230 of the 241 photographs are shown (linked to headstone rows or general
   views), 7 are hidden, and 4 are left unassigned (`huta-lazinska` IMG_5526; `orlina-duza` IMG_5336, IMG_5351;
   `wrabczynkowskie-holendry` IMG_5585).
+- **Olchowo and Koszelewska Łąka (editor's pass of 2026-12-28)**: the editor linked these two 2025 cemeteries in
+  the tool. At **Koszelewska Łąka** two entries are added rows (`links.yml` `added:`: Pauline Schulz, August
+  Filbrich), photographed in `_MG_7171`, `_MG_7172` (row 1) and `_MG_7173`, turned 180° (row 2), with five
+  general views and nine hidden photographs; `_MG_7172` is straightened 4.5° clockwise; the account now records
+  the editor's **six graves** found at the site (`graves: "6"`). At **Olchowo** nine entries are added rows
+  (Henke, August; Henke, Adolf — `_MG_7237`; Nowak, [?]ardek[?] — `_MG_7238`; Segert, Wilhelm — `_MG_7260`,
+  `_MG_7267`; Drewlo, Hugo Otto — `_MG_7259`, `_MG_7268`; Rentz, Friedrich Wilhelm — `_MG_7279`, `_MG_7280`;
+  Krüger, Albert — `_MG_7288`, `_MG_7289`; Wolter, Paul Johann and Wolter, Wilhelm — `_MG_7296`), eleven
+  photographs linked to headstones, seventeen general views and 38 hidden; the account records the editor's
+  **21 graves counted plus the graves of two children** (`graves: "21, plus the graves of two children"`).
 - Two corrected names in `orlina-duza/links.yml` and two new person entries in
   `wrabczynkowskie-holendry/links.yml` (`added:`: Heider, Wilhelmine geb. Minch; and an unreadable stone) are
   rendered on the place pages.

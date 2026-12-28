@@ -20,7 +20,10 @@ converter, and turning the preview by it turns upright photographs sideways
 (checked against the photographs, 2026-12-27). Its brightness is handled as
 the Photographs section's (pipeline/photographs/prepare.py, finish): the
 darkest and lightest half per cent are set to black and white, then a light
-sharpening. The colour is left alone, and nothing is retouched. The Lightroom
+sharpening. The colour is left alone, and nothing is retouched. A photograph
+the editor has ruled is crooked is levelled by its `straighten` field (degrees
+clockwise, the frame kept and the picture zoomed just enough to fill it); the
+rest are left as the camera took them. The Lightroom
 sidecars hold no edits (the editor, 2026-12-27: Lightroom was used for
 organisation only).
 
@@ -28,7 +31,7 @@ The CR2s are not in the repository and neither are their file names on the
 site: photos.yml keeps the original name for the record, and the pages show
 the id alone.
 """
-import argparse, io, json, os, struct, sys, time
+import argparse, io, json, math, os, struct, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import cv2, numpy as np, yaml
 from PIL import Image, ImageDraw
@@ -112,6 +115,32 @@ def rotate_im(im, rotate=0):
     return im
 
 
+def normalize_straighten(value):
+    try:
+        deg = float(value or 0)
+    except (TypeError, ValueError):
+        deg = 0.0
+    if abs(deg) < 0.05 or abs(deg) > 45:
+        return 0.0
+    return round(deg, 2)
+
+
+def straighten_im(im, straighten=0):
+    """Turn a crooked photograph clockwise by `straighten` degrees, the frame
+    kept at its size and the picture zoomed just enough to fill it, so the
+    corners stay empty of wedges (cemeteries/<slug>/photos.yml straighten)."""
+    deg = normalize_straighten(straighten)
+    if not deg:
+        return im
+    h, w = im.shape[:2]
+    th = math.radians(deg)
+    c, s = math.cos(th), math.sin(th)
+    zoom = max((w * c + h * s) / w, (w * s + h * c) / h)
+    M = cv2.getRotationMatrix2D((w / 2.0, h / 2.0), -deg, zoom)
+    return cv2.warpAffine(im, M, (w, h), flags=cv2.INTER_CUBIC,
+                          borderMode=cv2.BORDER_REPLICATE)
+
+
 def _orient_im(im, orient):
     """Apply a CR2 IFD0 orientation tag when the archive needs it (the editor's own Photos folder)."""
     if orient == 6:
@@ -165,21 +194,22 @@ def rotate_jpeg(jpg_bytes, rotate=0):
     return buf.tobytes()
 
 
-def preview_jpeg(path, rotate=0, apply_cr2_orientation=False):
+def preview_jpeg(path, rotate=0, apply_cr2_orientation=False, straighten=0):
     """A full-size JPEG preview of an original file (CR2 embedded JPEG or camera/phone JPEG),
     with the archive's orientation and the editor's turn applied."""
     ext = os.path.splitext(path)[1].lower()
     deg = normalize_rotate(rotate)
+    st = normalize_straighten(straighten)
     if ext == '.cr2':
         jpg, orient, _ = cr2_info(path)
-        if not apply_cr2_orientation and not deg:
+        if not apply_cr2_orientation and not deg and not st:
             return jpg
         im = cv2.imdecode(np.frombuffer(jpg, np.uint8), cv2.IMREAD_COLOR)
         if im is None:
             raise ValueError('cannot decode the embedded JPEG')
         if apply_cr2_orientation:
             im = _orient_im(im, orient)
-        im = rotate_im(im, deg)
+        im = straighten_im(rotate_im(im, deg), st)
         ok, buf = cv2.imencode('.jpg', im, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
         if not ok:
             raise ValueError('cannot encode the rotated JPEG')
@@ -188,16 +218,16 @@ def preview_jpeg(path, rotate=0, apply_cr2_orientation=False):
     with Image.open(path) as pil:
         pil = ImageOps.exif_transpose(pil).convert('RGB')
         im = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
-    im = rotate_im(im, deg)
+    im = straighten_im(rotate_im(im, deg), st)
     ok, buf = cv2.imencode('.jpg', im, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
     if not ok:
         raise ValueError('cannot encode the preview JPEG')
     return buf.tobytes()
 
 
-def make(path, out_base, rotate=0, apply_cr2_orientation=False):
+def make(path, out_base, rotate=0, apply_cr2_orientation=False, straighten=0):
     im, taken = read_photo(path, apply_cr2_orientation=apply_cr2_orientation)
-    im = rotate_im(im, rotate)
+    im = straighten_im(rotate_im(im, rotate), straighten)
     size = None
     for long_side, name, q in ((1600, out_base + '.jpg', 86), (480, out_base + '-480.jpg', 80)):
         s = min(1, long_side / max(im.shape[:2]))
@@ -216,6 +246,7 @@ def dump_photos(slug, entries):
         '# captions are the editor\'s and are kept when the script runs again.',
         '# status: unassigned | linked (headstone row numbers in this cemetery) | view | hidden',
         '# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies',
+        '# straighten: clockwise degrees a crooked photograph is levelled by (the editor\'s ruling); absent when straight',
     ]
     if not entries:
         lines.append('[]')
@@ -230,6 +261,9 @@ def dump_photos(slug, entries):
             rot = normalize_rotate(e.get('rotate'))
             if rot:
                 lines.append(f'  rotate: {rot}')
+            st = normalize_straighten(e.get('straighten'))
+            if st:
+                lines.append(f'  straighten: {st}')
             lines.append(f'  status: {e.get("status", "unassigned")}')
             hs = e.get('headstones') or []
             if hs:
@@ -287,14 +321,16 @@ def main():
             stem = os.path.splitext(fn)[0]
             prev = old_by_id.get(stem, {})
             rot = normalize_rotate(prev.get('rotate'))
-            (w, h), taken = make(os.path.join(src, fn), os.path.join(out, stem), rot)
-            return stem, fn, w, h, taken, rot
+            st = normalize_straighten(prev.get('straighten'))
+            (w, h), taken = make(os.path.join(src, fn), os.path.join(out, stem), rot,
+                                 straighten=st)
+            return stem, fn, w, h, taken, rot, st
 
         t0 = time.time()
         with ThreadPoolExecutor(a.jobs) as ex:
             results = list(ex.map(work, kept))
         entries = []
-        for stem, fn, w, h, taken, rot in results:
+        for stem, fn, w, h, taken, rot, st in results:
             prev = old_by_id.get(stem, {})
             e = {
                 'id': stem, 'file': fn, 'taken': taken, 'width': w, 'height': h,
@@ -303,6 +339,8 @@ def main():
             }
             if rot:
                 e['rotate'] = rot
+            if st:
+                e['straighten'] = st
             for k in ('caption_en', 'caption_de'):
                 if prev.get(k):
                     e[k] = prev[k]

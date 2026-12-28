@@ -2707,9 +2707,11 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **Olchowo and Koszelewska Łąka cemeteries (settled 2026-12-28)**: at the
   editor's word both have cemetery entries (`cemeteries/olchowo`,
   `cemeteries/koszelewska-laka`) and their photographs moved into the
-  cemetery sections and the headstone-matching tool; the editor will review
-  them and add the names. The account is Claude's from the photographs and
-  the gazetteer; the grave count is "not counted".
+  cemetery sections and the headstone-matching tool; the editor has matched
+  the headstones there (names in each holding's `links.yml` `added:`), and
+  the account of Koszelewska Łąka records the six graves found at the site and
+  the account of Olchowo the 21 graves counted there plus the graves of two
+  children. The account is Claude's from the photographs and the gazetteer.
 - **Rights holds**: four photographs remain hidden: the painted wall at
   Pyzdry and the 2015 plaque and two history boards at Trąbczyn. The Grodziec
   information board, the 1992 and 2019 plaques at Zagórów and the

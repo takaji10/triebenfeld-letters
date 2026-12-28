@@ -70,7 +70,7 @@ def folder_photos(src, excluded=()):
     return out
 
 
-def make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur):
+def make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur, straighten=0):
     e = {
         'id': stem, 'file': fn, 'width': w, 'height': h,
     }
@@ -78,6 +78,8 @@ def make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur):
         e['taken'] = str(taken)
     if rot:
         e['rotate'] = rot
+    if straighten:
+        e['straighten'] = straighten
     if prev:
         e['status'] = prev.get('status', 'unassigned')
         if e['status'] == 'linked':
@@ -172,15 +174,16 @@ def main():
                 cur = (folder_cur.get('photos') or {}).get(stem) or {}
             prev = old_by_id.get(stem) or {}
             rot = store.normalize_rotate(prev.get('rotate'))
+            st = store.normalize_straighten(prev.get('straighten'))
             (w, h), taken = cpp.make(job['src'], os.path.join(out_dir, stem), rot,
-                                     apply_cr2_orientation=True)
-            return job, w, h, taken, rot, prev, cur, folder_cur
+                                     apply_cr2_orientation=True, straighten=st)
+            return job, w, h, taken, rot, prev, cur, folder_cur, st
 
         with ThreadPoolExecutor(a.jobs) as ex:
             results = list(ex.map(work, jobs))
-        for job, w, h, taken, rot, prev, cur, folder_cur in results:
+        for job, w, h, taken, rot, prev, cur, folder_cur, st in results:
             stem, fn = job['stem'], job['fn']
-            new_entries[stem] = make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur)
+            new_entries[stem] = make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur, st)
         if kind == 'place':
             entries = [new_entries[k] for k in sorted(new_entries)]
             # retain any old entry not generated now (should not happen, but never lose one)

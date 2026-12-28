@@ -748,6 +748,13 @@ def main():
                     fail(f'cemetery: {slug}/{pid} has the bad status {st!r}')
                 if p.get('rotate') not in (None, 0, 90, 180, 270):
                     fail(f'cemetery: {slug}/{pid} has the bad rotation {p.get("rotate")!r}')
+                if p.get('straighten') is not None:
+                    try:
+                        st_deg = float(p.get('straighten'))
+                    except (TypeError, ValueError):
+                        st_deg = 999
+                    if not -45 <= st_deg <= 45 or abs(st_deg) < 0.05:
+                        fail(f'cemetery: {slug}/{pid} has the bad straightening {p.get("straighten")!r}')
                 if st == 'linked':
                     hs_list = p.get('headstones') or []
                     if not hs_list:
@@ -878,6 +885,13 @@ def main():
                     fail(f'place photos: {slug}/{pid} has the bad status {st!r}')
                 if p.get('rotate') not in (None, 0, 90, 180, 270):
                     fail(f'place photos: {slug}/{pid} has the bad rotation {p.get("rotate")!r}')
+                if p.get('straighten') is not None:
+                    try:
+                        st_deg = float(p.get('straighten'))
+                    except (TypeError, ValueError):
+                        st_deg = 999
+                    if not -45 <= st_deg <= 45 or abs(st_deg) < 0.05:
+                        fail(f'place photos: {slug}/{pid} has the bad straightening {p.get("straighten")!r}')
                 if os.path.isdir(photo_repo):
                     for fn in (pid + '.jpg', pid + '-480.jpg'):
                         if not os.path.isfile(os.path.join(photo_repo, 'places', slug, fn)):

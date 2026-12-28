@@ -1,0 +1,39 @@
+# The people linked to the headstones of the cemetery at olchowo
+# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in
+# headstones.yml (1-based, with added entries after those rows); written
+# by pipeline/cemeteries/link_tool.py.
+# A gid already in headstones.yml stays there and is not repeated here.
+# A name is the editor's correction of the displayed name; headstones.yml stays untouched.
+# added: headstone entries the editor added, appended to the rows of headstones.yml in order.
+headstones: {}
+added:
+  - name: "Henke, August"
+    born: "1905"
+    died: "1919"
+  - name: "Henke, Adolf"
+    born: "[1919?]"
+    died: "1919"
+  - name: "Nowak, [?]ardek[?]"
+    born: "19[4?][?]"
+    died: "03.11.194[?]"
+  - name: "Segert, Wilhelm"
+    born: "19.03.1863"
+    died: "21.02.1932"
+    note: "Caption \"Ruhe sanft in deiner Gruft bis dich Gottes Stimme ruft\""
+  - name: "Drewlo, Hugo Otto"
+    born: "12.11.1907"
+    died: "22.05.1931"
+    note: "Caption \"Wie wohl bin ich doch auf gehaben\""
+  - name: "Rentz, Friedrich Wilhelm"
+    born: "1835"
+    died: "1906"
+    note: "Caption \"Rö 8 [W/V?] 10-31\""
+  - name: "Krüger, Albert"
+    born: "05.10.18[2?]6"
+    died: "24.05.1922"
+  - name: "Wolter, Paul Johann"
+    born: "25.06.1905"
+    died: "24.04.1922"
+  - name: "Wolter, Wilhelm"
+    born: "08.08.1905"
+    died: "17.10.1935"

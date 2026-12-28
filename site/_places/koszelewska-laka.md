@@ -39,31 +39,36 @@ Village southwest of Łukom. Founded between 1794 and 1800 as the last village e
 <h2>{{ t.place_cemetery_h2 }}</h2>
 <h3>Koszelewska Łąka Lutheran Cemetery</h3>
 <dl class="source-facts">
-<div><dt>{{ t.cem_graves }}</dt><dd>not counted</dd></div>
+<div><dt>{{ t.cem_graves }}</dt><dd>6</dd></div>
 <div><dt>{{ t.cem_visited }}</dt><dd>2025</dd></div>
 </dl>
 
-<p>The remains of the Evangelical cemetery at Koszelewska Łąka lie in a clearing in the wood beside a road. Gravestones and slabs remain among the trees, many overgrown and weathered.</p>
+<p>The remains of the Evangelical cemetery at Koszelewska Łąka lie in a clearing in the wood beside a road. Gravestones and slabs remain among the trees, many overgrown and weathered. Six graves were found at the site in all.</p>
 
 <div class="cem-photos" id="cem-photos">
 <h3>{{ t.cem_photos_h2 }}</h3>
 <ul class="ph-grid cem-photo-grid">
-<li id="photo-_MG_7170"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7170.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7170-480.jpg" width="1067" height="1600" alt="Gravestone in the Evangelical cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Gravestone in the Evangelical cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7172"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172-480.jpg" width="1067" height="1600" alt="Gravestone of Pauline Schulz in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Gravestone of Pauline Schulz in the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7173"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173-480.jpg" width="1067" height="1600" alt="Flat gravestone slab in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Flat gravestone slab in the cemetery at Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7171"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7171.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7171-480.jpg" width="1067" height="1600" alt="Schulz, Pauline" loading="lazy"></span><span class="ph-tile-cap">Schulz, Pauline</span></a></li>
+<li id="photo-_MG_7172"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172-480.jpg" width="1067" height="1600" alt="Schulz, Pauline" loading="lazy"></span><span class="ph-tile-cap">Schulz, Pauline</span></a></li>
+<li id="photo-_MG_7173"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173-480.jpg" width="1067" height="1600" alt="Filbrich, August" loading="lazy"></span><span class="ph-tile-cap">Filbrich, August</span></a></li>
 <li id="photo-_MG_7175"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7175.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7175-480.jpg" width="1600" height="1067" alt="Cemetery clearing at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Cemetery clearing at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7176"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7176.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7176-480.jpg" width="1600" height="1067" alt="Cemetery clearing at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Cemetery clearing at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7177"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7177.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7177-480.jpg" width="1600" height="1067" alt="Cemetery clearing at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Cemetery clearing at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7178"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178-480.jpg" width="1067" height="1600" alt="Moss-covered gravestone slab at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Moss-covered gravestone slab at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7179"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7179.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7179-480.jpg" width="1067" height="1600" alt="Inscribed edge of a gravestone slab at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Inscribed edge of a gravestone slab at Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7178"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178-480.jpg" width="1600" height="1067" alt="Moss-covered gravestone slab at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Moss-covered gravestone slab at Koszelewska Łąka</span></a></li>
 <li id="photo-_MG_7180"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7180.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7180-480.jpg" width="1600" height="1067" alt="Overgrown gravestone in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Overgrown gravestone in the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7181"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7181.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7181-480.jpg" width="1067" height="1600" alt="Overgrown gravestone in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Overgrown gravestone in the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7182"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182-480.jpg" width="1600" height="1067" alt="White stone in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">White stone in the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7183"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7183.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7183-480.jpg" width="1600" height="1067" alt="Broken white gravestone in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Broken white gravestone in the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7184"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7184.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7184-480.jpg" width="1600" height="1067" alt="Road beside the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Road beside the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7185"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185-480.jpg" width="1600" height="1067" alt="Field and wood beside the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Field and wood beside the cemetery at Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7186"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7186.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7186-480.jpg" width="1600" height="1067" alt="Overgrown gravestone in the wood at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Overgrown gravestone in the wood at Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7182"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182-480.jpg" width="1600" height="1067" alt="White gravestone in the cemetery at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">White gravestone in the cemetery at Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7185"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185-480.jpg" width="1600" height="1067" alt="Cemetery clearing next to the road at Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Cemetery clearing next to the road at Koszelewska Łąka</span></a></li>
 </ul>
+</div>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Schulz, Pauline</td><td><a class="cem-photo-ref" href="#photo-_MG_7171" title="{{ t.cem_photo_link }}">2</a>, <a class="cem-photo-ref" href="#photo-_MG_7172" title="{{ t.cem_photo_link }}">3</a></td><td>1895.06.04</td><td>1922.05.16</td><td>Caption "Ruhe wohle in deiner Gruft bis dich Gottes Stimm[e?] r[uf?]t."</td></tr>
+<tr><td>Filbrich, August</td><td><a class="cem-photo-ref" href="#photo-_MG_7173" title="{{ t.cem_photo_link }}">4</a></td><td>28.08.1850</td><td>18.03.1920</td><td>Caption "Ruhe wohl in deine Gruft."</td></tr>
+</tbody>
+</table>
 </div>
 
 </section>

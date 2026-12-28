@@ -8,37 +8,32 @@
   taken: "2025:05:17 14:33:11"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo"
-  caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"
 - id: "_MG_7236"
   file: "_MG_7236.JPG"
   taken: "2025:05:17 14:33:11"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo"
-  caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"
 - id: "_MG_7237"
   file: "_MG_7237.JPG"
   taken: "2025:05:17 14:33:19"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo"
-  caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"
+  status: linked
+  headstones:
+    - 1
+    - 2
 - id: "_MG_7238"
   file: "_MG_7238.JPG"
   taken: "2025:05:17 14:33:38"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Unlettered stone slab in the cemetery at Olchowo"
-  caption_de: "Unbeschriftete Steinplatte auf dem Friedhof in Olchowo"
+  status: linked
+  headstones:
+    - 3
 - id: "_MG_7239"
   file: "_MG_7239.JPG"
   taken: "2025:05:17 14:43:33"
@@ -46,80 +41,64 @@
   height: 1067
   status: view
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
+  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth"
+  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz"
 - id: "_MG_7240"
   file: "_MG_7240.JPG"
   taken: "2025:05:17 14:43:33"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
 - id: "_MG_7241"
   file: "_MG_7241.JPG"
   taken: "2025:05:17 14:43:48"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
 - id: "_MG_7242"
   file: "_MG_7242.JPG"
   taken: "2025:05:17 14:45:07"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Pediment of a gravestone at Olchowo"
-  caption_de: "Giebel eines Grabsteins in Olchowo"
 - id: "_MG_7243"
   file: "_MG_7243.JPG"
   taken: "2025:05:17 14:45:08"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Pediment of a gravestone at Olchowo"
-  caption_de: "Giebel eines Grabsteins in Olchowo"
 - id: "_MG_7244"
   file: "_MG_7244.JPG"
   taken: "2025:05:17 14:45:13"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Fan-shaped relief on a gravestone at Olchowo"
-  caption_de: "Fächerförmiges Relief an einem Grabstein in Olchowo"
 - id: "_MG_7245"
   file: "_MG_7245.JPG"
   taken: "2025:05:17 14:45:21"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Side post of a gravestone at Olchowo"
-  caption_de: "Seitenpfeiler eines Grabsteins in Olchowo"
 - id: "_MG_7246"
   file: "_MG_7246.JPG"
   taken: "2025:05:17 14:45:25"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Side post of a gravestone at Olchowo"
-  caption_de: "Seitenpfeiler eines Grabsteins in Olchowo"
 - id: "_MG_7247"
   file: "_MG_7247.JPG"
   taken: "2025:05:17 14:45:37"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Face of a gravestone with a fan-shaped pediment at Olchowo"
-  caption_de: "Front eines Grabsteins mit fächerförmigem Giebel in Olchowo"
 - id: "_MG_7248"
   file: "_MG_7248.JPG"
   taken: "2025:05:17 14:46:21"
@@ -134,37 +113,29 @@
   taken: "2025:05:17 14:46:21"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Moss-covered finial of a gravestone at Olchowo"
-  caption_de: "Bemooste Bekrönung eines Grabsteins in Olchowo"
 - id: "_MG_7250"
   file: "_MG_7250.JPG"
   taken: "2025:05:17 14:46:43"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
 - id: "_MG_7251"
   file: "_MG_7251.JPG"
   taken: "2025:05:17 14:46:46"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
 - id: "_MG_7252"
   file: "_MG_7252.JPG"
   taken: "2025:05:17 14:46:49"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo"
-  caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"
 - id: "_MG_7253"
   file: "_MG_7253.JPG"
   taken: "2025:05:17 14:49:00"
@@ -172,44 +143,36 @@
   height: 1067
   status: view
   headstones: []
-  caption_en: "Weathered gravestone in the undergrowth at Olchowo"
-  caption_de: "Verwitterter Grabstein im Unterholz in Olchowo"
+  caption_en: "Gravestone captioned \"Hier ruhe in Gott unsere lieben eltern [?]oss[?] Schwiegereltern[...]"
+  caption_de: "Verwitterter Grabstein im Unterholz"
 - id: "_MG_7254"
   file: "_MG_7254.JPG"
   taken: "2025:05:17 14:49:00"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Weathered gravestone in the undergrowth at Olchowo"
-  caption_de: "Verwitterter Grabstein im Unterholz in Olchowo"
 - id: "_MG_7255"
   file: "_MG_7255.JPG"
   taken: "2025:05:17 14:49:03"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Inscription on a weathered gravestone at Olchowo"
-  caption_de: "Inschrift auf einem verwitterten Grabstein in Olchowo"
 - id: "_MG_7256"
   file: "_MG_7256.JPG"
   taken: "2025:05:17 14:49:03"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Inscription on a weathered gravestone at Olchowo"
-  caption_de: "Inschrift auf einem verwitterten Grabstein in Olchowo"
 - id: "_MG_7257"
   file: "_MG_7257.JPG"
   taken: "2025:05:17 14:49:07"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Weathered gravestone with an octagonal top at Olchowo"
-  caption_de: "Verwitterter Grabstein mit achteckigem Aufsatz in Olchowo"
 - id: "_MG_7258"
   file: "_MG_7258.JPG"
   taken: "2025:05:17 14:49:18"
@@ -224,19 +187,17 @@
   taken: "2025:05:17 14:49:29"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Two gravestones in a clearing at Olchowo"
-  caption_de: "Zwei Grabsteine auf einer Lichtung in Olchowo"
+  status: linked
+  headstones:
+    - 5
 - id: "_MG_7260"
   file: "_MG_7260.JPG"
   taken: "2025:05:17 14:49:29"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Two gravestones in a clearing at Olchowo"
-  caption_de: "Zwei Grabsteine auf einer Lichtung in Olchowo"
+  status: linked
+  headstones:
+    - 4
 - id: "_MG_7261"
   file: "_MG_7261.JPG"
   taken: "2025:05:17 14:49:44"
@@ -260,10 +221,8 @@
   taken: "2025:05:17 14:50:07"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Standing gravestone in a clearing at Olchowo"
-  caption_de: "Stehender Grabstein auf einer Lichtung in Olchowo"
 - id: "_MG_7264"
   file: "_MG_7264.JPG"
   taken: "2025:05:17 14:50:24"
@@ -278,37 +237,31 @@
   taken: "2025:05:17 14:50:24"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Pale gravestone with a finial at Olchowo"
-  caption_de: "Heller Grabstein mit Bekrönung in Olchowo"
 - id: "_MG_7266"
   file: "_MG_7266.JPG"
   taken: "2025:05:17 14:50:41"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a stone cross at Olchowo"
-  caption_de: "Grabstein mit Steinkreuz in Olchowo"
 - id: "_MG_7267"
   file: "_MG_7267.JPG"
   taken: "2025:05:17 14:50:58"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Gravestone of Wilhelm Segert in the cemetery at Olchowo"
-  caption_de: "Grabstein von Wilhelm Segert auf dem Friedhof in Olchowo"
+  status: linked
+  headstones:
+    - 4
 - id: "_MG_7268"
   file: "_MG_7268.JPG"
   taken: "2025:05:17 14:51:26"
   width: 1067
   height: 1600
-  status: view
-  headstones: []
-  caption_en: "Gravestone with an inscription tablet at Olchowo"
-  caption_de: "Grabstein mit Inschriftentafel in Olchowo"
+  status: linked
+  headstones:
+    - 5
 - id: "_MG_7269"
   file: "_MG_7269.JPG"
   taken: "2025:05:17 14:53:00"
@@ -359,10 +312,8 @@
   taken: "2025:05:17 14:54:51"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Fallen gravestone pieces at Olchowo"
-  caption_de: "Umgestürzte Grabsteinteile in Olchowo"
 - id: "_MG_7275"
   file: "_MG_7275.JPG"
   taken: "2025:05:17 14:55:28"
@@ -395,172 +346,140 @@
   taken: "2025:05:17 14:56:11"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Dark gravestone in the undergrowth at Olchowo"
-  caption_de: "Dunkler Grabstein im Unterholz in Olchowo"
 - id: "_MG_7279"
   file: "_MG_7279.JPG"
   taken: "2025:05:17 14:56:41"
   width: 1067
   height: 1600
-  status: view
-  headstones: []
-  caption_en: "Gravestone of Friedrich Wilhelm Rentz in the cemetery at Olchowo"
-  caption_de: "Grabstein von Friedrich Wilhelm Rentz auf dem Friedhof in Olchowo"
+  status: linked
+  headstones:
+    - 6
 - id: "_MG_7280"
   file: "_MG_7280.JPG"
   taken: "2025:05:17 14:56:51"
   width: 1067
   height: 1600
-  status: view
-  headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
+  status: linked
+  headstones:
+    - 6
 - id: "_MG_7281"
   file: "_MG_7281.JPG"
   taken: "2025:05:17 14:56:51"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
 - id: "_MG_7282"
   file: "_MG_7282.JPG"
   taken: "2025:05:17 14:57:08"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
 - id: "_MG_7283"
   file: "_MG_7283.JPG"
   taken: "2025:05:17 14:57:09"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
 - id: "_MG_7284"
   file: "_MG_7284.JPG"
   taken: "2025:05:17 14:57:21"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
 - id: "_MG_7285"
   file: "_MG_7285.JPG"
   taken: "2025:05:17 14:57:21"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Gravestone with a curved pediment at Olchowo"
-  caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"
 - id: "_MG_7286"
   file: "_MG_7286.JPG"
   taken: "2025:05:17 14:59:38"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Rounded gravestone with a carved relief at Olchowo"
-  caption_de: "Runder Grabstein mit eingeschnitztem Relief in Olchowo"
 - id: "_MG_7287"
   file: "_MG_7287.JPG"
   taken: "2025:05:17 14:59:42"
   width: 1067
   height: 1600
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Carved relief on a gravestone at Olchowo"
-  caption_de: "Eingeschnitztes Relief an einem Grabstein in Olchowo"
 - id: "_MG_7288"
   file: "_MG_7288.JPG"
   taken: "2025:05:17 14:59:45"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Carved relief on a gravestone at Olchowo"
-  caption_de: "Eingeschnitztes Relief an einem Grabstein in Olchowo"
+  status: linked
+  headstones:
+    - 7
 - id: "_MG_7289"
   file: "_MG_7289.JPG"
   taken: "2025:05:17 14:59:50"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Rounded gravestone with a carved relief at Olchowo"
-  caption_de: "Runder Grabstein mit eingeschnitztem Relief in Olchowo"
+  status: linked
+  headstones:
+    - 7
 - id: "_MG_7290"
   file: "_MG_7290.JPG"
   taken: "2025:05:17 15:03:28"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7291"
   file: "_MG_7291.JPG"
   taken: "2025:05:17 15:03:31"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7292"
   file: "_MG_7292.JPG"
   taken: "2025:05:17 15:03:46"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7293"
   file: "_MG_7293.JPG"
   taken: "2025:05:17 15:04:11"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7294"
   file: "_MG_7294.JPG"
   taken: "2025:05:17 15:04:26"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7295"
   file: "_MG_7295.JPG"
   taken: "2025:05:17 15:04:29"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
 - id: "_MG_7296"
   file: "_MG_7296.JPG"
   taken: "2025:05:17 15:04:32"
   width: 1600
   height: 1067
-  status: view
-  headstones: []
-  caption_en: "Clearing in the cemetery at Olchowo with fallen branches"
-  caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"
+  status: linked
+  headstones:
+    - 8
+    - 9
 - id: "_MG_7297"
   file: "_MG_7297.JPG"
   taken: "2025:05:17 15:05:06"
@@ -575,19 +494,15 @@
   taken: "2025:05:17 15:05:09"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing among pines at Olchowo with a gravestone"
-  caption_de: "Lichtung zwischen Kiefern in Olchowo mit einem Grabstein"
 - id: "_MG_7299"
   file: "_MG_7299.JPG"
   taken: "2025:05:17 15:05:14"
   width: 1600
   height: 1067
-  status: view
+  status: hidden
   headstones: []
-  caption_en: "Clearing among pines at Olchowo with a gravestone"
-  caption_de: "Lichtung zwischen Kiefern in Olchowo mit einem Grabstein"
 - id: "_MG_7300"
   file: "_MG_7300.JPG"
   taken: "2025:05:17 15:06:46"

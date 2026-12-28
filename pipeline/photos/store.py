@@ -61,6 +61,16 @@ def normalize_rotate(value):
     return deg if deg in (0, 90, 180, 270) else 0
 
 
+def normalize_straighten(value):
+    try:
+        deg = float(value or 0)
+    except (TypeError, ValueError):
+        deg = 0.0
+    if abs(deg) < 0.05 or abs(deg) > 45:
+        return 0.0
+    return round(deg, 2)
+
+
 def load_place_photos(slug):
     p = os.path.join(PLACE_PHOTOS, slug, 'photos.yml')
     if not os.path.isfile(p):
@@ -79,6 +89,7 @@ def dump_place_photos(slug, entries):
         '# captions are the editor\'s and are kept when the script runs again.',
         '# status: unassigned | view (shown on the place page) | hidden (not shown)',
         '# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies',
+        '# straighten: clockwise degrees a crooked photograph is levelled by; absent when straight',
     ]
     if not entries:
         lines.append('[]')
@@ -92,6 +103,9 @@ def dump_place_photos(slug, entries):
         rot = normalize_rotate(e.get('rotate'))
         if rot:
             lines.append(f'  rotate: {rot}')
+        st = normalize_straighten(e.get('straighten'))
+        if st:
+            lines.append(f'  straighten: {st}')
         lines.append(f'  status: {e.get("status", "unassigned")}')
         for k in ('caption_en', 'caption_de'):
             if e.get(k):

@@ -5,16 +5,16 @@ items:
   group: The editor's place photographs (2026-12-28)
   title: 'Track the place photographs kept for the later academic texts'
   kind: task
-  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 166 of 230 distinct shots are shown (168 page entries: the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 64 are hidden. The hidden ones kept for the later academic texts are listed here so their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
+  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 120 of 230 distinct shots are shown (122 page entries: the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 110 are hidden. The hidden ones kept for the later academic texts are listed here so their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
   points:
   - 'Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills IMG_5620 to IMG_5623 (4).'
   - 'Boundary (16): 14 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192, _MG_7195, _MG_7196, _MG_7198, _MG_7200, _MG_7201, _MG_7205, _MG_7206, _MG_7207, _MG_7208, _MG_7210, _MG_7211, _MG_7212, _MG_7213; 11 shown); two near Włodzimirów (_MG_7188, _MG_7189; three shown).'
   - 'Rights holds (4): see t1023-place-photographs-rights.'
-  - 'Other hidden (35): Barn in Łazińsk Pierwszy _MG_7231, _MG_7232, _MG_7234; Czarnybród IMG_5297, IMG_5300, IMG_5301, IMG_5304, IMG_5306, IMG_5308, IMG_5309; Grodziec IMG_5286, IMG_5287, IMG_5292, IMG_5295; Huta Łazińska IMG_5541; Kopojno IMG_5417; Koszelewska Łąka _MG_7171, _MG_7174; Łazińsk Pierwszy IMG_5558; Pyzdry IMG_5392; Road to Łukom IMG_5388, IMG_5389; Stawiszyn IMG_5259, IMG_5262; Wrąbczyn IMG_5575; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411, IMG_5567, IMG_5568.'
+  - 'Other hidden (81): Barn in Łazińsk Pierwszy _MG_7231, _MG_7232, _MG_7234; Czarnybród IMG_5297, IMG_5300, IMG_5301, IMG_5304, IMG_5306, IMG_5308, IMG_5309; Grodziec IMG_5286, IMG_5287, IMG_5292, IMG_5295; Huta Łazińska IMG_5541; Kopojno IMG_5417; Koszelewska Łąka _MG_7170, _MG_7174, _MG_7176, _MG_7177, _MG_7179, _MG_7181, _MG_7183, _MG_7184, _MG_7186; Łazińsk Pierwszy IMG_5558; Olchowo _MG_7235, _MG_7236, _MG_7240, _MG_7241, _MG_7242, _MG_7243, _MG_7244, _MG_7245, _MG_7246, _MG_7247, _MG_7249, _MG_7250, _MG_7251, _MG_7252, _MG_7254, _MG_7255, _MG_7256, _MG_7257, _MG_7263, _MG_7265, _MG_7266, _MG_7274, _MG_7278, _MG_7281, _MG_7282, _MG_7283, _MG_7284, _MG_7285, _MG_7286, _MG_7287, _MG_7290, _MG_7291, _MG_7292, _MG_7293, _MG_7294, _MG_7295, _MG_7298, _MG_7299; Pyzdry IMG_5392; Road to Łukom IMG_5388, IMG_5389; Stawiszyn IMG_5259, IMG_5262; Trąbczyn IMG_5427; Wrąbczyn IMG_5575; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411, IMG_5567, IMG_5568.'
   options: []
   links: []
   nc: ''
-  audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml. Olchowo and Koszelewska Łąka cemetery photographs wait on the editor''s review.'
+  audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml. Olchowo and Koszelewska Łąka are matched, straightened where ruled and rendered.'
 - id: t1023-place-photographs-rights
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the held photographs of the painted wall and the Trąbczyn boards'
@@ -624,6 +624,10 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1025-koszelewska-olchowo-headstones-and-graves
+  title: Apply the Koszelewska Łąka and Olchowo headstones, straighten _MG_7172, and record their grave counts
+  date: '2026-12-28'
+  how: 'The editor matched the headstones in the tool and gave the counts in chat: six graves at Koszelewska Łąka, and 21 graves plus the graves of two children at Olchowo. Applied the names from links.yml (added:), straightened _MG_7172 4.5° clockwise (straighten: 4.5 in photos.yml), wrote the counts into each cemetery account and rebuilt the place pages; the editor''s other tool changes (Olchowo statuses, Trąbczyn IMG_5427 hidden) are included.'
 - id: t1024-heimatkarte-transcription-table
   title: Add the editor's names and house-number table to the Heimatkarte
   date: '2026-12-28'

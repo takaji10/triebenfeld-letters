@@ -7698,3 +7698,17 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
 - **Olchowo and Koszelewska Łąka** cemetery entries (order 11 and 12): the editor still has to review their
   photographs; nothing was changed in them beyond moving them from place photos to the cemetery tool. The
   headstone table is hidden while `headstones.yml` is `[]`; the tool's added entries in `links.yml` make it appear.
+- **Photographs the editor matched on 2026-12-28**: at Koszelewska Łąka the editor added two headstone entries and
+  linked `_MG_7171`/`_MG_7172` and `_MG_7173` to them, turned `_MG_7173` 180° and `_MG_7178` 90°, and ruled that
+  six graves in all were found at the site (account sentence; `graves: "6"`); at Olchowo the editor added nine entries
+  (Henke, August; Henke, Adolf; Nowak; Segert, Wilhelm; Drewlo, Hugo Otto; Rentz, Friedrich Wilhelm; Krüger,
+  Albert; Wolter, Paul Johann; Wolter, Wilhelm), linked eleven photographs, left seventeen views and hid 38, and
+  ruled that 21 graves were counted there plus the graves of two children (`graves: "21, plus the graves of two
+  children"`); the editor also hid `IMG_5427` at Trąbczyn. `_MG_7172` was crooked: a new optional `straighten`
+  field in `photos.yml` (degrees clockwise, up to 45) is applied by `prepare_photos.py` (and the tool's full
+  preview) after `rotate`, keeping the frame and zooming just enough to fill it (`_MG_7172`: 4.5° clockwise,
+  estimated by row-projection of the inscription, checked by eye; original untouched). The `link_tool.py` server
+  keeps the code it was started with: after changing `dump_photos`/`normalize_*`, restart the tool or its next
+  save drops the new field and header line (it did so to the `straighten` comment on `olchowo/photos.yml`).
+  The place pages must be regenerated after the editor's saves; both repositories (site and `triebenfeld-photos`)
+  take the re-rendered copies.

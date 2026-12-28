@@ -78,29 +78,29 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Grodziec` | place `grodziec` | 12 | 8 | 4 | former Lutheran church; the information board `IMG_5285` is shown and its main details are on the place page; 4 hides |
 | `Huta Łazińska` | place `huta-trabczynska` | 2 | 1 | 1 | bog iron house; `IMG_5541` hidden |
 | `Kopoino` | place `kopojno` | 5 | 4 | 1 | the former manor house (ed. 2026-12-28); `IMG_5417` hidden |
-| `Koszelewska Łąka` | cemetery `koszelewska-laka` | 17 | 15 | 2 | cemetery entry; `_MG_7171`, `_MG_7174` hidden; editor to review |
+| `Koszelewska Łąka` | cemetery `koszelewska-laka` | 17 | 8 | 9 | cemetery entry; linked: Pauline Schulz (`_MG_7171`, `_MG_7172`), August Filbrich (`_MG_7173`); `_MG_7172` straightened 4.5° clockwise (ed. 2026-12-28); 5 views; 9 hidden |
 | `Koszuty Windmills` | `_pending` | 4 | 0 | 4 | wooden windmill and stone relief; no Koszuty place page yet |
 | `Ląd` | place `lad` | 5 | 5 | 0 | abbey church interior, vault, epitaph, monument, organ |
 | `North of Wrąbczyn` | place `wrabczyn` (2), place `kolonia-wrabczyn` (1) | 3 | 2 | 1 | `IMG_5574` shown at Wrąbczyn, `IMG_5575` hidden; `IMG_5576` on Kolonia Wrąbczyn (ed. 2026-12-28) |
-| `Olchowo cemetery` | cemetery `olchowo` | 66 | 66 | 0 | cemetery entry; headstones of Henke, Segert, Rentz and others; editor to add names |
+| `Olchowo cemetery` | cemetery `olchowo` | 66 | 28 | 38 | cemetery entry; 9 added headstones (Henke, August and Adolf; Nowak; Segert, Wilhelm; Drewlo, Hugo Otto; Rentz, Friedrich Wilhelm; Krüger, Albert; Wolter, Paul Johann and Wilhelm), 11 linked photographs, 17 views, 38 hidden |
 | `extra: Heimatkarte & list (on Olchowo)` | place `olchowo` | 2 | 2 | 0 | `IMG_5564` names list and the cleaned map scan |
 | `extra: Heimatkarte & list (on Mały Las)` | place `ludwigslust` | 2 | 2 | 0 | the same two photographs on the Mały Las page |
 | `Pyzdry` | place `pyzdry` | 5 | 3 | 2 | brick tower windmill; `IMG_5392` hidden, `IMG_5395` painted wall held |
 | `Road to Łukom from Studzianka` | place `studzianka` | 4 | 2 | 2 | forest road; `IMG_5388`, `IMG_5389` hidden |
 | `Stawiszyn` | place `stawiszyn` | 5 | 3 | 2 | former Lutheran church; `IMG_5259`, `IMG_5262` hidden |
-| `Trąbczyn` | place `trabczyn` | 7 | 4 | 3 | church exterior, interior and 2015 memorial stone; 2015 plaque and two history boards held |
+| `Trąbczyn` | place `trabczyn` | 7 | 3 | 4 | church exterior, interior and 2015 memorial stone; 2015 plaque and two history boards held; `IMG_5427` hidden (ed. 2026-12-28) |
 | `Trąbczyn corner mounds near Studzianka` | place `studzianka` | 25 | 11 | 14 | boundary photographs; captions now name the border wall and corner-mound spots |
 | `Trąbczyn corner mounds near Włodzimirów` | place `wlodzimirow` | 5 | 3 | 2 | corner-mound views, soil with glass slag; `_MG_7188`, `_MG_7189` hidden |
 | `Wrąbczynkowskie Holendry` | cemetery `wrabczynkowskie-holendry` | 1 | 1 | 0 | `IMG_4033.JPG`: Rudolf Celmer's headstone, headstone row 5 (`I3246`) |
 | `Zagórów` | place `zagorowo` | 20 | 10 | 10 | Lutheran church exterior and interior, the 1892 Erdmann tablet, the 1992 and 2019 plaques (transcribed in their captions); 8 duplicates and 2 duplicate interiors hidden; `IMG_5564`/`IMG_5565` removed to Olchowo and Mały Las |
 | `Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 8 | 7 | 1 | sandy ploughed fields, barns, free-range chickens by the roadside (`IMG_5562`); `IMG_5558` hidden |
 | `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field |
-| **Total** | | **230 distinct** | **168 entries (166 distinct)** | **64** | 78 place entries + 90 cemetery entries shown |
+| **Total** | | **230 distinct** | **122 entries (120 distinct)** | **110** | 77 place entries + 45 cemetery entries shown |
 
 ## 4. Not shown now: tracking and the later texts
 
 Every prepared photograph is in the tool whether shown or not; the `hidden`
-status is reversible by the editor there. The 64 hidden shots:
+status is reversible by the editor there. The 110 hidden shots:
 
 - **`_pending` (9)**: `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221`
   (5); `Koszuty Windmills` `IMG_5620`-`IMG_5623` (4). To-do
@@ -115,16 +115,25 @@ status is reversible by the editor there. The 64 hidden shots:
   (modern history boards). To-do `t1023-place-photographs-rights`. (The
   Grodziec board, the 1992 and 2019 plaques at Zagórów and the Heimatkarte
   with its list were released and placed at the editor's word, 2026-12-28.)
-- **Other hidden (35)**: repeats, alternative shots and non-subject pictures:
+- **Other hidden (81)**: repeats, alternative shots, non-subject pictures and
+  the editor's hides of 2026-12-28:
   `Barn in Łazińsk Pierwszy` `_MG_7231`, `_MG_7232`, `_MG_7234`;
   `Czarnybród` `IMG_5297`, `IMG_5300`, `IMG_5301`, `IMG_5304`, `IMG_5306`,
   `IMG_5308`, `IMG_5309`; `Grodziec` `IMG_5286`, `IMG_5287`, `IMG_5292`,
   `IMG_5295`; `Huta Łazińska` `IMG_5541`; `Kopojno` `IMG_5417` (cat);
-  `Koszelewska Łąka` `_MG_7171`, `_MG_7174`; `Łazińsk Pierwszy` `IMG_5558`;
-  `Pyzdry` `IMG_5392`; `Road to Łukom` `IMG_5388`, `IMG_5389`;
-  `Stawiszyn` `IMG_5259`, `IMG_5262`; `Wrąbczyn` `IMG_5575`; `Zagórów`
-  `IMG_5402`-`IMG_5405`, `IMG_5407`, `IMG_5408`, `IMG_5410`, `IMG_5411`,
-  `IMG_5567`, `IMG_5568`.
+  `Koszelewska Łąka` `_MG_7170`, `_MG_7174`, `_MG_7176`, `_MG_7177`,
+  `_MG_7179`, `_MG_7181`, `_MG_7183`, `_MG_7184`, `_MG_7186`; `Łazińsk
+  Pierwszy` `IMG_5558`; `Olchowo` `_MG_7235`, `_MG_7236`, `_MG_7240`,
+  `_MG_7241`, `_MG_7242`, `_MG_7243`, `_MG_7244`, `_MG_7245`, `_MG_7246`,
+  `_MG_7247`, `_MG_7249`, `_MG_7250`, `_MG_7251`,
+  `_MG_7252`, `_MG_7254`, `_MG_7255`, `_MG_7256`, `_MG_7257`, `_MG_7263`,
+  `_MG_7265`, `_MG_7266`, `_MG_7274`, `_MG_7278`, `_MG_7281`, `_MG_7282`,
+  `_MG_7283`, `_MG_7284`, `_MG_7285`, `_MG_7286`, `_MG_7287`, `_MG_7290`,
+  `_MG_7291`, `_MG_7292`, `_MG_7293`, `_MG_7294`, `_MG_7295`, `_MG_7298`,
+  `_MG_7299`; `Pyzdry` `IMG_5392`; `Road to Łukom` `IMG_5388`, `IMG_5389`;
+  `Stawiszyn` `IMG_5259`, `IMG_5262`; `Trąbczyn` `IMG_5427`; `Wrąbczyn`
+  `IMG_5575`; `Zagórów` `IMG_5402`-`IMG_5405`, `IMG_5407`, `IMG_5408`,
+  `IMG_5410`, `IMG_5411`, `IMG_5567`, `IMG_5568`.
 
 ## 5. The tool, the pages and the corrections of 2026-12-28
 

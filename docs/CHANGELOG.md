@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: Headstones of Koszelewska Łąka and Olchowo; their grave counts
+
+The editor matched the cemetery photographs in the headstone tool. At Koszelewska Łąka two headstones are added (`cemeteries/koszelewska-laka/links.yml`, `added:`): Pauline Schulz (1895-1922), photographed in `_MG_7171` and `_MG_7172`, and August Filbrich (1850-1920), photographed in `_MG_7173` (turned 180°); five general views are shown and nine photographs hidden. `_MG_7172` was crooked: at the editor's word it is straightened 4.5° clockwise (`straighten` in `photos.yml`, applied by `pipeline/cemeteries/prepare_photos.py`, the frame zoomed to fill). The editor's account of the cemetery now records that six graves in all were found at the site; `graves: "6"`. At Olchowo nine headstones are added (Henke, August; Henke, Adolf; Nowak, [?]ardek[?]; Segert, Wilhelm; Drewlo, Hugo Otto; Rentz, Friedrich Wilhelm; Krüger, Albert; Wolter, Paul Johann; Wolter, Wilhelm), with eleven linked photographs, seventeen views and 38 hidden; the account records that 21 graves were counted at the site, plus the graves of two children (`graves: "21, plus the graves of two children"`). The editor's hide of `IMG_5427` at Trąbczyn is included. Rebuilt the place pages and `triebenfeld-photos`; `verify_site.py` passes.
+
 ## 2026-12-28: The Heimatkarte names table
 
 The editor supplied the table of names and map numbers on the hand-drawn Heimatkarte of Olchowo and Mały Las: 61 numbers, 1 to 61. It is kept as `reference/photos/heimatkarte_names.yml` and rendered on the Olchowo and Mały Las (`ludwigslust`) place pages in both languages beside the map photographs, as a two-column table (`pipeline/places/place_pages.py`); `verify_site.py` checks that both pages carry it. Map number 57 has no name on the editor's list, and 40 and 58 are marked unreadable ("?"). To-do `t1024-heimatkarte-transcription-table`, closed.

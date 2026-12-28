@@ -39,31 +39,36 @@ Village southwest of Łukom. Founded between 1794 and 1800 as the last village e
 <h2>{{ t.place_cemetery_h2 }}</h2>
 <h3>Lutherischer Friedhof in Koszelewska Łąka</h3>
 <dl class="source-facts">
-<div><dt>{{ t.cem_graves }}</dt><dd>not counted</dd></div>
+<div><dt>{{ t.cem_graves }}</dt><dd>6</dd></div>
 <div><dt>{{ t.cem_visited }}</dt><dd>2025</dd></div>
 </dl>
 
-<p>Die Überreste des evangelischen Friedhofs in Koszelewska Łąka liegen auf einer Lichtung im Wald an einer Straße. Zwischen den Bäumen stehen Grabsteine und Platten, viele überwachsen und verwittert.</p>
+<p>Die Überreste des evangelischen Friedhofs in Koszelewska Łąka liegen auf einer Lichtung im Wald an einer Straße. Zwischen den Bäumen stehen Grabsteine und Platten, viele überwachsen und verwittert. Am Ort wurden insgesamt sechs Gräber gefunden.</p>
 
 <div class="cem-photos" id="cem-photos">
 <h3>{{ t.cem_photos_h2 }}</h3>
 <ul class="ph-grid cem-photo-grid">
-<li id="photo-_MG_7170"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7170.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7170-480.jpg" width="1067" height="1600" alt="Grabstein auf dem evangelischen Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Grabstein auf dem evangelischen Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7172"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172-480.jpg" width="1067" height="1600" alt="Grabstein der Pauline Schulz auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Grabstein der Pauline Schulz auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7173"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173-480.jpg" width="1067" height="1600" alt="Liegende Grabplatte auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Liegende Grabplatte auf dem Friedhof in Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7171"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7171.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7171-480.jpg" width="1067" height="1600" alt="Schulz, Pauline" loading="lazy"></span><span class="ph-tile-cap">Schulz, Pauline</span></a></li>
+<li id="photo-_MG_7172"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7172-480.jpg" width="1067" height="1600" alt="Schulz, Pauline" loading="lazy"></span><span class="ph-tile-cap">Schulz, Pauline</span></a></li>
+<li id="photo-_MG_7173"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7173-480.jpg" width="1067" height="1600" alt="Filbrich, August" loading="lazy"></span><span class="ph-tile-cap">Filbrich, August</span></a></li>
 <li id="photo-_MG_7175"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7175.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7175-480.jpg" width="1600" height="1067" alt="Lichtung auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Lichtung auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7176"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7176.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7176-480.jpg" width="1600" height="1067" alt="Lichtung auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Lichtung auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7177"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7177.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7177-480.jpg" width="1600" height="1067" alt="Lichtung auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Lichtung auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7178"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178-480.jpg" width="1067" height="1600" alt="Bemooste Grabplatte in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Bemooste Grabplatte in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7179"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7179.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7179-480.jpg" width="1067" height="1600" alt="Beschriftete Kante einer Grabplatte in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Beschriftete Kante einer Grabplatte in Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7178"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7178-480.jpg" width="1600" height="1067" alt="Bemooste Grabplatte in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Bemooste Grabplatte in Koszelewska Łąka</span></a></li>
 <li id="photo-_MG_7180"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7180.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7180-480.jpg" width="1600" height="1067" alt="Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7181"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7181.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7181-480.jpg" width="1067" height="1600" alt="Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7182"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182-480.jpg" width="1600" height="1067" alt="Weißer Stein auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Weißer Stein auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7183"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7183.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7183-480.jpg" width="1600" height="1067" alt="Zerbrochener weißer Grabstein auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Zerbrochener weißer Grabstein auf dem Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7184"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7184.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7184-480.jpg" width="1600" height="1067" alt="Straße am Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Straße am Friedhof in Koszelewska Łąka</span></a></li>
+<li id="photo-_MG_7182"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7182-480.jpg" width="1600" height="1067" alt="Weißer Grabstein auf dem Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Weißer Grabstein auf dem Friedhof in Koszelewska Łąka</span></a></li>
 <li id="photo-_MG_7185"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7185-480.jpg" width="1600" height="1067" alt="Feld und Wald am Friedhof in Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Feld und Wald am Friedhof in Koszelewska Łąka</span></a></li>
-<li id="photo-_MG_7186"><a href="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7186.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/koszelewska-laka/_MG_7186-480.jpg" width="1600" height="1067" alt="Überwachsener Grabstein im Wald bei Koszelewska Łąka" loading="lazy"></span><span class="ph-tile-cap">Überwachsener Grabstein im Wald bei Koszelewska Łąka</span></a></li>
 </ul>
+</div>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Schulz, Pauline</td><td><a class="cem-photo-ref" href="#photo-_MG_7171" title="{{ t.cem_photo_link }}">2</a>, <a class="cem-photo-ref" href="#photo-_MG_7172" title="{{ t.cem_photo_link }}">3</a></td><td>1895.06.04</td><td>1922.05.16</td><td>Caption "Ruhe wohle in deiner Gruft bis dich Gottes Stimm[e?] r[uf?]t."</td></tr>
+<tr><td>Filbrich, August</td><td><a class="cem-photo-ref" href="#photo-_MG_7173" title="{{ t.cem_photo_link }}">4</a></td><td>28.08.1850</td><td>18.03.1920</td><td>Caption "Ruhe wohl in deine Gruft."</td></tr>
+</tbody>
+</table>
 </div>
 
 </section>
