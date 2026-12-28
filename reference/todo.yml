@@ -5,7 +5,7 @@ items:
   group: The editor's place photographs (2026-12-28)
   title: 'Track the place photographs kept for the later academic texts'
   kind: task
-  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 124 of 230 distinct shots are shown (126 page entries: the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 106 are hidden. The hidden ones kept for the later academic texts are listed here so their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
+  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 124 of 230 distinct shots are shown (126 page entries: the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 106 are hidden. The four photographs released on 2026-12-28 (the painted wall at Pyzdry and the 2015 plaque and two history boards at Trąbczyn) are shown, transcribed and translated; the hidden ones kept for the later academic texts are listed here so their use can be tracked. The tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
   points:
   - 'Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills IMG_5620 to IMG_5623 (4).'
   - 'Boundary (16): 14 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192, _MG_7195, _MG_7196, _MG_7198, _MG_7200, _MG_7201, _MG_7205, _MG_7206, _MG_7207, _MG_7208, _MG_7210, _MG_7211, _MG_7212, _MG_7213; 11 shown); two near Włodzimirów (_MG_7188, _MG_7189; three shown).'
@@ -117,21 +117,6 @@ items:
   options: []
   links: []
   nc: The eras
-  audit_note: ''
-- id: t017-supply-the-remaining-geheimes
-  group: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
-  title: Supply the remaining Geheimes Staatsarchiv files
-  kind: task
-  text: Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list remains. The
-    last of them was I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's compensation for the confiscation,
-    which you will supply later; its era is to be confirmed when it comes). Your scans of both are in
-    your folders, with no transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.
-  options: []
-  links:
-  - type: unit
-    slug: ihagrrep7cnr1414
-    label: Nr. 1414 (already in)
-  nc: ''
   audit_note: ''
 - id: t018-read-the-site-s
   group: The site as a whole
@@ -604,6 +589,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t017-supply-the-remaining-geheimes
+  title: Supply the remaining Geheimes Staatsarchiv files
+  date: '2026-12-28'
+  answer: Both files were added
+  note: 'I. HA GR, Rep. 7 C, Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13 and are translated in the edition; no file of the Hohenlohe list remains. Closed 2026-12-28.'
 - id: t1026-trabczyn-inscriptions-english-tabs
   title: Translate the Trąbczyn plaque and boards into English and show the inscriptions with language tabs
   date: '2026-12-28'

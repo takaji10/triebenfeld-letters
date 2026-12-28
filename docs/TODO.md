@@ -6,17 +6,19 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 4 decision, 4 task, 15 claude, 8 waiting.
+30 open: 4 decision, 3 task, 15 claude, 8 waiting.
 
 ## The editor's place photographs (2026-12-28)
 
 - [ ] **Track the place photographs kept for the later academic texts** (`t1021-place-photographs-tracking`, task). The editor's own photographs of the area were prepared on 2026-12-28
       (docs/PLACE_PHOTOS_PLAN.md) and the editor then curated them in the tool. 124 of
       230 distinct shots are shown (126 page entries: the Heimatkarte and its names list
-      each stand on both Olchowo and Mały Las), and 106 are hidden. The hidden ones kept
-      for the later academic texts are listed here so their use can be tracked; the tool
-      at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate,
-      caption or promote any of them.
+      each stand on both Olchowo and Mały Las), and 106 are hidden. The four photographs
+      released on 2026-12-28 (the painted wall at Pyzdry and the 2015 plaque and two
+      history boards at Trąbczyn) are shown, transcribed and translated; the hidden ones
+      kept for the later academic texts are listed here so their use can be tracked. The
+      tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you
+      rotate, caption or promote any of them.
       - Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills IMG_5620 to IMG_5623 (4).
       - Boundary (16): 14 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192, _MG_7195, _MG_7196, _MG_7198, _MG_7200, _MG_7201, _MG_7205, _MG_7206, _MG_7207, _MG_7208, _MG_7210, _MG_7211, _MG_7212, _MG_7213; 11 shown); two near Włodzimirów (_MG_7188, _MG_7189; three shown).
       - Other hidden (81): Barn in Łazińsk Pierwszy _MG_7231, _MG_7232, _MG_7234; Czarnybród IMG_5297, IMG_5300, IMG_5301, IMG_5304, IMG_5306, IMG_5308, IMG_5309; Grodziec IMG_5286, IMG_5287, IMG_5292, IMG_5295; Huta Łazińska IMG_5541; Kopojno IMG_5417; Koszelewska Łąka _MG_7170, _MG_7174, _MG_7176, _MG_7177, _MG_7179, _MG_7181, _MG_7183, _MG_7184, _MG_7186; Łazińsk Pierwszy IMG_5558; Olchowo _MG_7235, _MG_7236, _MG_7240, _MG_7241, _MG_7242, _MG_7243, _MG_7244, _MG_7245, _MG_7246, _MG_7247, _MG_7249, _MG_7250, _MG_7251, _MG_7252, _MG_7254, _MG_7255, _MG_7256, _MG_7257, _MG_7263, _MG_7265, _MG_7266, _MG_7274, _MG_7278, _MG_7281, _MG_7282, _MG_7283, _MG_7284, _MG_7285, _MG_7286, _MG_7287, _MG_7290, _MG_7291, _MG_7292, _MG_7293, _MG_7294, _MG_7295, _MG_7298, _MG_7299; Pyzdry IMG_5392; Road to Łukom IMG_5388, IMG_5389; Stawiszyn IMG_5259, IMG_5262; Trąbczyn IMG_5427; Wrąbczyn IMG_5575; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411, IMG_5567, IMG_5568.
@@ -122,15 +124,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       has only a short introduction brought up to the facts. Nothing is needed from you
       until the transcriptions are in.
       Full discussion: NEEDS_CONFIRMATION, "The eras".
-
-## The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv
-
-- [ ] **Supply the remaining Geheimes Staatsarchiv files** (`t017-supply-the-remaining-geheimes`, task). Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list
-      remains. The last of them was I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's
-      compensation for the confiscation, which you will supply later; its era is to be
-      confirmed when it comes). Your scans of both are in your folders, with no
-      transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.
-      Concerns: [Nr. 1414 (already in)](/sources/ihagrrep7cnr1414/)
 
 ## The site as a whole
 

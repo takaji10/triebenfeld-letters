@@ -8,9 +8,10 @@ groups:
     text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md)
       and the editor then curated them in the tool. 124 of 230 distinct shots are shown (126 page entries:
       the Heimatkarte and its names list each stand on both Olchowo and Mały Las), and 106 are hidden.
-      The hidden ones kept for the later academic texts are listed here so their use can be tracked; the
-      tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote
-      any of them.'
+      The four photographs released on 2026-12-28 (the painted wall at Pyzdry and the 2015 plaque and
+      two history boards at Trąbczyn) are shown, transcribed and translated; the hidden ones kept for
+      the later academic texts are listed here so their use can be tracked. The tool at http://127.0.0.1:4180/
+      shows every prepared photograph and lets you rotate, caption or promote any of them.'
     points:
     - 'Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills
       IMG_5620 to IMG_5623 (4).'
@@ -34,7 +35,7 @@ groups:
       and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml. Olchowo and
       Koszelewska Łąka are matched, straightened where ruled and rendered.
     editor_note: ''
-    h: a160e59e
+    h: 137d407a
 - name: The site as a visitor meets it (2026-12-24)
   items:
   - id: t1017-site-experience-trial
@@ -241,24 +242,6 @@ groups:
     note: ''
     editor_note: ''
     h: da5224ba
-- name: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
-  items:
-  - id: t017-supply-the-remaining-geheimes
-    title: Supply the remaining Geheimes Staatsarchiv files
-    kind: task
-    text: Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list remains.
-      The last of them was I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's compensation for the confiscation,
-      which you will supply later; its era is to be confirmed when it comes). Your scans of both are in
-      your folders, with no transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.
-    points: []
-    options: []
-    links:
-    - label: Nr. 1414 (already in)
-      href: /sources/ihagrrep7cnr1414/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 8bdc8c40
 - name: The site as a whole
   items:
   - id: t018-read-the-site-s
@@ -673,7 +656,7 @@ groups:
 counts:
   question: 0
   decision: 4
-  task: 4
+  task: 3
   claude: 15
   waiting: 8
-total: 31
+total: 30
