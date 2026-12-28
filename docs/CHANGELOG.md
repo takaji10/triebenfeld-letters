@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: Rights cleared: the Pyzdry wall and the Trąbczyn plaque and boards shown and transcribed
+
+At the editor's word the last four held photographs are released and shown (`status: view`): the painted street wall at Pyzdry (`IMG_5395`) and, at Trąbczyn, the 2015 memorial plaque (`PXL_20230408_091436573`) and the two history boards (`PXL_20230408_091803132` "Kalendarium 1240-2015"; `PXL_20230408_091809250` "Trąbczyn i jego dziedzice"). The plaque and both boards are transcribed in full in their captions, Polish as printed, in both languages (read from the full-size originals); the wall's caption describes the mural, which carries no written text. To-do `t1023-place-photographs-rights` closed; the hidden photographs now number 106.
+
 ## 2026-12-28: Headstones of Koszelewska Łąka and Olchowo; their grave counts
 
 The editor matched the cemetery photographs in the headstone tool. At Koszelewska Łąka two headstones are added (`cemeteries/koszelewska-laka/links.yml`, `added:`): Pauline Schulz (1895-1922), photographed in `_MG_7171` and `_MG_7172`, and August Filbrich (1850-1920), photographed in `_MG_7173` (turned 180°); five general views are shown and nine photographs hidden. `_MG_7172` was crooked: at the editor's word it is straightened 4.5° clockwise (`straighten` in `photos.yml`, applied by `pipeline/cemeteries/prepare_photos.py`, the frame zoomed to fill). The editor's account of the cemetery now records that six graves in all were found at the site; `graves: "6"`. At Olchowo nine headstones are added (Henke, August; Henke, Adolf; Nowak, [?]ardek[?]; Segert, Wilhelm; Drewlo, Hugo Otto; Rentz, Friedrich Wilhelm; Krüger, Albert; Wolter, Paul Johann; Wolter, Wilhelm), with eleven linked photographs, seventeen views and 38 hidden; the account records that 21 graves were counted at the site, plus the graves of two children (`graves: "21, plus the graves of two children"`). The editor's hide of `IMG_5427` at Trąbczyn is included. Rebuilt the place pages and `triebenfeld-photos`; `verify_site.py` passes.

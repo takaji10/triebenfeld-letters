@@ -7712,3 +7712,10 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
   save drops the new field and header line (it did so to the `straighten` comment on `olchowo/photos.yml`).
   The place pages must be regenerated after the editor's saves; both repositories (site and `triebenfeld-photos`)
   take the re-rendered copies.
+- **Rights cleared, inscriptions transcribed (2026-12-28)**: the painted street wall at Pyzdry (`IMG_5395`),
+  the 2015 memorial plaque (`PXL_20230408_091436573`) and the two history boards at Trąbczyn
+  (`PXL_20230408_091803132` "Kalendarium 1240-2015", `PXL_20230408_091809250` "Trąbczyn i jego dziedzice") are
+  shown (`status: view`). The three inscriptions are transcribed in full in both captions, Polish as printed
+  (bullet entries joined by " • "), read from the 3072 x 4080 originals in
+  `J:\Documents\Archive\Genealogy\References\Photos\Trąbczyn` with crops; the mural at Pyzdry carries no written
+  text and its caption describes the picture. Captions of the two boards are about 2,900 characters each.

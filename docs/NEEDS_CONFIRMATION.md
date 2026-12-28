@@ -2712,15 +2712,18 @@ Thirteen saved files, imported 2026-12-13. Open:
   the account of Koszelewska Łąka records the six graves found at the site and
   the account of Olchowo the 21 graves counted there plus the graves of two
   children. The account is Claude's from the photographs and the gazetteer.
-- **Rights holds**: four photographs remain hidden: the painted wall at
-  Pyzdry and the 2015 plaque and two history boards at Trąbczyn. The Grodziec
-  information board, the 1992 and 2019 plaques at Zagórów and the
-  `Heimatkarte von Olchowo + Mały Las` with its names list were released and
-  placed at the editor's word, 2026-12-28. To-do
-  `t1023-place-photographs-rights`; plan `docs/PLACE_PHOTOS_PLAN.md`.
+- **Rights holds (settled 2026-12-28)**: the four photographs were released and
+  are shown: the painted wall at Pyzdry (`IMG_5395`), and the 2015 plaque and
+  two history boards at Trąbczyn (`PXL_20230408_091436573`,
+  `...091803132`, `...091809250`), the plaque and boards transcribed in their
+  captions. The Grodziec information board, the 1992 and 2019 plaques at
+  Zagórów and the `Heimatkarte von Olchowo + Mały Las` with its names list
+  were released and placed at the editor's word, 2026-12-28. To-do
+  `t1023-place-photographs-rights`, closed; plan `docs/PLACE_PHOTOS_PLAN.md`.
 - **Captions**: the editor corrected the English captions on 2026-12-28 and
-  Claude matched the German. The 1992, 1892 and 2019 plaques at Zagórów carry
-  their transcriptions in the captions (`IMG_5570`, `IMG_5571`, `IMG_5573`).
+  Claude matched the German. The 1992, 1892 and 2019 plaques at Zagórów
+  (`IMG_5570`, `IMG_5571`, `IMG_5573`), the 2015 plaque and the two history
+  boards at Trąbczyn carry their transcriptions in the captions.
 - **Heimatkarte transcription table (settled 2026-12-28)**: the editor supplied
   the table of names and map numbers of the hand-drawn 1990s map; it is in
   `reference/photos/heimatkarte_names.yml`, rendered on both the Olchowo and
@@ -2728,7 +2731,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   `verify_site.py` (to-do `t1024-heimatkarte-transcription-table`, closed). The
   editor's table leaves map number 57 without a name and marks 40 and 58
   unreadable ("?").
-- **Unused photographs**: 64 of the 230 distinct shots are hidden (168 page
-  entries shown, as the map and names list stand on two pages each); listed
-  in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
+- **Unused photographs**: 106 of the 230 distinct shots are hidden (124 distinct
+  shown in 126 page entries, as the map and names list stand on two pages
+  each); listed in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
   `t1021-place-photographs-tracking`.

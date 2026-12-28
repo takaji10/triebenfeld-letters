@@ -3,6 +3,7 @@
 # captions are the editor's and are kept when the script runs again.
 # status: unassigned | view (shown on the place page) | hidden (not shown)
 # rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+# straighten: clockwise degrees a crooked photograph is levelled by; absent when straight
 - id: "IMG_5391"
   file: "IMG_5391.CR2"
   taken: "2023:04:07 14:10:21"
@@ -40,4 +41,6 @@
   taken: "2023:04:07 14:19:03"
   width: 1600
   height: 1067
-  status: hidden
+  status: view
+  caption_en: "Painted street wall in Pyzdry: a mural of the medieval town, with its church, the castle tower, town walls and gate, and painted figures, among them a cannon, a horseman and townspeople."
+  caption_de: "Bemalte Straßenwand in Pyzdry: ein Wandbild der mittelalterlichen Stadt mit Kirche, Burgturm, Stadtmauer und Tor sowie dargestellten Personen, darunter eine Kanone, ein Reiter und Bürger."

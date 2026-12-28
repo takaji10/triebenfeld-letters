@@ -85,22 +85,22 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Olchowo cemetery` | cemetery `olchowo` | 66 | 28 | 38 | cemetery entry; 9 added headstones (Henke, August and Adolf; Nowak; Segert, Wilhelm; Drewlo, Hugo Otto; Rentz, Friedrich Wilhelm; Krüger, Albert; Wolter, Paul Johann and Wilhelm), 11 linked photographs, 17 views, 38 hidden |
 | `extra: Heimatkarte & list (on Olchowo)` | place `olchowo` | 2 | 2 | 0 | `IMG_5564` names list and the cleaned map scan |
 | `extra: Heimatkarte & list (on Mały Las)` | place `ludwigslust` | 2 | 2 | 0 | the same two photographs on the Mały Las page |
-| `Pyzdry` | place `pyzdry` | 5 | 3 | 2 | brick tower windmill; `IMG_5392` hidden, `IMG_5395` painted wall held |
+| `Pyzdry` | place `pyzdry` | 5 | 4 | 1 | brick tower windmill; `IMG_5392` hidden; `IMG_5395` painted street wall shown (ed. 2026-12-28), described in its caption |
 | `Road to Łukom from Studzianka` | place `studzianka` | 4 | 2 | 2 | forest road; `IMG_5388`, `IMG_5389` hidden |
 | `Stawiszyn` | place `stawiszyn` | 5 | 3 | 2 | former Lutheran church; `IMG_5259`, `IMG_5262` hidden |
-| `Trąbczyn` | place `trabczyn` | 7 | 3 | 4 | church exterior, interior and 2015 memorial stone; 2015 plaque and two history boards held; `IMG_5427` hidden (ed. 2026-12-28) |
+| `Trąbczyn` | place `trabczyn` | 7 | 6 | 1 | church exterior, interior and 2015 memorial stone; the 2015 plaque (`PXL_20230408_091436573`) and two history boards (`...091803132`, `...091809250`) shown and transcribed in their captions (ed. 2026-12-28); `IMG_5427` hidden (ed. 2026-12-28) |
 | `Trąbczyn corner mounds near Studzianka` | place `studzianka` | 25 | 11 | 14 | boundary photographs; captions now name the border wall and corner-mound spots |
 | `Trąbczyn corner mounds near Włodzimirów` | place `wlodzimirow` | 5 | 3 | 2 | corner-mound views, soil with glass slag; `_MG_7188`, `_MG_7189` hidden |
 | `Wrąbczynkowskie Holendry` | cemetery `wrabczynkowskie-holendry` | 1 | 1 | 0 | `IMG_4033.JPG`: Rudolf Celmer's headstone, headstone row 5 (`I3246`) |
 | `Zagórów` | place `zagorowo` | 20 | 10 | 10 | Lutheran church exterior and interior, the 1892 Erdmann tablet, the 1992 and 2019 plaques (transcribed in their captions); 8 duplicates and 2 duplicate interiors hidden; `IMG_5564`/`IMG_5565` removed to Olchowo and Mały Las |
 | `Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 8 | 7 | 1 | sandy ploughed fields, barns, free-range chickens by the roadside (`IMG_5562`); `IMG_5558` hidden |
 | `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field |
-| **Total** | | **230 distinct** | **122 entries (120 distinct)** | **110** | 77 place entries + 45 cemetery entries shown |
+| **Total** | | **230 distinct** | **126 entries (124 distinct)** | **106** | 81 place entries + 45 cemetery entries shown |
 
 ## 4. Not shown now: tracking and the later texts
 
 Every prepared photograph is in the tool whether shown or not; the `hidden`
-status is reversible by the editor there. The 110 hidden shots:
+status is reversible by the editor there. The 106 hidden shots:
 
 - **`_pending` (9)**: `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221`
   (5); `Koszuty Windmills` `IMG_5620`-`IMG_5623` (4). To-do
@@ -110,11 +110,6 @@ status is reversible by the editor there. The 110 hidden shots:
   `_MG_7205`, `_MG_7206`, `_MG_7207`, `_MG_7208`, `_MG_7210`, `_MG_7211`,
   `_MG_7212`, `_MG_7213`; 11 shown); near Włodzimirów, `_MG_7188`, `_MG_7189`
   (3 shown). Kept for the boundary text/walk.
-- **Rights holds (4)**: `Pyzdry` `IMG_5395` (painted street wall); `Trąbczyn`
-  `PXL_20230408_091436573` (2015 plaque), `...091803132` and `...091809250`
-  (modern history boards). To-do `t1023-place-photographs-rights`. (The
-  Grodziec board, the 1992 and 2019 plaques at Zagórów and the Heimatkarte
-  with its list were released and placed at the editor's word, 2026-12-28.)
 - **Other hidden (81)**: repeats, alternative shots, non-subject pictures and
   the editor's hides of 2026-12-28:
   `Barn in Łazińsk Pierwszy` `_MG_7231`, `_MG_7232`, `_MG_7234`;
@@ -164,16 +159,23 @@ status is reversible by the editor there. The 110 hidden shots:
   plaques transcribed in full in their captions).
 - `IMG_5576` moved to the Kolonia Wrąbczyn place page; `IMG_5564` and the
   cleaned map scan placed on both Olchowo and Mały Las (`ludwigslust`).
+- **Rights cleared 2026-12-28**: the painted street wall at Pyzdry (`IMG_5395`), the
+  2015 memorial plaque (`PXL_20230408_091436573`) and the two modern history boards at
+  Trąbczyn (`PXL_20230408_091803132` "Kalendarium 1240-2015"; `PXL_20230408_091809250`
+  "Trąbczyn i jego dziedzice") were released by the editor and are shown. The plaque and
+  both boards are transcribed in full in their captions in the Polish text as printed
+  (read from the full-size originals on J:; the entries of the calendar separated by "•");
+  the painted wall carries no written text and its caption describes the mural. To-do
+  `t1023-place-photographs-rights` closed.
 - `verify_site.py` checks both languages, picture files, captions and hidden
   photographs staying off.
 
 ## 6. Waiting on the editor
 
-1. **Olchowo and Koszelewska Łąka cemeteries**: the sections exist and the
-   photographs are in the headstone tool; the editor will review them and add
-   the names. The accounts are Claude's from the photographs and the gazetteer;
-   the grave counts are "not counted".
-2. **Rights (4)**: to-do `t1023-place-photographs-rights`.
+1. **Olchowo and Koszelewska Łąka cemeteries** (done 2026-12-28): the headstones
+   are added and the grave counts recorded; nothing waits.
+2. **Rights** (settled 2026-12-28): the four held photographs were released, shown
+   and the three inscriptions transcribed; nothing waits.
 3. **Heimatkarte transcription table** (done 2026-12-28): the editor's table
    of the names and map numbers is in `reference/photos/heimatkarte_names.yml`,
    rendered on both place pages; to-do `t1024-heimatkarte-transcription-table`,
