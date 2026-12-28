@@ -917,6 +917,34 @@ def main():
                                 fail(f'place photos: {base}/{slug}/ carries the hidden photograph {p.get("id")}')
         print(f'  {n_place_photos} place photographs shown')
 
+    # The names and map numbers of the Heimatkarte of Olchowo and Mały Las
+    # (reference/photos/heimatkarte_names.yml): on both place pages in both
+    # languages, with every name the editor transcribed.
+    hk_path = os.path.join(ROOT, 'reference', 'photos', 'heimatkarte_names.yml')
+    if os.path.isfile(hk_path):
+        import yaml
+        with io.open(hk_path, encoding='utf-8') as f:
+            hk = yaml.safe_load(f) or {}
+        print('checking the Heimatkarte names table...')
+        n_hk = 0
+        for slug in hk.get('places') or []:
+            for base in ('places', os.path.join('de', 'orte')):
+                page = os.path.join(SITE, base, slug, 'index.html')
+                if not os.path.isfile(page):
+                    fail(f'Heimatkarte names: no page {base}/{slug}/')
+                    continue
+                with io.open(page, encoding='utf-8') as f:
+                    built = html.unescape(f.read())
+                if 'id="heimatkarte-names"' not in built:
+                    fail(f'Heimatkarte names: {base}/{slug}/ has no names table')
+                    continue
+                for row in hk.get('rows') or []:
+                    for cell in row:
+                        if cell and str(cell) != '?' and str(cell) not in built:
+                            fail(f'Heimatkarte names: {base}/{slug}/ does not carry {cell}')
+                n_hk += 1
+        print(f'  {n_hk} place pages carry the Heimatkarte names table')
+
     # The maps in the edition (docs/MAPS_SITE_PLAN.md): every map with
     # in_project: true has its viewer page in both languages and carries its
     # tiles' address and its labels; every label's crop is in the site; the

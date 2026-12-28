@@ -2719,9 +2719,13 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **Captions**: the editor corrected the English captions on 2026-12-28 and
   Claude matched the German. The 1992, 1892 and 2019 plaques at Zagórów carry
   their transcriptions in the captions (`IMG_5570`, `IMG_5571`, `IMG_5573`).
-- **Heimatkarte transcription table**: the editor has offered a table of the
-  names and house numbers of the hand-drawn 1990s map; to-do
-  `t1024-heimatkarte-transcription-table`.
+- **Heimatkarte transcription table (settled 2026-12-28)**: the editor supplied
+  the table of names and map numbers of the hand-drawn 1990s map; it is in
+  `reference/photos/heimatkarte_names.yml`, rendered on both the Olchowo and
+  Mały Las place pages beside the map photographs and checked by
+  `verify_site.py` (to-do `t1024-heimatkarte-transcription-table`, closed). The
+  editor's table leaves map number 57 without a name and marks 40 and 58
+  unreadable ("?").
 - **Unused photographs**: 64 of the 230 distinct shots are hidden (168 page
   entries shown, as the map and names list stand on two pages each); listed
   in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do

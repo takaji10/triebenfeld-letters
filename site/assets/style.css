@@ -1348,6 +1348,10 @@ body[data-related="off"] .lit-related { display: none; }
 .place-photos { margin: 1.6rem 0 0; }
 .place-photos .ph-grid { margin-top: .8rem; max-width: 62rem; }
 .place-photo-grid li:target a { border-color: var(--accent); }
+.place-heimatkarte { margin: 1.6rem 0 0; }
+.heimatkarte-wrap { max-width: 62rem; }
+.heimatkarte-table th:nth-child(1), .heimatkarte-table th:nth-child(3),
+.heimatkarte-table td:nth-child(1), .heimatkarte-table td:nth-child(3) { min-width: 0; width: 6rem; }
 .cem-photo-ref { font-family: var(--mono); font-size: .85em; text-decoration: none; }
 .cem-gid.cem-person { font-family: var(--sans); font-size: .7em; }
 

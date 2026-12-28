@@ -290,6 +290,39 @@ def place_photo_lines(slug, lang):
     return L
 
 
+def heimatkarte_lines(slug, lang):
+    """The names and map numbers of the hand-drawn Heimatkarte of Olchowo and
+    Mały Las (reference/photos/heimatkarte_names.yml), on the place pages of
+    both places (docs/PLACE_PHOTOS_PLAN.md)."""
+    path = os.path.join(ROOT, 'reference', 'photos', 'heimatkarte_names.yml')
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding='utf-8') as f:
+        data = yaml.safe_load(f) or {}
+    if slug not in (data.get('places') or []):
+        return []
+    de = lang == 'de'
+    title = data.get('title_de' if de else 'title_en') or ''
+    intro = data.get('intro_de' if de else 'intro_en') or ''
+    cols = data.get('columns_de' if de else 'columns_en') or ['Map number', 'Name']
+    L = ['<section class="place-heimatkarte" id="heimatkarte-names">',
+         f'<h2>{html.escape(title, quote=False)}</h2>']
+    if intro:
+        for para in [x.strip() for x in intro.strip().split('\n\n') if x.strip()]:
+            L += ['<p>' + html.escape(para, quote=False) + '</p>', '']
+    L += ['<div class="cem-table-wrap heimatkarte-wrap">',
+          '<table class="cem-table heimatkarte-table">',
+          '<thead><tr>' + ''.join(f'<th>{html.escape(c, quote=False)}</th>'
+                                  for c in (cols + cols)) + '</tr></thead>',
+          '<tbody>']
+    for row in data.get('rows') or []:
+        cells = list(row) + ['', '', '', '']
+        L.append('<tr>' + ''.join(
+            f'<td>{html.escape(str(cells[i]), quote=False)}</td>' for i in range(4)) + '</tr>')
+    L += ['</tbody>', '</table>', '</div>', '</section>', '']
+    return L
+
+
 def cemetery_lines(slug, g, lang):
     """The cemetery section of a place's page: the survey's, or what the gazetteer entry itself tells
     (cemetery_en / cemetery_de, a cemetery outside the survey)."""
@@ -474,6 +507,7 @@ def main():
                     body += ['<p>' + html.escape(para, quote=False) + '</p>', '']
                 body += ['</div>', '</section>', '']
             body += place_photo_lines(slug, lang)
+            body += heimatkarte_lines(slug, lang)
             body += cemetery_lines(slug, gaz_entry(slug), lang)
             # the documents that name the place (section 8: every page
             # carries them, the authored pages included)
@@ -648,6 +682,7 @@ def main():
             # the place's cemetery of the editor's survey, if it has one: a section of this page
             # (the editor, 2026-12-16), not a page of its own
             body += place_photo_lines(slug, lang)
+            body += heimatkarte_lines(slug, lang)
             body += cemetery_lines(slug, g, lang)
             # the documents that name the place
             # the maps that show the place, above the documents

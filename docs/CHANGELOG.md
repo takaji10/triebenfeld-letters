@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: The Heimatkarte names table
+
+The editor supplied the table of names and map numbers on the hand-drawn Heimatkarte of Olchowo and Mały Las: 61 numbers, 1 to 61. It is kept as `reference/photos/heimatkarte_names.yml` and rendered on the Olchowo and Mały Las (`ludwigslust`) place pages in both languages beside the map photographs, as a two-column table (`pipeline/places/place_pages.py`); `verify_site.py` checks that both pages carry it. Map number 57 has no name on the editor's list, and 40 and 58 are marked unreadable ("?"). To-do `t1024-heimatkarte-transcription-table`, closed.
+
 ## 2026-12-28: Place photographs: the editor's corrections, Grodziec and the Heimatkarte
 
 The editor's English caption edits are matched in the German, and the captions carry the corrections of 2026-12-28: bog iron (Raseneisenerz) for the bog iron buildings at Czarnybród, Huta Łazińska and the barn `_MG_7230`/`_MG_7233`; the former Lutheran church at Grodziec, Stawiszyn and Zagórów; the former manor house at Kopojno; highly sandy soil at Łazińsk Pierwszy and `_MG_7204`; free-range chickens at `IMG_5562`. The Grodziec place page is authored now (`places/grodziec/place.yml`) with the main details of the information board `IMG_5285`. `IMG_5576` moved to Kolonia Wrąbczyn; `IMG_5564` and the cleaned scan of the `Heimatkarte Olchowo & Mały Las` (replacing `IMG_5565`) stand on both Olchowo and Mały Las (`ludwigslust`). The 1992, 1892 and 2019 plaques at Zagórów (`IMG_5570`, `IMG_5571`, `IMG_5573`) are transcribed in their captions. The photograph tool's left column and the photo tiles were fitted to long ids and portrait pictures. Plan and tracking: `docs/PLACE_PHOTOS_PLAN.md`; to-dos `t1021`, `t1023`, `t1024`.

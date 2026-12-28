@@ -34,21 +34,6 @@ items:
     label: Trąbczyn
   nc: ''
   audit_note: 'The held files are listed in docs/PLACE_PHOTOS_PLAN.md, section 4.'
-- id: t1024-heimatkarte-transcription-table
-  group: The editor's place photographs (2026-12-28)
-  title: 'Add the editor''s names and house-number table to the Heimatkarte'
-  kind: waiting
-  text: 'The editor has offered a table with the transcriptions of the names and house numbers on the hand-drawn 1990s Heimatkarte of Olchowo and Mały Las (the names list IMG_5564 and the cleaned map scan, both on the two place pages). When the table is supplied, add it to the pages for Olchowo and Mały Las beside the map photographs.'
-  options: []
-  links:
-  - type: place
-    slug: olchowo
-    label: Olchowo
-  - type: place
-    slug: ludwigslust
-    label: Mały Las
-  nc: ''
-  audit_note: ''
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'
@@ -639,6 +624,10 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1024-heimatkarte-transcription-table
+  title: Add the editor's names and house-number table to the Heimatkarte
+  date: '2026-12-28'
+  how: 'The editor supplied the table of names and map numbers on 2026-12-28. It is in reference/photos/heimatkarte_names.yml and rendered on the Olchowo and Mały Las place pages beside the map photographs; map number 57 has no name on the list, 40 and 58 are unreadable.'
 - id: t1022-olchowo-koszelewska-cemetery-survey
   title: Add Olchowo and Koszelewska Łąka cemeteries to the survey and the headstone tool
   date: '2026-12-28'

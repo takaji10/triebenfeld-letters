@@ -165,6 +165,8 @@ status is reversible by the editor there. The 64 hidden shots:
    the names. The accounts are Claude's from the photographs and the gazetteer;
    the grave counts are "not counted".
 2. **Rights (4)**: to-do `t1023-place-photographs-rights`.
-3. **Heimatkarte transcription table**: the editor has offered a table of the
-   names and house numbers; to-do `t1024-heimatkarte-transcription-table`.
+3. **Heimatkarte transcription table** (done 2026-12-28): the editor's table
+   of the names and map numbers is in `reference/photos/heimatkarte_names.yml`,
+   rendered on both place pages; to-do `t1024-heimatkarte-transcription-table`,
+   closed.
 4. **Unused photographs**: to-do `t1021-place-photographs-tracking`.

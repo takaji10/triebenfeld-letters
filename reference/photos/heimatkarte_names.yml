@@ -1,0 +1,53 @@
+# The names and map numbers on the hand-drawn Heimatkarte of Olchowo and
+# Mały Las (the 1990s map by former residents; the names list is IMG_5564,
+# the cleaned map scan stands on both place pages). The table follows the
+# editor's transcription of 2026-12-28 (to-do t1024). The numbers are those
+# assigned on the map, not the official house numbers; a blank cell is a
+# number without a name on the list, and "?" a name the editor could not read.
+title_en: "Names and map numbers on the Heimatkarte of Olchowo and Mały Las"
+title_de: "Namen und Kartennummern auf der Heimatkarte von Olchowo und Mały Las"
+intro_en: >-
+  The numbers are those assigned on the hand-drawn map of the 1990s; they are
+  not the official house numbers. The list follows the names list beside the
+  map; a blank cell is a number without a name on the list, and "?" a name
+  that could not be read.
+intro_de: >-
+  Die Nummern sind die auf der handgezeichneten Karte der 1990er Jahre
+  vergebenen; sie sind nicht die amtlichen Hausnummern. Die Liste folgt der
+  Namensliste neben der Karte; eine leere Zelle ist eine Nummer ohne Namen auf
+  der Liste, und „?“ ein Name, der nicht gelesen werden konnte.
+columns_en: ["Map number", "Name"]
+columns_de: ["Kartennummer", "Name"]
+places: [olchowo, ludwigslust]
+rows:
+  - [1, "Dahlke", 32, "Rentz, Karl"]
+  - [2, "Neumann, Karl", 33, "Kuck, Tadeusz"]
+  - [3, "Henke", 34, "Gliege"]
+  - [4, "Jahnke", 35, "Zeidler"]
+  - [5, "Schütz, Friedrich u. Meißner", 36, "Wolfer & Rentz, Hugo"]
+  - [6, "Kramer", 37, "Heilmann & Siewert"]
+  - [7, "Henke", 38, "Kannwischer"]
+  - [8, "Hohm", 39, "Bielefeld/Bienefeld"]
+  - [9, "Krüger, August", 40, "?"]
+  - [10, "Poschitzki, Wilhelm", 41, "School"]
+  - [11, "Radens, Rudolf", 42, "Schulz, Max"]
+  - [12, "Radens, Wilhelm", 43, "Kierzek"]
+  - [13, "Rentz, Gustav (Vater)", 44, "Hannebauer & Krüger, Albert"]
+  - [14, "Lück & Krüger", 45, "Schlender"]
+  - [15, "Meißner", 46, "Kitzmann, Paul"]
+  - [16, "Rentz, Gustav (Son)", 47, "Wegner, Ferdinand"]
+  - [17, "Münch", 48, "Wegner, Reinhold"]
+  - [18, "Arndt", 49, "Pahl & Bobel"]
+  - [19, "Müller", 50, "Pahl"]
+  - [20, "Wegner", 51, "Hellmann"]
+  - [21, "Poschitzki, Friedrich", 52, "Schlender & Poschitzki, Rudolf"]
+  - [22, "Specht, Karl", 53, "Kehler"]
+  - [23, "Kuck, Adolf", 54, "Herzog"]
+  - [24, "Jahns", 55, "Rentz, Paul"]
+  - [25, "Poschitzki, Hermann", 56, "Wegner, Rudolf"]
+  - [26, "Poschitzki & Witzke", 57, ""]
+  - [27, "Abramowski", 58, "?"]
+  - [28, "Lechelt", 59, "Segert"]
+  - [29, "Heider & Poschitzki", 60, "Kramer"]
+  - [30, "Krüger, Ferdinand", 61, "Bienefeld"]
+  - [31, "Rentz, Ewald", "", ""]

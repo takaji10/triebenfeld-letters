@@ -55,24 +55,6 @@ groups:
     note: The held files are listed in docs/PLACE_PHOTOS_PLAN.md, section 4.
     editor_note: ''
     h: 468a4684
-  - id: t1024-heimatkarte-transcription-table
-    title: Add the editor's names and house-number table to the Heimatkarte
-    kind: waiting
-    text: The editor has offered a table with the transcriptions of the names and house numbers on the
-      hand-drawn 1990s Heimatkarte of Olchowo and Mały Las (the names list IMG_5564 and the cleaned map
-      scan, both on the two place pages). When the table is supplied, add it to the pages for Olchowo
-      and Mały Las beside the map photographs.
-    points: []
-    options: []
-    links:
-    - label: Olchowo
-      href: /places/olchowo/
-    - label: Mały Las
-      href: /places/ludwigslust/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 231b3c23
 - name: The site as a visitor meets it (2026-12-24)
   items:
   - id: t1017-site-experience-trial
@@ -713,5 +695,5 @@ counts:
   decision: 5
   task: 4
   claude: 15
-  waiting: 9
-total: 33
+  waiting: 8
+total: 32

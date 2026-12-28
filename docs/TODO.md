@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 5 decision, 4 task, 15 claude, 9 waiting.
+32 open: 5 decision, 4 task, 15 claude, 8 waiting.
 
 ## The editor's place photographs (2026-12-28)
 
@@ -30,12 +30,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       off.
       Options: Use all four / Keep all four off the site / Use the Trąbczyn plaque and boards, keep the painted wall off / Something else
       Concerns: [Pyzdry](/places/pyzdry/), [Trąbczyn](/places/trabczyn/)
-
-- [ ] **Add the editor's names and house-number table to the Heimatkarte** (`t1024-heimatkarte-transcription-table`, waiting). The editor has offered a table with the transcriptions of the names and house numbers on
-      the hand-drawn 1990s Heimatkarte of Olchowo and Mały Las (the names list IMG_5564
-      and the cleaned map scan, both on the two place pages). When the table is
-      supplied, add it to the pages for Olchowo and Mały Las beside the map photographs.
-      Concerns: [Olchowo](/places/olchowo/), [Mały Las](/places/ludwigslust/)
 
 ## The site as a visitor meets it (2026-12-24)
 
