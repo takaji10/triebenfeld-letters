@@ -1345,6 +1345,9 @@ body[data-related="off"] .lit-related { display: none; }
 .cem-photos { margin: 1.6rem 0 0; }
 .cem-photos .ph-grid { margin-top: .8rem; max-width: 62rem; }
 .cem-photo-grid li:target a { border-color: var(--accent); }
+.place-photos { margin: 1.6rem 0 0; }
+.place-photos .ph-grid { margin-top: .8rem; max-width: 62rem; }
+.place-photo-grid li:target a { border-color: var(--accent); }
 .cem-photo-ref { font-family: var(--mono); font-size: .85em; text-decoration: none; }
 .cem-gid.cem-person { font-family: var(--sans); font-size: .7em; }
 

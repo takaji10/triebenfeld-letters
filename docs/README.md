@@ -38,6 +38,8 @@ were true when they were written.
 | [ADDING_A_MAP.md](ADDING_A_MAP.md) | The checklist for bringing one map in: what the editor does, what Claude runs, the traps found on the first map (Łukom 1766). |
 | [SITE_EXPERIENCE_PLAN.md](SITE_EXPERIENCE_PLAN.md) | How a newcomer meets the site (2026-12-24): the journey, the look, the editor's photographs, and a trial of three pages. Planned, not built. |
 | [PHOTOGRAPHS_PLAN.md](PHOTOGRAPHS_PLAN.md) | The archival photographs as a new type of source (2026-12-27): the first two units, 53/968/0/-/246 and -/249; straightening and cropping, captions from the backs, inscriptions, the site section, and which model does what. Planned, not built. |
+| [CEMETERY_PHOTOS_PLAN.md](CEMETERY_PHOTOS_PLAN.md) | The cemetery survey photographs (2026-12-27): the 241 pictures of eight surveyed cemeteries, their levels, linking tool and place-page galleries. Built. |
+| [PLACE_PHOTOS_PLAN.md](PLACE_PHOTOS_PLAN.md) | The editor's own photographs of places (2026-12-28): the 230 shots from `J:/.../References/Photos`, exclusions, levels, place-page galleries, the extended tool, what is shown or held, and tracking for the unused pictures. Built. |
 | [MISSING_SOURCES.md](MISSING_SOURCES.md) | The running list of sources the edition cites and does not yet hold, for the editor to bring in; the gazetteer's part made by `pipeline/gazetteer/gazetteer.py --missing`. |
 | [CHANGELOG.md](CHANGELOG.md) | What changed and why, in order. |
 

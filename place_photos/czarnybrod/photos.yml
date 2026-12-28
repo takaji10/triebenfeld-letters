@@ -1,0 +1,129 @@
+# The editor's photographs of czarnybrod (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5297"
+  file: "IMG_5297.CR2"
+  taken: "2023:04:07 12:03:13"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5298"
+  file: "IMG_5298.CR2"
+  taken: "2023:04:07 12:03:15"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Stone house with a thatched roof at Czarnybród"
+  caption_de: "Steinhaus mit Reetdach in Czarnybród"
+- id: "IMG_5299"
+  file: "IMG_5299.CR2"
+  taken: "2023:04:07 12:03:21"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Gable wall of a stone house at Czarnybród"
+  caption_de: "Giebelwand eines Steinhauses in Czarnybród"
+- id: "IMG_5300"
+  file: "IMG_5300.CR2"
+  taken: "2023:04:07 12:03:34"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Stone house at Czarnybród"
+  caption_de: "Steinhaus in Czarnybród"
+- id: "IMG_5301"
+  file: "IMG_5301.CR2"
+  taken: "2023:04:07 12:06:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Stone houses beside a ploughed field at Czarnybród"
+  caption_de: "Steinhäuser an einem gepflügten Feld in Czarnybród"
+- id: "IMG_5302"
+  file: "IMG_5302.CR2"
+  taken: "2023:04:07 12:06:43"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Stone house beside a ploughed field at Czarnybród"
+  caption_de: "Steinhaus an einem gepflügten Feld in Czarnybród"
+- id: "IMG_5303"
+  file: "IMG_5303.CR2"
+  taken: "2023:04:07 12:15:16"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Roof timbers inside a ruined stone house at Czarnybród"
+  caption_de: "Dachbalken in einem verfallenen Steinhaus in Czarnybród"
+- id: "IMG_5304"
+  file: "IMG_5304.CR2"
+  taken: "2023:04:07 12:16:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ruined plastered house at Czarnybród"
+  caption_de: "Verfallenes verputztes Haus in Czarnybród"
+- id: "IMG_5305"
+  file: "IMG_5305.CR2"
+  taken: "2023:04:07 12:17:09"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Close view of a cracked wall at Czarnybród"
+  caption_de: "Nahaufnahme einer rissigen Wand in Czarnybród"
+- id: "IMG_5306"
+  file: "IMG_5306.CR2"
+  taken: "2023:04:07 12:17:17"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Cracked plaster on a stone wall at Czarnybród"
+  caption_de: "Rissiger Putz auf einer Steinwand in Czarnybród"
+- id: "IMG_5307"
+  file: "IMG_5307.CR2"
+  taken: "2023:04:07 12:17:48"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Stone and brick house in a field at Czarnybród"
+  caption_de: "Stein- und Ziegelhaus auf einem Feld in Czarnybród"
+- id: "IMG_5308"
+  file: "IMG_5308.CR2"
+  taken: "2023:04:07 12:17:54"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5309"
+  file: "IMG_5309.CR2"
+  taken: "2023:04:07 12:18:10"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Gable of a stone and brick house at Czarnybród"
+  caption_de: "Giebel eines Stein- und Ziegelhauses in Czarnybród"
+- id: "IMG_5310"
+  file: "IMG_5310.CR2"
+  taken: "2023:04:07 12:18:27"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Bricked-up window in a stone wall at Czarnybród"
+  caption_de: "Zugemauertes Fenster in einer Steinwand in Czarnybród"
+- id: "IMG_5311"
+  file: "IMG_5311.CR2"
+  taken: "2023:04:07 12:19:24"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Stone on the grass at Czarnybród"
+  caption_de: "Stein im Gras in Czarnybród"
+- id: "IMG_5312"
+  file: "IMG_5312.CR2"
+  taken: "2023:04:07 12:20:01"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooden gable above a stone wall at Czarnybród"
+  caption_de: "Holzgiebel über einer Steinwand in Czarnybród"

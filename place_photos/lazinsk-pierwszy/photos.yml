@@ -1,0 +1,105 @@
+# The editor's photographs of lazinsk-pierwszy (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5555"
+  file: "IMG_5555.CR2"
+  taken: "2023:04:08 11:48:53"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ploughed field at Łazińsk Pierwszy"
+  caption_de: "Gepflügtes Feld in Łazińsk Pierwszy"
+- id: "IMG_5556"
+  file: "IMG_5556.CR2"
+  taken: "2023:04:08 11:50:27"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooden barn with a metal roof at Łazińsk Pierwszy"
+  caption_de: "Holzscheune mit Blechdach in Łazińsk Pierwszy"
+- id: "IMG_5558"
+  file: "IMG_5558.CR2"
+  taken: "2023:04:08 11:52:04"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Old barn at Łazińsk Pierwszy"
+  caption_de: "Alte Scheune in Łazińsk Pierwszy"
+- id: "IMG_5559"
+  file: "IMG_5559.CR2"
+  taken: "2023:04:08 11:52:22"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooden gable of an old barn at Łazińsk Pierwszy"
+  caption_de: "Holzgiebel einer alten Scheune in Łazińsk Pierwszy"
+- id: "IMG_5560"
+  file: "IMG_5560.CR2"
+  taken: "2023:04:08 11:52:33"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Field beside a pine wood at Łazińsk Pierwszy"
+  caption_de: "Feld an einem Kiefernwald in Łazińsk Pierwszy"
+- id: "IMG_5561"
+  file: "IMG_5561.CR2"
+  taken: "2023:04:08 11:52:40"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ploughed field at the edge of the wood at Łazińsk Pierwszy"
+  caption_de: "Gepflügtes Feld am Waldrand in Łazińsk Pierwszy"
+- id: "IMG_5562"
+  file: "IMG_5562.CR2"
+  taken: "2023:04:08 11:53:21"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Pine wood at Łazińsk Pierwszy"
+  caption_de: "Kiefernwald in Łazińsk Pierwszy"
+- id: "IMG_5563"
+  file: "IMG_5563.CR2"
+  taken: "2023:04:08 11:53:25"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Old wooden barn at Łazińsk Pierwszy"
+  caption_de: "Alte Holzscheune in Łazińsk Pierwszy"
+- id: "_MG_7230"
+  file: "_MG_7230.JPG"
+  taken: "2025:05:17 13:50:02"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooden barn at Łazińsk Pierwszy"
+  caption_de: "Holzscheune in Łazińsk Pierwszy"
+- id: "_MG_7231"
+  file: "_MG_7231.JPG"
+  taken: "2025:05:17 13:50:07"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7232"
+  file: "_MG_7232.JPG"
+  taken: "2025:05:17 13:50:19"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Gable of the wooden barn at Łazińsk Pierwszy"
+  caption_de: "Giebel der Holzscheune in Łazińsk Pierwszy"
+- id: "_MG_7233"
+  file: "_MG_7233.JPG"
+  taken: "2025:05:17 13:50:51"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooden barn at Łazińsk Pierwszy, seen from the side"
+  caption_de: "Holzscheune in Łazińsk Pierwszy, von der Seite"
+- id: "_MG_7234"
+  file: "_MG_7234.JPG"
+  taken: "2025:05:17 13:50:58"
+  width: 1600
+  height: 1067
+  status: hidden

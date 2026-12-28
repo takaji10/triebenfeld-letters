@@ -1,0 +1,79 @@
+# The editor's own photographs (docs/PLACE_PHOTOS_PLAN.md), begun 2026-12-28.
+# Read by pipeline/photos/prepare_photos.py and pipeline/cemeteries/link_tool.py.
+# The originals on J: are only read; nothing is moved, changed or deleted there.
+# Each folder maps to either the cemetery section of a place page (cemetery:)
+# or to the Photographs section of a place page (place:). `_pending` is a
+# holding group for photographs kept for later academic texts: its copies are
+# prepared and the tool shows them, but no site page renders them.
+source_dir: "J:/Documents/Archive/Genealogy/References/Photos"
+folders:
+  "Barn in Łazińsk Pierwszy":
+    target: place
+    slug: lazinsk-pierwszy
+  "Czarnybród":
+    target: place
+    slug: czarnybrod
+  "Ditch in forest along new Kalisz road":
+    target: place
+    slug: _pending
+  "Grodziec":
+    target: place
+    slug: grodziec
+  "Huta Łazińska":
+    target: place
+    slug: huta-trabczynska
+  "Kopoino":
+    target: place
+    slug: kopojno
+  "Koszelewska Łąka":
+    target: place
+    slug: koszelewska-laka
+  "Koszuty Windmills":
+    target: place
+    slug: _pending
+  "Ląd":
+    target: place
+    slug: lad
+  "North of Wrąbczyn":
+    target: place
+    slug: wrabczyn
+  "Olchowo cemetery":
+    target: place
+    slug: olchowo
+  "Pyzdry":
+    target: place
+    slug: pyzdry
+  "Road to Łukom from Studzianka":
+    target: place
+    slug: studzianka
+  "Stawiszyn":
+    target: place
+    slug: stawiszyn
+  "Trąbczyn":
+    target: place
+    slug: trabczyn
+  "Trąbczyn corner mounds near Studzianka":
+    target: place
+    slug: studzianka
+  "Trąbczyn corner mounds near Włodzimirów":
+    target: place
+    slug: wlodzimirow
+  "Wrąbczynkowskie Holendry":
+    target: cemetery
+    slug: wrabczynkowskie-holendry
+  "Zagórów":
+    target: place
+    slug: zagorowo
+  "Łazińsk Pierwszy":
+    target: place
+    slug: lazinsk-pierwszy
+  "Łazińsk Pierwszy cemetery":
+    target: cemetery
+    slug: lazinsk-pierwszy
+skipped:
+  - folder: "Fengler & Flatt"
+    reason: excluded by the editor (2026-12-28)
+  - folder: "Photos"
+    reason: "excluded by the editor (2026-12-28): the Lightroom catalogue and previews"
+  - folder: "Velyka Gluscha, Volhynia"
+    reason: excluded by the editor (2026-12-28)

@@ -1,0 +1,43 @@
+# The editor's photographs of kopojno (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5413"
+  file: "IMG_5413.CR2"
+  taken: "2023:04:08 09:26:07"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ruined estate building at Kopojno"
+  caption_de: "Verfallenes Gutgebäude in Kopojno"
+- id: "IMG_5414"
+  file: "IMG_5414.CR2"
+  taken: "2023:04:08 09:26:45"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Portico of a ruined building at Kopojno"
+  caption_de: "Portikus eines verfallenen Gebäudes in Kopojno"
+- id: "IMG_5415"
+  file: "IMG_5415.CR2"
+  taken: "2023:04:08 09:26:54"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Large ruined estate building at Kopojno"
+  caption_de: "Großes verfallenes Gutgebäude in Kopojno"
+- id: "IMG_5416"
+  file: "IMG_5416.CR2"
+  taken: "2023:04:08 09:29:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ruined building at Kopojno"
+  caption_de: "Verfallenes Gebäude in Kopojno"
+- id: "IMG_5417"
+  file: "IMG_5417.CR2"
+  taken: "2023:04:08 09:31:17"
+  width: 1600
+  height: 1067
+  status: hidden

@@ -2701,3 +2701,23 @@ Thirteen saved files, imported 2026-12-13. Open:
   edition follows the catalogue.
 - **The rest of part 9** is unread. The archive's name index lists Prusimski
   for this part; this letter is the one place found so far.
+
+## The editor's place photographs (2026-12-28)
+
+- **Olchowo and Koszelewska Łąka cemeteries**: their photographs are on the
+  place pages, but neither cemetery is in the survey of ten (no account, grave
+  count or headstone table). Whether to add them is to-do
+  `t1022-olchowo-koszelewska-cemetery-survey`.
+- **Rights holds**: nine photographs wait on the editor's decision: the
+  Grodziec information board; the painted wall at Pyzdry; the 2015 plaque and
+  two history boards at Trąbczyn; and at Zagórów the hand-drawn `Heimatkarte
+  von Olchowo + Mały Las`, its names list, and the 1992 and 2019 memorial
+  plaques. To-do `t1023-place-photographs-rights`; plan
+  `docs/PLACE_PHOTOS_PLAN.md`.
+- **Captions**: the first-pass English and German captions are Claude's
+  reading of the visible picture and the folder name; the editor corrects them
+  in the tool. Names on the Olchowo and Koszelewska stones are captions only,
+  not headstone-table readings.
+- **Unused photographs**: 56 of the 230 shots are hidden; the ones kept for the
+  later texts are listed in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
+  `t1021-place-photographs-tracking`.

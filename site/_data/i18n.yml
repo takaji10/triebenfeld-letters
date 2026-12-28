@@ -582,6 +582,8 @@ en:
   cem_view_caption: "View of the cemetery"
   cem_sources_h2: Sources
   cem_read: Read about this cemetery
+  place_photos_h2: Photographs
+  place_photo_caption: Photograph
   place_source_link: Original source (Wayback Machine)
   place_source_show: Show the text
   place_hint_en: "English translation by Claude."
@@ -1187,6 +1189,8 @@ de:
   cem_view_caption: "Ansicht des Friedhofs"
   cem_sources_h2: Quellen
   cem_read: Mehr über diesen Friedhof
+  place_photos_h2: Fotografien
+  place_photo_caption: Fotografie
   place_source_link: Originalquelle (Wayback Machine)
   place_source_show: Den Text zeigen
   place_hint_en: "Englische Übersetzung von Claude."

@@ -37,6 +37,14 @@ Village south of Michalinów Oleśnicki. Named after Count Włodzimierz Miączy�
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-_MG_7187"><a href="{{ site.photos_base }}/places/wlodzimirow/_MG_7187.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wlodzimirow/_MG_7187-480.jpg" width="1600" height="1067" alt="Field and trees near Włodzimirów" loading="lazy"></span><span class="ph-tile-cap">Field and trees near Włodzimirów</span></a></li>
+<li id="photo-_MG_7191"><a href="{{ site.photos_base }}/places/wlodzimirow/_MG_7191.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wlodzimirow/_MG_7191-480.jpg" width="1600" height="1067" alt="Track beside a wood near Włodzimirów" loading="lazy"></span><span class="ph-tile-cap">Track beside a wood near Włodzimirów</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

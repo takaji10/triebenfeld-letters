@@ -77,6 +77,7 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 <li id="photo-IMG_5598"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5598.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5598-480.jpg" width="1600" height="1067" alt="Münch, Kristian" loading="lazy"></span><span class="ph-tile-cap">Münch, Kristian</span></a></li>
 <li id="photo-IMG_5599"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5599.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5599-480.jpg" width="1600" height="1067" alt="Müller, Erwin" loading="lazy"></span><span class="ph-tile-cap">Müller, Erwin</span></a></li>
 <li id="photo-IMG_5600"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5600.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5600-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_4033"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_4033.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_4033-480.jpg" width="1600" height="1068" alt="Celmer, Rudolf" loading="lazy"></span><span class="ph-tile-cap">Celmer, Rudolf</span></a></li>
 </ul>
 </div>
 
@@ -90,7 +91,7 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 <tr><td>?</td><td><a class="cem-photo-ref" href="#photo-IMG_5582" title="{{ t.cem_photo_link }}">6</a></td><td></td><td></td><td>Unreadable</td></tr>
 <tr><td>?, Sch[?]</td><td></td><td></td><td></td><td>metal nameplate that has severely rusted</td></tr>
 <tr><td>[Schmie?], [?]a</td><td><a class="cem-photo-ref" href="#photo-IMG_5578" title="{{ t.cem_photo_link }}">2</a></td><td>06.04.188[2?]</td><td>14.11.19[??]</td><td></td></tr>
-<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">I3246</a></sup></td><td></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
+<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">I3246</a></sup></td><td><a class="cem-photo-ref" href="#photo-IMG_4033" title="{{ t.cem_photo_link }}">25</a></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
 <tr><td>Hefke, Irene</td><td><a class="cem-photo-ref" href="#photo-IMG_5587" title="{{ t.cem_photo_link }}">11</a></td><td>27.07.1934</td><td>15.[?].193[6?]</td><td></td></tr>
 <tr><td>Hefke, Robert</td><td><a class="cem-photo-ref" href="#photo-IMG_5586" title="{{ t.cem_photo_link }}">10</a></td><td>01.08.1866</td><td>23[?].04.1939</td><td></td></tr>
 <tr><td>Heider, Wilhelmine geb. Minch</td><td><a class="cem-photo-ref" href="#photo-IMG_5594" title="{{ t.cem_photo_link }}">18</a></td><td>27.05.1872</td><td>18.02.1929</td><td></td></tr>

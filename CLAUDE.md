@@ -229,6 +229,8 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
+- **The editor's own place photographs** (begun 2026-12-28): 230 shots from `J:\Documents\Archive\Genealogy\References\Photos` (excluding `Fengler & Flatt`, `Photos`, `Velyka Gluscha, Volhynia`) are prepared with levels and web copies in `triebenfeld-photos/places/<slug>/`; 165 are shown on 15 place pages, 9 more in cemetery sections (Wrąbczynkowskie Holendry `IMG_4033` linked to Rudolf Celmer, row 5; eight Łazińsk Pierwszy cemetery views). The photograph tool (`pipeline/cemeteries/link_tool.py`, port 4180) now lists place groups too and lets the editor rotate, caption, show or hide; 56 hidden shots are tracked in `docs/PLACE_PHOTOS_PLAN.md` and to-dos `t1021`-`t1023`. Read `docs/PLACE_PHOTOS_PLAN.md` and WORKING_NOTES, "The editor's own place photographs".
+
 - **The Photographs section** (begun and **published 2026-12-27**; plan `docs/PHOTOGRAPHS_PLAN.md`): archival
   photographs, their own section, the pictures in the repository `triebenfeld-photos`. Three units from Albert Breyer's
   papers: APP 53/968/0/-/249 (`app539680249`, 19 photographs, mostly graves), -/246 (`app539680246`, 72 photographs of

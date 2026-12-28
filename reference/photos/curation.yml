@@ -1,0 +1,247 @@
+# First-pass statuses and captions for the editor's own photographs
+# (docs/PLACE_PHOTOS_PLAN.md). Used by pipeline/photos/prepare_photos.py only
+# when it creates a photograph's entry; afterwards the editor's status,
+# rotation and captions in place_photos/<slug>/photos.yml or
+# cemeteries/<slug>/photos.yml are kept on every rerun.
+# status: view (shown) | hidden (not shown now; listed in docs/PLACE_PHOTOS_PLAN.md) |
+#         unassigned | linked (cemetery headstone rows, with headstones:)
+folders:
+  "Barn in Łazińsk Pierwszy":
+    default_status: hidden
+    photos:
+      _MG_7230: {status: view, caption_en: "Wooden barn at Łazińsk Pierwszy", caption_de: "Holzscheune in Łazińsk Pierwszy"}
+      _MG_7232: {status: view, caption_en: "Gable of the wooden barn at Łazińsk Pierwszy", caption_de: "Giebel der Holzscheune in Łazińsk Pierwszy"}
+      _MG_7233: {status: view, caption_en: "Wooden barn at Łazińsk Pierwszy, seen from the side", caption_de: "Holzscheune in Łazińsk Pierwszy, von der Seite"}
+  "Czarnybród":
+    default_status: hidden
+    photos:
+      IMG_5298: {status: view, caption_en: "Stone house with a thatched roof at Czarnybród", caption_de: "Steinhaus mit Reetdach in Czarnybród"}
+      IMG_5299: {status: view, caption_en: "Gable wall of a stone house at Czarnybród", caption_de: "Giebelwand eines Steinhauses in Czarnybród"}
+      IMG_5300: {status: view, caption_en: "Stone house at Czarnybród", caption_de: "Steinhaus in Czarnybród"}
+      IMG_5301: {status: view, caption_en: "Stone houses beside a ploughed field at Czarnybród", caption_de: "Steinhäuser an einem gepflügten Feld in Czarnybród"}
+      IMG_5302: {status: view, caption_en: "Stone house beside a ploughed field at Czarnybród", caption_de: "Steinhaus an einem gepflügten Feld in Czarnybród"}
+      IMG_5303: {status: view, caption_en: "Roof timbers inside a ruined stone house at Czarnybród", caption_de: "Dachbalken in einem verfallenen Steinhaus in Czarnybród"}
+      IMG_5304: {status: view, caption_en: "Ruined plastered house at Czarnybród", caption_de: "Verfallenes verputztes Haus in Czarnybród"}
+      IMG_5305: {status: view, caption_en: "Close view of a cracked wall at Czarnybród", caption_de: "Nahaufnahme einer rissigen Wand in Czarnybród"}
+      IMG_5306: {status: view, caption_en: "Cracked plaster on a stone wall at Czarnybród", caption_de: "Rissiger Putz auf einer Steinwand in Czarnybród"}
+      IMG_5307: {status: view, caption_en: "Stone and brick house in a field at Czarnybród", caption_de: "Stein- und Ziegelhaus auf einem Feld in Czarnybród"}
+      IMG_5309: {status: view, caption_en: "Gable of a stone and brick house at Czarnybród", caption_de: "Giebel eines Stein- und Ziegelhauses in Czarnybród"}
+      IMG_5310: {status: view, caption_en: "Bricked-up window in a stone wall at Czarnybród", caption_de: "Zugemauertes Fenster in einer Steinwand in Czarnybród"}
+      IMG_5311: {status: view, caption_en: "Stone on the grass at Czarnybród", caption_de: "Stein im Gras in Czarnybród"}
+      IMG_5312: {status: view, caption_en: "Wooden gable above a stone wall at Czarnybród", caption_de: "Holzgiebel über einer Steinwand in Czarnybród"}
+  "Ditch in forest along new Kalisz road":
+    default_status: hidden
+  "Grodziec":
+    default_status: hidden
+    photos:
+      IMG_5286: {status: view, caption_en: "Ruined church at Grodziec with its tower", caption_de: "Kirchenruine in Grodziec mit Turm"}
+      IMG_5287: {status: view, caption_en: "Gothic portal of the ruined church at Grodziec", caption_de: "Gotisches Portal der Kirchenruine in Grodziec"}
+      IMG_5288: {status: view, caption_en: "Bricked-up Gothic portal of the ruined church at Grodziec", caption_de: "Vermauertes gotisches Portal der Kirchenruine in Grodziec"}
+      IMG_5289: {status: view, caption_en: "East end of the ruined church at Grodziec", caption_de: "Ostseite der Kirchenruine in Grodziec"}
+      IMG_5290: {status: view, caption_en: "Interior of the ruined church at Grodziec beneath the open roof", caption_de: "Inneres der Kirchenruine in Grodziec unter dem offenen Dach"}
+      IMG_5291: {status: view, caption_en: "Brick and timber detail inside the ruined church at Grodziec", caption_de: "Ziegel- und Holzeinzelheit in der Kirchenruine in Grodziec"}
+      IMG_5292: {status: view, caption_en: "Stone window frame of the ruined church at Grodziec", caption_de: "Steinernes Fenster der Kirchenruine in Grodziec"}
+      IMG_5293: {status: view, caption_en: "Tower of the ruined church at Grodziec", caption_de: "Turm der Kirchenruine in Grodziec"}
+      IMG_5294: {status: view, caption_en: "Wall of the ruined church at Grodziec with tall pointed windows", caption_de: "Wand der Kirchenruine in Grodziec mit hohen Spitzbogenfenstern"}
+      IMG_5295: {status: view, caption_en: "Pointed window of the ruined church at Grodziec", caption_de: "Spitzbogenfenster der Kirchenruine in Grodziec"}
+      IMG_5296: {status: view, caption_en: "Ruined church at Grodziec seen through trees", caption_de: "Kirchenruine in Grodziec durch Bäume gesehen"}
+  "Huta Łazińska":
+    default_status: hidden
+    photos:
+      IMG_5540: {status: view, caption_en: "Stone house at Huta Łazińska", caption_de: "Steinhaus in Huta Łazińska"}
+      IMG_5541: {status: view, caption_en: "Stone house with a brick gable at Huta Łazińska", caption_de: "Steinhaus mit Ziegelgiebel in Huta Łazińska"}
+  "Kopoino":
+    default_status: hidden
+    photos:
+      IMG_5413: {status: view, caption_en: "Ruined estate building at Kopojno", caption_de: "Verfallenes Gutgebäude in Kopojno"}
+      IMG_5414: {status: view, caption_en: "Portico of a ruined building at Kopojno", caption_de: "Portikus eines verfallenen Gebäudes in Kopojno"}
+      IMG_5415: {status: view, caption_en: "Large ruined estate building at Kopojno", caption_de: "Großes verfallenes Gutgebäude in Kopojno"}
+      IMG_5416: {status: view, caption_en: "Ruined building at Kopojno", caption_de: "Verfallenes Gebäude in Kopojno"}
+  "Koszelewska Łąka":
+    default_status: hidden
+    photos:
+      _MG_7170: {status: view, caption_en: "Gravestone in the Evangelical cemetery at Koszelewska Łąka", caption_de: "Grabstein auf dem evangelischen Friedhof in Koszelewska Łąka"}
+      _MG_7172: {status: view, caption_en: "Gravestone of Pauline Schulz in the cemetery at Koszelewska Łąka", caption_de: "Grabstein der Pauline Schulz auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7173: {status: view, caption_en: "Flat gravestone slab in the cemetery at Koszelewska Łąka", caption_de: "Liegende Grabplatte auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7175: {status: view, caption_en: "Cemetery clearing at Koszelewska Łąka", caption_de: "Lichtung auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7176: {status: view, caption_en: "Cemetery clearing at Koszelewska Łąka", caption_de: "Lichtung auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7177: {status: view, caption_en: "Cemetery clearing at Koszelewska Łąka", caption_de: "Lichtung auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7178: {status: view, caption_en: "Moss-covered gravestone slab at Koszelewska Łąka", caption_de: "Bemooste Grabplatte in Koszelewska Łąka"}
+      _MG_7179: {status: view, caption_en: "Inscribed edge of a gravestone slab at Koszelewska Łąka", caption_de: "Beschriftete Kante einer Grabplatte in Koszelewska Łąka"}
+      _MG_7180: {status: view, caption_en: "Overgrown gravestone in the cemetery at Koszelewska Łąka", caption_de: "Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7181: {status: view, caption_en: "Overgrown gravestone in the cemetery at Koszelewska Łąka", caption_de: "Überwachsener Grabstein auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7182: {status: view, caption_en: "White stone in the cemetery at Koszelewska Łąka", caption_de: "Weißer Stein auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7183: {status: view, caption_en: "Broken white gravestone in the cemetery at Koszelewska Łąka", caption_de: "Zerbrochener weißer Grabstein auf dem Friedhof in Koszelewska Łąka"}
+      _MG_7184: {status: view, caption_en: "Road beside the cemetery at Koszelewska Łąka", caption_de: "Straße am Friedhof in Koszelewska Łąka"}
+      _MG_7185: {status: view, caption_en: "Field and wood beside the cemetery at Koszelewska Łąka", caption_de: "Feld und Wald am Friedhof in Koszelewska Łąka"}
+      _MG_7186: {status: view, caption_en: "Overgrown gravestone in the wood at Koszelewska Łąka", caption_de: "Überwachsener Grabstein im Wald bei Koszelewska Łąka"}
+  "Koszuty Windmills":
+    default_status: hidden
+  "Ląd":
+    default_status: hidden
+    photos:
+      IMG_5396: {status: view, caption_en: "Interior of the church at Ląd", caption_de: "Inneres der Kirche in Ląd"}
+      IMG_5397: {status: view, caption_en: "Painted vault of the church at Ląd", caption_de: "Bemaltes Gewölbe der Kirche in Ląd"}
+      IMG_5398: {status: view, caption_en: "Baroque epitaph in the church at Ląd", caption_de: "Barockes Epitaph in der Kirche in Ląd"}
+      IMG_5399: {status: view, caption_en: "Monument in the church at Ląd", caption_de: "Denkmal in der Kirche in Ląd"}
+      IMG_5400: {status: view, caption_en: "Organ in the church at Ląd", caption_de: "Orgel in der Kirche in Ląd"}
+  "North of Wrąbczyn":
+    default_status: hidden
+    photos:
+      IMG_5574: {status: view, caption_en: "Fields north of Wrąbczyn", caption_de: "Felder nördlich von Wrąbczyn"}
+      IMG_5575: {status: view, caption_en: "Ruined brick house north of Wrąbczyn", caption_de: "Verfallenes Ziegelhaus nördlich von Wrąbczyn"}
+      IMG_5576: {status: view, caption_en: "Ruined house among trees north of Wrąbczyn", caption_de: "Verfallenes Haus zwischen Bäumen nördlich von Wrąbczyn"}
+  "Olchowo cemetery":
+    default_status: view
+    default_caption_en: "Gravestone in the Evangelical cemetery at Olchowo"
+    default_caption_de: "Grabstein auf dem evangelischen Friedhof in Olchowo"
+    photos:
+      _MG_7235: {status: view, caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo", caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"}
+      _MG_7236: {status: view, caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo", caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"}
+      _MG_7237: {status: view, caption_en: "Gravestone of August and Adolph Henke in the cemetery at Olchowo", caption_de: "Grabstein von August und Adolph Henke auf dem Friedhof in Olchowo"}
+      _MG_7238: {status: view, caption_en: "Unlettered stone slab in the cemetery at Olchowo", caption_de: "Unbeschriftete Steinplatte auf dem Friedhof in Olchowo"}
+      _MG_7239: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7240: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7241: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7242: {status: view, caption_en: "Pediment of a gravestone at Olchowo", caption_de: "Giebel eines Grabsteins in Olchowo"}
+      _MG_7243: {status: view, caption_en: "Pediment of a gravestone at Olchowo", caption_de: "Giebel eines Grabsteins in Olchowo"}
+      _MG_7244: {status: view, caption_en: "Fan-shaped relief on a gravestone at Olchowo", caption_de: "Fächerförmiges Relief an einem Grabstein in Olchowo"}
+      _MG_7245: {status: view, caption_en: "Side post of a gravestone at Olchowo", caption_de: "Seitenpfeiler eines Grabsteins in Olchowo"}
+      _MG_7246: {status: view, caption_en: "Side post of a gravestone at Olchowo", caption_de: "Seitenpfeiler eines Grabsteins in Olchowo"}
+      _MG_7247: {status: view, caption_en: "Face of a gravestone with a fan-shaped pediment at Olchowo", caption_de: "Front eines Grabsteins mit fächerförmigem Giebel in Olchowo"}
+      _MG_7248: {status: view, caption_en: "Moss-covered finial of a gravestone at Olchowo", caption_de: "Bemooste Bekrönung eines Grabsteins in Olchowo"}
+      _MG_7249: {status: view, caption_en: "Moss-covered finial of a gravestone at Olchowo", caption_de: "Bemooste Bekrönung eines Grabsteins in Olchowo"}
+      _MG_7250: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7251: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7252: {status: view, caption_en: "Gravestone with a fan-shaped pediment in the undergrowth at Olchowo", caption_de: "Grabstein mit fächerförmigem Giebel im Unterholz in Olchowo"}
+      _MG_7253: {status: view, caption_en: "Weathered gravestone in the undergrowth at Olchowo", caption_de: "Verwitterter Grabstein im Unterholz in Olchowo"}
+      _MG_7254: {status: view, caption_en: "Weathered gravestone in the undergrowth at Olchowo", caption_de: "Verwitterter Grabstein im Unterholz in Olchowo"}
+      _MG_7255: {status: view, caption_en: "Inscription on a weathered gravestone at Olchowo", caption_de: "Inschrift auf einem verwitterten Grabstein in Olchowo"}
+      _MG_7256: {status: view, caption_en: "Inscription on a weathered gravestone at Olchowo", caption_de: "Inschrift auf einem verwitterten Grabstein in Olchowo"}
+      _MG_7257: {status: view, caption_en: "Weathered gravestone with an octagonal top at Olchowo", caption_de: "Verwitterter Grabstein mit achteckigem Aufsatz in Olchowo"}
+      _MG_7258: {status: view, caption_en: "Gravestone among young plants at Olchowo", caption_de: "Grabstein zwischen jungen Pflanzen in Olchowo"}
+      _MG_7259: {status: view, caption_en: "Two gravestones in a clearing at Olchowo", caption_de: "Zwei Grabsteine auf einer Lichtung in Olchowo"}
+      _MG_7260: {status: view, caption_en: "Two gravestones in a clearing at Olchowo", caption_de: "Zwei Grabsteine auf einer Lichtung in Olchowo"}
+      _MG_7261: {status: view, caption_en: "Moss-covered grave marker at Olchowo", caption_de: "Bemooste Grabmarkierung in Olchowo"}
+      _MG_7262: {status: view, caption_en: "Standing gravestone in a clearing at Olchowo", caption_de: "Stehender Grabstein auf einer Lichtung in Olchowo"}
+      _MG_7263: {status: view, caption_en: "Standing gravestone in a clearing at Olchowo", caption_de: "Stehender Grabstein auf einer Lichtung in Olchowo"}
+      _MG_7264: {status: view, caption_en: "Pale gravestone with a finial at Olchowo", caption_de: "Heller Grabstein mit Bekrönung in Olchowo"}
+      _MG_7265: {status: view, caption_en: "Pale gravestone with a finial at Olchowo", caption_de: "Heller Grabstein mit Bekrönung in Olchowo"}
+      _MG_7266: {status: view, caption_en: "Gravestone with a stone cross at Olchowo", caption_de: "Grabstein mit Steinkreuz in Olchowo"}
+      _MG_7267: {status: view, caption_en: "Gravestone of Wilhelm Segert in the cemetery at Olchowo", caption_de: "Grabstein von Wilhelm Segert auf dem Friedhof in Olchowo"}
+      _MG_7268: {status: view, caption_en: "Gravestone with an inscription tablet at Olchowo", caption_de: "Grabstein mit Inschriftentafel in Olchowo"}
+      _MG_7269: {status: view, caption_en: "Small grave slabs in the moss at Olchowo", caption_de: "Kleine Grabplatten im Moos in Olchowo"}
+      _MG_7270: {status: view, caption_en: "Broken gravestone among leaves at Olchowo", caption_de: "Zerbrochener Grabstein zwischen Laub in Olchowo"}
+      _MG_7271: {status: view, caption_en: "Moss-covered grave slab at Olchowo", caption_de: "Bemooste Grabplatte in Olchowo"}
+      _MG_7272: {status: view, caption_en: "Fallen gravestone pieces at Olchowo", caption_de: "Umgestürzte Grabsteinteile in Olchowo"}
+      _MG_7273: {status: view, caption_en: "Fallen gravestone pieces at Olchowo", caption_de: "Umgestürzte Grabsteinteile in Olchowo"}
+      _MG_7274: {status: view, caption_en: "Fallen gravestone pieces at Olchowo", caption_de: "Umgestürzte Grabsteinteile in Olchowo"}
+      _MG_7275: {status: view, caption_en: "Moss-covered grave slab at Olchowo", caption_de: "Bemooste Grabplatte in Olchowo"}
+      _MG_7276: {status: view, caption_en: "Stone visible among leaves at Olchowo", caption_de: "Stein zwischen Laub in Olchowo"}
+      _MG_7277: {status: view, caption_en: "Dark gravestone in the undergrowth at Olchowo", caption_de: "Dunkler Grabstein im Unterholz in Olchowo"}
+      _MG_7278: {status: view, caption_en: "Dark gravestone in the undergrowth at Olchowo", caption_de: "Dunkler Grabstein im Unterholz in Olchowo"}
+      _MG_7279: {status: view, caption_en: "Gravestone of Friedrich Wilhelm Rentz in the cemetery at Olchowo", caption_de: "Grabstein von Friedrich Wilhelm Rentz auf dem Friedhof in Olchowo"}
+      _MG_7280: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7281: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7282: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7283: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7284: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7285: {status: view, caption_en: "Gravestone with a curved pediment at Olchowo", caption_de: "Grabstein mit geschwungenem Giebel in Olchowo"}
+      _MG_7286: {status: view, caption_en: "Rounded gravestone with a carved relief at Olchowo", caption_de: "Runder Grabstein mit eingeschnitztem Relief in Olchowo"}
+      _MG_7287: {status: view, caption_en: "Carved relief on a gravestone at Olchowo", caption_de: "Eingeschnitztes Relief an einem Grabstein in Olchowo"}
+      _MG_7288: {status: view, caption_en: "Carved relief on a gravestone at Olchowo", caption_de: "Eingeschnitztes Relief an einem Grabstein in Olchowo"}
+      _MG_7289: {status: view, caption_en: "Rounded gravestone with a carved relief at Olchowo", caption_de: "Runder Grabstein mit eingeschnitztem Relief in Olchowo"}
+      _MG_7290: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7291: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7292: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7293: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7294: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7295: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7296: {status: view, caption_en: "Clearing in the cemetery at Olchowo with fallen branches", caption_de: "Lichtung auf dem Friedhof in Olchowo mit umgestürzten Ästen"}
+      _MG_7297: {status: view, caption_en: "Clearing among pines at Olchowo with a gravestone", caption_de: "Lichtung zwischen Kiefern in Olchowo mit einem Grabstein"}
+      _MG_7298: {status: view, caption_en: "Clearing among pines at Olchowo with a gravestone", caption_de: "Lichtung zwischen Kiefern in Olchowo mit einem Grabstein"}
+      _MG_7299: {status: view, caption_en: "Clearing among pines at Olchowo with a gravestone", caption_de: "Lichtung zwischen Kiefern in Olchowo mit einem Grabstein"}
+      _MG_7300: {status: view, caption_en: "Overgrown clearing at Olchowo", caption_de: "Überwachsene Lichtung in Olchowo"}
+  "Pyzdry":
+    default_status: hidden
+    photos:
+      IMG_5391: {status: view, caption_en: "Red-brick tower windmill at Pyzdry", caption_de: "Rote Backsteinturmwindmühle in Pyzdry"}
+      IMG_5392: {status: view, caption_en: "Tower windmill at Pyzdry across a field", caption_de: "Turmwindmühle bei Pyzdry über einem Feld"}
+      IMG_5393: {status: view, caption_en: "Wooden double doors of the windmill at Pyzdry", caption_de: "Hölzerne Doppeltür der Windmühle in Pyzdry"}
+      IMG_5394: {status: view, caption_en: "Sail and cap of the tower windmill at Pyzdry", caption_de: "Flügel und Kappe der Turmwindmühle in Pyzdry"}
+  "Road to Łukom from Studzianka":
+    default_status: hidden
+    photos:
+      IMG_5387: {status: view, caption_en: "Road through the forest between Studzianka and Łukom", caption_de: "Waldweg zwischen Studzianka und Łukom"}
+      IMG_5388: {status: view, caption_en: "Road through the forest between Studzianka and Łukom", caption_de: "Waldweg zwischen Studzianka und Łukom"}
+      IMG_5389: {status: view, caption_en: "Road through the forest between Studzianka and Łukom", caption_de: "Waldweg zwischen Studzianka und Łukom"}
+      IMG_5390: {status: view, caption_en: "Road through the forest between Studzianka and Łukom", caption_de: "Waldweg zwischen Studzianka und Łukom"}
+  "Stawiszyn":
+    default_status: hidden
+    photos:
+      IMG_5258: {status: view, caption_en: "Church at Stawiszyn with scaffolding", caption_de: "Kirche in Stawiszyn mit Gerüst"}
+      IMG_5259: {status: view, caption_en: "Tower of the church at Stawiszyn", caption_de: "Turm der Kirche in Stawiszyn"}
+      IMG_5260: {status: view, caption_en: "West front of the church at Stawiszyn with scaffolding", caption_de: "Westfassade der Kirche in Stawiszyn mit Gerüst"}
+      IMG_5261: {status: view, caption_en: "Wooden door of the church at Stawiszyn", caption_de: "Hölzerne Tür der Kirche in Stawiszyn"}
+      IMG_5262: {status: view, caption_en: "Church at Stawiszyn seen from the street", caption_de: "Kirche in Stawiszyn von der Straße gesehen"}
+  "Trąbczyn":
+    default_status: hidden
+    photos:
+      IMG_5427: {status: view, caption_en: "Tower of the church at Trąbczyn", caption_de: "Turm der Kirche in Trąbczyn"}
+      IMG_5428: {status: view, caption_en: "Church at Trąbczyn", caption_de: "Kirche in Trąbczyn"}
+      IMG_5429: {status: view, caption_en: "Memorial stone of 2015 at Trąbczyn", caption_de: "Gedenkstein von 2015 in Trąbczyn"}
+      PXL_20230408_091336114: {status: view, caption_en: "Interior of the church at Trąbczyn", caption_de: "Inneres der Kirche in Trąbczyn"}
+  "Trąbczyn corner mounds near Studzianka":
+    default_status: hidden
+    photos:
+      _MG_7193: {status: view, caption_en: "Ploughed field and track near the corner mounds at Studzianka", caption_de: "Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka"}
+      _MG_7197: {status: view, caption_en: "Woodland near the corner mounds at Studzianka", caption_de: "Wald bei den Eckhügeln bei Studzianka"}
+      _MG_7204: {status: view, caption_en: "Ploughed field near the corner mounds at Studzianka", caption_de: "Gepflügtes Feld bei den Eckhügeln bei Studzianka"}
+      _MG_7208: {status: view, caption_en: "Trees and grass near the corner mounds at Studzianka", caption_de: "Bäume und Gras bei den Eckhügeln bei Studzianka"}
+      _MG_7216: {status: view, caption_en: "Wooded ground near the corner mounds at Studzianka", caption_de: "Bewaldeter Boden bei den Eckhügeln bei Studzianka"}
+  "Trąbczyn corner mounds near Włodzimirów":
+    default_status: hidden
+    photos:
+      _MG_7187: {status: view, caption_en: "Field and trees near Włodzimirów", caption_de: "Feld und Bäume bei Włodzimirów"}
+      _MG_7191: {status: view, caption_en: "Track beside a wood near Włodzimirów", caption_de: "Weg an einem Wald bei Włodzimirów"}
+  "Wrąbczynkowskie Holendry":
+    default_status: hidden
+    photos:
+      IMG_4033:
+        status: linked
+        headstones: [5]
+  "Zagórów":
+    default_status: hidden
+    photos:
+      IMG_5401: {status: view, caption_en: "West front of the church at Zagórów", caption_de: "Westfront der Kirche in Zagórów"}
+      IMG_5406: {status: view, caption_en: "Church at Zagórów", caption_de: "Kirche in Zagórów"}
+      IMG_5409: {status: view, caption_en: "Church and rectory at Zagórów", caption_de: "Kirche und Pfarrhaus in Zagórów"}
+      IMG_5412: {status: view, caption_en: "Tower of the church at Zagórów", caption_de: "Turm der Kirche in Zagórów"}
+      IMG_5566: {status: view, caption_en: "Interior of the church at Zagórów, looking toward the altar", caption_de: "Inneres der Kirche in Zagórów mit Blick zum Altar"}
+      IMG_5567: {status: view, caption_en: "Altar of the church at Zagórów", caption_de: "Altar der Kirche in Zagórów"}
+      IMG_5568: {status: view, caption_en: "Interior of the church at Zagórów with gallery", caption_de: "Inneres der Kirche in Zagórów mit Empore"}
+      IMG_5569: {status: view, caption_en: "Interior of the church at Zagórów", caption_de: "Inneres der Kirche in Zagórów"}
+      IMG_5571: {status: view, caption_en: "Memorial tablet to Pastor Karl Eduard Erdmann in the church at Zagórów", caption_de: "Gedenktafel für Pastor Karl Eduard Erdmann in der Kirche in Zagórów"}
+      IMG_5572: {status: view, caption_en: "Aisle and organ gallery of the church at Zagórów", caption_de: "Seitenschiff und Orgelempore der Kirche in Zagórów"}
+  "Łazińsk Pierwszy":
+    default_status: hidden
+    photos:
+      IMG_5555: {status: view, caption_en: "Ploughed field at Łazińsk Pierwszy", caption_de: "Gepflügtes Feld in Łazińsk Pierwszy"}
+      IMG_5556: {status: view, caption_en: "Wooden barn with a metal roof at Łazińsk Pierwszy", caption_de: "Holzscheune mit Blechdach in Łazińsk Pierwszy"}
+      IMG_5558: {status: view, caption_en: "Old barn at Łazińsk Pierwszy", caption_de: "Alte Scheune in Łazińsk Pierwszy"}
+      IMG_5559: {status: view, caption_en: "Wooden gable of an old barn at Łazińsk Pierwszy", caption_de: "Holzgiebel einer alten Scheune in Łazińsk Pierwszy"}
+      IMG_5560: {status: view, caption_en: "Field beside a pine wood at Łazińsk Pierwszy", caption_de: "Feld an einem Kiefernwald in Łazińsk Pierwszy"}
+      IMG_5561: {status: view, caption_en: "Ploughed field at the edge of the wood at Łazińsk Pierwszy", caption_de: "Gepflügtes Feld am Waldrand in Łazińsk Pierwszy"}
+      IMG_5562: {status: view, caption_en: "Pine wood at Łazińsk Pierwszy", caption_de: "Kiefernwald in Łazińsk Pierwszy"}
+      IMG_5563: {status: view, caption_en: "Old wooden barn at Łazińsk Pierwszy", caption_de: "Alte Holzscheune in Łazińsk Pierwszy"}
+  "Łazińsk Pierwszy cemetery":
+    default_status: hidden
+    photos:
+      _MG_7222: {status: view, caption_en: "Gravestone with a stone cross in the cemetery at Łazińsk Pierwszy", caption_de: "Grabstein mit Steinkreuz auf dem Friedhof in Łazińsk Pierwszy"}
+      _MG_7223: {status: view, caption_en: "Inscribed gravestone slab in the cemetery at Łazińsk Pierwszy", caption_de: "Beschriftete Grabplatte auf dem Friedhof in Łazińsk Pierwszy"}
+      _MG_7224: {status: view, caption_en: "Fallen gravestone slab with a cross at Łazińsk Pierwszy", caption_de: "Umgestürzte Grabplatte mit Kreuz in Łazińsk Pierwszy"}
+      _MG_7225: {status: view, caption_en: "Memorial stones beside the road at the cemetery of Łazińsk Pierwszy", caption_de: "Gedenksteine an der Straße beim Friedhof von Łazińsk Pierwszy"}
+      _MG_7226: {status: view, caption_en: "Road and field beside the cemetery at Łazińsk Pierwszy", caption_de: "Straße und Feld beim Friedhof in Łazińsk Pierwszy"}
+      _MG_7227: {status: view, caption_en: "Field beside the road at the cemetery of Łazińsk Pierwszy", caption_de: "Feld an der Straße beim Friedhof von Łazińsk Pierwszy"}
+      _MG_7228: {status: view, caption_en: "Field beside the cemetery at Łazińsk Pierwszy", caption_de: "Feld beim Friedhof in Łazińsk Pierwszy"}
+      _MG_7229: {status: view, caption_en: "Gravestone in the undergrowth at Łazińsk Pierwszy", caption_de: "Grabstein im Unterholz in Łazińsk Pierwszy"}

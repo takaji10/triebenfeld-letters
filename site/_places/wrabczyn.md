@@ -59,6 +59,15 @@ Village west of Zagórów. First mentioned as *Wronczino* in a 1240 document whe
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5574"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5574.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5574-480.jpg" width="1600" height="1067" alt="Fields north of Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Fields north of Wrąbczyn</span></a></li>
+<li id="photo-IMG_5575"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5575.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5575-480.jpg" width="1600" height="1067" alt="Ruined brick house north of Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Ruined brick house north of Wrąbczyn</span></a></li>
+<li id="photo-IMG_5576"><a href="{{ site.photos_base }}/places/wrabczyn/IMG_5576.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/wrabczyn/IMG_5576-480.jpg" width="1600" height="1067" alt="Ruined house among trees north of Wrąbczyn" loading="lazy"></span><span class="ph-tile-cap">Ruined house among trees north of Wrąbczyn</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

@@ -56,6 +56,16 @@ The estate's forests were divided into precincts (*obręb*), each of three numbe
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5427"><a href="{{ site.photos_base }}/places/trabczyn/IMG_5427.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/trabczyn/IMG_5427-480.jpg" width="1067" height="1600" alt="Tower of the church at Trąbczyn" loading="lazy"></span><span class="ph-tile-cap">Tower of the church at Trąbczyn</span></a></li>
+<li id="photo-IMG_5428"><a href="{{ site.photos_base }}/places/trabczyn/IMG_5428.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/trabczyn/IMG_5428-480.jpg" width="1067" height="1600" alt="Church at Trąbczyn" loading="lazy"></span><span class="ph-tile-cap">Church at Trąbczyn</span></a></li>
+<li id="photo-IMG_5429"><a href="{{ site.photos_base }}/places/trabczyn/IMG_5429.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/trabczyn/IMG_5429-480.jpg" width="1067" height="1600" alt="Memorial stone of 2015 at Trąbczyn" loading="lazy"></span><span class="ph-tile-cap">Memorial stone of 2015 at Trąbczyn</span></a></li>
+<li id="photo-PXL_20230408_091336114"><a href="{{ site.photos_base }}/places/trabczyn/PXL_20230408_091336114.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/trabczyn/PXL_20230408_091336114-480.jpg" width="1205" height="1600" alt="Interior of the church at Trąbczyn" loading="lazy"></span><span class="ph-tile-cap">Interior of the church at Trąbczyn</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

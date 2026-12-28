@@ -7630,3 +7630,37 @@ The first lines of the file ask a session to read it at the start, which a worki
 A session goes to the heading `CLAUDE.md` names instead (22 pointers of the form `WORKING_NOTES, "<heading>"`
 stand there) or searches for one. Whether the file is to be split or given an index is the editor's question;
 it has not been put to them.
+
+## The editor's own place photographs (2026-12-28)
+
+Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/References/Photos`, 21 folders
+(230 different shots), excluding `Fengler & Flatt`, `Photos`, `Velyka Gluscha, Volhynia`.
+
+- **Two archives, two orientation rules.** In the earlier `References/Cemeteries/...` archive the CR2 embedded
+  JPEG is upright as stored and the IFD0 orientation tag is ignored. In this `References/Photos` archive the 2023
+  CR2-only folders (`Czarnybród`, `Grodziec`, `Ląd`, `Pyzdry`, `Trąbczyn`, `Zagórów`, `Łazińsk Pierwszy`, etc.)
+  store the preview sideways and the tag MUST be applied; the 2025 folders hold both a CR2 and a full-size camera
+  JPEG, and the JPEG is preferred (EXIF transpose handled). Check a new archive's orientation on a contact sheet
+  before trusting either rule.
+- `pipeline/photos/prepare_photos.py` reads `reference/photos/photo_folders.yml` and `reference/photos/curation.yml`
+  (curation only seeds new entries; later runs keep status/caption/rotate from `place_photos/<slug>/photos.yml` or
+  `cemeteries/<slug>/photos.yml`). It uses `prepare_photos.finish` (levels) and writes into
+  `triebenfeld-photos/places/<slug>/` (or `cemeteries/<slug>/` for a cemetery target). Existing cemetery entries
+  from the old archive are kept when the new script or the old `prepare_photos.py` runs; the old script now
+  preserves ids from another manifest.
+- The Lightroom XMP sidecars in some 2023 folders were not applied; the plan records this and uses the project's
+  levels. Do not assume a `.JPG` beside a `.CR2` is an edited export: on the 2025 trip it is the camera's own
+  full-size JPEG of the same shot.
+- The photograph tool (`pipeline/cemeteries/link_tool.py`, port 4180) handles both cemeteries and place groups:
+  `/api/place`, `/api/place-photo`, `/img/places/...`, `/full/places/...`; place mode hides the headstone pane
+  and lets the editor set `view`/`hidden`/`unassigned`, write English and German captions and rotate (re-rendering
+  from the original using `store.original_for`). Image ids include `_MG_*`, `PXL_*` and `IMG_*` now, not only
+  `IMG_\d+`; do not tighten those regexes again.
+- Place pages render `place_photos/<slug>/photos.yml` entries with status `view` as `#photos` (same `ph-grid`
+  tiles as the cemetery gallery); the `_pending` group is prepared and in the tool but has no page.
+- `verify_site.py` checks the place photographs' files, both language pages, captions and that hidden/unassigned
+  pictures stay off the pages. 2026-12-28: 165 place photographs shown on 15 places, 239 cemetery photographs
+  (230 old + 9 new), all checks passed.
+- Wrąbczynkowskie Holendry `IMG_4033.JPG` is linked to headstone row 5 (Rudolf Celmer, gid I3246); the stone's
+  spelling is Celmer, the tree's person is `Rudolf Zellmer`. Check the headstone spelling against the tree's
+  standardised name before linking.

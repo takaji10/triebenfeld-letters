@@ -26,6 +26,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import prepare_photos  # noqa: E402
+sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'photos'))
+import store  # noqa: E402
 
 CEM = os.path.join(ROOT, 'cemeteries')
 REPO = os.environ.get('TRIEBENFELD_PHOTOS') or os.path.join(os.path.dirname(ROOT), 'triebenfeld-photos')
@@ -376,6 +378,7 @@ def cemetery_json(slug):
             'person': lk.get('person') or '', 'photo_ids': photo_map.get(i, []),
         })
     return {
+        'type': 'cemetery',
         'slug': slug, 'title': c.get('title') or slug, 'title_de': c.get('title_de') or '',
         'place': c.get('place') or '', 'graves': c.get('graves') or '',
         'photos': [{
@@ -387,6 +390,27 @@ def cemetery_json(slug):
             'caption_en': p.get('caption_en') or '', 'caption_de': p.get('caption_de') or '',
         } for p in photos],
         'headstones': rows,
+    }
+
+
+def load_place(slug):
+    d = os.path.join(store.PLACE_PHOTOS, slug)
+    if not os.path.isdir(d):
+        raise FileNotFoundError(slug)
+    return store.load_place_photos(slug)
+
+
+def place_json(slug):
+    photos = load_place(slug)
+    return {
+        'type': 'place', 'slug': slug, 'title': store.place_title(slug),
+        'photos': [{
+            'id': str(p['id']), 'file': p.get('file') or '', 'taken': p.get('taken') or '',
+            'width': p.get('width') or 1600, 'height': p.get('height') or 1067,
+            'rotate': store.normalize_rotate(p.get('rotate')),
+            'status': str(p.get('status') or 'unassigned'),
+            'caption_en': p.get('caption_en') or '', 'caption_de': p.get('caption_de') or '',
+        } for p in photos],
     }
 
 
@@ -403,6 +427,7 @@ def overview():
             st = str(p.get('status') or 'unassigned')
             counts[st] = counts.get(st, 0) + 1
         out.append({
+            'type': 'cemetery',
             'slug': slug, 'title': c.get('title') or slug, 'place': c.get('place') or '',
             'total': len(photos), 'headstones': len(hs),
             'linked_people': sum(1 for i, h in enumerate(hs, 1)
@@ -410,6 +435,22 @@ def overview():
                                  or (links.get(i) or {}).get('person')),
             **counts,
         })
+    if os.path.isdir(store.PLACE_PHOTOS):
+        for slug in sorted(os.listdir(store.PLACE_PHOTOS)):
+            if slug.startswith('.'):
+                continue
+            p = os.path.join(store.PLACE_PHOTOS, slug, 'photos.yml')
+            if not os.path.isfile(p):
+                continue
+            photos = store.load_place_photos(slug)
+            counts = {'unassigned': 0, 'view': 0, 'hidden': 0}
+            for x in photos:
+                st = str(x.get('status') or 'unassigned')
+                counts[st] = counts.get(st, 0) + 1
+            out.append({
+                'type': 'place', 'slug': slug, 'title': store.place_title(slug),
+                'total': len(photos), **counts,
+            })
     return out
 
 
@@ -553,6 +594,56 @@ def save_added_person(body):
     return row
 
 
+def save_place_photo(body):
+    """Save a place photograph's status, captions and turn (place_photos/<slug>/photos.yml)."""
+    slug = str(body.get('place') or body.get('slug') or '')
+    if not os.path.isdir(os.path.join(store.PLACE_PHOTOS, slug)):
+        raise ValueError(f'unknown place group {slug!r}')
+    photos = load_place(slug)
+    pid = str(body.get('id') or '')
+    hit = next((p for p in photos if str(p.get('id')) == pid), None)
+    if hit is None:
+        raise ValueError(f'no photograph {pid} in {slug}')
+    if 'status' in body:
+        status = str(body.get('status') or 'unassigned')
+        if status not in ('unassigned', 'view', 'hidden'):
+            raise ValueError('bad status')
+        hit['status'] = status
+    if 'caption_en' in body or 'caption_de' in body:
+        for k in ('caption_en', 'caption_de'):
+            if k in body:
+                v = str(body.get(k) or '').strip()
+                if v:
+                    hit[k] = v
+                else:
+                    hit.pop(k, None)
+    old_rot = store.normalize_rotate(hit.get('rotate'))
+    if 'rotate' in body:
+        try:
+            rot = int(body.get('rotate') or 0) % 360
+        except (TypeError, ValueError):
+            raise ValueError('bad rotation')
+        if rot not in (0, 90, 180, 270):
+            raise ValueError('rotation must be 0, 90, 180 or 270')
+    else:
+        rot = old_rot
+    if rot:
+        hit['rotate'] = rot
+    else:
+        hit.pop('rotate', None)
+    if rot != old_rot:
+        path, apply_orient = store.original_for('place', slug, pid, hit.get('file'))
+        if not path or not os.path.isfile(path):
+            raise ValueError('the original was not found; the photograph cannot be rotated')
+        out_base = os.path.join(store.REPO, 'places', slug, pid)
+        (w, h), taken = prepare_photos.make(path, out_base, rot,
+                                            apply_cr2_orientation=apply_orient)
+        hit['width'], hit['height'] = w, h
+        if taken:
+            hit['taken'] = taken
+    store.dump_place_photos(slug, photos)
+
+
 def save_photo(body):
     slug = body.get('cemetery')
     c, hs, photos, links = load_cemetery(slug)
@@ -606,33 +697,33 @@ def save_photo(body):
     else:
         hit.pop('rotate', None)
     if rot != old_rot:
-        path, _ = cr2_for(slug, pid)
+        path, apply_orient = store.original_for('cemetery', slug, pid, hit.get('file'))
         if not path or not os.path.isfile(path):
-            raise ValueError('the original CR2 was not found; the photograph cannot be rotated')
+            raise ValueError('the original was not found; the photograph cannot be rotated')
         out_base = os.path.join(prepare_photos.REPO, 'cemeteries', slug, pid)
-        (w, h), taken = prepare_photos.make(path, out_base, rot)
+        (w, h), taken = prepare_photos.make(path, out_base, rot,
+                                            apply_cr2_orientation=apply_orient)
         hit['width'], hit['height'] = w, h
         if taken:
             hit['taken'] = taken
     prepare_photos.dump_photos(slug, photos)
 
 
-def cr2_for(slug, pid):
-    manifest, base = prepare_photos.load_manifest()
-    folder = None
-    for name, cfg in (manifest.get('folders') or {}).items():
-        if cfg.get('cemetery') == slug:
-            folder = name
-            break
-    if not folder:
-        return None, 0
-    with open(os.path.join(CEM, slug, 'photos.yml'), encoding='utf-8') as f:
-        photos = yaml.safe_load(f) or []
-    hit = next((p for p in photos if str(p.get('id')) == pid), None)
+def original_info(kind, slug, pid):
+    """The original file, the stored turn and whether the CR2 orientation tag applies."""
+    if kind == 'place':
+        photos = store.load_place_photos(slug)
+    else:
+        p = os.path.join(CEM, slug, 'photos.yml')
+        photos = []
+        if os.path.isfile(p):
+            with open(p, encoding='utf-8') as f:
+                photos = yaml.safe_load(f) or []
+    hit = next((x for x in photos if str(x.get('id')) == pid), None)
     if not hit or not hit.get('file'):
-        return None, 0
-    return (os.path.join(base, folder, hit['file']),
-            prepare_photos.normalize_rotate(hit.get('rotate')))
+        return None, 0, False
+    path, apply_orient = store.original_for(kind, slug, pid, hit.get('file'))
+    return path, store.normalize_rotate(hit.get('rotate')), apply_orient
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -675,6 +766,9 @@ class Handler(BaseHTTPRequestHandler):
             elif u.path == '/api/cemetery':
                 slug = qs.get('slug', [''])[0]
                 self._send(200, cemetery_json(slug))
+            elif u.path == '/api/place':
+                slug = qs.get('slug', [''])[0]
+                self._send(200, place_json(slug))
             elif u.path == '/api/search':
                 q = qs.get('q', [''])[0]
                 slug = qs.get('cemetery', [''])[0]
@@ -695,28 +789,39 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(200, res)
             elif u.path.startswith('/img/'):
                 parts = u.path.split('/')
-                if len(parts) != 4:
+                # /img/cemeteries/<slug>/<fn> or /img/places/<slug>/<fn>;
+                # /img/<slug>/<fn> stays as the old cemetery form.
+                if len(parts) == 4:
+                    coll, slug, fn = 'cemeteries', parts[2], parts[3]
+                elif len(parts) == 5 and parts[2] in ('cemeteries', 'places'):
+                    coll, slug, fn = parts[2], parts[3], parts[4]
+                else:
                     return self._send(404, {'error': 'not found'})
-                slug, fn = parts[2], parts[3]
-                if not re.fullmatch(r'[a-z0-9-]+', slug) or not re.fullmatch(r'IMG_\d+(?:-480)?\.jpg', fn):
+                if (not re.fullmatch(r'[a-z0-9_-]+', slug)
+                        or not re.fullmatch(r'[A-Za-z0-9_]+(?:-480)?\.jpg', fn)):
                     return self._send(404, {'error': 'not found'})
-                path = os.path.join(REPO, 'cemeteries', slug, fn)
+                path = os.path.join(REPO, coll, slug, fn)
                 if not os.path.isfile(path):
                     return self._send(404, {'error': 'not found'})
                 with open(path, 'rb') as f:
                     self._send(200, f.read(), 'image/jpeg', {'Cache-Control': 'max-age=3600'})
             elif u.path.startswith('/full/'):
                 parts = u.path.split('/')
-                if len(parts) != 4:
+                if len(parts) == 4:
+                    kind, slug, pid = 'cemetery', parts[2], parts[3]
+                elif len(parts) == 5 and parts[2] in ('cemeteries', 'places'):
+                    kind = 'cemetery' if parts[2] == 'cemeteries' else 'place'
+                    slug, pid = parts[3], parts[4]
+                else:
                     return self._send(404, {'error': 'not found'})
-                slug, pid = parts[2], parts[3]
-                if not re.fullmatch(r'[a-z0-9-]+', slug) or not re.fullmatch(r'IMG_\d+', pid):
+                if (not re.fullmatch(r'[a-z0-9_-]+', slug)
+                        or not re.fullmatch(r'[A-Za-z0-9_]+', pid)):
                     return self._send(404, {'error': 'not found'})
-                path, rot = cr2_for(slug, pid)
+                path, rot, apply_orient = original_info(kind, slug, pid)
                 if not path or not os.path.isfile(path):
                     return self._send(404, {'error': 'not found'})
-                jpg, _, _ = prepare_photos.cr2_info(path)
-                jpg = prepare_photos.rotate_jpeg(jpg, rot)
+                jpg = prepare_photos.preview_jpeg(path, rot,
+                                                  apply_cr2_orientation=apply_orient)
                 self._send(200, jpg, 'image/jpeg', {'Cache-Control': 'no-store'})
             else:
                 self._send(404, {'error': 'not found'})
@@ -733,6 +838,9 @@ class Handler(BaseHTTPRequestHandler):
                 if u.path == '/api/photo':
                     save_photo(body)
                     self._send(200, {'ok': True, 'data': cemetery_json(body['cemetery'])})
+                elif u.path == '/api/place-photo':
+                    save_place_photo(body)
+                    self._send(200, {'ok': True, 'data': place_json(body['place'])})
                 elif u.path == '/api/link':
                     save_link(body)
                     self._send(200, {'ok': True, 'data': cemetery_json(body['cemetery'])})
@@ -756,7 +864,7 @@ def main():
     a = ap.parse_args()
     load_people()
     load_zelmer()
-    print(f'Serving the cemetery linking tool on http://127.0.0.1:{a.port}/', flush=True)
+    print(f'Serving the photograph linking tool on http://127.0.0.1:{a.port}/', flush=True)
     srv = ThreadingHTTPServer(('127.0.0.1', a.port), Handler)
     srv.serve_forever()
 

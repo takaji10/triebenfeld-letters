@@ -1,0 +1,99 @@
+# The editor's photographs of grodziec (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5285"
+  file: "IMG_5285.CR2"
+  taken: "2023:04:07 10:59:46"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5286"
+  file: "IMG_5286.CR2"
+  taken: "2023:04:07 11:01:40"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Ruined church at Grodziec with its tower"
+  caption_de: "Kirchenruine in Grodziec mit Turm"
+- id: "IMG_5287"
+  file: "IMG_5287.CR2"
+  taken: "2023:04:07 11:01:53"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Gothic portal of the ruined church at Grodziec"
+  caption_de: "Gotisches Portal der Kirchenruine in Grodziec"
+- id: "IMG_5288"
+  file: "IMG_5288.CR2"
+  taken: "2023:04:07 11:02:05"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Bricked-up Gothic portal of the ruined church at Grodziec"
+  caption_de: "Vermauertes gotisches Portal der Kirchenruine in Grodziec"
+- id: "IMG_5289"
+  file: "IMG_5289.CR2"
+  taken: "2023:04:07 11:02:25"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "East end of the ruined church at Grodziec"
+  caption_de: "Ostseite der Kirchenruine in Grodziec"
+- id: "IMG_5290"
+  file: "IMG_5290.CR2"
+  taken: "2023:04:07 11:02:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Interior of the ruined church at Grodziec beneath the open roof"
+  caption_de: "Inneres der Kirchenruine in Grodziec unter dem offenen Dach"
+- id: "IMG_5291"
+  file: "IMG_5291.CR2"
+  taken: "2023:04:07 11:03:21"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Brick and timber detail inside the ruined church at Grodziec"
+  caption_de: "Ziegel- und Holzeinzelheit in der Kirchenruine in Grodziec"
+- id: "IMG_5292"
+  file: "IMG_5292.CR2"
+  taken: "2023:04:07 11:03:32"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Stone window frame of the ruined church at Grodziec"
+  caption_de: "Steinernes Fenster der Kirchenruine in Grodziec"
+- id: "IMG_5293"
+  file: "IMG_5293.CR2"
+  taken: "2023:04:07 11:03:47"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Tower of the ruined church at Grodziec"
+  caption_de: "Turm der Kirchenruine in Grodziec"
+- id: "IMG_5294"
+  file: "IMG_5294.CR2"
+  taken: "2023:04:07 11:04:15"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wall of the ruined church at Grodziec with tall pointed windows"
+  caption_de: "Wand der Kirchenruine in Grodziec mit hohen Spitzbogenfenstern"
+- id: "IMG_5295"
+  file: "IMG_5295.CR2"
+  taken: "2023:04:07 11:04:21"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Pointed window of the ruined church at Grodziec"
+  caption_de: "Spitzbogenfenster der Kirchenruine in Grodziec"
+- id: "IMG_5296"
+  file: "IMG_5296.CR2"
+  taken: "2023:04:07 11:05:55"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ruined church at Grodziec seen through trees"
+  caption_de: "Kirchenruine in Grodziec durch Bäume gesehen"

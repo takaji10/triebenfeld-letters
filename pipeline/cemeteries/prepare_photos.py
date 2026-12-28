@@ -112,13 +112,42 @@ def rotate_im(im, rotate=0):
     return im
 
 
-def read_photo(path):
-    jpg, orient, taken = cr2_info(path)
-    im = cv2.imdecode(np.frombuffer(jpg, np.uint8), cv2.IMREAD_COLOR)
-    if im is None:
-        raise ValueError('cannot decode the embedded JPEG of ' + path)
-    # The embedded JPEG is upright as stored; the CR2 orientation tag is for raw converters only.
-    # A photograph the editor turns is turned here by its rotate field (0, 90, 180 or 270).
+def _orient_im(im, orient):
+    """Apply a CR2 IFD0 orientation tag when the archive needs it (the editor's own Photos folder)."""
+    if orient == 6:
+        return cv2.rotate(im, cv2.ROTATE_90_CLOCKWISE)
+    if orient == 8:
+        return cv2.rotate(im, cv2.ROTATE_90_COUNTERCLOCKWISE)
+    if orient == 3:
+        return cv2.rotate(im, cv2.ROTATE_180)
+    return im
+
+
+def read_photo(path, apply_cr2_orientation=False):
+    ext = os.path.splitext(path)[1].lower()
+    if ext == '.cr2':
+        jpg, orient, taken = cr2_info(path)
+        im = cv2.imdecode(np.frombuffer(jpg, np.uint8), cv2.IMREAD_COLOR)
+        if im is None:
+            raise ValueError('cannot decode the embedded JPEG of ' + path)
+        # In the cemetery folder the embedded JPEG is upright as stored; the CR2
+        # orientation tag is for raw converters only (docs/CEMETERY_PHOTOS_PLAN.md).
+        # The editor's own Photos folder has the opposite case for its 2023 CR2s:
+        # the preview is stored sideways and the tag is needed (docs/PLACE_PHOTOS_PLAN.md).
+        if apply_cr2_orientation:
+            im = _orient_im(im, orient)
+        # A photograph the editor turns is turned here by its rotate field (0, 90, 180 or 270).
+        return im, taken
+    # A camera or phone JPEG: EXIF orientation is the camera's own, and DateTimeOriginal
+    # (or ModifyDate) supplies the taken date.
+    from PIL import Image, ImageOps
+    with Image.open(path) as pil:
+        ex = pil.getexif()
+        taken = ex.get(36867) or ex.get(306)
+        if isinstance(taken, bytes):
+            taken = taken.decode('ascii', 'replace')
+        pil = ImageOps.exif_transpose(pil).convert('RGB')
+        im = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
     return im, taken
 
 
@@ -136,8 +165,38 @@ def rotate_jpeg(jpg_bytes, rotate=0):
     return buf.tobytes()
 
 
-def make(path, out_base, rotate=0):
-    im, taken = read_photo(path)
+def preview_jpeg(path, rotate=0, apply_cr2_orientation=False):
+    """A full-size JPEG preview of an original file (CR2 embedded JPEG or camera/phone JPEG),
+    with the archive's orientation and the editor's turn applied."""
+    ext = os.path.splitext(path)[1].lower()
+    deg = normalize_rotate(rotate)
+    if ext == '.cr2':
+        jpg, orient, _ = cr2_info(path)
+        if not apply_cr2_orientation and not deg:
+            return jpg
+        im = cv2.imdecode(np.frombuffer(jpg, np.uint8), cv2.IMREAD_COLOR)
+        if im is None:
+            raise ValueError('cannot decode the embedded JPEG')
+        if apply_cr2_orientation:
+            im = _orient_im(im, orient)
+        im = rotate_im(im, deg)
+        ok, buf = cv2.imencode('.jpg', im, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
+        if not ok:
+            raise ValueError('cannot encode the rotated JPEG')
+        return buf.tobytes()
+    from PIL import Image, ImageOps
+    with Image.open(path) as pil:
+        pil = ImageOps.exif_transpose(pil).convert('RGB')
+        im = cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
+    im = rotate_im(im, deg)
+    ok, buf = cv2.imencode('.jpg', im, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
+    if not ok:
+        raise ValueError('cannot encode the preview JPEG')
+    return buf.tobytes()
+
+
+def make(path, out_base, rotate=0, apply_cr2_orientation=False):
+    im, taken = read_photo(path, apply_cr2_orientation=apply_cr2_orientation)
     im = rotate_im(im, rotate)
     size = None
     for long_side, name, q in ((1600, out_base + '.jpg', 86), (480, out_base + '-480.jpg', 80)):
@@ -248,6 +307,12 @@ def main():
                 if prev.get(k):
                     e[k] = prev[k]
             entries.append(e)
+        # Keep photographs added to this cemetery from another folder (the editor's own
+        # Photos archive, docs/PLACE_PHOTOS_PLAN.md): this script only governs its own manifest.
+        have_ids = {str(e['id']) for e in entries}
+        for old_e in old:
+            if str(old_e.get('id')) not in have_ids:
+                entries.append(old_e)
         dump_photos(slug, entries)
         stray = [f for f in os.listdir(out)
                  if f.replace('-480.jpg', '').replace('.jpg', '') not in {e['id'] for e in entries}]

@@ -23,6 +23,23 @@ hits_docs_count: 3
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5286"><a href="{{ site.photos_base }}/places/grodziec/IMG_5286.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5286-480.jpg" width="1067" height="1600" alt="Kirchenruine in Grodziec mit Turm" loading="lazy"></span><span class="ph-tile-cap">Kirchenruine in Grodziec mit Turm</span></a></li>
+<li id="photo-IMG_5287"><a href="{{ site.photos_base }}/places/grodziec/IMG_5287.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5287-480.jpg" width="1067" height="1600" alt="Gotisches Portal der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Gotisches Portal der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5288"><a href="{{ site.photos_base }}/places/grodziec/IMG_5288.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5288-480.jpg" width="1067" height="1600" alt="Vermauertes gotisches Portal der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Vermauertes gotisches Portal der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5289"><a href="{{ site.photos_base }}/places/grodziec/IMG_5289.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5289-480.jpg" width="1600" height="1067" alt="Ostseite der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Ostseite der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5290"><a href="{{ site.photos_base }}/places/grodziec/IMG_5290.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5290-480.jpg" width="1600" height="1067" alt="Inneres der Kirchenruine in Grodziec unter dem offenen Dach" loading="lazy"></span><span class="ph-tile-cap">Inneres der Kirchenruine in Grodziec unter dem offenen Dach</span></a></li>
+<li id="photo-IMG_5291"><a href="{{ site.photos_base }}/places/grodziec/IMG_5291.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5291-480.jpg" width="1600" height="1067" alt="Ziegel- und Holzeinzelheit in der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Ziegel- und Holzeinzelheit in der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5292"><a href="{{ site.photos_base }}/places/grodziec/IMG_5292.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5292-480.jpg" width="1067" height="1600" alt="Steinernes Fenster der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Steinernes Fenster der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5293"><a href="{{ site.photos_base }}/places/grodziec/IMG_5293.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5293-480.jpg" width="1067" height="1600" alt="Turm der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Turm der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5294"><a href="{{ site.photos_base }}/places/grodziec/IMG_5294.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5294-480.jpg" width="1600" height="1067" alt="Wand der Kirchenruine in Grodziec mit hohen Spitzbogenfenstern" loading="lazy"></span><span class="ph-tile-cap">Wand der Kirchenruine in Grodziec mit hohen Spitzbogenfenstern</span></a></li>
+<li id="photo-IMG_5295"><a href="{{ site.photos_base }}/places/grodziec/IMG_5295.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5295-480.jpg" width="1067" height="1600" alt="Spitzbogenfenster der Kirchenruine in Grodziec" loading="lazy"></span><span class="ph-tile-cap">Spitzbogenfenster der Kirchenruine in Grodziec</span></a></li>
+<li id="photo-IMG_5296"><a href="{{ site.photos_base }}/places/grodziec/IMG_5296.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5296-480.jpg" width="1600" height="1067" alt="Kirchenruine in Grodziec durch Bäume gesehen" loading="lazy"></span><span class="ph-tile-cap">Kirchenruine in Grodziec durch Bäume gesehen</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

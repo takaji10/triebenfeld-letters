@@ -31,6 +31,17 @@ Town south of Zagórów. Its Evangelical cemetery appears to have continued to b
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5258"><a href="{{ site.photos_base }}/places/stawiszyn/IMG_5258.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/stawiszyn/IMG_5258-480.jpg" width="1067" height="1600" alt="Church at Stawiszyn with scaffolding" loading="lazy"></span><span class="ph-tile-cap">Church at Stawiszyn with scaffolding</span></a></li>
+<li id="photo-IMG_5259"><a href="{{ site.photos_base }}/places/stawiszyn/IMG_5259.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/stawiszyn/IMG_5259-480.jpg" width="1067" height="1600" alt="Tower of the church at Stawiszyn" loading="lazy"></span><span class="ph-tile-cap">Tower of the church at Stawiszyn</span></a></li>
+<li id="photo-IMG_5260"><a href="{{ site.photos_base }}/places/stawiszyn/IMG_5260.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/stawiszyn/IMG_5260-480.jpg" width="1067" height="1600" alt="West front of the church at Stawiszyn with scaffolding" loading="lazy"></span><span class="ph-tile-cap">West front of the church at Stawiszyn with scaffolding</span></a></li>
+<li id="photo-IMG_5261"><a href="{{ site.photos_base }}/places/stawiszyn/IMG_5261.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/stawiszyn/IMG_5261-480.jpg" width="1067" height="1600" alt="Wooden door of the church at Stawiszyn" loading="lazy"></span><span class="ph-tile-cap">Wooden door of the church at Stawiszyn</span></a></li>
+<li id="photo-IMG_5262"><a href="{{ site.photos_base }}/places/stawiszyn/IMG_5262.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/stawiszyn/IMG_5262-480.jpg" width="1067" height="1600" alt="Church at Stawiszyn seen from the street" loading="lazy"></span><span class="ph-tile-cap">Church at Stawiszyn seen from the street</span></a></li>
+</ul>
+</section>
+
 <section class="place-cemetery" id="cemetery">
 <h2>{{ t.place_cemetery_h2 }}</h2>
 <h3>Stawiszyn</h3>

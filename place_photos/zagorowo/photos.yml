@@ -1,0 +1,157 @@
+# The editor's photographs of zagorowo (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5401"
+  file: "IMG_5401.CR2"
+  taken: "2023:04:08 09:01:51"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "West front of the church at Zagórów"
+  caption_de: "Westfront der Kirche in Zagórów"
+- id: "IMG_5402"
+  file: "IMG_5402.CR2"
+  taken: "2023:04:08 09:01:55"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5403"
+  file: "IMG_5403.CR2"
+  taken: "2023:04:08 09:02:35"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5404"
+  file: "IMG_5404.CR2"
+  taken: "2023:04:08 09:02:37"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5405"
+  file: "IMG_5405.CR2"
+  taken: "2023:04:08 09:02:58"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5406"
+  file: "IMG_5406.CR2"
+  taken: "2023:04:08 09:03:35"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Church at Zagórów"
+  caption_de: "Kirche in Zagórów"
+- id: "IMG_5407"
+  file: "IMG_5407.CR2"
+  taken: "2023:04:08 09:04:02"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5408"
+  file: "IMG_5408.CR2"
+  taken: "2023:04:08 09:04:22"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5409"
+  file: "IMG_5409.CR2"
+  taken: "2023:04:08 09:05:19"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Church and rectory at Zagórów"
+  caption_de: "Kirche und Pfarrhaus in Zagórów"
+- id: "IMG_5410"
+  file: "IMG_5410.CR2"
+  taken: "2023:04:08 09:05:29"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5411"
+  file: "IMG_5411.CR2"
+  taken: "2023:04:08 09:05:31"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5412"
+  file: "IMG_5412.CR2"
+  taken: "2023:04:08 09:05:59"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Tower of the church at Zagórów"
+  caption_de: "Turm der Kirche in Zagórów"
+- id: "IMG_5564"
+  file: "IMG_5564.CR2"
+  taken: "2023:04:08 12:48:43"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5565"
+  file: "IMG_5565.CR2"
+  taken: "2023:04:08 12:48:49"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "IMG_5566"
+  file: "IMG_5566.CR2"
+  taken: "2023:04:08 12:55:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Interior of the church at Zagórów, looking toward the altar"
+  caption_de: "Inneres der Kirche in Zagórów mit Blick zum Altar"
+- id: "IMG_5567"
+  file: "IMG_5567.CR2"
+  taken: "2023:04:08 12:55:43"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Altar of the church at Zagórów"
+  caption_de: "Altar der Kirche in Zagórów"
+- id: "IMG_5568"
+  file: "IMG_5568.CR2"
+  taken: "2023:04:08 12:56:33"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Interior of the church at Zagórów with gallery"
+  caption_de: "Inneres der Kirche in Zagórów mit Empore"
+- id: "IMG_5569"
+  file: "IMG_5569.CR2"
+  taken: "2023:04:08 12:57:17"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Interior of the church at Zagórów"
+  caption_de: "Inneres der Kirche in Zagórów"
+- id: "IMG_5570"
+  file: "IMG_5570.CR2"
+  taken: "2023:04:08 13:00:22"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5571"
+  file: "IMG_5571.CR2"
+  taken: "2023:04:08 13:00:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Memorial tablet to Pastor Karl Eduard Erdmann in the church at Zagórów"
+  caption_de: "Gedenktafel für Pastor Karl Eduard Erdmann in der Kirche in Zagórów"
+- id: "IMG_5572"
+  file: "IMG_5572.CR2"
+  taken: "2023:04:08 13:00:47"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Aisle and organ gallery of the church at Zagórów"
+  caption_de: "Seitenschiff und Orgelempore der Kirche in Zagórów"
+- id: "IMG_5573"
+  file: "IMG_5573.CR2"
+  taken: "2023:04:08 13:04:24"
+  width: 1067
+  height: 1600
+  status: hidden

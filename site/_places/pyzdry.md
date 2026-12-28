@@ -37,6 +37,16 @@ Town in Września Gmina west of Zagórów. Mentioned as early as 1232 when the a
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5391"><a href="{{ site.photos_base }}/places/pyzdry/IMG_5391.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/pyzdry/IMG_5391-480.jpg" width="1600" height="1067" alt="Red-brick tower windmill at Pyzdry" loading="lazy"></span><span class="ph-tile-cap">Red-brick tower windmill at Pyzdry</span></a></li>
+<li id="photo-IMG_5392"><a href="{{ site.photos_base }}/places/pyzdry/IMG_5392.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/pyzdry/IMG_5392-480.jpg" width="1067" height="1600" alt="Tower windmill at Pyzdry across a field" loading="lazy"></span><span class="ph-tile-cap">Tower windmill at Pyzdry across a field</span></a></li>
+<li id="photo-IMG_5393"><a href="{{ site.photos_base }}/places/pyzdry/IMG_5393.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/pyzdry/IMG_5393-480.jpg" width="1067" height="1600" alt="Wooden double doors of the windmill at Pyzdry" loading="lazy"></span><span class="ph-tile-cap">Wooden double doors of the windmill at Pyzdry</span></a></li>
+<li id="photo-IMG_5394"><a href="{{ site.photos_base }}/places/pyzdry/IMG_5394.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/pyzdry/IMG_5394-480.jpg" width="1067" height="1600" alt="Sail and cap of the tower windmill at Pyzdry" loading="lazy"></span><span class="ph-tile-cap">Sail and cap of the tower windmill at Pyzdry</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

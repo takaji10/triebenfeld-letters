@@ -1,0 +1,59 @@
+# The editor's photographs of _pending (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5620"
+  file: "IMG_5620.CR2"
+  taken: "2023:04:08 16:11:53"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5621"
+  file: "IMG_5621.CR2"
+  taken: "2023:04:08 16:12:04"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5622"
+  file: "IMG_5622.CR2"
+  taken: "2023:04:08 16:12:32"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "IMG_5623"
+  file: "IMG_5623.CR2"
+  taken: "2023:04:08 16:13:21"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "_MG_7217"
+  file: "_MG_7217.JPG"
+  taken: "2025:05:17 13:08:18"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7218"
+  file: "_MG_7218.JPG"
+  taken: "2025:05:17 13:08:32"
+  width: 1067
+  height: 1600
+  status: hidden
+- id: "_MG_7219"
+  file: "_MG_7219.JPG"
+  taken: "2025:05:17 13:08:36"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7220"
+  file: "_MG_7220.JPG"
+  taken: "2025:05:17 13:08:58"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7221"
+  file: "_MG_7221.JPG"
+  taken: "2025:05:17 13:09:05"
+  width: 1600
+  height: 1067
+  status: hidden

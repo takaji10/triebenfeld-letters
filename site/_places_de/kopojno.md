@@ -41,6 +41,16 @@ Village east of Zagórów. First mentioned as *Kopanino* in a 1240 document wher
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5413"><a href="{{ site.photos_base }}/places/kopojno/IMG_5413.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/kopojno/IMG_5413-480.jpg" width="1600" height="1067" alt="Verfallenes Gutgebäude in Kopojno" loading="lazy"></span><span class="ph-tile-cap">Verfallenes Gutgebäude in Kopojno</span></a></li>
+<li id="photo-IMG_5414"><a href="{{ site.photos_base }}/places/kopojno/IMG_5414.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/kopojno/IMG_5414-480.jpg" width="1600" height="1067" alt="Portikus eines verfallenen Gebäudes in Kopojno" loading="lazy"></span><span class="ph-tile-cap">Portikus eines verfallenen Gebäudes in Kopojno</span></a></li>
+<li id="photo-IMG_5415"><a href="{{ site.photos_base }}/places/kopojno/IMG_5415.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/kopojno/IMG_5415-480.jpg" width="1600" height="1067" alt="Großes verfallenes Gutgebäude in Kopojno" loading="lazy"></span><span class="ph-tile-cap">Großes verfallenes Gutgebäude in Kopojno</span></a></li>
+<li id="photo-IMG_5416"><a href="{{ site.photos_base }}/places/kopojno/IMG_5416.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/kopojno/IMG_5416-480.jpg" width="1600" height="1067" alt="Verfallenes Gebäude in Kopojno" loading="lazy"></span><span class="ph-tile-cap">Verfallenes Gebäude in Kopojno</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

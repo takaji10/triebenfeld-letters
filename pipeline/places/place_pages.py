@@ -250,6 +250,46 @@ def gaz_entry(slug):
     return {}
 
 
+def place_photo_lines(slug, lang):
+    """The editor's own photographs of a place (docs/PLACE_PHOTOS_PLAN.md): the
+    place_photos/<slug>/photos.yml entries whose status is view. A group whose
+    slug starts with "_" (the pending photographs kept for later texts) is not
+    rendered on any page."""
+    if slug.startswith('_'):
+        return []
+    path = os.path.join(ROOT, 'place_photos', slug, 'photos.yml')
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding='utf-8') as f:
+        photos = yaml.safe_load(f) or []
+    shown = [p for p in photos if str(p.get('status') or '') == 'view']
+    if not shown:
+        return []
+    L = ['<section class="place-photos" id="photos">',
+         '<h2>{{ t.place_photos_h2 }}</h2>',
+         '<ul class="ph-grid place-photo-grid">']
+    for p in shown:
+        pid = html.escape(str(p['id']))
+        base = "{{ site.photos_base }}/places/" + html.escape(slug) + "/" + pid
+        cap = str(p.get('caption_de' if lang == 'de' else 'caption_en') or '').strip()
+        if lang == 'de' and not cap:
+            cap = str(p.get('caption_en') or '').strip()
+        if cap:
+            cap_attr = html.escape(cap, quote=True)
+            cap_html = html.escape(cap, quote=False)
+        else:
+            cap_attr = '{{ t.place_photo_caption }}'
+            cap_html = '{{ t.place_photo_caption }}'
+        w = p.get('width') or 1600
+        h = p.get('height') or 1067
+        L.append(f'<li id="photo-{pid}"><a href="{base}.jpg">'
+                 f'<span class="ph-tile-pic"><img src="{base}-480.jpg" width="{w}" height="{h}" '
+                 f'alt="{cap_attr}" loading="lazy"></span>'
+                 f'<span class="ph-tile-cap">{cap_html}</span></a></li>')
+    L += ['</ul>', '</section>', '']
+    return L
+
+
 def cemetery_lines(slug, g, lang):
     """The cemetery section of a place's page: the survey's, or what the gazetteer entry itself tells
     (cemetery_en / cemetery_de, a cemetery outside the survey)."""
@@ -412,6 +452,7 @@ def main():
                                  render(texts[lg]), '', '</div>']
                 body += ['{% endraw %}', '</blockquote>', '</details>', '',
                          '</section>', '']
+            body += place_photo_lines(slug, lang)
             body += cemetery_lines(slug, gaz_entry(slug), lang)
             # the documents that name the place (section 8: every page
             # carries them, the authored pages included)
@@ -585,6 +626,7 @@ def main():
             body += ['</section>', '']
             # the place's cemetery of the editor's survey, if it has one: a section of this page
             # (the editor, 2026-12-16), not a page of its own
+            body += place_photo_lines(slug, lang)
             body += cemetery_lines(slug, g, lang)
             # the documents that name the place
             # the maps that show the place, above the documents

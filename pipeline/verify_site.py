@@ -841,6 +841,82 @@ def main():
                     fail(f'cemetery: the old address /{old}/ does not redirect')
         print(f'  {len(cems)} cemetery sections, {n_cem_photos} photographs shown')
 
+    # The editor's own photographs of places (docs/PLACE_PHOTOS_PLAN.md):
+    # place_photos/<slug>/photos.yml entries with status view stand on the
+    # place's page in both languages; their web copies exist in triebenfeld-photos
+    # under places/<slug>/; the _pending group is kept for later texts and is
+    # checked for its files but never appears on a page.
+    pp_root = os.path.join(ROOT, 'place_photos')
+    if os.path.isdir(pp_root):
+        import yaml
+        print('checking the place photographs...')
+        photo_repo = os.path.join(os.path.dirname(ROOT), 'triebenfeld-photos')
+        pl_path = os.path.join(ROOT, 'site', '_data', 'places_pages.yml')
+        place_slugs = set()
+        if os.path.isfile(pl_path):
+            with io.open(pl_path, encoding='utf-8') as f:
+                place_slugs = set((yaml.safe_load(f) or {}).keys())
+        n_place_photos = 0
+        for slug in sorted(os.listdir(pp_root)):
+            d = os.path.join(pp_root, slug)
+            pp = os.path.join(d, 'photos.yml')
+            if not os.path.isdir(d) or not os.path.isfile(pp):
+                continue
+            with io.open(pp, encoding='utf-8') as f:
+                photos = yaml.safe_load(f) or []
+            seen_ids = set()
+            for p in photos:
+                pid = str(p.get('id') or '')
+                if not pid:
+                    fail(f'place photos: {slug}/photos.yml has an entry without an id')
+                    continue
+                if pid in seen_ids:
+                    fail(f'place photos: {slug}/photos.yml repeats the id {pid}')
+                seen_ids.add(pid)
+                st = str(p.get('status') or 'unassigned')
+                if st not in ('unassigned', 'view', 'hidden'):
+                    fail(f'place photos: {slug}/{pid} has the bad status {st!r}')
+                if p.get('rotate') not in (None, 0, 90, 180, 270):
+                    fail(f'place photos: {slug}/{pid} has the bad rotation {p.get("rotate")!r}')
+                if os.path.isdir(photo_repo):
+                    for fn in (pid + '.jpg', pid + '-480.jpg'):
+                        if not os.path.isfile(os.path.join(photo_repo, 'places', slug, fn)):
+                            fail(f'place photos: the picture repository has no places/{slug}/{fn}')
+            shown = [p for p in photos if str(p.get('status') or '') == 'view']
+            if not slug.startswith('_'):
+                if slug not in place_slugs:
+                    fail(f'place photos: {slug} has no place page')
+                    continue
+                n_place_photos += len(shown)
+                for base in ('places', os.path.join('de', 'orte')):
+                    page = os.path.join(SITE, base, slug, 'index.html')
+                    if not os.path.isfile(page):
+                        fail(f'place photos: no page {base}/{slug}/')
+                        continue
+                    with io.open(page, encoding='utf-8') as f:
+                        built = html.unescape(f.read())
+                    if shown and 'id="photos"' not in built:
+                        fail(f'place photos: {base}/{slug}/ has no photographs section')
+                    lang = 'de' if base.startswith('de') else 'en'
+                    for p in shown:
+                        pid = str(p['id'])
+                        if f'id="photo-{pid}"' not in built:
+                            fail(f'place photos: {base}/{slug}/ does not carry the photograph {pid}')
+                        if f'/places/{slug}/{pid}-480.jpg' not in built:
+                            fail(f'place photos: {base}/{slug}/ has no thumbnail address for {pid}')
+                        if f'/places/{slug}/{pid}.jpg' not in built:
+                            fail(f'place photos: {base}/{slug}/ has no large address for {pid}')
+                        cap = str(p.get('caption_de' if lang == 'de' else 'caption_en') or '').strip()
+                        if lang == 'de' and not cap:
+                            cap = str(p.get('caption_en') or '').strip()
+                        if cap and cap not in built:
+                            fail(f'place photos: {base}/{slug}/ does not carry the caption of {pid}')
+                    for p in photos:
+                        if str(p.get('status') or '') in ('unassigned', 'hidden'):
+                            if f'id="photo-{p.get("id")}"' in built:
+                                fail(f'place photos: {base}/{slug}/ carries the hidden photograph {p.get("id")}')
+        print(f'  {n_place_photos} place photographs shown')
+
     # The maps in the edition (docs/MAPS_SITE_PLAN.md): every map with
     # in_project: true has its viewer page in both languages and carries its
     # tiles' address and its labels; every label's crop is in the site; the

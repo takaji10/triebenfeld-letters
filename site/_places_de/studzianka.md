@@ -33,6 +33,21 @@ Village south of Stawisko. Mentioned as the location of the corner mounds betwee
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5387"><a href="{{ site.photos_base }}/places/studzianka/IMG_5387.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/IMG_5387-480.jpg" width="1600" height="1067" alt="Waldweg zwischen Studzianka und Łukom" loading="lazy"></span><span class="ph-tile-cap">Waldweg zwischen Studzianka und Łukom</span></a></li>
+<li id="photo-IMG_5388"><a href="{{ site.photos_base }}/places/studzianka/IMG_5388.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/IMG_5388-480.jpg" width="1600" height="1067" alt="Waldweg zwischen Studzianka und Łukom" loading="lazy"></span><span class="ph-tile-cap">Waldweg zwischen Studzianka und Łukom</span></a></li>
+<li id="photo-IMG_5389"><a href="{{ site.photos_base }}/places/studzianka/IMG_5389.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/IMG_5389-480.jpg" width="1600" height="1067" alt="Waldweg zwischen Studzianka und Łukom" loading="lazy"></span><span class="ph-tile-cap">Waldweg zwischen Studzianka und Łukom</span></a></li>
+<li id="photo-IMG_5390"><a href="{{ site.photos_base }}/places/studzianka/IMG_5390.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/IMG_5390-480.jpg" width="1600" height="1067" alt="Waldweg zwischen Studzianka und Łukom" loading="lazy"></span><span class="ph-tile-cap">Waldweg zwischen Studzianka und Łukom</span></a></li>
+<li id="photo-_MG_7193"><a href="{{ site.photos_base }}/places/studzianka/_MG_7193.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/_MG_7193-480.jpg" width="1600" height="1067" alt="Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka" loading="lazy"></span><span class="ph-tile-cap">Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka</span></a></li>
+<li id="photo-_MG_7197"><a href="{{ site.photos_base }}/places/studzianka/_MG_7197.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/_MG_7197-480.jpg" width="1600" height="1067" alt="Wald bei den Eckhügeln bei Studzianka" loading="lazy"></span><span class="ph-tile-cap">Wald bei den Eckhügeln bei Studzianka</span></a></li>
+<li id="photo-_MG_7204"><a href="{{ site.photos_base }}/places/studzianka/_MG_7204.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/_MG_7204-480.jpg" width="1600" height="1067" alt="Gepflügtes Feld bei den Eckhügeln bei Studzianka" loading="lazy"></span><span class="ph-tile-cap">Gepflügtes Feld bei den Eckhügeln bei Studzianka</span></a></li>
+<li id="photo-_MG_7208"><a href="{{ site.photos_base }}/places/studzianka/_MG_7208.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/_MG_7208-480.jpg" width="1600" height="1067" alt="Bäume und Gras bei den Eckhügeln bei Studzianka" loading="lazy"></span><span class="ph-tile-cap">Bäume und Gras bei den Eckhügeln bei Studzianka</span></a></li>
+<li id="photo-_MG_7216"><a href="{{ site.photos_base }}/places/studzianka/_MG_7216.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/studzianka/_MG_7216-480.jpg" width="1600" height="1067" alt="Bewaldeter Boden bei den Eckhügeln bei Studzianka" loading="lazy"></span><span class="ph-tile-cap">Bewaldeter Boden bei den Eckhügeln bei Studzianka</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

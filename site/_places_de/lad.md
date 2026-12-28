@@ -23,6 +23,17 @@ hits_docs_count: 45
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5396"><a href="{{ site.photos_base }}/places/lad/IMG_5396.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/lad/IMG_5396-480.jpg" width="1067" height="1600" alt="Inneres der Kirche in Ląd" loading="lazy"></span><span class="ph-tile-cap">Inneres der Kirche in Ląd</span></a></li>
+<li id="photo-IMG_5397"><a href="{{ site.photos_base }}/places/lad/IMG_5397.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/lad/IMG_5397-480.jpg" width="1600" height="1067" alt="Bemaltes Gewölbe der Kirche in Ląd" loading="lazy"></span><span class="ph-tile-cap">Bemaltes Gewölbe der Kirche in Ląd</span></a></li>
+<li id="photo-IMG_5398"><a href="{{ site.photos_base }}/places/lad/IMG_5398.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/lad/IMG_5398-480.jpg" width="1600" height="1067" alt="Barockes Epitaph in der Kirche in Ląd" loading="lazy"></span><span class="ph-tile-cap">Barockes Epitaph in der Kirche in Ląd</span></a></li>
+<li id="photo-IMG_5399"><a href="{{ site.photos_base }}/places/lad/IMG_5399.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/lad/IMG_5399-480.jpg" width="1067" height="1600" alt="Denkmal in der Kirche in Ląd" loading="lazy"></span><span class="ph-tile-cap">Denkmal in der Kirche in Ląd</span></a></li>
+<li id="photo-IMG_5400"><a href="{{ site.photos_base }}/places/lad/IMG_5400.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/lad/IMG_5400-480.jpg" width="1067" height="1600" alt="Orgel in der Kirche in Ląd" loading="lazy"></span><span class="ph-tile-cap">Orgel in der Kirche in Ląd</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

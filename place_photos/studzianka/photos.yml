@@ -1,0 +1,197 @@
+# The editor's photographs of studzianka (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5387"
+  file: "IMG_5387.CR2"
+  taken: "2023:04:07 13:30:01"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Road through the forest between Studzianka and Łukom"
+  caption_de: "Waldweg zwischen Studzianka und Łukom"
+- id: "IMG_5388"
+  file: "IMG_5388.CR2"
+  taken: "2023:04:07 13:30:10"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Road through the forest between Studzianka and Łukom"
+  caption_de: "Waldweg zwischen Studzianka und Łukom"
+- id: "IMG_5389"
+  file: "IMG_5389.CR2"
+  taken: "2023:04:07 13:30:14"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Road through the forest between Studzianka and Łukom"
+  caption_de: "Waldweg zwischen Studzianka und Łukom"
+- id: "IMG_5390"
+  file: "IMG_5390.CR2"
+  taken: "2023:04:07 13:30:18"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Road through the forest between Studzianka and Łukom"
+  caption_de: "Waldweg zwischen Studzianka und Łukom"
+- id: "_MG_7192"
+  file: "_MG_7192.JPG"
+  taken: "2025:05:17 12:28:27"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7193"
+  file: "_MG_7193.JPG"
+  taken: "2025:05:17 12:28:34"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ploughed field and track near the corner mounds at Studzianka"
+  caption_de: "Gepflügtes Feld und Weg bei den Eckhügeln bei Studzianka"
+- id: "_MG_7194"
+  file: "_MG_7194.JPG"
+  taken: "2025:05:17 12:29:24"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7195"
+  file: "_MG_7195.JPG"
+  taken: "2025:05:17 12:31:10"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7196"
+  file: "_MG_7196.JPG"
+  taken: "2025:05:17 12:31:12"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7197"
+  file: "_MG_7197.JPG"
+  taken: "2025:05:17 12:34:17"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Woodland near the corner mounds at Studzianka"
+  caption_de: "Wald bei den Eckhügeln bei Studzianka"
+- id: "_MG_7198"
+  file: "_MG_7198.JPG"
+  taken: "2025:05:17 12:35:10"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7199"
+  file: "_MG_7199.JPG"
+  taken: "2025:05:17 12:37:07"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7200"
+  file: "_MG_7200.JPG"
+  taken: "2025:05:17 12:37:22"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7201"
+  file: "_MG_7201.JPG"
+  taken: "2025:05:17 12:37:37"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7202"
+  file: "_MG_7202.JPG"
+  taken: "2025:05:17 12:37:48"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7203"
+  file: "_MG_7203.JPG"
+  taken: "2025:05:17 12:40:43"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7204"
+  file: "_MG_7204.JPG"
+  taken: "2025:05:17 12:41:02"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Ploughed field near the corner mounds at Studzianka"
+  caption_de: "Gepflügtes Feld bei den Eckhügeln bei Studzianka"
+- id: "_MG_7205"
+  file: "_MG_7205.JPG"
+  taken: "2025:05:17 12:41:04"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7206"
+  file: "_MG_7206.JPG"
+  taken: "2025:05:17 12:43:40"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7207"
+  file: "_MG_7207.JPG"
+  taken: "2025:05:17 12:44:27"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7208"
+  file: "_MG_7208.JPG"
+  taken: "2025:05:17 12:46:39"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Trees and grass near the corner mounds at Studzianka"
+  caption_de: "Bäume und Gras bei den Eckhügeln bei Studzianka"
+- id: "_MG_7209"
+  file: "_MG_7209.JPG"
+  taken: "2025:05:17 12:47:05"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7210"
+  file: "_MG_7210.JPG"
+  taken: "2025:05:17 12:47:08"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7211"
+  file: "_MG_7211.JPG"
+  taken: "2025:05:17 12:47:37"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7212"
+  file: "_MG_7212.JPG"
+  taken: "2025:05:17 12:47:51"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7213"
+  file: "_MG_7213.JPG"
+  taken: "2025:05:17 12:48:04"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7214"
+  file: "_MG_7214.JPG"
+  taken: "2025:05:17 12:48:21"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7215"
+  file: "_MG_7215.JPG"
+  taken: "2025:05:17 12:48:40"
+  width: 1600
+  height: 1067
+  status: hidden
+- id: "_MG_7216"
+  file: "_MG_7216.JPG"
+  taken: "2025:05:17 12:48:53"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Wooded ground near the corner mounds at Studzianka"
+  caption_de: "Bewaldeter Boden bei den Eckhügeln bei Studzianka"

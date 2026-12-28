@@ -1,0 +1,43 @@
+# The editor's photographs of pyzdry (docs/PLACE_PHOTOS_PLAN.md).
+# Generated first by pipeline/photos/prepare_photos.py; status, rotation and
+# captions are the editor's and are kept when the script runs again.
+# status: unassigned | view (shown on the place page) | hidden (not shown)
+# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies
+- id: "IMG_5391"
+  file: "IMG_5391.CR2"
+  taken: "2023:04:07 14:10:21"
+  width: 1600
+  height: 1067
+  status: view
+  caption_en: "Red-brick tower windmill at Pyzdry"
+  caption_de: "Rote Backsteinturmwindmühle in Pyzdry"
+- id: "IMG_5392"
+  file: "IMG_5392.CR2"
+  taken: "2023:04:07 14:10:26"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Tower windmill at Pyzdry across a field"
+  caption_de: "Turmwindmühle bei Pyzdry über einem Feld"
+- id: "IMG_5393"
+  file: "IMG_5393.CR2"
+  taken: "2023:04:07 14:11:55"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Wooden double doors of the windmill at Pyzdry"
+  caption_de: "Hölzerne Doppeltür der Windmühle in Pyzdry"
+- id: "IMG_5394"
+  file: "IMG_5394.CR2"
+  taken: "2023:04:07 14:12:33"
+  width: 1067
+  height: 1600
+  status: view
+  caption_en: "Sail and cap of the tower windmill at Pyzdry"
+  caption_de: "Flügel und Kappe der Turmwindmühle in Pyzdry"
+- id: "IMG_5395"
+  file: "IMG_5395.CR2"
+  taken: "2023:04:07 14:19:03"
+  width: 1600
+  height: 1067
+  status: hidden

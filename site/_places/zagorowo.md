@@ -241,6 +241,22 @@ Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia bi
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5401"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5401.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5401-480.jpg" width="1067" height="1600" alt="West front of the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">West front of the church at Zagórów</span></a></li>
+<li id="photo-IMG_5406"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5406.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5406-480.jpg" width="1600" height="1067" alt="Church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Church at Zagórów</span></a></li>
+<li id="photo-IMG_5409"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5409.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5409-480.jpg" width="1600" height="1067" alt="Church and rectory at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Church and rectory at Zagórów</span></a></li>
+<li id="photo-IMG_5412"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5412.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5412-480.jpg" width="1067" height="1600" alt="Tower of the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Tower of the church at Zagórów</span></a></li>
+<li id="photo-IMG_5566"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5566.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5566-480.jpg" width="1600" height="1067" alt="Interior of the church at Zagórów, looking toward the altar" loading="lazy"></span><span class="ph-tile-cap">Interior of the church at Zagórów, looking toward the altar</span></a></li>
+<li id="photo-IMG_5567"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5567.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5567-480.jpg" width="1067" height="1600" alt="Altar of the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Altar of the church at Zagórów</span></a></li>
+<li id="photo-IMG_5568"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5568.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5568-480.jpg" width="1600" height="1067" alt="Interior of the church at Zagórów with gallery" loading="lazy"></span><span class="ph-tile-cap">Interior of the church at Zagórów with gallery</span></a></li>
+<li id="photo-IMG_5569"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5569.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5569-480.jpg" width="1600" height="1067" alt="Interior of the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Interior of the church at Zagórów</span></a></li>
+<li id="photo-IMG_5571"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5571.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5571-480.jpg" width="1600" height="1067" alt="Memorial tablet to Pastor Karl Eduard Erdmann in the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Memorial tablet to Pastor Karl Eduard Erdmann in the church at Zagórów</span></a></li>
+<li id="photo-IMG_5572"><a href="{{ site.photos_base }}/places/zagorowo/IMG_5572.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/zagorowo/IMG_5572-480.jpg" width="1600" height="1067" alt="Aisle and organ gallery of the church at Zagórów" loading="lazy"></span><span class="ph-tile-cap">Aisle and organ gallery of the church at Zagórów</span></a></li>
+</ul>
+</section>
+
 <section class="place-cemetery" id="cemetery">
 <h2>{{ t.place_cemetery_h2 }}</h2>
 <p>Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów, at 52°09'40.3"N 17°53'11.0"E.</p>

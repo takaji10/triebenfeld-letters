@@ -1,6 +1,64 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1021-place-photographs-tracking
+  group: The editor's place photographs (2026-12-28)
+  title: 'Track the place photographs kept for the later academic texts'
+  kind: task
+  text: 'The editor''s own photographs of the area were prepared on 2026-12-28 (docs/PLACE_PHOTOS_PLAN.md): 174 of 230 are shown on place pages or cemetery sections, and 56 are hidden in the photograph tool. The hidden ones kept for the later academic texts are listed here so that their use can be tracked; the tool at http://127.0.0.1:4180/ shows every prepared photograph and lets you rotate, caption or promote any of them.'
+  points:
+  - 'Pending (9): Ditch in forest along new Kalisz road _MG_7217 to _MG_7221 (5); Koszuty Windmills IMG_5620 to IMG_5623 (4).'
+  - 'Boundary (23): 20 hidden frames of Trąbczyn corner mounds near Studzianka (_MG_7192 to _MG_7216, five shown); three near Włodzimirów (_MG_7188, _MG_7189, _MG_7190; two shown).'
+  - 'Rights holds (9): see t1023-place-photographs-rights.'
+  - 'Repeats and non-subject (15): Barn in Łazińsk Pierwszy _MG_7231 and _MG_7234; Czarnybród IMG_5297 and IMG_5308; Kopoino IMG_5417; Koszelewska Łąka _MG_7171 and _MG_7174; Zagórów IMG_5402 to IMG_5405, IMG_5407, IMG_5408, IMG_5410, IMG_5411.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: 'The table by folder is docs/PLACE_PHOTOS_PLAN.md, section 3; the hidden list is section 4; statuses and captions are in place_photos/<slug>/photos.yml and cemeteries/<slug>/photos.yml.'
+- id: t1022-olchowo-koszelewska-cemetery-survey
+  group: The editor's place photographs (2026-12-28)
+  title: 'Decide whether Olchowo and Koszelewska Łąka cemeteries join the survey'
+  kind: decision
+  text: 'The photographs of the Evangelical cemeteries at Olchowo (66) and Koszelewska Łąka (15 shown) stand on their place pages from 2026-12-28, but neither cemetery is among the ten of your survey: there is no survey account, grave count or headstone table for them. If they are added, the survey needs your account and the headstone readings; if not, the photographs remain on the place pages.'
+  options:
+  - Add both to the cemetery survey
+  - Keep the photographs only on the place pages
+  - Add Olchowo only
+  - Add Koszelewska Łąka only
+  links:
+  - type: place
+    slug: olchowo
+    label: Olchowo
+  - type: place
+    slug: koszelewska-laka
+    label: Koszelewska Łąka
+  nc: ''
+  audit_note: ''
+- id: t1023-place-photographs-rights
+  group: The editor's place photographs (2026-12-28)
+  title: 'Rule on the held photographs of boards, plaques, the wall and the drawn map'
+  kind: decision
+  text: 'Nine photographs are kept off the site until you rule on rights: the information board at Grodziec, the painted street wall at Pyzdry, the 2015 plaque and two history boards at Trąbczyn, and at Zagórów the hand-drawn Heimatkarte of Olchowo and Mały Las with its names list and the 1992 and 2019 memorial plaques. The copies are prepared and appear in the photograph tool as hidden. Say for each whether it may be shown on its place page, or stays off.'
+  options:
+  - Use all of them
+  - Keep all of them off the site
+  - Use the older plaques and keep the modern boards, wall and map off
+  - Something else
+  links:
+  - type: place
+    slug: grodziec
+    label: Grodziec
+  - type: place
+    slug: pyzdry
+    label: Pyzdry
+  - type: place
+    slug: trabczyn
+    label: Trąbczyn
+  - type: place
+    slug: zagorowo
+    label: Zagórów
+  nc: ''
+  audit_note: 'The held files are listed in docs/PLACE_PHOTOS_PLAN.md, section 4; the home folder of the drawn map is Zagórów, but the map and list show Olchowo and Mały Las.'
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'

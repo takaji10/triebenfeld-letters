@@ -192,3 +192,11 @@
   height: 1067
   status: view
   headstones: []
+- id: "IMG_4033"
+  file: "IMG_4033.JPG"
+  taken: "2016:04:24 11:12:06"
+  width: 1600
+  height: 1068
+  status: linked
+  headstones:
+    - 5

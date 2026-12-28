@@ -23,6 +23,23 @@ hits_docs_count: 3
 
 </section>
 
+<section class="place-photos" id="photos">
+<h2>{{ t.place_photos_h2 }}</h2>
+<ul class="ph-grid place-photo-grid">
+<li id="photo-IMG_5286"><a href="{{ site.photos_base }}/places/grodziec/IMG_5286.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5286-480.jpg" width="1067" height="1600" alt="Ruined church at Grodziec with its tower" loading="lazy"></span><span class="ph-tile-cap">Ruined church at Grodziec with its tower</span></a></li>
+<li id="photo-IMG_5287"><a href="{{ site.photos_base }}/places/grodziec/IMG_5287.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5287-480.jpg" width="1067" height="1600" alt="Gothic portal of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Gothic portal of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5288"><a href="{{ site.photos_base }}/places/grodziec/IMG_5288.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5288-480.jpg" width="1067" height="1600" alt="Bricked-up Gothic portal of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Bricked-up Gothic portal of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5289"><a href="{{ site.photos_base }}/places/grodziec/IMG_5289.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5289-480.jpg" width="1600" height="1067" alt="East end of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">East end of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5290"><a href="{{ site.photos_base }}/places/grodziec/IMG_5290.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5290-480.jpg" width="1600" height="1067" alt="Interior of the ruined church at Grodziec beneath the open roof" loading="lazy"></span><span class="ph-tile-cap">Interior of the ruined church at Grodziec beneath the open roof</span></a></li>
+<li id="photo-IMG_5291"><a href="{{ site.photos_base }}/places/grodziec/IMG_5291.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5291-480.jpg" width="1600" height="1067" alt="Brick and timber detail inside the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Brick and timber detail inside the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5292"><a href="{{ site.photos_base }}/places/grodziec/IMG_5292.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5292-480.jpg" width="1067" height="1600" alt="Stone window frame of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Stone window frame of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5293"><a href="{{ site.photos_base }}/places/grodziec/IMG_5293.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5293-480.jpg" width="1067" height="1600" alt="Tower of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Tower of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5294"><a href="{{ site.photos_base }}/places/grodziec/IMG_5294.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5294-480.jpg" width="1600" height="1067" alt="Wall of the ruined church at Grodziec with tall pointed windows" loading="lazy"></span><span class="ph-tile-cap">Wall of the ruined church at Grodziec with tall pointed windows</span></a></li>
+<li id="photo-IMG_5295"><a href="{{ site.photos_base }}/places/grodziec/IMG_5295.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5295-480.jpg" width="1067" height="1600" alt="Pointed window of the ruined church at Grodziec" loading="lazy"></span><span class="ph-tile-cap">Pointed window of the ruined church at Grodziec</span></a></li>
+<li id="photo-IMG_5296"><a href="{{ site.photos_base }}/places/grodziec/IMG_5296.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/places/grodziec/IMG_5296-480.jpg" width="1600" height="1067" alt="Ruined church at Grodziec seen through trees" loading="lazy"></span><span class="ph-tile-cap">Ruined church at Grodziec seen through trees</span></a></li>
+</ul>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}
