@@ -44,23 +44,44 @@ Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marri
 
 <p>Dieser Friedhof ist gut in Stand gehalten und hat einen modernen Zaun, der entlang der Straße gesetzt wurde. Die örtliche Evangelisch-Augsburgische Pfarrei in Konin hat 2018 eine Informationstafel aufstellen lassen, zusammen mit einem modernen Gedenkstein und Kreuz, gesetzt „zum Gedenken an die ehemaligen deutschen evangelischen Mitbürger“.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5524"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5524.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5524-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5525"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5525.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5525-480.jpg" width="1600" height="1067" alt="Haupt" loading="lazy"></span><span class="ph-tile-cap">Haupt</span></a></li>
+<li id="photo-IMG_5527"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5527.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5527-480.jpg" width="1067" height="1600" alt="Schmechel, Karl" loading="lazy"></span><span class="ph-tile-cap">Schmechel, Karl</span></a></li>
+<li id="photo-IMG_5528"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5528.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5528-480.jpg" width="1600" height="1067" alt="Schmechel, Pauline" loading="lazy"></span><span class="ph-tile-cap">Schmechel, Pauline</span></a></li>
+<li id="photo-IMG_5529"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5529.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5529-480.jpg" width="1600" height="1067" alt="Sch[mechel?], Wilhelmine geb. Steinke" loading="lazy"></span><span class="ph-tile-cap">Sch[mechel?], Wilhelmine geb. Steinke</span></a></li>
+<li id="photo-IMG_5530"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5530.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5530-480.jpg" width="1600" height="1067" alt="Sch[meigel?], Samue[l?]" loading="lazy"></span><span class="ph-tile-cap">Sch[meigel?], Samue[l?]</span></a></li>
+<li id="photo-IMG_5531"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5531.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5531-480.jpg" width="1600" height="1067" alt="?" loading="lazy"></span><span class="ph-tile-cap">?</span></a></li>
+<li id="photo-IMG_5532"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5532.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5532-480.jpg" width="1600" height="1067" alt="Zich, Härta" loading="lazy"></span><span class="ph-tile-cap">Zich, Härta</span></a></li>
+<li id="photo-IMG_5533"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5533.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5533-480.jpg" width="1600" height="1067" alt="?, Wanda" loading="lazy"></span><span class="ph-tile-cap">?, Wanda</span></a></li>
+<li id="photo-IMG_5534"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5534.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5534-480.jpg" width="1067" height="1600" alt="Schmechel, Selma geb. Gliege" loading="lazy"></span><span class="ph-tile-cap">Schmechel, Selma geb. Gliege</span></a></li>
+<li id="photo-IMG_5535"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5535.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5535-480.jpg" width="1067" height="1600" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5536"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5536.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5536-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5537"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5537.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5537-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5538"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5538.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5538-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5539"><a href="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5539.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/huta-lazinska/IMG_5539-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>?</td><td></td><td>1923</td><td></td></tr>
-<tr><td>?, Wanda</td><td>April</td><td></td><td></td></tr>
-<tr><td>?, Rosalie</td><td>15.04.186[?]</td><td>22.12.1938</td><td>Not found when visiting the cemetery in 2023; information taken from "Der evangelische Friedhof in Łazińsk Drugi". — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a></td></tr>
-<tr><td>Haupt</td><td></td><td></td><td></td></tr>
-<tr><td>Sch[mechel?], Wilhelmine geb. Steinke</td><td></td><td>15.11.1931</td><td></td></tr>
-<tr><td>Sch[meigel?], Samue[l?]</td><td></td><td>17.01.1936</td><td></td></tr>
-<tr><td>Schmechel, Karl</td><td>01.01.1859</td><td>19.10.1940</td><td></td></tr>
-<tr><td>Schmechel, Pauline</td><td></td><td>04.10.[???]1</td><td></td></tr>
-<tr><td>Schmechel, Selma geb. Gliege</td><td>02.08.1905</td><td>12.07.1947</td><td></td></tr>
-<tr><td>Zich, Härta</td><td>[?].04.1926</td><td>13.05.1927</td><td></td></tr>
+<tr><td>?</td><td></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td><a class="cem-photo-ref" href="#photo-IMG_5531" title="{{ t.cem_photo_link }}">8</a></td><td></td><td>1923</td><td></td></tr>
+<tr><td>?, Wanda</td><td><a class="cem-photo-ref" href="#photo-IMG_5533" title="{{ t.cem_photo_link }}">10</a></td><td>April</td><td></td><td></td></tr>
+<tr><td>?, Rosalie</td><td></td><td>15.04.186[?]</td><td>22.12.1938</td><td>Not found when visiting the cemetery in 2023; information taken from "Der evangelische Friedhof in Łazińsk Drugi". — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a></td></tr>
+<tr><td>Haupt</td><td><a class="cem-photo-ref" href="#photo-IMG_5525" title="{{ t.cem_photo_link }}">2</a></td><td></td><td></td><td></td></tr>
+<tr><td>Sch[mechel?], Wilhelmine geb. Steinke</td><td><a class="cem-photo-ref" href="#photo-IMG_5529" title="{{ t.cem_photo_link }}">6</a></td><td></td><td>15.11.1931</td><td></td></tr>
+<tr><td>Sch[meigel?], Samue[l?]</td><td><a class="cem-photo-ref" href="#photo-IMG_5530" title="{{ t.cem_photo_link }}">7</a></td><td></td><td>17.01.1936</td><td></td></tr>
+<tr><td>Schmechel, Karl</td><td><a class="cem-photo-ref" href="#photo-IMG_5527" title="{{ t.cem_photo_link }}">4</a></td><td>01.01.1859</td><td>19.10.1940</td><td></td></tr>
+<tr><td>Schmechel, Pauline</td><td><a class="cem-photo-ref" href="#photo-IMG_5528" title="{{ t.cem_photo_link }}">5</a></td><td></td><td>04.10.[???]1</td><td></td></tr>
+<tr><td>Schmechel, Selma geb. Gliege</td><td><a class="cem-photo-ref" href="#photo-IMG_5534" title="{{ t.cem_photo_link }}">11</a></td><td>02.08.1905</td><td>12.07.1947</td><td></td></tr>
+<tr><td>Zich, Härta</td><td><a class="cem-photo-ref" href="#photo-IMG_5532" title="{{ t.cem_photo_link }}">9</a></td><td>[?].04.1926</td><td>13.05.1927</td><td></td></tr>
 </tbody>
 </table>
 </div>

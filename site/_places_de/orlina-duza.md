@@ -48,74 +48,149 @@ Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the lar
 <p>Der Friedhof in Orlina Duża ist der größte der Friedhöfe der Gegend und hat eine niedrige steinerne Mauer, die das Grundstück umgibt. Es gibt Zeichen der Pflege, neben einem hölzernen Kreuz der Gegenwart, das auf dem Friedhof steht. Viele Grabsteine sind gut erhalten und stehen noch aufrecht. Es schien einen eigenen Abschnitt für Säuglinge zu geben. Bemerkenswert ist ein größerer, einzigartiger gemeißelter Grabstein für die Familie Jursch, der eine Geburt Gustav Jurschs in Pleschen (Pleszew), zwanzig Kilometer südlich, nennt. Gustav Jursch scheint die älteste Person zu sein, die die Aufnahme der Friedhöfe fand, mit einem Geburtsjahr aus dem 18. Jahrhundert (1797). Die drei Grabsteine der Familie Jesse sind dazu einzigartig, dass sie offenbar kürzlich neu gefasst wurden — die Buchstaben sind goldfarben gemalt, der Grund der Namensschilder weiß, und eine Schicht Glas deckt die Fläche der Namensschilder. Die Grabsteine tragen auch Inschriften auf der Rückseite, ebenso gemalt und mit Glas geschützt.
 Das ursprüngliche Kantorenhaus steht noch und liegt gegenüber dem Friedhof, seine ursprüngliche Funktion an einem Metallkreuz zu erkennen, das auf seinem Dach befestigt ist. Das Gebäude scheint bewohnt zu sein, ist aus Raseneisenerz-Mauerwerk gebaut und trägt geschnitzte hölzerne Türen, die ursprünglich zum Gebäude gehören können.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5313"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5313.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5313-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5314"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5314.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5314-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5315"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5315.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5315-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5316"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5316.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5316-480.jpg" width="1067" height="1600" alt="Rittammer, Egon Arnold" loading="lazy"></span><span class="ph-tile-cap">Rittammer, Egon Arnold</span></a></li>
+<li id="photo-IMG_5317"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5317.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5317-480.jpg" width="1067" height="1600" alt="[B?]idde, Ottilie" loading="lazy"></span><span class="ph-tile-cap">[B?]idde, Ottilie</span></a></li>
+<li id="photo-IMG_5318"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5318.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5318-480.jpg" width="1600" height="1067" alt="Schmeichel, Juljanna" loading="lazy"></span><span class="ph-tile-cap">Schmeichel, Juljanna</span></a></li>
+<li id="photo-IMG_5319"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5319.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5319-480.jpg" width="1067" height="1600" alt="Schmeichel, Daniel" loading="lazy"></span><span class="ph-tile-cap">Schmeichel, Daniel</span></a></li>
+<li id="photo-IMG_5320"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5320.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5320-480.jpg" width="1600" height="1067" alt="[P?][?]iegod, Kristiene geb. Tanz" loading="lazy"></span><span class="ph-tile-cap">[P?][?]iegod, Kristiene geb. Tanz</span></a></li>
+<li id="photo-IMG_5321"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5321.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5321-480.jpg" width="1067" height="1600" alt="Ferte, Gottlib" loading="lazy"></span><span class="ph-tile-cap">Ferte, Gottlib</span></a></li>
+<li id="photo-IMG_5322"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5322.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5322-480.jpg" width="1067" height="1600" alt="Ferte, Gottlib" loading="lazy"></span><span class="ph-tile-cap">Ferte, Gottlib</span></a></li>
+<li id="photo-IMG_5323"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5323.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5323-480.jpg" width="1067" height="1600" alt="Dalke, August" loading="lazy"></span><span class="ph-tile-cap">Dalke, August</span></a></li>
+<li id="photo-IMG_5324"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5324.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5324-480.jpg" width="1067" height="1600" alt="Stebner, Johann" loading="lazy"></span><span class="ph-tile-cap">Stebner, Johann</span></a></li>
+<li id="photo-IMG_5325"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5325.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5325-480.jpg" width="1600" height="1067" alt="Schulz, Gustav" loading="lazy"></span><span class="ph-tile-cap">Schulz, Gustav</span></a></li>
+<li id="photo-IMG_5326"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5326.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5326-480.jpg" width="1600" height="1067" alt="Fredrich, August" loading="lazy"></span><span class="ph-tile-cap">Fredrich, August</span></a></li>
+<li id="photo-IMG_5327"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5327.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5327-480.jpg" width="1600" height="1067" alt="Munk, Amanda" loading="lazy"></span><span class="ph-tile-cap">Munk, Amanda</span></a></li>
+<li id="photo-IMG_5328"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5328.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5328-480.jpg" width="1600" height="1067" alt="Reiser, Arthur" loading="lazy"></span><span class="ph-tile-cap">Reiser, Arthur</span></a></li>
+<li id="photo-IMG_5329"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5329.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5329-480.jpg" width="1600" height="1067" alt="Wilhelm" loading="lazy"></span><span class="ph-tile-cap">Wilhelm</span></a></li>
+<li id="photo-IMG_5330"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5330.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5330-480.jpg" width="1600" height="1067" alt="Drewlo, Selma" loading="lazy"></span><span class="ph-tile-cap">Drewlo, Selma</span></a></li>
+<li id="photo-IMG_5331"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5331.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5331-480.jpg" width="1600" height="1067" alt="Schmechel, Marijanna geb. Schönfisch" loading="lazy"></span><span class="ph-tile-cap">Schmechel, Marijanna geb. Schönfisch</span></a></li>
+<li id="photo-IMG_5332"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5332.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5332-480.jpg" width="1600" height="1067" alt="Rosentreter, Alfrid" loading="lazy"></span><span class="ph-tile-cap">Rosentreter, Alfrid</span></a></li>
+<li id="photo-IMG_5333"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5333.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5333-480.jpg" width="1600" height="1067" alt="Retclow, [?]" loading="lazy"></span><span class="ph-tile-cap">Retclow, [?]</span></a></li>
+<li id="photo-IMG_5334"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5334.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5334-480.jpg" width="1600" height="1067" alt="Jahns, Wanda" loading="lazy"></span><span class="ph-tile-cap">Jahns, Wanda</span></a></li>
+<li id="photo-IMG_5335"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5335.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5335-480.jpg" width="1600" height="1067" alt="[?], Rosalinde" loading="lazy"></span><span class="ph-tile-cap">[?], Rosalinde</span></a></li>
+<li id="photo-IMG_5337"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5337.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5337-480.jpg" width="1600" height="1067" alt="Zobel, Paul" loading="lazy"></span><span class="ph-tile-cap">Zobel, Paul</span></a></li>
+<li id="photo-IMG_5338"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5338.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5338-480.jpg" width="1600" height="1067" alt="Zobel, ?" loading="lazy"></span><span class="ph-tile-cap">Zobel, ?</span></a></li>
+<li id="photo-IMG_5339"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5339.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5339-480.jpg" width="1600" height="1067" alt="Zobel, Henrijete" loading="lazy"></span><span class="ph-tile-cap">Zobel, Henrijete</span></a></li>
+<li id="photo-IMG_5341"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5341.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5341-480.jpg" width="1600" height="1067" alt="Kasse, Ernstine geb. Prifter" loading="lazy"></span><span class="ph-tile-cap">Kasse, Ernstine geb. Prifter</span></a></li>
+<li id="photo-IMG_5342"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5342.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5342-480.jpg" width="1600" height="1067" alt="Zellmer, August" loading="lazy"></span><span class="ph-tile-cap">Zellmer, August</span></a></li>
+<li id="photo-IMG_5343"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5343.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5343-480.jpg" width="1600" height="1067" alt="Zellmer, Christine" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Christine</span></a></li>
+<li id="photo-IMG_5344"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5344.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5344-480.jpg" width="1600" height="1067" alt="Zellmer, Bertha" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Bertha</span></a></li>
+<li id="photo-IMG_5345"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5345.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5345-480.jpg" width="1067" height="1600" alt="Zellmer, Bertha" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Bertha</span></a></li>
+<li id="photo-IMG_5346"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5346.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5346-480.jpg" width="1067" height="1600" alt="Zellmer, Christine" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Christine</span></a></li>
+<li id="photo-IMG_5347"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5347.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5347-480.jpg" width="1067" height="1600" alt="Zellmer, August" loading="lazy"></span><span class="ph-tile-cap">Zellmer, August</span></a></li>
+<li id="photo-IMG_5348"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5348.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5348-480.jpg" width="1600" height="1067" alt="Zellmer, August; Zellmer, Bertha; Zellmer, Christine" loading="lazy"></span><span class="ph-tile-cap">Zellmer, August; Zellmer, Bertha; Zellmer, Christine</span></a></li>
+<li id="photo-IMG_5349"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5349.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5349-480.jpg" width="1600" height="1067" alt="Pydde, Olga geb. Horn" loading="lazy"></span><span class="ph-tile-cap">Pydde, Olga geb. Horn</span></a></li>
+<li id="photo-IMG_5350"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5350.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5350-480.jpg" width="1067" height="1600" alt="Py[dde?], Elsa[?]" loading="lazy"></span><span class="ph-tile-cap">Py[dde?], Elsa[?]</span></a></li>
+<li id="photo-IMG_5352"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5352.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5352-480.jpg" width="1600" height="1067" alt="Pydde, Gottfried" loading="lazy"></span><span class="ph-tile-cap">Pydde, Gottfried</span></a></li>
+<li id="photo-IMG_5353"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5353.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5353-480.jpg" width="1600" height="1067" alt="Pede, Johan" loading="lazy"></span><span class="ph-tile-cap">Pede, Johan</span></a></li>
+<li id="photo-IMG_5354"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5354.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5354-480.jpg" width="1600" height="1067" alt="Jesse, George" loading="lazy"></span><span class="ph-tile-cap">Jesse, George</span></a></li>
+<li id="photo-IMG_5355"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5355.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5355-480.jpg" width="1600" height="1067" alt="Jesse, Eduart" loading="lazy"></span><span class="ph-tile-cap">Jesse, Eduart</span></a></li>
+<li id="photo-IMG_5356"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5356.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5356-480.jpg" width="1600" height="1067" alt="Jesse, Pauline" loading="lazy"></span><span class="ph-tile-cap">Jesse, Pauline</span></a></li>
+<li id="photo-IMG_5357"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5357.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5357-480.jpg" width="1600" height="1067" alt="S[?], Allfried" loading="lazy"></span><span class="ph-tile-cap">S[?], Allfried</span></a></li>
+<li id="photo-IMG_5358"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5358.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5358-480.jpg" width="1600" height="1067" alt="Vogel, Julijanna" loading="lazy"></span><span class="ph-tile-cap">Vogel, Julijanna</span></a></li>
+<li id="photo-IMG_5359"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5359.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5359-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5360"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5360.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5360-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5361"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5361.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5361-480.jpg" width="1600" height="1067" alt="Hoch, Eduard Leopold" loading="lazy"></span><span class="ph-tile-cap">Hoch, Eduard Leopold</span></a></li>
+<li id="photo-IMG_5362"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5362.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5362-480.jpg" width="1600" height="1067" alt="Hoch, Alfreda" loading="lazy"></span><span class="ph-tile-cap">Hoch, Alfreda</span></a></li>
+<li id="photo-IMG_5363"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5363.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5363-480.jpg" width="1600" height="1067" alt="Hoch, Lucia" loading="lazy"></span><span class="ph-tile-cap">Hoch, Lucia</span></a></li>
+<li id="photo-IMG_5364"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5364.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5364-480.jpg" width="1600" height="1067" alt="Kinas, Ida" loading="lazy"></span><span class="ph-tile-cap">Kinas, Ida</span></a></li>
+<li id="photo-IMG_5365"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5365.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5365-480.jpg" width="1600" height="1067" alt="Kinas, Wanda" loading="lazy"></span><span class="ph-tile-cap">Kinas, Wanda</span></a></li>
+<li id="photo-IMG_5366"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5366.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5366-480.jpg" width="1600" height="1067" alt="Arndt, Reinhold" loading="lazy"></span><span class="ph-tile-cap">Arndt, Reinhold</span></a></li>
+<li id="photo-IMG_5367"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5367.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5367-480.jpg" width="1600" height="1067" alt="Arndt, Michael" loading="lazy"></span><span class="ph-tile-cap">Arndt, Michael</span></a></li>
+<li id="photo-IMG_5368"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5368.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5368-480.jpg" width="1600" height="1067" alt="Arndt, Luise" loading="lazy"></span><span class="ph-tile-cap">Arndt, Luise</span></a></li>
+<li id="photo-IMG_5369"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5369.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5369-480.jpg" width="1067" height="1600" alt="Arndt, Ottilie" loading="lazy"></span><span class="ph-tile-cap">Arndt, Ottilie</span></a></li>
+<li id="photo-IMG_5370"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5370.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5370-480.jpg" width="1600" height="1067" alt="Ku[?], [?]" loading="lazy"></span><span class="ph-tile-cap">Ku[?], [?]</span></a></li>
+<li id="photo-IMG_5371"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5371.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5371-480.jpg" width="1600" height="1067" alt="Reiser, August" loading="lazy"></span><span class="ph-tile-cap">Reiser, August</span></a></li>
+<li id="photo-IMG_5372"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5372.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5372-480.jpg" width="1600" height="1067" alt="Reiser, Pauline" loading="lazy"></span><span class="ph-tile-cap">Reiser, Pauline</span></a></li>
+<li id="photo-IMG_5373"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5373.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5373-480.jpg" width="1600" height="1067" alt="Zerbe, Johann" loading="lazy"></span><span class="ph-tile-cap">Zerbe, Johann</span></a></li>
+<li id="photo-IMG_5374"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5374.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5374-480.jpg" width="1067" height="1600" alt="Jursch, Gustav; Jursch, Johann[a?] geb. Kirschten" loading="lazy"></span><span class="ph-tile-cap">Jursch, Gustav; Jursch, Johann[a?] geb. Kirschten</span></a></li>
+<li id="photo-IMG_5375"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5375.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5375-480.jpg" width="1067" height="1600" alt="Jursch, Gustav; Jursch, Johann[a?] geb. Kirschten" loading="lazy"></span><span class="ph-tile-cap">Jursch, Gustav; Jursch, Johann[a?] geb. Kirschten</span></a></li>
+<li id="photo-IMG_5376"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5376.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5376-480.jpg" width="1600" height="1067" alt="Kuske, Karoline" loading="lazy"></span><span class="ph-tile-cap">Kuske, Karoline</span></a></li>
+<li id="photo-IMG_5377"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5377.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5377-480.jpg" width="1600" height="1067" alt="Kuske, Karoline" loading="lazy"></span><span class="ph-tile-cap">Kuske, Karoline</span></a></li>
+<li id="photo-IMG_5378"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5378.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5378-480.jpg" width="1600" height="1067" alt="Kuske, Karoline" loading="lazy"></span><span class="ph-tile-cap">Kuske, Karoline</span></a></li>
+<li id="photo-IMG_5379"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5379.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5379-480.jpg" width="1600" height="1067" alt="Kuske, J. Ludwig" loading="lazy"></span><span class="ph-tile-cap">Kuske, J. Ludwig</span></a></li>
+<li id="photo-IMG_5380"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5380.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5380-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5381"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5381.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5381-480.jpg" width="1600" height="1067" alt="Martin, Albert" loading="lazy"></span><span class="ph-tile-cap">Martin, Albert</span></a></li>
+<li id="photo-IMG_5382"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5382.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5382-480.jpg" width="1600" height="1067" alt="Zimmer, [?]" loading="lazy"></span><span class="ph-tile-cap">Zimmer, [?]</span></a></li>
+<li id="photo-IMG_5383"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5383.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5383-480.jpg" width="1600" height="1067" alt="Le[??]ert, Pauline" loading="lazy"></span><span class="ph-tile-cap">Le[??]ert, Pauline</span></a></li>
+<li id="photo-IMG_5384"><a href="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5384.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/orlina-duza/IMG_5384-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>?</td><td>[?].[?].192[9?]</td><td>[?].[?].192[9?]</td><td></td></tr>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>[?], Rosalinde</td><td>18.10.1928</td><td>20.12.1928</td><td></td></tr>
-<tr><td>[B?]idde, Ottilie</td><td>18.07.1918</td><td>09.[12?].1936</td><td></td></tr>
-<tr><td>[P?][?]iegod, Kristiene geb. Tanz</td><td>01.05.1860</td><td>18.02.19[?]2</td><td></td></tr>
-<tr><td>Arndt, Luise</td><td>1849</td><td>1916</td><td></td></tr>
-<tr><td>Arndt, Michael</td><td>1843</td><td>1908</td><td></td></tr>
-<tr><td>Arndt, Ottilie</td><td>1916</td><td>1917[?]</td><td></td></tr>
-<tr><td>Arndt, Reinhold</td><td></td><td></td><td>child?</td></tr>
-<tr><td>Dalke, August</td><td>24.06.1863</td><td>16.05.1933</td><td></td></tr>
-<tr><td>Drewlo, Selma</td><td>20.05.1[9?]10</td><td>02.03.19[??]</td><td></td></tr>
-<tr><td>Ferte, Gottlib</td><td>10.10.186[3?]</td><td>02.08.1933</td><td></td></tr>
-<tr><td>Fredrich, August</td><td>27.09.1877</td><td>12.03.1931</td><td>"Mein treuer Gatte unser lieber Vater"</td></tr>
-<tr><td>Hoch, Alfreda</td><td>1909</td><td>1909</td><td></td></tr>
-<tr><td>Hoch, Eduard Leopold</td><td></td><td></td><td>child?</td></tr>
-<tr><td>Hoch, Lucia</td><td></td><td></td><td>child?</td></tr>
-<tr><td>Jahns, Wanda</td><td>08.02.1890</td><td>01.12.1912</td><td></td></tr>
-<tr><td>Jesse, Eduart</td><td>10.03.1898</td><td>11.03.1938</td><td></td></tr>
-<tr><td>Jesse, George</td><td>18.04.1866</td><td>05.11.1936</td><td></td></tr>
-<tr><td>Jesse, Pauline</td><td>14.04.1871</td><td>12.02.1940</td><td></td></tr>
-<tr><td>Jursch, Gustav</td><td>22.09.1797</td><td>26.01.1863</td><td>geb. in Pletschen</td></tr>
-<tr><td>Jursch, Johann[a?] geb. Kirschten</td><td>27.08.182[?]</td><td>09.10.1842</td><td></td></tr>
-<tr><td>Kasse, Ernstine geb. Prifter</td><td>1859</td><td>17.04.19[2?]3</td><td></td></tr>
-<tr><td>Kinas, Ida</td><td>1909</td><td>1909</td><td></td></tr>
-<tr><td>Kinas, Wanda</td><td>1889</td><td>1909</td><td></td></tr>
-<tr><td>Ku[?], [?]</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>Kuske, J. Ludwig</td><td></td><td></td><td>child</td></tr>
-<tr><td>Kuske, Karoline</td><td></td><td>1905</td><td>child; "auf Dichhoffelch."</td></tr>
-<tr><td>Le[??]ert, Pauline</td><td></td><td></td><td></td></tr>
-<tr><td>Martin, Albert</td><td>03.30.1909</td><td>1[?].11.1935</td><td></td></tr>
-<tr><td>Martin, Ludwig</td><td>25.11.1865</td><td>25.06.1920</td><td></td></tr>
-<tr><td>Munk, Amanda</td><td>11.09.1927</td><td>19.09.1927</td><td></td></tr>
-<tr><td>Paul[?]</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>Pede, Johan</td><td>09.12.1829</td><td>09.12.1913</td><td></td></tr>
-<tr><td>Py[dde?], Elsa[?]</td><td></td><td>23.07.1933[?]</td><td></td></tr>
-<tr><td>Pydde, Gottfried</td><td>23.10.1854</td><td>22.[11?].19[3?]2</td><td>"unser liebe Vater"</td></tr>
-<tr><td>Pydde, Olga geb. Horn</td><td>23.07.1905</td><td>13.09.1931</td><td>"meine innige liebte Ehegattin"</td></tr>
-<tr><td>Reiser, Arthur</td><td>1920</td><td>1920</td><td></td></tr>
-<tr><td>Reiser, August</td><td>23.05.1849</td><td>28.04.1924</td><td></td></tr>
-<tr><td>Reiser, Pauline</td><td>24.09.1862</td><td>25.[01?].19[?][6?]</td><td></td></tr>
-<tr><td>Retclow, [?]</td><td>1896</td><td>11.04.1922</td><td>"die ehe Frau Gottfried Retclow"</td></tr>
-<tr><td>Rittammer, [?] Reinhard</td><td>15.[01?].1840</td><td>[?].[?].[?]40</td><td></td></tr>
-<tr><td>Rittammer, Egon Arnold</td><td>10.11.[?]</td><td>05.01.[?]8[?]</td><td></td></tr>
-<tr><td>Rosentreter, Alfrid</td><td>30.11.1919</td><td>03.01.19[20?]</td><td></td></tr>
-<tr><td>S[?], Allfried</td><td>13.11.1928</td><td>02.12.1928</td><td></td></tr>
-<tr><td>Schmechel, Marijanna geb. Schönfisch</td><td>1894</td><td>[26?].04.1928</td><td></td></tr>
-<tr><td>Schmeichel, Daniel</td><td></td><td>1930</td><td>"Alt 73 J."</td></tr>
-<tr><td>Schmeichel, Juljanna</td><td></td><td>?</td><td></td></tr>
-<tr><td>Schuer, Gerhard</td><td>06.07.1938</td><td>23.12.1938</td><td>"unser Liebes Kind"</td></tr>
-<tr><td>Schulz, Gustav</td><td>24.10.1888</td><td>28.12.193[3?]</td><td></td></tr>
-<tr><td>Siewert, Elsa</td><td>22.05.1916</td><td>22.01.1934</td><td></td></tr>
-<tr><td>Stebner, Johann</td><td>18.06.1866</td><td>11.04.1934</td><td>"Mein treuer Gatte"</td></tr>
-<tr><td>Vogel, Julijanna</td><td>01.03.1859</td><td>22.04.1921</td><td></td></tr>
-<tr><td>Wilhelm</td><td>[01?].12.1891</td><td>[?]</td><td></td></tr>
-<tr><td>Zellmer, August<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I2955' | relative_url }}" title="{{ t.cem_gid_link }}">I2955</a></sup></td><td>05.06.1851</td><td>13.05.1923</td><td>"Unser lieber Vater"</td></tr>
-<tr><td>Zellmer, Bertha<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3614' | relative_url }}" title="{{ t.cem_gid_link }}">I3614</a></sup></td><td>18.01.1882</td><td>26.11.1927</td><td></td></tr>
-<tr><td>Zellmer, Christine<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3543' | relative_url }}" title="{{ t.cem_gid_link }}">I3543</a></sup></td><td>21.03.1856</td><td>20.03.1925</td><td>"Unsere liebe Mutter"</td></tr>
-<tr><td>Zerbe, Johann</td><td>16.05.1842</td><td>20.08.1907</td><td></td></tr>
-<tr><td>Zimmer, [?]</td><td>[?]</td><td>27.01.[?]</td><td></td></tr>
-<tr><td>Zobel, Henrijete</td><td></td><td>2[?].02.192[4?]</td><td></td></tr>
+<tr><td>Zobel, ?</td><td><a class="cem-photo-ref" href="#photo-IMG_5338" title="{{ t.cem_photo_link }}">26</a></td><td>[?].[?].192[9?]</td><td>[?].[?].192[9?]</td><td></td></tr>
+<tr><td>?</td><td></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>[?], Rosalinde</td><td><a class="cem-photo-ref" href="#photo-IMG_5335" title="{{ t.cem_photo_link }}">23</a></td><td>18.10.1928</td><td>20.12.1928</td><td></td></tr>
+<tr><td>[B?]idde, Ottilie</td><td><a class="cem-photo-ref" href="#photo-IMG_5317" title="{{ t.cem_photo_link }}">5</a></td><td>18.07.1918</td><td>09.[12?].1936</td><td></td></tr>
+<tr><td>[P?][?]iegod, Kristiene geb. Tanz</td><td><a class="cem-photo-ref" href="#photo-IMG_5320" title="{{ t.cem_photo_link }}">8</a></td><td>01.05.1860</td><td>18.02.19[?]2</td><td></td></tr>
+<tr><td>Arndt, Luise</td><td><a class="cem-photo-ref" href="#photo-IMG_5368" title="{{ t.cem_photo_link }}">55</a></td><td>1849</td><td>1916</td><td></td></tr>
+<tr><td>Arndt, Michael</td><td><a class="cem-photo-ref" href="#photo-IMG_5367" title="{{ t.cem_photo_link }}">54</a></td><td>1843</td><td>1908</td><td></td></tr>
+<tr><td>Arndt, Ottilie</td><td><a class="cem-photo-ref" href="#photo-IMG_5369" title="{{ t.cem_photo_link }}">56</a></td><td>1916</td><td>1917[?]</td><td></td></tr>
+<tr><td>Arndt, Reinhold</td><td><a class="cem-photo-ref" href="#photo-IMG_5366" title="{{ t.cem_photo_link }}">53</a></td><td></td><td></td><td>child?</td></tr>
+<tr><td>Dalke, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5323" title="{{ t.cem_photo_link }}">11</a></td><td>24.06.1863</td><td>16.05.1933</td><td></td></tr>
+<tr><td>Drewlo, Selma</td><td><a class="cem-photo-ref" href="#photo-IMG_5330" title="{{ t.cem_photo_link }}">18</a></td><td>20.05.1[9?]10</td><td>02.03.19[??]</td><td></td></tr>
+<tr><td>Ferte, Gottlib</td><td><a class="cem-photo-ref" href="#photo-IMG_5321" title="{{ t.cem_photo_link }}">9</a>, <a class="cem-photo-ref" href="#photo-IMG_5322" title="{{ t.cem_photo_link }}">10</a></td><td>10.10.186[3?]</td><td>02.08.1933</td><td></td></tr>
+<tr><td>Fredrich, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5326" title="{{ t.cem_photo_link }}">14</a></td><td>27.09.1877</td><td>12.03.1931</td><td>"Mein treuer Gatte unser lieber Vater"</td></tr>
+<tr><td>Hoch, Alfreda</td><td><a class="cem-photo-ref" href="#photo-IMG_5362" title="{{ t.cem_photo_link }}">49</a></td><td>1909</td><td>1909</td><td></td></tr>
+<tr><td>Hoch, Eduard Leopold</td><td><a class="cem-photo-ref" href="#photo-IMG_5361" title="{{ t.cem_photo_link }}">48</a></td><td></td><td></td><td>child?</td></tr>
+<tr><td>Hoch, Lucia</td><td><a class="cem-photo-ref" href="#photo-IMG_5363" title="{{ t.cem_photo_link }}">50</a></td><td></td><td></td><td>child?</td></tr>
+<tr><td>Jahns, Wanda</td><td><a class="cem-photo-ref" href="#photo-IMG_5334" title="{{ t.cem_photo_link }}">22</a></td><td>08.02.1890</td><td>01.12.1912</td><td></td></tr>
+<tr><td>Jesse, Eduart</td><td><a class="cem-photo-ref" href="#photo-IMG_5355" title="{{ t.cem_photo_link }}">42</a></td><td>10.03.1898</td><td>11.03.1938</td><td></td></tr>
+<tr><td>Jesse, George</td><td><a class="cem-photo-ref" href="#photo-IMG_5354" title="{{ t.cem_photo_link }}">41</a></td><td>18.04.1866</td><td>05.11.1936</td><td></td></tr>
+<tr><td>Jesse, Pauline</td><td><a class="cem-photo-ref" href="#photo-IMG_5356" title="{{ t.cem_photo_link }}">43</a></td><td>14.04.1871</td><td>12.02.1940</td><td></td></tr>
+<tr><td>Jursch, Gustav</td><td><a class="cem-photo-ref" href="#photo-IMG_5374" title="{{ t.cem_photo_link }}">61</a>, <a class="cem-photo-ref" href="#photo-IMG_5375" title="{{ t.cem_photo_link }}">62</a></td><td>22.09.1797</td><td>26.01.1863</td><td>geb. in Pletschen</td></tr>
+<tr><td>Jursch, Johann[a?] geb. Kirschten</td><td><a class="cem-photo-ref" href="#photo-IMG_5374" title="{{ t.cem_photo_link }}">61</a>, <a class="cem-photo-ref" href="#photo-IMG_5375" title="{{ t.cem_photo_link }}">62</a></td><td>27.08.182[?]</td><td>09.10.1842</td><td></td></tr>
+<tr><td>Kasse, Ernstine geb. Prifter</td><td><a class="cem-photo-ref" href="#photo-IMG_5341" title="{{ t.cem_photo_link }}">28</a></td><td>1859</td><td>17.04.19[2?]3</td><td></td></tr>
+<tr><td>Kinas, Ida</td><td><a class="cem-photo-ref" href="#photo-IMG_5364" title="{{ t.cem_photo_link }}">51</a></td><td>1909</td><td>1909</td><td></td></tr>
+<tr><td>Kinas, Wanda</td><td><a class="cem-photo-ref" href="#photo-IMG_5365" title="{{ t.cem_photo_link }}">52</a></td><td>1889</td><td>1909</td><td></td></tr>
+<tr><td>Ku[?], [?]</td><td><a class="cem-photo-ref" href="#photo-IMG_5370" title="{{ t.cem_photo_link }}">57</a></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>Kuske, J. Ludwig</td><td><a class="cem-photo-ref" href="#photo-IMG_5379" title="{{ t.cem_photo_link }}">66</a></td><td></td><td></td><td>child</td></tr>
+<tr><td>Kuske, Karoline</td><td><a class="cem-photo-ref" href="#photo-IMG_5376" title="{{ t.cem_photo_link }}">63</a>, <a class="cem-photo-ref" href="#photo-IMG_5377" title="{{ t.cem_photo_link }}">64</a>, <a class="cem-photo-ref" href="#photo-IMG_5378" title="{{ t.cem_photo_link }}">65</a></td><td></td><td>1905</td><td>child; "auf Dichhoffelch."</td></tr>
+<tr><td>Le[??]ert, Pauline</td><td><a class="cem-photo-ref" href="#photo-IMG_5383" title="{{ t.cem_photo_link }}">70</a></td><td></td><td></td><td></td></tr>
+<tr><td>Martin, Albert</td><td><a class="cem-photo-ref" href="#photo-IMG_5381" title="{{ t.cem_photo_link }}">68</a></td><td>03.30.1909</td><td>1[?].11.1935</td><td></td></tr>
+<tr><td>Martin, Ludwig</td><td></td><td>25.11.1865</td><td>25.06.1920</td><td></td></tr>
+<tr><td>Munk, Amanda</td><td><a class="cem-photo-ref" href="#photo-IMG_5327" title="{{ t.cem_photo_link }}">15</a></td><td>11.09.1927</td><td>19.09.1927</td><td></td></tr>
+<tr><td>Zobel, Paul</td><td><a class="cem-photo-ref" href="#photo-IMG_5337" title="{{ t.cem_photo_link }}">25</a></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>Pede, Johan</td><td><a class="cem-photo-ref" href="#photo-IMG_5353" title="{{ t.cem_photo_link }}">40</a></td><td>09.12.1829</td><td>09.12.1913</td><td></td></tr>
+<tr><td>Py[dde?], Elsa[?]</td><td><a class="cem-photo-ref" href="#photo-IMG_5350" title="{{ t.cem_photo_link }}">37</a></td><td></td><td>23.07.1933[?]</td><td></td></tr>
+<tr><td>Pydde, Gottfried</td><td><a class="cem-photo-ref" href="#photo-IMG_5352" title="{{ t.cem_photo_link }}">39</a></td><td>23.10.1854</td><td>22.[11?].19[3?]2</td><td>"unser liebe Vater"</td></tr>
+<tr><td>Pydde, Olga geb. Horn</td><td><a class="cem-photo-ref" href="#photo-IMG_5349" title="{{ t.cem_photo_link }}">36</a></td><td>23.07.1905</td><td>13.09.1931</td><td>"meine innige liebte Ehegattin"</td></tr>
+<tr><td>Reiser, Arthur</td><td><a class="cem-photo-ref" href="#photo-IMG_5328" title="{{ t.cem_photo_link }}">16</a></td><td>1920</td><td>1920</td><td></td></tr>
+<tr><td>Reiser, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5371" title="{{ t.cem_photo_link }}">58</a></td><td>23.05.1849</td><td>28.04.1924</td><td></td></tr>
+<tr><td>Reiser, Pauline</td><td><a class="cem-photo-ref" href="#photo-IMG_5372" title="{{ t.cem_photo_link }}">59</a></td><td>24.09.1862</td><td>25.[01?].19[?][6?]</td><td></td></tr>
+<tr><td>Retclow, [?]</td><td><a class="cem-photo-ref" href="#photo-IMG_5333" title="{{ t.cem_photo_link }}">21</a></td><td>1896</td><td>11.04.1922</td><td>"die ehe Frau Gottfried Retclow"</td></tr>
+<tr><td>Rittammer, [?] Reinhard</td><td></td><td>15.[01?].1840</td><td>[?].[?].[?]40</td><td></td></tr>
+<tr><td>Rittammer, Egon Arnold</td><td><a class="cem-photo-ref" href="#photo-IMG_5316" title="{{ t.cem_photo_link }}">4</a></td><td>10.11.[?]</td><td>05.01.[?]8[?]</td><td></td></tr>
+<tr><td>Rosentreter, Alfrid</td><td><a class="cem-photo-ref" href="#photo-IMG_5332" title="{{ t.cem_photo_link }}">20</a></td><td>30.11.1919</td><td>03.01.19[20?]</td><td></td></tr>
+<tr><td>S[?], Allfried</td><td><a class="cem-photo-ref" href="#photo-IMG_5357" title="{{ t.cem_photo_link }}">44</a></td><td>13.11.1928</td><td>02.12.1928</td><td></td></tr>
+<tr><td>Schmechel, Marijanna geb. Schönfisch</td><td><a class="cem-photo-ref" href="#photo-IMG_5331" title="{{ t.cem_photo_link }}">19</a></td><td>1894</td><td>[26?].04.1928</td><td></td></tr>
+<tr><td>Schmeichel, Daniel</td><td><a class="cem-photo-ref" href="#photo-IMG_5319" title="{{ t.cem_photo_link }}">7</a></td><td></td><td>1930</td><td>"Alt 73 J."</td></tr>
+<tr><td>Schmeichel, Juljanna</td><td><a class="cem-photo-ref" href="#photo-IMG_5318" title="{{ t.cem_photo_link }}">6</a></td><td></td><td>?</td><td></td></tr>
+<tr><td>Schuer, Gerhard</td><td></td><td>06.07.1938</td><td>23.12.1938</td><td>"unser Liebes Kind"</td></tr>
+<tr><td>Schulz, Gustav</td><td><a class="cem-photo-ref" href="#photo-IMG_5325" title="{{ t.cem_photo_link }}">13</a></td><td>24.10.1888</td><td>28.12.193[3?]</td><td></td></tr>
+<tr><td>Siewert, Elsa</td><td></td><td>22.05.1916</td><td>22.01.1934</td><td></td></tr>
+<tr><td>Stebner, Johann</td><td><a class="cem-photo-ref" href="#photo-IMG_5324" title="{{ t.cem_photo_link }}">12</a></td><td>18.06.1866</td><td>11.04.1934</td><td>"Mein treuer Gatte"</td></tr>
+<tr><td>Vogel, Julijanna</td><td><a class="cem-photo-ref" href="#photo-IMG_5358" title="{{ t.cem_photo_link }}">45</a></td><td>01.03.1859</td><td>22.04.1921</td><td></td></tr>
+<tr><td>Wilhelm</td><td><a class="cem-photo-ref" href="#photo-IMG_5329" title="{{ t.cem_photo_link }}">17</a></td><td>[01?].12.1891</td><td>[?]</td><td></td></tr>
+<tr><td>Zellmer, August<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I2955' | relative_url }}" title="{{ t.cem_gid_link }}">I2955</a></sup></td><td><a class="cem-photo-ref" href="#photo-IMG_5342" title="{{ t.cem_photo_link }}">29</a>, <a class="cem-photo-ref" href="#photo-IMG_5347" title="{{ t.cem_photo_link }}">34</a>, <a class="cem-photo-ref" href="#photo-IMG_5348" title="{{ t.cem_photo_link }}">35</a></td><td>05.06.1851</td><td>13.05.1923</td><td>"Unser lieber Vater"</td></tr>
+<tr><td>Zellmer, Bertha<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3614' | relative_url }}" title="{{ t.cem_gid_link }}">I3614</a></sup></td><td><a class="cem-photo-ref" href="#photo-IMG_5344" title="{{ t.cem_photo_link }}">31</a>, <a class="cem-photo-ref" href="#photo-IMG_5345" title="{{ t.cem_photo_link }}">32</a>, <a class="cem-photo-ref" href="#photo-IMG_5348" title="{{ t.cem_photo_link }}">35</a></td><td>18.01.1882</td><td>26.11.1927</td><td></td></tr>
+<tr><td>Zellmer, Christine<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3543' | relative_url }}" title="{{ t.cem_gid_link }}">I3543</a></sup></td><td><a class="cem-photo-ref" href="#photo-IMG_5343" title="{{ t.cem_photo_link }}">30</a>, <a class="cem-photo-ref" href="#photo-IMG_5346" title="{{ t.cem_photo_link }}">33</a>, <a class="cem-photo-ref" href="#photo-IMG_5348" title="{{ t.cem_photo_link }}">35</a></td><td>21.03.1856</td><td>20.03.1925</td><td>"Unsere liebe Mutter"</td></tr>
+<tr><td>Zerbe, Johann</td><td><a class="cem-photo-ref" href="#photo-IMG_5373" title="{{ t.cem_photo_link }}">60</a></td><td>16.05.1842</td><td>20.08.1907</td><td></td></tr>
+<tr><td>Zimmer, [?]</td><td><a class="cem-photo-ref" href="#photo-IMG_5382" title="{{ t.cem_photo_link }}">69</a></td><td>[?]</td><td>27.01.[?]</td><td></td></tr>
+<tr><td>Zobel, Henrijete</td><td><a class="cem-photo-ref" href="#photo-IMG_5339" title="{{ t.cem_photo_link }}">27</a></td><td></td><td>2[?].02.192[4?]</td><td></td></tr>
 </tbody>
 </table>
 </div>

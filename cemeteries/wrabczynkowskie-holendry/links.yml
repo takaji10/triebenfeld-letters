@@ -1,0 +1,16 @@
+# The people linked to the headstones of the cemetery at wrabczynkowskie-holendry
+# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in
+# headstones.yml (1-based, with added entries after those rows); written
+# by pipeline/cemeteries/link_tool.py.
+# A gid already in headstones.yml stays there and is not repeated here.
+# A name is the editor's correction of the displayed name; headstones.yml stays untouched.
+# added: headstone entries the editor added, appended to the rows of headstones.yml in order.
+headstones: {}
+added:
+  - name: "Heider, Wilhelmine geb. Minch"
+    born: "27.05.1872"
+    died: "18.02.1929"
+    note: "Inscription \"So Ruhe ich und Schlaf in Frieden\""
+  - name: "[?], [?]mas[?]"
+    born: "06.04.19[?]2"
+    died: "04.11.[?]"

@@ -7598,3 +7598,8 @@ Plan: `docs/CEMETERY_PHOTOS_PLAN.md`; the editor's visit of 8 April 2023, 241 ke
   the live site addresses (documents `/<unit>/<num>/`, literature `/#p-...`).
 - Verify checks the photo files in the sibling repository and both language place pages; `photos.yml` keeps the
   original CR2 name but the site shows only the id (never the drive path).
+- The editor's linking pass (2026-12-28): 230 photographs shown, 7 hidden, 4 unassigned (`huta-lazinska`
+  IMG_5526; `orlina-duza` IMG_5336, IMG_5351; `wrabczynkowskie-holendry` IMG_5585). Two name corrections in
+  `orlina-duza/links.yml` and two added person entries in `wrabczynkowskie-holendry/links.yml` (Heider, Wilhelmine
+  geb. Minch; an unreadable stone). The rotated photos' JPEGs in `triebenfeld-photos` were rewritten by the tool
+  and committed; `cemetery_pages.py`, `place_pages.py --quiet`, Jekyll and `verify_site.py` passed.

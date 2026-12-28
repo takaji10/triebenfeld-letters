@@ -1,0 +1,10 @@
+# The people linked to the headstones of the cemetery at orlina-duza
+# (docs/CEMETERY_PHOTOS_PLAN.md). Keyed by the headstone row number in
+# headstones.yml (1-based); written by pipeline/cemeteries/link_tool.py.
+# A gid already in headstones.yml stays there and is not repeated here.
+# A name is the editor's correction of the displayed name; headstones.yml stays untouched.
+headstones:
+  1:
+    name: "Zobel, ?"
+  35:
+    name: "Zobel, Paul"

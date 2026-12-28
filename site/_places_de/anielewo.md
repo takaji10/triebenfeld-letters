@@ -43,22 +43,40 @@ Village southwest of Łukom. Originally named *Kolonia Ingelfingen* and founded 
 
 <p>Dieser Friedhof liegt unmittelbar innerhalb des Nordrandes des großen Waldkomplexes, der sich über den südlichen Teil des alten Gutes Trąbczyn hinzieht, durch Łazińsk Pierwszy und Łazińsk Drugi, und steht auf einem leicht erhöhten Stück Land. Die meisten Gräber sind mit Moos überwuchert, und einigen fehlen ihre Grabsteine. Ein großes Holzkreuz (wohl in neuerer Zeit aufgestellt) liegt am Boden.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5607"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5607.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5607-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5608"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5608.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5608-480.jpg" width="1600" height="1067" alt="Schultz" loading="lazy"></span><span class="ph-tile-cap">Schultz</span></a></li>
+<li id="photo-IMG_5609"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5609.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5609-480.jpg" width="1600" height="1067" alt="[H?]eiser, Elisabet" loading="lazy"></span><span class="ph-tile-cap">[H?]eiser, Elisabet</span></a></li>
+<li id="photo-IMG_5610"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5610.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5610-480.jpg" width="1600" height="1067" alt="Walter, Adolf Otto" loading="lazy"></span><span class="ph-tile-cap">Walter, Adolf Otto</span></a></li>
+<li id="photo-IMG_5611"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5611.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5611-480.jpg" width="1600" height="1067" alt="[?], August" loading="lazy"></span><span class="ph-tile-cap">[?], August</span></a></li>
+<li id="photo-IMG_5612"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5612.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5612-480.jpg" width="1600" height="1067" alt="Schwarz, Ludwig" loading="lazy"></span><span class="ph-tile-cap">Schwarz, Ludwig</span></a></li>
+<li id="photo-IMG_5613"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5613.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5613-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5614"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5614.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5614-480.jpg" width="1600" height="1067" alt="Schachtschneider, August" loading="lazy"></span><span class="ph-tile-cap">Schachtschneider, August</span></a></li>
+<li id="photo-IMG_5615"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5615.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5615-480.jpg" width="1600" height="1067" alt="Schultz" loading="lazy"></span><span class="ph-tile-cap">Schultz</span></a></li>
+<li id="photo-IMG_5616"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5616.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5616-480.jpg" width="1600" height="1067" alt="Lipelt, Karoline" loading="lazy"></span><span class="ph-tile-cap">Lipelt, Karoline</span></a></li>
+<li id="photo-IMG_5618"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5618.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5618-480.jpg" width="1600" height="1067" alt="Schmechel, Kristian" loading="lazy"></span><span class="ph-tile-cap">Schmechel, Kristian</span></a></li>
+<li id="photo-IMG_5619"><a href="{{ site.photos_base }}/cemeteries/anielewo/IMG_5619.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/anielewo/IMG_5619-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>[?], August</td><td>18[?]</td><td>06.03.[?]</td><td></td></tr>
-<tr><td>[H?]eiser, Elisabet</td><td>14.02.1926</td><td>12.07.1926</td><td></td></tr>
-<tr><td>Lipelt, Karoline</td><td>08.07.1833</td><td>2[?].06.1935</td><td></td></tr>
-<tr><td>Reiser, Reinhard</td><td>17.02.1915</td><td>28.04.1915</td><td></td></tr>
-<tr><td>Schachtschneider, August</td><td></td><td>11.02.192[8?]</td><td>"alt 87 Jahre"</td></tr>
-<tr><td>Schmechel, Kristian</td><td>14.11.1863</td><td>01.07.1928</td><td>"unser Vater"</td></tr>
-<tr><td>Schultz</td><td>1911[?]</td><td>11.8.1915[?]</td><td></td></tr>
-<tr><td>Schultz</td><td>24.12.1908</td><td>28.[?].1932</td><td></td></tr>
-<tr><td>Schwarz, Ludwig</td><td>28.11.1876</td><td>[7?].04.1935</td><td></td></tr>
-<tr><td>Walter, Adolf Otto</td><td></td><td></td><td>"sohn u. bruder"</td></tr>
+<tr><td>[?], August</td><td><a class="cem-photo-ref" href="#photo-IMG_5611" title="{{ t.cem_photo_link }}">5</a></td><td>18[?]</td><td>06.03.[?]</td><td></td></tr>
+<tr><td>[H?]eiser, Elisabet</td><td><a class="cem-photo-ref" href="#photo-IMG_5609" title="{{ t.cem_photo_link }}">3</a></td><td>14.02.1926</td><td>12.07.1926</td><td></td></tr>
+<tr><td>Lipelt, Karoline</td><td><a class="cem-photo-ref" href="#photo-IMG_5616" title="{{ t.cem_photo_link }}">10</a></td><td>08.07.1833</td><td>2[?].06.1935</td><td></td></tr>
+<tr><td>Reiser, Reinhard</td><td></td><td>17.02.1915</td><td>28.04.1915</td><td></td></tr>
+<tr><td>Schachtschneider, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5614" title="{{ t.cem_photo_link }}">8</a></td><td></td><td>11.02.192[8?]</td><td>"alt 87 Jahre"</td></tr>
+<tr><td>Schmechel, Kristian</td><td><a class="cem-photo-ref" href="#photo-IMG_5618" title="{{ t.cem_photo_link }}">12</a></td><td>14.11.1863</td><td>01.07.1928</td><td>"unser Vater"</td></tr>
+<tr><td>Schultz</td><td><a class="cem-photo-ref" href="#photo-IMG_5608" title="{{ t.cem_photo_link }}">2</a></td><td>1911[?]</td><td>11.8.1915[?]</td><td></td></tr>
+<tr><td>Schultz</td><td><a class="cem-photo-ref" href="#photo-IMG_5615" title="{{ t.cem_photo_link }}">9</a></td><td>24.12.1908</td><td>28.[?].1932</td><td></td></tr>
+<tr><td>Schwarz, Ludwig</td><td><a class="cem-photo-ref" href="#photo-IMG_5612" title="{{ t.cem_photo_link }}">6</a></td><td>28.11.1876</td><td>[7?].04.1935</td><td></td></tr>
+<tr><td>Walter, Adolf Otto</td><td><a class="cem-photo-ref" href="#photo-IMG_5610" title="{{ t.cem_photo_link }}">4</a></td><td></td><td></td><td>"sohn u. bruder"</td></tr>
 </tbody>
 </table>
 </div>

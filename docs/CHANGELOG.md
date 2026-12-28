@@ -4,6 +4,14 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: Cemetery photographs linked
+
+The editor's linking pass is applied: 230 of the 241 photographs are shown on the eight cemeteries' place pages
+(linked to headstone rows or marked as general views), 7 are hidden, and 4 stay unassigned. Two headstone names
+were corrected in `orlina-duza/links.yml`, and two new person entries with birth and death dates were added in
+`wrabczynkowskie-holendry/links.yml`. The rotated photographs were re-rendered in `triebenfeld-photos`; the place
+pages were rebuilt and `pipeline/verify_site.py` passes. Plan: `docs/CEMETERY_PHOTOS_PLAN.md`.
+
 ## 2026-12-27: Cemetery photographs: preparation and linking tool
 
 The editor's 241 photographs of eight surveyed cemeteries (visit of 8 April 2023) are prepared from the CR2s'

@@ -43,14 +43,27 @@ Village northeast of Kopojno. Originally named *Kolonia Friedrichsfeld* and foun
 
 <p>Der Friedhof in Friedrichsfeld hat wohl auch der nahen Kolonie Adelhof (Chruściki) gedient. Er liegt in einem kleinen sandigen Waldhain nordöstlich von Kopojno. Nur wenige Grabreste sind in einer kleinen Gruppe übrig, überwuchert von Moos und Bäumen, ohne stehende Grabsteine.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5418"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5418.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5418-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5419"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5419.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5419-480.jpg" width="1600" height="1067" alt="Hoch, Melida" loading="lazy"></span><span class="ph-tile-cap">Hoch, Melida</span></a></li>
+<li id="photo-IMG_5420"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5420.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5420-480.jpg" width="1600" height="1067" alt="Kuk, [Ma?]ria" loading="lazy"></span><span class="ph-tile-cap">Kuk, [Ma?]ria</span></a></li>
+<li id="photo-IMG_5423"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5423.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5423-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5424"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5424.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5424-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5425"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5425.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5425-480.jpg" width="1600" height="1067" alt="Kuk, [Ma?]ria" loading="lazy"></span><span class="ph-tile-cap">Kuk, [Ma?]ria</span></a></li>
+<li id="photo-IMG_5426"><a href="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5426.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/friedrichsfeld/IMG_5426-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>Hoch, Melida</td><td>1907</td><td>1908</td><td></td></tr>
-<tr><td>Kuk, [Ma?]ria</td><td></td><td></td><td></td></tr>
+<tr><td>Hoch, Melida</td><td><a class="cem-photo-ref" href="#photo-IMG_5419" title="{{ t.cem_photo_link }}">2</a></td><td>1907</td><td>1908</td><td></td></tr>
+<tr><td>Kuk, [Ma?]ria</td><td><a class="cem-photo-ref" href="#photo-IMG_5420" title="{{ t.cem_photo_link }}">3</a>, <a class="cem-photo-ref" href="#photo-IMG_5425" title="{{ t.cem_photo_link }}">7</a></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
 </div>

@@ -41,17 +41,34 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 
 <p>Die Überreste des Friedhofs in Łazińsk Pierwszy sind auf einem sehr kleinen Eckgrundstück erhalten, hinter den Gräbern wächst aus einem Hügel ein Dickicht junger Bäume empor. Bei näherer Untersuchung zeigten sich im Gebüsch die Überreste eines Grabes, was auf die Möglichkeit weiterer Gräber tiefer in diesem Bereich hinweist. Die örtliche Evangelisch-Augsburgische Pfarrei in Konin hat 2018 eine Informationstafel aufstellen lassen, zusammen mit einem modernen Gedenkstein und Kreuz, gesetzt „zum Gedenken an die ehemaligen deutschen evangelischen Mitbürger“, auf einem geräumten Eckteil des Friedhofs. Dieselbe Tafel gab an, dass es in den 1930er Jahren über 180 Holzkreuze auf dem Friedhof gab. Das Land steht heute in Privatbesitz.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5542"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5542.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5542-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5543"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5543.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5543-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5544"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5544.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5544-480.jpg" width="1600" height="1067" alt="Rosentreter, Gerhart" loading="lazy"></span><span class="ph-tile-cap">Rosentreter, Gerhart</span></a></li>
+<li id="photo-IMG_5545"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5545.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5545-480.jpg" width="1600" height="1067" alt="Hohm, August; Hohm, Christine" loading="lazy"></span><span class="ph-tile-cap">Hohm, August; Hohm, Christine</span></a></li>
+<li id="photo-IMG_5546"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5546.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5546-480.jpg" width="1600" height="1067" alt="Haupt, August" loading="lazy"></span><span class="ph-tile-cap">Haupt, August</span></a></li>
+<li id="photo-IMG_5547"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5547.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5547-480.jpg" width="1600" height="1067" alt="Zellmer, Eduard" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Eduard</span></a></li>
+<li id="photo-IMG_5548"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5548.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5548-480.jpg" width="1067" height="1600" alt="Zellmer, Eduard" loading="lazy"></span><span class="ph-tile-cap">Zellmer, Eduard</span></a></li>
+<li id="photo-IMG_5551"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5551.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5551-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5552"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5552.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5552-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5553"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5553.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5553-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5554"><a href="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5554.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/lazinsk-pierwszy/IMG_5554-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>Hohm, August</td><td>1835</td><td>08.03.1920</td><td></td></tr>
-<tr><td>Hohm, Christine</td><td>1846</td><td>04.05.1921</td><td></td></tr>
-<tr><td>Haupt, August</td><td>26.11.1853</td><td>05.03.1931</td><td></td></tr>
-<tr><td>Rosentreter, Gerhart</td><td>10.10.1940</td><td>05.11.1940</td><td></td></tr>
-<tr><td>Zellmer, Eduard<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3041' | relative_url }}" title="{{ t.cem_gid_link }}">I3041</a></sup></td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
+<tr><td>Hohm, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5545" title="{{ t.cem_photo_link }}">4</a></td><td>1835</td><td>08.03.1920</td><td></td></tr>
+<tr><td>Hohm, Christine</td><td><a class="cem-photo-ref" href="#photo-IMG_5545" title="{{ t.cem_photo_link }}">4</a></td><td>1846</td><td>04.05.1921</td><td></td></tr>
+<tr><td>Haupt, August</td><td><a class="cem-photo-ref" href="#photo-IMG_5546" title="{{ t.cem_photo_link }}">5</a></td><td>26.11.1853</td><td>05.03.1931</td><td></td></tr>
+<tr><td>Rosentreter, Gerhart</td><td><a class="cem-photo-ref" href="#photo-IMG_5544" title="{{ t.cem_photo_link }}">3</a></td><td>10.10.1940</td><td>05.11.1940</td><td></td></tr>
+<tr><td>Zellmer, Eduard<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3041' | relative_url }}" title="{{ t.cem_gid_link }}">I3041</a></sup></td><td><a class="cem-photo-ref" href="#photo-IMG_5547" title="{{ t.cem_photo_link }}">6</a>, <a class="cem-photo-ref" href="#photo-IMG_5548" title="{{ t.cem_photo_link }}">7</a></td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
 </tbody>
 </table>
 </div>

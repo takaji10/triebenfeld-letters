@@ -102,8 +102,15 @@ the background; the editor only opens the address (as with the spot sheets). It 
   `python pipeline/verify_site.py`. Commit the main repository and `triebenfeld-photos`; push
   `triebenfeld-photos` before `main`.
 
-## 6. Still to settle
+## 6. Status (2026-12-28)
 
-- The editor's linking of the 241 photographs to headstone rows (or general views / hidden) through the tool.
-- Any person links beyond the seven existing `gid`s.
-- Whether to add a to-do page item once the first pass is done (no open question is blocking the preparation).
+- The editor's linking pass is done: 230 of the 241 photographs are shown (linked to headstone rows or general
+  views), 7 are hidden, and 4 are left unassigned (`huta-lazinska` IMG_5526; `orlina-duza` IMG_5336, IMG_5351;
+  `wrabczynkowskie-holendry` IMG_5585).
+- Two corrected names in `orlina-duza/links.yml` and two new person entries in
+  `wrabczynkowskie-holendry/links.yml` (`added:`: Heider, Wilhelmine geb. Minch; and an unreadable stone) are
+  rendered on the place pages.
+- Rotated photographs were re-rendered in `triebenfeld-photos`; both repositories are committed, and
+  `verify_site.py` passes with 230 photographs shown.
+- Still open: any person links beyond the seven existing `gid`s, and the four unassigned photographs (the editor
+  can assign or hide them through the tool).

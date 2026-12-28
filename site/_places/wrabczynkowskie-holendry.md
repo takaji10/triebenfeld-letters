@@ -53,32 +53,61 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 
 <p>Wrąbczynkowskie Holendry cemetery is located on a hill on the western edge of a large area of forest that is west of Zagórów. The condition of the graves is relatively well-preserved, as many are still standing upright, with preserved nameplates.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5577"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5577.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5577-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5578"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5578.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5578-480.jpg" width="1600" height="1067" alt="[Schmie?], [?]a" loading="lazy"></span><span class="ph-tile-cap">[Schmie?], [?]a</span></a></li>
+<li id="photo-IMG_5580"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5580.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5580-480.jpg" width="1600" height="1067" alt="Weidner, Helene" loading="lazy"></span><span class="ph-tile-cap">Weidner, Helene</span></a></li>
+<li id="photo-IMG_5581"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5581.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5581-480.jpg" width="1600" height="1067" alt="Weidner, Gottfried" loading="lazy"></span><span class="ph-tile-cap">Weidner, Gottfried</span></a></li>
+<li id="photo-IMG_5582"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5582.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5582-480.jpg" width="1600" height="1067" alt="?" loading="lazy"></span><span class="ph-tile-cap">?</span></a></li>
+<li id="photo-IMG_5583"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5583.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5583-480.jpg" width="1600" height="1067" alt="Schröter, Miachael" loading="lazy"></span><span class="ph-tile-cap">Schröter, Miachael</span></a></li>
+<li id="photo-IMG_5584"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5584.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5584-480.jpg" width="1600" height="1067" alt="Schröter, Karoliene geb. Mundt" loading="lazy"></span><span class="ph-tile-cap">Schröter, Karoliene geb. Mundt</span></a></li>
+<li id="photo-IMG_5586"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5586.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5586-480.jpg" width="1600" height="1067" alt="Hefke, Robert" loading="lazy"></span><span class="ph-tile-cap">Hefke, Robert</span></a></li>
+<li id="photo-IMG_5587"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5587.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5587-480.jpg" width="1600" height="1067" alt="Hefke, Irene" loading="lazy"></span><span class="ph-tile-cap">Hefke, Irene</span></a></li>
+<li id="photo-IMG_5588"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5588.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5588-480.jpg" width="1600" height="1067" alt="Inscription on backside of headstone" loading="lazy"></span><span class="ph-tile-cap">Inscription on backside of headstone</span></a></li>
+<li id="photo-IMG_5589"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5589.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5589-480.jpg" width="1067" height="1600" alt="Wiesner, Olga" loading="lazy"></span><span class="ph-tile-cap">Wiesner, Olga</span></a></li>
+<li id="photo-IMG_5591"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5591.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5591-480.jpg" width="1600" height="1067" alt="Münch, Martin" loading="lazy"></span><span class="ph-tile-cap">Münch, Martin</span></a></li>
+<li id="photo-IMG_5592"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5592.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5592-480.jpg" width="1600" height="1067" alt="Jeske, Ewald" loading="lazy"></span><span class="ph-tile-cap">Jeske, Ewald</span></a></li>
+<li id="photo-IMG_5593"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5593.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5593-480.jpg" width="1600" height="1067" alt="Münch, Pauline geb. Hein" loading="lazy"></span><span class="ph-tile-cap">Münch, Pauline geb. Hein</span></a></li>
+<li id="photo-IMG_5594"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5594.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5594-480.jpg" width="1600" height="1067" alt="Heider, Wilhelmine geb. Minch" loading="lazy"></span><span class="ph-tile-cap">Heider, Wilhelmine geb. Minch</span></a></li>
+<li id="photo-IMG_5595"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5595.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5595-480.jpg" width="1067" height="1600" alt="Heider, Wilhelmine geb. Minch" loading="lazy"></span><span class="ph-tile-cap">Heider, Wilhelmine geb. Minch</span></a></li>
+<li id="photo-IMG_5596"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5596.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5596-480.jpg" width="1600" height="1067" alt="Jeske, Adelgunde geb. Woltmann" loading="lazy"></span><span class="ph-tile-cap">Jeske, Adelgunde geb. Woltmann</span></a></li>
+<li id="photo-IMG_5597"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5597.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5597-480.jpg" width="1600" height="1067" alt="Jeske, Gerhard" loading="lazy"></span><span class="ph-tile-cap">Jeske, Gerhard</span></a></li>
+<li id="photo-IMG_5598"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5598.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5598-480.jpg" width="1600" height="1067" alt="Münch, Kristian" loading="lazy"></span><span class="ph-tile-cap">Münch, Kristian</span></a></li>
+<li id="photo-IMG_5599"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5599.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5599-480.jpg" width="1600" height="1067" alt="Müller, Erwin" loading="lazy"></span><span class="ph-tile-cap">Müller, Erwin</span></a></li>
+<li id="photo-IMG_5600"><a href="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5600.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/wrabczynkowskie-holendry/IMG_5600-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 <div class="cem-table-wrap">
 <h3>{{ t.cem_names_h2 }}</h3>
 
 <table class="cem-table">
-<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_photo }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
 <tbody>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
-<tr><td>?, Sch[?]</td><td></td><td></td><td>metal nameplate that has severely rusted</td></tr>
-<tr><td>[Schmie?], [?]a</td><td>06.04.188[2?]</td><td>14.11.19[??]</td><td></td></tr>
-<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">I3246</a></sup></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
-<tr><td>Hefke, Irene</td><td>27.07.1934</td><td>15.[?].193[6?]</td><td></td></tr>
-<tr><td>Hefke, Robert</td><td>01.08.1866</td><td>23[?].04.1939</td><td></td></tr>
-<tr><td>Heider, Wilhelmine geb. Minch</td><td>27.05.1872</td><td>18.02.1929</td><td></td></tr>
-<tr><td>Jeske, Adelgunde geb. Woltmann</td><td>01.01.1886</td><td>23.11.1923</td><td></td></tr>
-<tr><td>Jeske, Ewald</td><td>12.10.1891</td><td>31.12.19[20?]</td><td></td></tr>
-<tr><td>Jeske, Gerhard</td><td>12.10.192[1?]</td><td>[14?].10.192[4?]</td><td></td></tr>
-<tr><td>Müller, Erwin</td><td>[?].05.-</td><td>14.05.[10?]</td><td></td></tr>
-<tr><td>Münch, Kristian</td><td>25.12.1859</td><td>07.09.1932</td><td></td></tr>
-<tr><td>Münch, Martin</td><td>28.09.186[5?]</td><td>[?].11.[1919?]</td><td></td></tr>
-<tr><td>Münch, Pauline geb. Hein</td><td>1[?].03.186[2?]</td><td>05.05.1922</td><td></td></tr>
-<tr><td>Schröter, Karoliene geb. Mundt</td><td>22.11.1854[?]</td><td>14.08.18[8?]2</td><td></td></tr>
-<tr><td>Schröter, Miachael</td><td>23.02.1848</td><td>03.05.1[911?]</td><td></td></tr>
-<tr><td>Weidner, Gottfried</td><td>1843</td><td>19.11.18[9?]5</td><td></td></tr>
-<tr><td>Weidner, Helene</td><td>18[4?]5</td><td>20[?].11.191[9?]</td><td></td></tr>
-<tr><td>Wiesner, Olga</td><td>29.10.1892</td><td>16.08.1940</td><td></td></tr>
+<tr><td>?</td><td></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td><a class="cem-photo-ref" href="#photo-IMG_5582" title="{{ t.cem_photo_link }}">6</a></td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?, Sch[?]</td><td></td><td></td><td></td><td>metal nameplate that has severely rusted</td></tr>
+<tr><td>[Schmie?], [?]a</td><td><a class="cem-photo-ref" href="#photo-IMG_5578" title="{{ t.cem_photo_link }}">2</a></td><td>06.04.188[2?]</td><td>14.11.19[??]</td><td></td></tr>
+<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">I3246</a></sup></td><td></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
+<tr><td>Hefke, Irene</td><td><a class="cem-photo-ref" href="#photo-IMG_5587" title="{{ t.cem_photo_link }}">11</a></td><td>27.07.1934</td><td>15.[?].193[6?]</td><td></td></tr>
+<tr><td>Hefke, Robert</td><td><a class="cem-photo-ref" href="#photo-IMG_5586" title="{{ t.cem_photo_link }}">10</a></td><td>01.08.1866</td><td>23[?].04.1939</td><td></td></tr>
+<tr><td>Heider, Wilhelmine geb. Minch</td><td><a class="cem-photo-ref" href="#photo-IMG_5594" title="{{ t.cem_photo_link }}">18</a></td><td>27.05.1872</td><td>18.02.1929</td><td></td></tr>
+<tr><td>Jeske, Adelgunde geb. Woltmann</td><td><a class="cem-photo-ref" href="#photo-IMG_5596" title="{{ t.cem_photo_link }}">20</a></td><td>01.01.1886</td><td>23.11.1923</td><td></td></tr>
+<tr><td>Jeske, Ewald</td><td><a class="cem-photo-ref" href="#photo-IMG_5592" title="{{ t.cem_photo_link }}">16</a></td><td>12.10.1891</td><td>31.12.19[20?]</td><td></td></tr>
+<tr><td>Jeske, Gerhard</td><td><a class="cem-photo-ref" href="#photo-IMG_5597" title="{{ t.cem_photo_link }}">21</a></td><td>12.10.192[1?]</td><td>[14?].10.192[4?]</td><td></td></tr>
+<tr><td>Müller, Erwin</td><td><a class="cem-photo-ref" href="#photo-IMG_5599" title="{{ t.cem_photo_link }}">23</a></td><td>[?].05.-</td><td>14.05.[10?]</td><td></td></tr>
+<tr><td>Münch, Kristian</td><td><a class="cem-photo-ref" href="#photo-IMG_5598" title="{{ t.cem_photo_link }}">22</a></td><td>25.12.1859</td><td>07.09.1932</td><td></td></tr>
+<tr><td>Münch, Martin</td><td><a class="cem-photo-ref" href="#photo-IMG_5591" title="{{ t.cem_photo_link }}">15</a></td><td>28.09.186[5?]</td><td>[?].11.[1919?]</td><td></td></tr>
+<tr><td>Münch, Pauline geb. Hein</td><td><a class="cem-photo-ref" href="#photo-IMG_5593" title="{{ t.cem_photo_link }}">17</a></td><td>1[?].03.186[2?]</td><td>05.05.1922</td><td></td></tr>
+<tr><td>Schröter, Karoliene geb. Mundt</td><td><a class="cem-photo-ref" href="#photo-IMG_5584" title="{{ t.cem_photo_link }}">8</a></td><td>22.11.1854[?]</td><td>14.08.18[8?]2</td><td></td></tr>
+<tr><td>Schröter, Miachael</td><td><a class="cem-photo-ref" href="#photo-IMG_5583" title="{{ t.cem_photo_link }}">7</a></td><td>23.02.1848</td><td>03.05.1[911?]</td><td></td></tr>
+<tr><td>Weidner, Gottfried</td><td><a class="cem-photo-ref" href="#photo-IMG_5581" title="{{ t.cem_photo_link }}">5</a></td><td>1843</td><td>19.11.18[9?]5</td><td></td></tr>
+<tr><td>Weidner, Helene</td><td><a class="cem-photo-ref" href="#photo-IMG_5580" title="{{ t.cem_photo_link }}">4</a></td><td>18[4?]5</td><td>20[?].11.191[9?]</td><td></td></tr>
+<tr><td>Wiesner, Olga</td><td><a class="cem-photo-ref" href="#photo-IMG_5589" title="{{ t.cem_photo_link }}">13</a></td><td>29.10.1892</td><td>16.08.1940</td><td></td></tr>
+<tr><td>Heider, Wilhelmine geb. Minch</td><td><a class="cem-photo-ref" href="#photo-IMG_5595" title="{{ t.cem_photo_link }}">19</a></td><td>27.05.1872</td><td>18.02.1929</td><td>Inscription "So Ruhe ich und Schlaf in Frieden"</td></tr>
+<tr><td>[?], [?]mas[?]</td><td></td><td>06.04.19[?]2</td><td>04.11.[?]</td><td></td></tr>
 </tbody>
 </table>
 </div>

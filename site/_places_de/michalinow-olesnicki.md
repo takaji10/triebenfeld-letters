@@ -45,6 +45,18 @@ Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a 
 
 <p>Dieser Friedhof ist stark von kriechendem Efeu überwuchert und liegt in einem sehr kleinen Waldflecken, der vermutlich den ursprünglichen Grenzen des Friedhofs folgt. Von den sichtbaren Gräbern waren alle in fortgeschrittenem Verfall, und es wurden keine nennenden Namensschilder gefunden.</p>
 
+<div class="cem-photos" id="cem-photos">
+<h3>{{ t.cem_photos_h2 }}</h3>
+<ul class="ph-grid cem-photo-grid">
+<li id="photo-IMG_5601"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5601.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5601-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5602"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5602.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5602-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5603"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5603.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5603-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5604"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5604.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5604-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5605"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5605.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5605-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+<li id="photo-IMG_5606"><a href="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5606.jpg"><span class="ph-tile-pic"><img src="{{ site.photos_base }}/cemeteries/michalinow-olesnicki/IMG_5606-480.jpg" width="1600" height="1067" alt="{{ t.cem_view_caption }}" loading="lazy"></span><span class="ph-tile-cap">{{ t.cem_view_caption }}</span></a></li>
+</ul>
+</div>
+
 </section>
 
 {% include place-maps.html %}

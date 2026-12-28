@@ -7,89 +7,98 @@
   taken: "2023:04:08 15:06:32"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
 - id: "IMG_5608"
   file: "IMG_5608.CR2"
   taken: "2023:04:08 15:06:53"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 7
 - id: "IMG_5609"
   file: "IMG_5609.CR2"
   taken: "2023:04:08 15:07:43"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 2
 - id: "IMG_5610"
   file: "IMG_5610.CR2"
   taken: "2023:04:08 15:09:08"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 10
 - id: "IMG_5611"
   file: "IMG_5611.CR2"
   taken: "2023:04:08 15:09:51"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 1
 - id: "IMG_5612"
   file: "IMG_5612.CR2"
   taken: "2023:04:08 15:11:29"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 9
 - id: "IMG_5613"
   file: "IMG_5613.CR2"
   taken: "2023:04:08 15:11:50"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
 - id: "IMG_5614"
   file: "IMG_5614.CR2"
   taken: "2023:04:08 15:12:35"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 5
 - id: "IMG_5615"
   file: "IMG_5615.CR2"
   taken: "2023:04:08 15:13:11"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 8
 - id: "IMG_5616"
   file: "IMG_5616.CR2"
   taken: "2023:04:08 15:14:26"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 3
 - id: "IMG_5617"
   file: "IMG_5617.CR2"
   taken: "2023:04:08 15:15:06"
   width: 1600
   height: 1067
-  status: unassigned
+  status: hidden
   headstones: []
 - id: "IMG_5618"
   file: "IMG_5618.CR2"
   taken: "2023:04:08 15:15:16"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 6
 - id: "IMG_5619"
   file: "IMG_5619.CR2"
   taken: "2023:04:08 15:15:57"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []

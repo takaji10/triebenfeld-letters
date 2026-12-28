@@ -7,54 +7,58 @@
   taken: "2023:04:08 09:43:27"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
+  caption_en: "Path leading to the cemetery through a small stretch of forest"
 - id: "IMG_5419"
   file: "IMG_5419.CR2"
   taken: "2023:04:08 09:51:07"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 1
 - id: "IMG_5420"
   file: "IMG_5420.CR2"
   taken: "2023:04:08 09:55:23"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 2
 - id: "IMG_5421"
   file: "IMG_5421.CR2"
   taken: "2023:04:08 09:55:28"
   width: 1600
   height: 1067
-  status: unassigned
+  status: hidden
   headstones: []
 - id: "IMG_5423"
   file: "IMG_5423.CR2"
   taken: "2023:04:08 09:57:09"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
 - id: "IMG_5424"
   file: "IMG_5424.CR2"
   taken: "2023:04:08 09:57:28"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
 - id: "IMG_5425"
   file: "IMG_5425.CR2"
   taken: "2023:04:08 09:57:33"
   width: 1600
   height: 1067
-  status: unassigned
-  headstones: []
+  status: linked
+  headstones:
+    - 2
 - id: "IMG_5426"
   file: "IMG_5426.CR2"
   taken: "2023:04:08 09:58:04"
   width: 1600
   height: 1067
-  status: unassigned
+  status: view
   headstones: []
