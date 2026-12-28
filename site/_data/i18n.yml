@@ -584,6 +584,10 @@ en:
   cem_read: Read about this cemetery
   place_photos_h2: Photographs
   place_photo_caption: Photograph
+  place_inscriptions_h2: Inscriptions
+  place_inscr_aria: Language of the inscriptions
+  place_inscr_pl: Polish original
+  place_inscr_en: English translation
   place_source_link: Original source (Wayback Machine)
   place_source_show: Show the text
   place_hint_en: "English translation by Claude."
@@ -1191,6 +1195,10 @@ de:
   cem_read: Mehr über diesen Friedhof
   place_photos_h2: Fotografien
   place_photo_caption: Fotografie
+  place_inscriptions_h2: Inschriften
+  place_inscr_aria: Sprache der Inschriften
+  place_inscr_pl: Polnischer Originaltext
+  place_inscr_en: Englische Übersetzung
   place_source_link: Originalquelle (Wayback Machine)
   place_source_show: Den Text zeigen
   place_hint_en: "Englische Übersetzung von Claude."

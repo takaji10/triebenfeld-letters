@@ -88,7 +88,7 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Pyzdry` | place `pyzdry` | 5 | 4 | 1 | brick tower windmill; `IMG_5392` hidden; `IMG_5395` painted street wall shown (ed. 2026-12-28), described in its caption |
 | `Road to Łukom from Studzianka` | place `studzianka` | 4 | 2 | 2 | forest road; `IMG_5388`, `IMG_5389` hidden |
 | `Stawiszyn` | place `stawiszyn` | 5 | 3 | 2 | former Lutheran church; `IMG_5259`, `IMG_5262` hidden |
-| `Trąbczyn` | place `trabczyn` | 7 | 6 | 1 | church exterior, interior and 2015 memorial stone; the 2015 plaque (`PXL_20230408_091436573`) and two history boards (`...091803132`, `...091809250`) shown and transcribed in their captions (ed. 2026-12-28); `IMG_5427` hidden (ed. 2026-12-28) |
+| `Trąbczyn` | place `trabczyn` | 7 | 6 | 1 | church exterior, interior and 2015 memorial stone; the 2015 plaque (`PXL_20230408_091436573`) and two history boards (`...091803132`, `...091809250`) shown, with Polish text and English translation in the place page's Inscriptions section (tabs; ed. 2026-12-28); `IMG_5427` hidden (ed. 2026-12-28) |
 | `Trąbczyn corner mounds near Studzianka` | place `studzianka` | 25 | 11 | 14 | boundary photographs; captions now name the border wall and corner-mound spots |
 | `Trąbczyn corner mounds near Włodzimirów` | place `wlodzimirow` | 5 | 3 | 2 | corner-mound views, soil with glass slag; `_MG_7188`, `_MG_7189` hidden |
 | `Wrąbczynkowskie Holendry` | cemetery `wrabczynkowskie-holendry` | 1 | 1 | 0 | `IMG_4033.JPG`: Rudolf Celmer's headstone, headstone row 5 (`I3246`) |
@@ -163,19 +163,22 @@ status is reversible by the editor there. The 106 hidden shots:
   2015 memorial plaque (`PXL_20230408_091436573`) and the two modern history boards at
   Trąbczyn (`PXL_20230408_091803132` "Kalendarium 1240-2015"; `PXL_20230408_091809250`
   "Trąbczyn i jego dziedzice") were released by the editor and are shown. The plaque and
-  both boards are transcribed in full in their captions in the Polish text as printed
-  (read from the full-size originals on J:; the entries of the calendar separated by "•");
-  the painted wall carries no written text and its caption describes the mural. To-do
-  `t1023-place-photographs-rights` closed.
-- `verify_site.py` checks both languages, picture files, captions and hidden
-  photographs staying off.
+  both boards carry `text_pl` (the Polish text as printed, read from the full-size
+  originals on J:) and `text_en` (the English translation) in `place_photos/trabczyn/photos.yml`;
+  `pipeline/places/place_pages.py` renders them in an **Inscriptions** section of the place
+  page with tabs for the Polish original and the English translation
+  (`site/assets/place-inscriptions.js`, `.inscr-tabbar`); the tile captions are short
+  descriptions. The painted wall carries no written text and its caption describes the
+  mural. To-do `t1023-place-photographs-rights` closed.
+- `verify_site.py` checks both languages, picture files, captions, the inscription blocks
+  and their Polish and English texts, and hidden photographs staying off.
 
 ## 6. Waiting on the editor
 
 1. **Olchowo and Koszelewska Łąka cemeteries** (done 2026-12-28): the headstones
    are added and the grave counts recorded; nothing waits.
-2. **Rights** (settled 2026-12-28): the four held photographs were released, shown
-   and the three inscriptions transcribed; nothing waits.
+2. **Rights** (settled 2026-12-28): the four held photographs were released, shown,
+   transcribed and translated; nothing waits.
 3. **Heimatkarte transcription table** (done 2026-12-28): the editor's table
    of the names and map numbers is in `reference/photos/heimatkarte_names.yml`,
    rendered on both place pages; to-do `t1024-heimatkarte-transcription-table`,

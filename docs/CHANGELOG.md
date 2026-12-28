@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: English translations of the Trąbczyn plaque and boards, with language tabs
+
+The 2015 memorial plaque and the two history boards at Trąbczyn are now translated into English. Their Polish texts and the English translations are kept in `place_photos/trabczyn/photos.yml` (`text_pl`, `text_en`) and shown in a new **Inscriptions** section on the place page (`/places/trabczyn/#inscriptions`, `/de/orte/trabczyn/#inscriptions`) with a simple tab bar: Polish original / English translation (`site/assets/place-inscriptions.js`, styled with the site's `.vbtn` viewbar). The photo tile captions are short descriptions again. `store.dump_place_photos` and `pipeline/photos/prepare_photos.py` preserve the text fields, and `verify_site.py` checks both languages on both place pages.
+
 ## 2026-12-28: Rights cleared: the Pyzdry wall and the Trąbczyn plaque and boards shown and transcribed
 
 At the editor's word the last four held photographs are released and shown (`status: view`): the painted street wall at Pyzdry (`IMG_5395`) and, at Trąbczyn, the 2015 memorial plaque (`PXL_20230408_091436573`) and the two history boards (`PXL_20230408_091803132` "Kalendarium 1240-2015"; `PXL_20230408_091809250` "Trąbczyn i jego dziedzice"). The plaque and both boards are transcribed in full in their captions, Polish as printed, in both languages (read from the full-size originals); the wall's caption describes the mural, which carries no written text. To-do `t1023-place-photographs-rights` closed; the hidden photographs now number 106.

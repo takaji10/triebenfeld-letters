@@ -7719,3 +7719,14 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
   (bullet entries joined by " • "), read from the 3072 x 4080 originals in
   `J:\Documents\Archive\Genealogy\References\Photos\Trąbczyn` with crops; the mural at Pyzdry carries no written
   text and its caption describes the picture. Captions of the two boards are about 2,900 characters each.
+- **Inscriptions translated and tabbed (2026-12-28, the editor)**: "The boards should also be translated into
+  English - probably need a simple tab system to switch between languages like on the document pages." The
+  Polish transcriptions and the English translations of the Trąbczyn plaque and two boards moved from the
+  photo captions to `text_pl` / `text_en` (lists of paragraphs) in `place_photos/trabczyn/photos.yml`; the
+  captions are short descriptions again. `pipeline/places/place_pages.py` renders a `place-inscriptions`
+  section after the photo grid with a `.vbtn` tab bar and two panes per inscription;
+  `site/assets/place-inscriptions.js` switches all blocks on one page between `pl` and `en` (default Polish, as
+  on the document pages; without JS both panes show). `store.dump_place_photos` and
+  `pipeline/photos/prepare_photos.py` preserve the text fields, and `verify_site.py` requires each paragraph
+  of `text_pl` and `text_en` in the built page of both languages. i18n keys: `place_inscriptions_h2`,
+  `place_inscr_aria`, `place_inscr_pl`, `place_inscr_en`.

@@ -1607,6 +1607,19 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .ph-tile-pic img { max-width: 100%; max-height: 100%; width: 100%; height: 100%; object-fit: contain; }
 .ph-tile-cap { font-family: var(--sans); font-size: .8rem; line-height: 1.4; overflow-wrap: anywhere; }
 .ph-tile-cap b { color: var(--accent); margin-right: .2rem; }
+/* The inscriptions of a place's photographs: the Polish original and its
+   English translation, one at a time by the tab buttons (assets/place-inscriptions.js);
+   without script both panes show. */
+.place-inscriptions { margin: 2rem 0 0; }
+.place-inscriptions > h2 { margin: 0 0 .6rem; }
+.inscr-tabbar { margin: 0 0 1.2rem; }
+.inscr-block { margin: 0 0 1.6rem; }
+.inscr-block h3 { margin: 0 0 .5rem; font-size: 1rem; }
+.inscr-pane { max-width: 46rem; font-size: .92rem; line-height: 1.5; }
+.inscr-pane p { margin: 0 0 .5rem; }
+.place-inscriptions[data-inscr-lang] .inscr-pane { display: none; }
+.place-inscriptions[data-inscr-lang="pl"] .inscr-pane-pl,
+.place-inscriptions[data-inscr-lang="en"] .inscr-pane-en { display: block; }
 
 .ph-item h1 { margin-bottom: 1rem; }
 .ph-pair { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: minmax(0, 1fr); }

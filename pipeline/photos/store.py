@@ -90,6 +90,7 @@ def dump_place_photos(slug, entries):
         '# status: unassigned | view (shown on the place page) | hidden (not shown)',
         '# rotate: clockwise degrees (90, 180 or 270; absent for upright), applied to the web copies',
         '# straighten: clockwise degrees a crooked photograph is levelled by; absent when straight',
+        '# text_pl / text_en: the inscription as printed and its English translation, shown on the place page with language tabs',
     ]
     if not entries:
         lines.append('[]')
@@ -110,6 +111,16 @@ def dump_place_photos(slug, entries):
         for k in ('caption_en', 'caption_de'):
             if e.get(k):
                 lines.append(f'  {k}: {json.dumps(str(e[k]), ensure_ascii=False)}')
+        for k in ('text_pl', 'text_en'):
+            v = e.get(k)
+            if not v:
+                continue
+            if isinstance(v, (list, tuple)):
+                lines.append(f'  {k}:')
+                for item in v:
+                    lines.append(f'    - {json.dumps(str(item), ensure_ascii=False)}')
+            else:
+                lines.append(f'  {k}: {json.dumps(str(v), ensure_ascii=False)}')
     with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(lines) + '\n')
 

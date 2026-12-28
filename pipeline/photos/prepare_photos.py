@@ -84,7 +84,7 @@ def make_entry(stem, fn, w, h, taken, rot, prev, cur, folder_cur, straighten=0):
         e['status'] = prev.get('status', 'unassigned')
         if e['status'] == 'linked':
             e['headstones'] = [int(x) for x in (prev.get('headstones') or [])]
-        for k in ('caption_en', 'caption_de'):
+        for k in ('caption_en', 'caption_de', 'text_pl', 'text_en'):
             if prev.get(k):
                 e[k] = prev[k]
     else:

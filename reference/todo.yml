@@ -604,6 +604,10 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1026-trabczyn-inscriptions-english-tabs
+  title: Translate the Trąbczyn plaque and boards into English and show the inscriptions with language tabs
+  date: '2026-12-28'
+  how: 'At the editor''s word ("The boards should also be translated into English - probably need a simple tab system to switch between languages like on the document pages"). Added text_pl/text_en to the three Trąbczyn photographs, rendered an Inscriptions section on the place page with Polish original / English translation tabs (place-inscriptions.js), kept the captions short; verify_site passes.'
 - id: t1023-place-photographs-rights
   title: 'Rule on the held photographs of the painted wall and the Trąbczyn boards'
   date: '2026-12-28'

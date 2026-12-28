@@ -250,6 +250,40 @@ def gaz_entry(slug):
     return {}
 
 
+def _inscription_text(v):
+    if isinstance(v, (list, tuple)):
+        return [str(x).strip() for x in v if str(x).strip()]
+    return [p.strip() for p in str(v or '').strip().split('\n') if p.strip()]
+
+
+def inscription_lines(photos, lang):
+    """The inscriptions of a place's photographs: the Polish text as printed
+    and its English translation, one language at a time by the tab buttons
+    (site/assets/place-inscriptions.js); without script both panes show."""
+    de = lang == 'de'
+    L = ['<section class="place-inscriptions" id="inscriptions">',
+         '<h2>{{ t.place_inscriptions_h2 }}</h2>',
+         '<div class="viewbar inscr-tabbar" role="group" aria-label="{{ t.place_inscr_aria }}">',
+         '<button type="button" class="vbtn is-on" data-inscr="pl" aria-pressed="true">{{ t.place_inscr_pl }}</button>',
+         '<button type="button" class="vbtn" data-inscr="en" aria-pressed="false">{{ t.place_inscr_en }}</button>',
+         '</div>']
+    for p in photos:
+        pid = html.escape(str(p['id']))
+        cap = str(p.get('caption_de' if de else 'caption_en') or p.get('caption_en') or '').strip()
+        L.append(f'<div class="inscr-block" id="inscription-{pid}">')
+        if cap:
+            L.append('<h3>' + html.escape(cap, quote=False) + '</h3>')
+        L.append('<div class="inscr-pane inscr-pane-pl" lang="pl">')
+        for para in _inscription_text(p.get('text_pl')):
+            L.append('<p>' + html.escape(para, quote=False) + '</p>')
+        L += ['</div>', '<div class="inscr-pane inscr-pane-en" lang="en">']
+        for para in _inscription_text(p.get('text_en')):
+            L.append('<p>' + html.escape(para, quote=False) + '</p>')
+        L += ['</div>', '</div>', '']
+    L += ['</section>', '']
+    return L
+
+
 def place_photo_lines(slug, lang):
     """The editor's own photographs of a place (docs/PLACE_PHOTOS_PLAN.md): the
     place_photos/<slug>/photos.yml entries whose status is view. A group whose
@@ -287,6 +321,9 @@ def place_photo_lines(slug, lang):
                  f'alt="{cap_attr}" loading="lazy"></span>'
                  f'<span class="ph-tile-cap">{cap_html}</span></a></li>')
     L += ['</ul>', '</section>', '']
+    inscr = [p for p in shown if p.get('text_pl') or p.get('text_en')]
+    if inscr:
+        L += inscription_lines(inscr, lang)
     return L
 
 

@@ -925,6 +925,19 @@ def main():
                             cap = str(p.get('caption_en') or '').strip()
                         if cap and cap not in built:
                             fail(f'place photos: {base}/{slug}/ does not carry the caption of {pid}')
+                        tpl, ten = p.get('text_pl'), p.get('text_en')
+                        if bool(tpl) != bool(ten):
+                            fail(f'place photos: {slug}/{pid} has only one of text_pl and text_en')
+                        if tpl or ten:
+                            if f'id="inscription-{pid}"' not in built:
+                                fail(f'place photos: {base}/{slug}/ has no inscription block for {pid}')
+                            for key in ('text_pl', 'text_en'):
+                                items = p.get(key) or []
+                                if isinstance(items, str):
+                                    items = [items]
+                                for item in items:
+                                    if str(item) not in built:
+                                        fail(f'place photos: {base}/{slug}/ does not carry the {key} text of {pid}')
                     for p in photos:
                         if str(p.get('status') or '') in ('unassigned', 'hidden'):
                             if f'id="photo-{p.get("id")}"' in built:
