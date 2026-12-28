@@ -73,7 +73,7 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | Folder on J: | Destination | Shots | Shown | Hidden | What it shows / notes |
 |---|---|---:|---:|---:|---|
 | `Barn in Łazińsk Pierwszy` | place `lazinsk-pierwszy` | 5 | 2 | 3 | bog iron barn (`_MG_7230`, `_MG_7233`); `_MG_7231`, `_MG_7232`, `_MG_7234` hidden |
-| `Czarnybród` | place `czarnybrod` | 16 | 9 | 7 | bog iron houses and walls, also bog iron with brick; `_MG_5311` the editor's "Piece of a millstone" |
+| `Czarnybród` | place `czarnybrod` | 16 | 9 | 7 | bog iron houses and walls, also bog iron with brick; `IMG_5311` the editor's "Piece of a millstone" |
 | `Ditch in forest along new Kalisz road` | `_pending` | 5 | 0 | 5 | drainage ditch, kept for the later texts |
 | `Grodziec` | place `grodziec` | 12 | 8 | 4 | former Lutheran church; the information board `IMG_5285` is shown and its main details are on the place page; 4 hides |
 | `Huta Łazińska` | place `huta-trabczynska` | 2 | 1 | 1 | bog iron house; `IMG_5541` hidden |
