@@ -2735,5 +2735,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   unreadable ("?").
 - **Unused photographs**: 106 of the 230 distinct shots are hidden (124 distinct
   shown in 126 page entries, as the map and names list stand on two pages
-  each); listed in `docs/PLACE_PHOTOS_PLAN.md`, section 4, and to-do
-  `t1021-place-photographs-tracking`.
+  each). Of these, only the nine in the `_pending` group ("Pending — for later
+  texts") await the editor's ruling — to-do `t1021-place-photographs-tracking`;
+  the other 97 are hidden by the editor's ruling and need no tracking
+  (`docs/PLACE_PHOTOS_PLAN.md`, sections 3 and 4).

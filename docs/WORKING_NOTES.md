@@ -7730,3 +7730,8 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
   `pipeline/photos/prepare_photos.py` preserve the text fields, and `verify_site.py` requires each paragraph
   of `text_pl` and `text_en` in the built page of both languages. i18n keys: `place_inscriptions_h2`,
   `place_inscr_aria`, `place_inscr_pl`, `place_inscr_en`.
+- **t1021 tracks only unruled photographs (the editor, 2026-12-28)**: the to-do list is not a list of every
+  hidden or unused photograph; it records only images on which the editor has not yet ruled. Those are the nine
+  in the `place_photos/_pending` group ("Pending — for later texts": `_MG_7217`-`_MG_7221` and
+  `IMG_5620`-`IMG_5623`), which the editor will help identify. Hidden photographs are already the editor's
+  rulings and need no tracking; `docs/PLACE_PHOTOS_PLAN.md`, section 4, and NEEDS_CONFIRMATION say so too.

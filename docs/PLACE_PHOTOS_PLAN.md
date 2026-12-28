@@ -97,38 +97,21 @@ section's treatment (`pipeline/photographs/prepare.py`):
 | `Łazińsk Pierwszy cemetery` | cemetery `lazinsk-pierwszy` | 8 | 8 | 0 | 2025 views: gravestones, memorial stones, road and field |
 | **Total** | | **230 distinct** | **126 entries (124 distinct)** | **106** | 81 place entries + 45 cemetery entries shown |
 
-## 4. Not shown now: tracking and the later texts
+## 4. Not shown now: the pending group and the ruled hides
 
 Every prepared photograph is in the tool whether shown or not; the `hidden`
-status is reversible by the editor there. The 106 hidden shots:
+status is reversible by the editor there. The editor ruled (2026-12-28) that
+only the photographs not yet ruled on are tracked in the to-do list: these are
+the nine in the `_pending` group ("Pending — for later texts"); the editor
+will help identify them.
 
 - **`_pending` (9)**: `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221`
   (5); `Koszuty Windmills` `IMG_5620`-`IMG_5623` (4). To-do
   `t1021-place-photographs-tracking`.
-- **Boundary (16)**: near Studzianka, 14 hidden of `_MG_7192`-`_MG_7216`
-  (`_MG_7192`, `_MG_7195`, `_MG_7196`, `_MG_7198`, `_MG_7200`, `_MG_7201`,
-  `_MG_7205`, `_MG_7206`, `_MG_7207`, `_MG_7208`, `_MG_7210`, `_MG_7211`,
-  `_MG_7212`, `_MG_7213`; 11 shown); near Włodzimirów, `_MG_7188`, `_MG_7189`
-  (3 shown). Kept for the boundary text/walk.
-- **Other hidden (81)**: repeats, alternative shots, non-subject pictures and
-  the editor's hides of 2026-12-28:
-  `Barn in Łazińsk Pierwszy` `_MG_7231`, `_MG_7232`, `_MG_7234`;
-  `Czarnybród` `IMG_5297`, `IMG_5300`, `IMG_5301`, `IMG_5304`, `IMG_5306`,
-  `IMG_5308`, `IMG_5309`; `Grodziec` `IMG_5286`, `IMG_5287`, `IMG_5292`,
-  `IMG_5295`; `Huta Łazińska` `IMG_5541`; `Kopojno` `IMG_5417` (cat);
-  `Koszelewska Łąka` `_MG_7170`, `_MG_7174`, `_MG_7176`, `_MG_7177`,
-  `_MG_7179`, `_MG_7181`, `_MG_7183`, `_MG_7184`, `_MG_7186`; `Łazińsk
-  Pierwszy` `IMG_5558`; `Olchowo` `_MG_7235`, `_MG_7236`, `_MG_7240`,
-  `_MG_7241`, `_MG_7242`, `_MG_7243`, `_MG_7244`, `_MG_7245`, `_MG_7246`,
-  `_MG_7247`, `_MG_7249`, `_MG_7250`, `_MG_7251`,
-  `_MG_7252`, `_MG_7254`, `_MG_7255`, `_MG_7256`, `_MG_7257`, `_MG_7263`,
-  `_MG_7265`, `_MG_7266`, `_MG_7274`, `_MG_7278`, `_MG_7281`, `_MG_7282`,
-  `_MG_7283`, `_MG_7284`, `_MG_7285`, `_MG_7286`, `_MG_7287`, `_MG_7290`,
-  `_MG_7291`, `_MG_7292`, `_MG_7293`, `_MG_7294`, `_MG_7295`, `_MG_7298`,
-  `_MG_7299`; `Pyzdry` `IMG_5392`; `Road to Łukom` `IMG_5388`, `IMG_5389`;
-  `Stawiszyn` `IMG_5259`, `IMG_5262`; `Trąbczyn` `IMG_5427`; `Wrąbczyn`
-  `IMG_5575`; `Zagórów` `IMG_5402`-`IMG_5405`, `IMG_5407`, `IMG_5408`,
-  `IMG_5410`, `IMG_5411`, `IMG_5567`, `IMG_5568`.
+
+All the other hidden photographs (97) are hidden by the editor's ruling and
+are not tracked further; their status stands in `place_photos/<slug>/photos.yml`
+and `cemeteries/<slug>/photos.yml`, and the counts by folder are in section 3.
 
 ## 5. The tool, the pages and the corrections of 2026-12-28
 
@@ -183,4 +166,6 @@ status is reversible by the editor there. The 106 hidden shots:
    of the names and map numbers is in `reference/photos/heimatkarte_names.yml`,
    rendered on both place pages; to-do `t1024-heimatkarte-transcription-table`,
    closed.
-4. **Unused photographs**: to-do `t1021-place-photographs-tracking`.
+4. **Pending photographs**: the nine in `_pending` ("Pending — for later texts")
+   await the editor's ruling; to-do `t1021-place-photographs-tracking`. The other
+   hidden photographs are the editor's hides and are not tracked further.

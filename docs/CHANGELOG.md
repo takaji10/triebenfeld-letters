@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-28: t1021 narrowed to the nine unruled photographs
+
+The editor: t1021 should record only the photographs not yet ruled on, not every photograph not used. The item now lists the nine photographs of the `place_photos/_pending` group ("Pending — for later texts": `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221` and `Koszuty Windmills` `IMG_5620`-`IMG_5623`); the other 97 hidden photographs are the editor's rulings and are no longer tracked.
+
 ## 2026-12-28: English translations of the Trąbczyn plaque and boards, with language tabs
 
 The 2015 memorial plaque and the two history boards at Trąbczyn are now translated into English. Their Polish texts and the English translations are kept in `place_photos/trabczyn/photos.yml` (`text_pl`, `text_en`) and shown in a new **Inscriptions** section on the place page (`/places/trabczyn/#inscriptions`, `/de/orte/trabczyn/#inscriptions`) with a simple tab bar: Polish original / English translation (`site/assets/place-inscriptions.js`, styled with the site's `.vbtn` viewbar). The photo tile captions are short descriptions again. `store.dump_place_photos` and `pipeline/photos/prepare_photos.py` preserve the text fields, and `verify_site.py` checks both languages on both place pages.
