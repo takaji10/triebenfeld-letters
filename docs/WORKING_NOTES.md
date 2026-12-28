@@ -7603,3 +7603,30 @@ Plan: `docs/CEMETERY_PHOTOS_PLAN.md`; the editor's visit of 8 April 2023, 241 ke
   `orlina-duza/links.yml` and two added person entries in `wrabczynkowskie-holendry/links.yml` (Heider, Wilhelmine
   geb. Minch; an unreadable stone). The rotated photos' JPEGs in `triebenfeld-photos` were rewritten by the tool
   and committed; `cemetery_pages.py`, `place_pages.py --quiet`, Jekyll and `verify_site.py` passed.
+
+## The hooks do not run in an OpenCode session (2026-12-28)
+
+Seen in an OpenCode session on the desktop, on a clean working copy, while these notes were measured. It is
+the second way the two checks are silently off; the first is above, under "Map labels imported on the second
+PC" (the Microsoft Store stub).
+
+- **The hooks are registered for Claude Code alone.** They live in `.claude/settings.json`, and their commands
+  need `$CLAUDE_PROJECT_DIR`. The repository has no OpenCode configuration (no `.opencode/` directory, no
+  `opencode.json`), the user's `~/.config/opencode/opencode.json` refers to no hook and to no `.claude` file,
+  and `CLAUDE_PROJECT_DIR` is not set in the session's shell.
+- **What was observed.** `lessons_check.py` wrote no `lessons_check_<session>.json` for the OpenCode session,
+  while Claude Code sessions leave theirs under `%TEMP%\claude` (twelve state files were there, the newest of
+  2026-12-27).
+- **The consequence.** In such a session no Stop check asks the lessons question, and no check refuses a heredoc
+  that holds a backslash. The rules stand unchanged (CLAUDE.md, "Lessons go into the repository" and the heredoc
+  rule): a script is written with the Write tool, and a report on committed work ends with the "Lessons:" line
+  unasked. Such a report says that the checks were not running.
+- How an equivalent check could be registered for OpenCode was not investigated.
+
+## These notes are too long to read from the top (2026-12-28)
+
+Measured the same day: about 94,000 words in 120 sections, changed by 607 of the repository's 1,626 commits.
+The first lines of the file ask a session to read it at the start, which a working session cannot do in full.
+A session goes to the heading `CLAUDE.md` names instead (22 pointers of the form `WORKING_NOTES, "<heading>"`
+stand there) or searches for one. Whether the file is to be split or given an index is the editor's question;
+it has not been put to them.
