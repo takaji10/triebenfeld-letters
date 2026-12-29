@@ -10,7 +10,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted) done and gated; voice/catchword audit fully settled (t1028 closed); method-talk scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source by source.'
+  audit_note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted) done and gated; voice/catchword audit fully settled (t1028 closed); method-talk scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and the guide quotation check pass. Source-obligation audit: 64 holdings, 43 literature works, 12 newspaper items, 2 place pages (one with a source folder), 12 cemeteries, 3 photograph units and 53 maps pass the bibliography, index, link and verify gates; Grodziec has no source folder by design (its information board is shown as a photograph). Remaining: full prose and citation reading, the evidence/text open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source by source.'
 - id: t1021-place-photographs-tracking
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the nine photographs in the Pending — for later texts group'
