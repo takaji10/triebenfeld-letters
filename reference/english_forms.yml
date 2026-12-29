@@ -378,3 +378,39 @@ rules:
     The editor, 2026-11-23: "It should be von Triebenfeld across the English."
     The German writes "v Triebenfeld" or "v. Triebenfeld" (the transcription
     keeps it); the English had all three forms.
+
+# The lessons audit of 2026-12-29: manuscript variants and German names left in
+# the English (`pipeline/review/uncanonical_names.py`). Each name below is the
+# one place or person of that name in reference/places.yml or people.yml and
+# the termbase's canonical render; Gradziem (a copyist's heading, Kept as
+# written in units/app5314550221), Betsche ("Pszczew, called Betsche"), Posen
+# ("Grand Duchy of Posen"), Breslau ("Wrocław (Breslau)"), the quoted
+# Zagorowo/Zagórowo forms, Warschau ("Neu-Warschau") and Rhein are not here
+# and stay for the page or by ruling.
+- id: place-spellings-2026-12-29
+  pattern: "\\b(Grądzeń|Grądzień|Grądzyn|Marianton|Pawlow|Prusinowa|Oporowa|Świątnik)\\b"
+  names:
+    "Grądzeń": "Grądzyń"
+    "Grądzień": "Grądzyń"
+    "Grądzyn": "Grądzyń"
+    "Marianton": "Mariantów"
+    "Pawlow": "Pawłów"
+    "Prusinowa": "Prusinowo"
+    "Oporowa": "Oporowo"
+    "Świątnik": "Świątniki"
+  why: >-
+    Variants of four places and one person, left in the English as the
+    manuscripts wrote them (the lessons audit, 2026-12-29). Each has its
+    settled spelling in reference/places.yml and the termbase's canonical
+    names; the English uses that spelling, as other place and person variants
+    are standardised (HOUSE_STYLE, "Names"; NEW_UNIT, mistake 13).
+
+- id: person-spellings-2026-12-29
+  pattern: "\\b(Zellmer)\\b"
+  names:
+    "Zellmer": "Zelmer"
+  why: >-
+    The family of the Łazińsk liquidation table is the edition's Zelmer
+    (reference/people.yml, zelmer; the editor, 2026-10-15: "Zelmer is always
+    Цельмеръ"). The table wrote the German form Zellmer; the English
+    standardises it.

@@ -48,6 +48,7 @@ AUTHORED_YAML_ROOTS = (
 FAST_GATES = (
     ('pipeline/check_pipeline.py', ()),
     ('pipeline/review/check_mentions_join.py', ()),
+    ('pipeline/review/uncanonical_names.py', ()),
     ('pipeline/gazetteer/gazetteer.py', ('--check',)),
 )
 GATES = (
@@ -56,6 +57,7 @@ GATES = (
     ('pipeline/newspapers/newspapers_index.py', ('--check',)),
     ('pipeline/places/places_index.py', ('--check',)),
     ('pipeline/review/check_mentions_join.py', ()),
+    ('pipeline/review/uncanonical_names.py', ()),
     ('pipeline/gazetteer/gazetteer.py', ('--check',)),
     ('pipeline/review/check_unit_text.py', ()),
     ('pipeline/review/glossary_candidates.py', ('--check',)),

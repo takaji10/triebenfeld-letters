@@ -1190,3 +1190,20 @@ corrections:
 # Titles (the editor, 2026-12-26).
 - {pad: app53170koningr120-001, page: 1, find: "Coming personally, Laboriosus Andreas Kinos", replace: "Coming personally, the Hard-working Andreas Kinos", why: "Laboriosus: the title was left in Latin; the heading has it in English"}
 - {pad: app53170koningr120-001, page: 1, find: "by Right Honourable Martinus Sarzyński", replace: "by the Honourable Martinus Sarzyński", why: "per Generosum Martinum Sarzyński: Generosus is the Honourable, Magnificus the Right Honourable"}
+
+# Canonical names left in the English, from uncanonical_names.py (the lessons
+# audit, 2026-12-29). Each is a spelling the register or the editor has settled;
+# the surrounding words decide it, so these are page corrections, not rules.
+- {pad: oe1bu9454-242, page: 2, find: "the privy councillor Goesch is", replace: "the privy councillor Göschel is", why: "Göschel: the editor, 2026-12-25 (NEEDS_CONFIRMATION); the register renders Goesch as Göschel"}
+- {pad: oe1bu9454-247, page: 1, find: "the Privy Councillor Goerch has", replace: "the Privy Councillor Göschel has", why: "Göschel: the editor, 2026-12-25 (NEEDS_CONFIRMATION); the register renders Goerch as Göschel"}
+- {pad: oe1bu9454-202, page: 1, find: "of Bischoffswerder", replace: "of Bischoffwerder", why: "the register's settled spelling is Bischoffwerder; Bischoffswerder is a variant"}
+- {pad: oe1bu9454-172, page: 1, find: "councillor of war zur Höllen,", replace: "councillor of war Zur Hollen,", why: "the register's settled spelling is Zur Hollen; zur Höllen is the manuscript form"}
+- {pad: app53170koningr120-002, page: 1, find: "Joannes Trachultz", replace: "Joannes Tracholz", why: "Jan Tracholz: the editor, 2026-11-26 (NEEDS_CONFIRMATION, Jan Tracholz)"}
+- {pad: oe1bu9454-004, page: 1, find: "and Massena has promised", replace: "and Masséna has promised", why: "the register's settled spelling is Masséna; Massena is the manuscript form"}
+- {pad: oe1bu9454-010, page: 2, find: "Massena too is said", replace: "Masséna too is said", why: "the register's settled spelling is Masséna; Massena is the manuscript form"}
+- {pad: oe1bu9454-020, page: 1, find: "Schenck of Neusalz with", replace: "Schenck of Nowa Sól with", why: "the register's settled name is Nowa Sól; Neusalz is the German form"}
+- {pad: oe1bu9454-049, page: 1, find: "Schenck of Neusalz.", replace: "Schenck of Nowa Sól.", why: "the register's settled name is Nowa Sól; Neusalz is the German form"}
+- {pad: oe1bu9454-056, page: 3, find: "to Stettin to van der Lahr", replace: "to Szczecin to van der Lahr", why: "the register's settled name is Szczecin; Stettin is the German form"}
+- {pad: oe1bu9454-066, page: 3, find: "mountain at Cosel.", replace: "mountain at Koźle.", why: "the register's settled name is Koźle; Cosel is the German form"}
+- {pad: oe1bu9454-114, page: 2, find: "in Brieg, whence", replace: "in Brzeg, whence", why: "the register's settled name is Brzeg; Brieg is the German form"}
+- {pad: oe1bu9454-158, page: 4, find: "return to Unruhstadt.", replace: "return to Kargowa.", why: "the register's settled name is Kargowa; Unruhstadt is the German form"}

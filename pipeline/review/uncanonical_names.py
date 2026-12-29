@@ -71,23 +71,47 @@ def english_of(path):
             for s in (d.get('segments') or [])]
 
 
+def allowed():
+    """(pad, page, term) -> why, from reference/uncanonical_allowed.yml.
+
+    Only the exact page and term the editor has read and ruled on; a hit on
+    another page or in another document is still reported.
+    """
+    path = os.path.join(ROOT, 'reference', 'uncanonical_allowed.yml')
+    if not os.path.isfile(path):
+        return {}
+    d = yaml.safe_load(open(path, encoding='utf-8')) or {}
+    out = {}
+    for e in d.get('accepted') or []:
+        out[(str(e.get('pad')), str(e.get('page')), str(e.get('term')))] = e.get('why') or ''
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--unit', default=None,
                     help='one holding; default is every published translation')
     a = ap.parse_args()
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
 
     rules = rulings()
+    allow = allowed()
     names = sorted(f for f in os.listdir(PUBLISHED) if f.endswith('.yml'))
     if a.unit:
         names = unitlib.scope_to_unit(names, unitlib.resolve_unit(a.unit))
 
-    hits, docs = 0, 0
+    hits, docs, accepted = 0, 0, 0
     for fn in names:
         found = []
         for page, en in english_of(os.path.join(PUBLISHED, fn)):
             for rx, term, render, kind in rules:
                 for m in rx.finditer(en):
+                    if (str(fn[:-4]), str(page), str(term)) in allow:
+                        accepted += 1
+                        continue
                     lo = max(0, m.start() - 45)
                     found.append((page, term, render, kind,
                                   ' '.join(en[lo:m.end() + 45].split())))
@@ -101,9 +125,11 @@ def main():
             print(f'        ...{ctx}...')
 
     print(f'\n{hits} occurrence(s) in {docs} document(s) of {len(names)} checked'
-          f', against {len(rules)} renaming rule(s).')
+          f', against {len(rules)} renaming rule(s); {accepted} accepted by'
+          f' reference/uncanonical_allowed.yml.')
     if hits:
-        print('Re-translate those documents, or rule that the variant stands.')
+        print('Re-translate those documents, or rule that the variant stands'
+              ' (and record the ruling in reference/uncanonical_allowed.yml).')
     return 1 if hits else 0
 
 

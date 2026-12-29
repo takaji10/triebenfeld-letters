@@ -7763,8 +7763,9 @@ and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
 - **`regenerate.py --help` is not a help command.** It has no argument parser, so the flag was
   ignored and a full rebuild started; stopped, it had rewritten the working CSVs of 12
   untouched holdings (the lesson of 2026-12-22, "A full site rebuild touches other holdings'
-  working files"). Restored with `git checkout --`; M7 now says never to pass flags to it and
-  always inspect `git status units/` after a rebuild.
+  working files"). Restored with `git checkout --`; M7 now says to pass only `--unit <slug>`
+  or `--site` (any unknown flag, `--help` included, is ignored) and always inspect `git status
+  units/` after a rebuild.
 - **Building only `build_site_data.py` drops `year_min`/`year_max` from `site/_data/stats.yml`**
   until `pipeline/build/search_indexes.py` runs again; run the two together when rebuilding data
   without a full regenerate.
@@ -7775,3 +7776,24 @@ and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
   An independent review also caught that `pipeline/regenerate.py` does accept `--unit <slug>`
   and `--site`: only an unknown argument such as `--help` is silently ignored and starts a full
   rebuild. Do not restate the rules in two places.
+- **Canonical-name sweep (2026-12-29).** `pipeline/review/uncanonical_names.py` listed 86
+  occurrences in 38 documents. 54 were carried to the settled spellings: `Grądzeń`, `Grądzień`
+  and `Grądzyn` -> `Grądzyń`, `Marianton` -> `Mariantów`, `Zellmer` -> `Zelmer`, `Pawlow` ->
+  `Pawłów`, `Prusinowa` -> `Prusinowo`, `Oporowa` -> `Oporowo`, `Świątnik` -> `Świątniki`,
+  `Neusalz` -> `Nowa Sól`, `Stettin` -> `Szczecin`, `Cosel` -> `Koźle`, `Brieg` -> `Brzeg`,
+  `Unruhstadt` -> `Kargowa`, `Goesch`/`Goerch` -> `Göschel`, `Trachultz` -> `Tracholz`,
+  `Massena` -> `Masséna`, `Bischoffswerder` -> `Bischoffwerder` and `zur Höllen` -> `Zur
+  Hollen`. The mechanical mappings are in `reference/english_forms.yml`; the page-specific
+  ones in `reference/english_corrections.yml`. The remaining 32 occurrences are accepted with
+  a reason each in `reference/uncanonical_allowed.yml`: the `Pszczew, called Betsche` alias
+  and the different Betsche below Strehlen, `Grand Duchy of Posen`, the 1860 summons' Polish
+  colony names, Breyer's `Wrocław (Breslau)`, the quoted Kodeks forms, the copyist's
+  `Gradziem` heading, `Neu-Warschau`, and the uncertain `[uncertain: Rhein…]` and
+  `[uncertain: Stettin]`. The script reads that file and now fails only on a new hit; it is a
+  gate in `check_rules.py` (`--fast` too). Do not add a name to the allowed file without a
+  reason, and do not blanket-replace the accepted forms.
+- **Place descriptors still need reading by hand (2026-12-29).**
+  `pipeline/review/check_place_descriptors.py` lists 32 descriptors; several are right for the
+  period or the source (the pre-1407 village of Zagórów, the charter's town of Kamionna, the
+  1673 market town of Kolno, Breyer's villages of Pawłów). It only lists and never fails; it is
+  not a gate in `check_rules.py` until each row is ruled.

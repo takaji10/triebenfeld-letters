@@ -1,0 +1,42 @@
+# Accepted occurrences reported by pipeline/review/uncanonical_names.py.
+#
+# The script lists English text that keeps a manuscript variant of a name the
+# edition canonically spells another way. A hit may stand when the source
+# quotes the variant, names a different place, or leaves a word uncertain; the
+# entry records that reason, so the check can fail only on a new occurrence.
+#
+# Keyed by pad, page and term (the variant as the check reports it). A new hit
+# on another page or in another document is still an error to read or rule on.
+# Reasons from the lessons audit of 2026-12-29.
+
+accepted:
+# Pszczew is called Betsche in the South Prussian deeds: the English gives the
+# Polish name and keeps the German alias the instrument itself supplies.
+- {pad: oe1bu14525-015, page: 1, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-015, page: 3, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-016, page: 1, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-016, page: 2, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-016, page: 3, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-016, page: 4, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-017, page: 10, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-018, page: 11, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-025, page: 1, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu14525-025, page: 5, term: "Betsche", why: "\"Pszczew, called Betsche\": the deed gives the German alias beside the Polish name"}
+- {pad: oe1bu9454-119, page: 1, term: "Betsche", why: "the different estate of Betsche below Strehlen; stands by the editor's ruling (NEEDS_CONFIRMATION, names audit)"}
+# Historical administrative and named forms.
+- {pad: iiihamdaiiinr12765-010, page: 1, term: "Posen", why: "\"Grand Duchy of Posen\": the editor ruled the name stands (NEEDS_CONFIRMATION, names audit)"}
+- {pad: iiihamdaiiinr12765-022, page: 4, term: "Posen", why: "\"Grand Duchy of Posen\": the editor ruled the name stands (NEEDS_CONFIRMATION, names audit)"}
+- {pad: iiihamdaiiinr12765-022, page: 6, term: "Posen", why: "\"Grand Duchy of Posen\": the editor ruled the name stands (NEEDS_CONFIRMATION, names audit)"}
+- {pad: agad118501169-001, page: 2, term: "Posen", why: "\"Court of Appeal of the Department of Posen\": the historical administrative name"}
+- {pad: app539680783-001, page: 1, term: "Staro-Łazińska", why: "the 1860 summons names the colony in Polish as Staro-Łazińska; the translation keeps the document's name for it"}
+- {pad: app539680783-001, page: 5, term: "Staro-Łazińska", why: "the 1860 summons names the colony in Polish as Staro-Łazińska; the translation keeps the document's name for it"}
+- {pad: app539680783-001, page: 2, term: "Nowo-Łazińska", why: "the 1860 summons names the colony in Polish as Nowo-Łazińska; the translation keeps the document's name for it"}
+- {pad: app539680669-001, page: 7, term: "Breslau", why: "Breyer gives both names, Wrocław (Breslau); the German in parentheses is his"}
+- {pad: app539680669-001, page: 16, term: "Breslau", why: "Breyer gives both names, Wrocław (Breslau); the German in parentheses is his"}
+- {pad: kdw-004, page: 1, term: "Zagorowo", why: "quoted variant list in the Kodeks text (Zagorowo, Zagurów); keep the quoted forms"}
+- {pad: kdw-015, page: 1, term: "Zagórowo", why: "quoted medieval name Nowe Zagórowo alias Drzewiec in the Kodeks text; keep the quoted form"}
+- {pad: app5314550221-002, page: 1, term: "Gradziem", why: "the copyist's heading Privilegiem Gradziem Ruchowia is kept as written (units/app5314550221/notes.md)"}
+- {pad: app539680669-001, page: 13, term: "Warschau", why: "quoted colony name Neu-Warschau (New Warsaw) in Breyer's list"}
+# Names left as transcribed because the word is marked uncertain.
+- {pad: app539680669-002, page: 12, term: "Rhein", why: "[uncertain: Rhein…]: a name stays as transcribed, with its mark of doubt"}
+- {pad: oe1bu9454-036, page: 2, term: "Stettin", why: "[uncertain: Stettin]: a name stays as transcribed, with its mark of doubt"}

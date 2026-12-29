@@ -485,7 +485,10 @@ python pipeline/review/uncanonical_names.py
 Costs nothing, reads the published English against every renaming the authorities
 assert, and reports the document and the sentence. Run it after any ruling on a
 name, and again before publishing. It found eight documents in a corpus that had
-already passed every other check.
+already passed every other check. A hit that is right (a quoted form, a different
+place, an uncertain name) is recorded with its reason in
+`reference/uncanonical_allowed.yml`; the check then passes and `check_rules.py`
+runs it at every content change.
 
 ### The documents that name no one the build can see
 
