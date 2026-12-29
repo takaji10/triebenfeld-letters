@@ -23,7 +23,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: 'The ruleset and check tool are docs/RULESET.md and pipeline/check_rules.py; the machine-checked rules are A01-A07 and the manual list is M1-M7. This item covers the manual sweep only.'
+  audit_note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted) done and gated; voice/catchword audit 22 of 23 settled, letter 159 reopened as t1028; method-talk scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source by source.'
 - id: t1021-place-photographs-tracking
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the nine photographs in the Pending — for later texts group'
