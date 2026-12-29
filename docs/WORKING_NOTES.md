@@ -7792,8 +7792,14 @@ and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
   `[uncertain: Stettin]`. The script reads that file and now fails only on a new hit; it is a
   gate in `check_rules.py` (`--fast` too). Do not add a name to the allowed file without a
   reason, and do not blanket-replace the accepted forms.
-- **Place descriptors still need reading by hand (2026-12-29).**
-  `pipeline/review/check_place_descriptors.py` lists 32 descriptors; several are right for the
-  period or the source (the pre-1407 village of Zagórów, the charter's town of Kamionna, the
-  1673 market town of Kolno, Breyer's villages of Pawłów). It only lists and never fails; it is
-  not a gate in `check_rules.py` until each row is ruled.
+- **Place descriptors: 32 read, now gated (2026-12-29).**
+  `pipeline/review/check_place_descriptors.py` listed 32 descriptors whose word disagrees
+  with the register's kind. Each was read against its sentence and is right for the period or
+  the source: the pre-1407 village of Zagórów (the sources before the town charter), the 1796
+  charter's town of Kamionna and market town of Kolno, the 1673 inscription's market town of
+  Kolno, Breyer's villages of Pawłów, the Kodeks's hamlet Wrąbczynek, the source's village of
+  Łukomia and hamlet of Święcia, the source's town of Włocławek (a city now), and `Bürger und
+  Dörfer von Pszczew` (townspeople and villages, not a village descriptor). The 32 are
+  recorded with reasons in `reference/place_descriptor_allowed.yml`; the script now takes
+  `--check` and fails on a new row, and it is a gate in `check_rules.py` (`--fast` too). Do not
+  accept a new row without reading its sentence.

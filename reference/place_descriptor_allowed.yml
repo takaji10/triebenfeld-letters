@@ -1,0 +1,53 @@
+# Accepted rows from pipeline/review/check_place_descriptors.py.
+#
+# The script compares descriptors in the edition's prose ("the village of X",
+# "the town of Y") with the kind recorded in reference/places.yml and the
+# gazetteer. A row may stand when the descriptor is right for the period or
+# quotes what the source calls the place; this file records that reason so
+# `check_place_descriptors.py --check` fails only on a new row.
+#
+# Keyed by the source field (where), descriptor word and place name. The first
+# pass, 2026-12-29, read all 32 rows below against their sentences.
+
+accepted:
+# Zagórów before its town charter of 1407: the sources call it a village.
+- {where: "literature/dabrowska1976/work.yml.summary_de", word: "Dorf", name: "Zagórów", why: "the source sentence is about the village before the town charter of 1407"}
+- {where: "literature/dabrowska1976/work.yml.summary_en", word: "village", name: "Zagórów", why: "the source sentence is about the village before the town charter of 1407"}
+- {where: "reference/eras.yml.eras.medieval.intro_de", word: "Dorf", name: "Zagórów", why: "the era essay describes the village before the town charter of 1407"}
+- {where: "reference/eras.yml.eras.medieval.intro_en", word: "village", name: "Zagórów", why: "the era essay describes the village before the town charter of 1407"}
+- {where: "site/_data/summaries.yml.kdw-014", word: "village", name: "Zagórów", why: "the Kodeks entry describes the village before the town charter of 1407"}
+- {where: "site/_data/summaries_de.yml.kdw-014", word: "Dorf", name: "Zagórów", why: "the Kodeks entry describes the village before the town charter of 1407"}
+- {where: "site/_data/timeline.yml.5.note", word: "village", name: "Zagórów", why: "the 1407 event describes the village before the town charter"}
+- {where: "site/_data/timeline.yml.5.note_de", word: "Dorf", name: "Zagórów", why: "the 1407 event describes the village before the town charter"}
+- {where: "site/de/epochen/medieval.md", word: "Dorf", name: "Zagórów", why: "the era essay describes the village before the town charter of 1407"}
+# The Kodeks / era text calls Wrąbczynek a hamlet; the register has village.
+- {where: "reference/eras.yml.eras.medieval.intro_en", word: "hamlet", name: "Wrąbczynek", why: "the era essay follows the Kodeks's parvum Wronczino (hamlet); the register has village"}
+- {where: "site/eras/medieval.md", word: "hamlet", name: "Wrąbczynek", why: "the era essay follows the Kodeks's parvum Wronczino (hamlet); the register has village"}
+# The Hohenlohe grant calls Pawłów one of the villages.
+- {where: "literature/links.yml.16.de", word: "Dörfer", name: "Pawłów", why: "the source sentence calls Pawłów one of the Dörfer; the register records the estate"}
+- {where: "literature/links.yml.16.en", word: "villages", name: "Pawłów", why: "the source sentence calls Pawłów one of the villages; the register records the estate"}
+# Kolno in the sources: the 1673 inscription and the 1796 charter.
+- {where: "reference/genealogy.yml.people.jan-prusimski-kolno.bio", word: "town", name: "Kolno", why: "the 1673 inscription cited calls Kolno a market town; the register records the estate"}
+- {where: "site/_data/summaries.yml.oe1bu14525-012", word: "town", name: "Kolno", why: "the 1796 charter calls Kolno a market town; the register records the estate"}
+- {where: "site/_data/summaries_de.yml.oe1bu14525-012", word: "Stadt", name: "Kamionna", why: "the 1796 charter calls Kamionna a town; the register records the estate"}
+- {where: "site/_data/summaries.yml.oe1bu14525-013", word: "village", name: "Kolno", why: "the source describes Kolno as a village; the register records the estate"}
+- {where: "site/_data/summaries_de.yml.oe1bu14525-013", word: "Dorf", name: "Kolno", why: "the source describes Kolno as a village; the register records the estate"}
+- {where: "site/eras/hohenlohe.md", word: "town", name: "Kolno", why: "the 1796 charter calls Kolno a market town; the register records the estate"}
+# Kamionna in the 1796 charter.
+- {where: "site/_data/summaries.yml.oe1bu14525-012", word: "town", name: "Kamionna", why: "the 1796 charter calls Kamionna a town; the register records the estate"}
+- {where: "site/de/epochen/hohenlohe.md", word: "Stadt", name: "Kamionna", why: "the 1796 charter calls Kamionna a town; the register records the estate"}
+- {where: "site/eras/hohenlohe.md", word: "town", name: "Kamionna", why: "the 1796 charter calls Kamionna a town; the register records the estate"}
+- {where: "units/ihagrrep7cnr3570/unit.yml.description", word: "town", name: "Kamionna", why: "the source (1796 charter) calls Kamionna a town; the register records the estate"}
+- {where: "units/oe1bu14525/about.md", word: "town", name: "Kamionna", why: "the holding's page follows the 1796 charter's town of Kamionna"}
+- {where: "units/oe1bu14525/about_de.md", word: "Stadt", name: "Kamionna", why: "the holding's page follows the 1796 charter's town of Kamionna"}
+# Kulm (= Kolno), the market town of the sources.
+- {where: "units/ihagrrep7cnr3570/unit.yml.card_title", word: "town", name: "Kulm", why: "the source calls Kulm a market town; Kulm is the register's German name for Kolno"}
+# Pszczew: "Bürger und Dörfer von Pszczew" are the townspeople and the villages,
+# not a village descriptor of Pszczew.
+- {where: "reference/people_bios.yml.chmara.bio", word: "villages", name: "Pszczew", why: "the German has Bürger und Dörfer von Pszczew: representatives of the townspeople and villages, not a village descriptor"}
+# Other source descriptors.
+- {where: "site/_data/summaries.yml.app5314550221-003", word: "village", name: "Łukomia", why: "the source says the village of Łukomia; the register records the estate"}
+- {where: "site/_data/summaries_de.yml.app5314550221-003", word: "Dorf", name: "Łukomia", why: "the source says Dorf Łukomia; the register records the estate"}
+- {where: "site/_data/summaries.yml.ihagrrep7cnr3067-001", word: "town", name: "Włocławek", why: "the source says town of Włocławek; the register's kind is city (present day)"}
+- {where: "site/_data/summaries.yml.oe1bu14525-006", word: "hamlet", name: "Swięcia", why: "the source calls Święcia a hamlet; the register records the estate"}
+- {where: "units/oe1bu14525/about.md", word: "town", name: "Kolno", why: "the holding's page follows the 1796 charter's market town of Kolno"}

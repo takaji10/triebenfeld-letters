@@ -49,6 +49,7 @@ FAST_GATES = (
     ('pipeline/check_pipeline.py', ()),
     ('pipeline/review/check_mentions_join.py', ()),
     ('pipeline/review/uncanonical_names.py', ()),
+    ('pipeline/review/check_place_descriptors.py', ('--check',)),
     ('pipeline/gazetteer/gazetteer.py', ('--check',)),
 )
 GATES = (
@@ -58,6 +59,7 @@ GATES = (
     ('pipeline/places/places_index.py', ('--check',)),
     ('pipeline/review/check_mentions_join.py', ()),
     ('pipeline/review/uncanonical_names.py', ()),
+    ('pipeline/review/check_place_descriptors.py', ('--check',)),
     ('pipeline/gazetteer/gazetteer.py', ('--check',)),
     ('pipeline/review/check_unit_text.py', ()),
     ('pipeline/review/glossary_candidates.py', ('--check',)),

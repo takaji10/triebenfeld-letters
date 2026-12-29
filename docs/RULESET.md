@@ -20,8 +20,8 @@ python pipeline/check_rules.py --fast   # the new checks + the fast gates (secon
 The last lines print the seven manual checks (`M1` to `M7`) that need a
 person's eye. Read the relevant ones, not all seven every time. The deploy
 workflow runs `verify_site.py` and then `check_rules.py --fast`, which also
-runs `check_pipeline.py`, the mention joins, the canonical-name check and the
-gazetteer check.
+runs `check_pipeline.py`, the mention joins, the canonical-name check, the
+place-descriptor check and the gazetteer check.
 
 ## Automated checks
 
@@ -32,7 +32,7 @@ gazetteer check.
 | **A03** | The built site contains no `TODO`/`FIXME`/`PLACEHOLDER`, unrendered Liquid, Windows drive path or `file://` address. | `check_rules.py` |
 | **A04** | No holding's facts are written into pipeline code, and no record is keyed by the archive's document number alone. | `check_pipeline.py` |
 | **A05** | Built pages match the corpus character-exact; every document and translated page is present; internal links resolve; nothing is fetched from outside; hidden works and photographs stay off the pages; references, bibliography, to-do page, quotations and set-apart voices agree with their sources. | `verify_site.py` |
-| **A06** | People, place, literature and newspaper mentions join to real slugs; each index has every new hit ruled; the gazetteer's footnotes and links resolve; each holding's description agrees with the documents it cites; every qualifying glossary word is an entry or ruled out; published English carries no unruled manuscript variant of a settled name (`uncanonical_names.py`; accepted hits with reasons in `reference/uncanonical_allowed.yml`). | the index, gazetteer, mentions, canonical-name, holdings-text and glossary gates called by `check_rules.py` |
+| **A06** | People, place, literature and newspaper mentions join to real slugs; each index has every new hit ruled; the gazetteer's footnotes and links resolve; each holding's description agrees with the documents it cites; every qualifying glossary word is an entry or ruled out; published English carries no unruled manuscript variant of a settled name (`uncanonical_names.py`, accepted hits with reasons in `reference/uncanonical_allowed.yml`); place descriptors either match the register or are accepted with a reason in `reference/place_descriptor_allowed.yml` (`check_place_descriptors.py --check`). | the index, gazetteer, mentions, canonical-name, place-descriptor, holdings-text and glossary gates called by `check_rules.py` |
 | **A07** | A translated document keeps the English of every page; a page the publisher would hold back fails the run rather than disappearing. | `publish_translations.py` and `verify_site.py` |
 
 ## Manual checks
@@ -60,8 +60,10 @@ gazetteer check.
   `HOUSE_STYLE.md`: no method talk, no cryptic statements, a first mention
   takes "a", every paragraph names its subject, no colons stringing clauses
   together, the standard tile and references forms. Check what a place is in
-  `places.yml` before calling it a town, village, colony or settlement, and
-  read any difference `pipeline/review/check_place_descriptors.py` prints.
+  `places.yml` before calling it a town, village, colony or settlement;
+  `pipeline/review/check_place_descriptors.py --check` must pass, and a
+  descriptor that is right for the period or the source goes with its reason
+  in `reference/place_descriptor_allowed.yml`.
   Names come from `reference/people.yml` and `places.yml`. Fix English through
   `reference/english_forms.yml` or `reference/english_corrections.yml`, never
   hand-edit `site/_data/translations/` alone. Run the `humanizer` skill before
