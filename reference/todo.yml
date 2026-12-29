@@ -1,6 +1,19 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1028-voice-catchword-audit
+  group: The content ruleset (2026-12-29)
+  title: 'Settle the second-voice question in Oe 1 Bü 9454 letter 159'
+  kind: claude
+  text: 'The voice audit is down to one candidate: the bottom-left note of Oe 1 Bü 9454 letter 159 (page 0302_a2, corpus lines 11339-11345), beginning "den Brief an die Herren Kuh geruhen" and "NB wer ist wohl in Stande die Dismembration". The two image readers disagree: one reads it as a different hand and darker pen from the large letter body; the other reads the same hand and ink. Read it again against the full page; if it is another hand, set it apart in a hand_notes.yml block with the English label; if it is the writer''s own note, accept it in voice_audit_ignore.yml with the reason. All other 22 candidates are settled (18 catchwords in III. HA MdA 12368, two in oe1bu14525, one in oe1bu9454 doc. 214, and the writer''s-own NB note of oe1bu9454 doc. 169). No paid model run is needed.'
+  points: []
+  options: []
+  links:
+  - type: unit
+    slug: oe1bu9454
+    label: Oe 1 Bü 9454
+  nc: ''
+  audit_note: 'The page image is the processed scan of page 0302_a2 in the Hohenlohe-Zentralarchiv Neuenstein folder (J: drive, not in the repository). Do not accept it on the crop alone.'
 - id: t1027-lessons-review-manual-sweep
   group: The content ruleset (2026-12-29)
   title: 'Finish the manual half of the lessons review across the edition'
@@ -598,11 +611,6 @@ items:
   nc: ''
   audit_note: ''
 done:
-- id: t1028-voice-catchword-audit
-  title: Read and settle the voice and catchword candidates from the lessons audit
-  date: '2026-12-29'
-  answer: All 23 candidates settled; voice_audit.py reports 0 candidates.
-  note: 'III. HA MdA, III. Nr. 12368: 18 catchwords added to catchwords.yml (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the praes. mark of doc. 26 is in office_notes.yml with the English label; the catchword of doc. 25 page 3 is in catchwords.yml. Oe 1 Bü 9454: the catchword of doc. 214 is in catchwords.yml with its English correction; the NB lines of docs 159 and 169 are the writer''s own notes, accepted in voice_audit_ignore.yml. Closed 2026-12-29.'
 - id: t017-supply-the-remaining-geheimes
   title: Supply the remaining Geheimes Staatsarchiv files
   date: '2026-12-28'
