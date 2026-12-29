@@ -6,26 +6,11 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 4 decision, 3 task, 17 claude, 8 waiting.
+31 open: 4 decision, 3 task, 16 claude, 8 waiting.
 
 ## The content ruleset (2026-12-29)
 
-- [ ] **Read and settle the voice and catchword candidates from the lessons audit** (`t1026-voice-catchword-audit`, claude). pipeline/review/voice_audit.py lists 23 candidates after the stale ignore entries were
-      corrected and four body-text false positives accepted in
-      units/oe1bu9454/voice_audit_ignore.yml. They are: 18 repeated words at page breaks
-      in III. HA MdA, III. Nr. 12368 (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28,
-      29; pages listed in review/voice_audit/findings.csv); one repeated word in
-      oe1bu14525 document 25 page 0113_a2; one in oe1bu9454 document 214 page 0400_a1;
-      the receiving mark "praes. d. 4ten August 1803." before the royal rescript in
-      oe1bu14525 document 26 page 0117_b; and two NB lines in oe1bu9454 (documents 159
-      page 0302_a2 and 169 page 0318_a1). Read each against the page images; a catchword
-      goes into the unit's catchwords.yml and the English correction to
-      reference/english_corrections.yml; a voice mark goes into the unit's voice file
-      (office, margin, hand or sideways); a genuine repetition is accepted in
-      voice_audit_ignore.yml with its reason. No paid model run is needed.
-      Concerns: [III. HA MdA, III. Nr. 12368](/sources/iiihamdaiiinr12368/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 9454](/sources/oe1bu9454/)
-
-- [ ] **Finish the manual half of the lessons review across the edition** (`t1025-lessons-review-manual-sweep`, claude). The automated part of the lessons review is built and live: docs/RULESET.md is the short
+- [ ] **Finish the manual half of the lessons review across the edition** (`t1027-lessons-review-manual-sweep`, claude). The automated part of the lessons review is built and live: docs/RULESET.md is the short
       content ruleset, pipeline/check_rules.py runs its checks and every read-only gate,
       and the deploy workflow runs the fast check after verify_site.py. The first pass
       found and fixed duplicate YAML keys in reference/people.yml and

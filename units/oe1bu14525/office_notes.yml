@@ -1,0 +1,12 @@
+# Text the receiving office wrote on someone else's paper. Here: the
+# presentation mark "praes. d. 4ten August 1803." written at the head of the
+# royal rescript of 4 August 1803 (letter 26). It is ordinary text in
+# corpus.txt; this file only says which line it is, so the site sets it apart
+# under "Written by the receiving office".
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+blocks:
+  - letter: '26'
+    page: '0117_b'
+    first: 'praes. d. 4ten August 1803.'
+    lines: 1

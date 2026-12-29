@@ -1021,3 +1021,7 @@ Names batch 6 (16 rows, letters 279 to 303), the last of the names: "J Bisenti" 
 (297, the sub-prefect, no doubt left), "Jeannert" (303, not "Feannert"); "Konin[?]" (299, not "Posen": Claude's
 reading of a short word on the scan, which both readers took for "Bonn"); "General Y[?]", "Draeger[?]",
 "Prubrechtschen[?]" and "Glaßer[?]" marked; the rest stand. All 136 doubtful names have now been read.
+
+**Catchword of letter 214 (2026-12-29).** The word `nur` at the foot of page 2 of letter 214 is a
+catchword, now in `catchwords.yml` (line 15259); the reading text drops it and the English says
+"only" once (page 2 ends "he could demand", page 3 opens "his salary for only 8 months").

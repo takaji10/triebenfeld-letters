@@ -385,3 +385,9 @@ or W; the flourish before it may be "Frey" rather than "Von"); "Diener" is "Quin
 43, the same order, has "Danckelmann" clearly), "ereignen" in 41 (the readers, without the sentence, read
 "weigern"; "dieser ... sich ereignen" refers back to "kein Fall"), "strum" (38), "alterirt", "Ek", "Grü",
 "v Braunschweig", "19ten" (9), "180[?]".
+
+**Voices and catchwords (2026-12-29).** Document 26's first line, `praes. d. 4ten August 1803.`, is the
+receiving office's presentation mark before the royal rescript; it is set apart in `office_notes.yml`
+and the English carries the receiving-office label. One catchword the September 2026 sweep had missed,
+the `des` at the foot of document 25 page 3 (corpus line 3297), is in `catchwords.yml`: the reading
+drops it and the English already says "of" once.

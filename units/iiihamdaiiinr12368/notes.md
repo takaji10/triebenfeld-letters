@@ -45,3 +45,15 @@ Volumes 1 and 2: `iiihamdaiiinr12366`, `iiihamdaiiinr12367`. Plan of the work: `
 ## Published
 
 2026-12-25, at the editor's word.
+
+## Catchwords (2026-12-29)
+
+The readers had marked the catchword at the foot of each page (`intake/readers/<page>_r1.txt`,
+`_r2.txt`, lines `{catchword} ...`), but the build kept them in the main text. Seventeen are now
+in `catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), so the reading text
+drops them and the word is said once. `reference/english_corrections.yml` removes the doubled
+English renderings in documents 1, 9, 11, 23 and 27; the other pages were already translated
+across the break. Document 1's `Bevorwortung` is the catchword at the foot of page 1 (the
+settled docket line in `intake/settle.py`); the two image readers took it for a pencil docket
+word, but the transcription record and the duplicate in the English agree with the catchword
+reading.

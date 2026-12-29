@@ -1190,6 +1190,8 @@ corrections:
 # Titles (the editor, 2026-12-26).
 - {pad: app53170koningr120-001, page: 1, find: "Coming personally, Laboriosus Andreas Kinos", replace: "Coming personally, the Hard-working Andreas Kinos", why: "Laboriosus: the title was left in Latin; the heading has it in English"}
 - {pad: app53170koningr120-001, page: 1, find: "by Right Honourable Martinus Sarzyński", replace: "by the Honourable Martinus Sarzyński", why: "per Generosum Martinum Sarzyński: Generosus is the Honourable, Magnificus the Right Honourable"}
+- {pad: oe1bu94525-026, page: 1, find: "Presented the 4th of August 1803.", replace: "[Written by the receiving office:] Presented the 4th of August 1803.", why: "praes. d. 4ten August 1803. before the royal rescript is the receiving office's presentation mark (units/oe1bu14525/office_notes.yml)"}
+- {pad: oe1bu9454-214, page: 2, find: "he could demand only", replace: "he could demand", why: "the German catchword 'nur' at the foot of page 2 is dropped in the reading text; the word is carried once at the head of page 3"}
 
 # Canonical names left in the English, from uncanonical_names.py (the lessons
 # audit, 2026-12-29). Each is a spelling the register or the editor has settled;
@@ -1207,3 +1209,9 @@ corrections:
 - {pad: oe1bu9454-066, page: 3, find: "mountain at Cosel.", replace: "mountain at Koźle.", why: "the register's settled name is Koźle; Cosel is the German form"}
 - {pad: oe1bu9454-114, page: 2, find: "in Brieg, whence", replace: "in Brzeg, whence", why: "the register's settled name is Brzeg; Brieg is the German form"}
 - {pad: oe1bu9454-158, page: 4, find: "return to Unruhstadt.", replace: "return to Kargowa.", why: "the register's settled name is Kargowa; Unruhstadt is the German form"}
+- {pad: iiihamdaiiinr12368-009, page: 1, find: "and has repeatedly", replace: "and has", why: "the catchword 'wiederholentlich' at the foot of page 1 is dropped in the reading text; 'repeatedly' stands once at the head of page 2"}
+- {pad: iiihamdaiiinr12368-011, page: 2, find: "hesitate most respectfully", replace: "hesitate", why: "the catchword 'ergebenst' at the foot of page 2 is dropped in the reading text; 'most respectfully' stands once at the head of page 3"}
+- {pad: iiihamdaiiinr12368-023, page: 1, find: "Alexander. The latter", replace: "Alexander.", why: "the catchword 'Letztere' at the foot of page 1 is dropped in the reading text; 'The latter' stands once at the head of page 2"}
+- {pad: iiihamdaiiinr12368-027, page: 4, find: "rather they, in any case,", replace: "rather they,", why: "the catchword 'falls' at the foot of page 4 is dropped in the reading text; 'in any case' stands once at the head of page 5"}
+- {pad: iiihamdaiiinr12368-001, page: 1, find: "As regards the recommendation with which I was charged at the same time,", replace: "As regards the", why: "the catchword 'Bevorwortung' at the foot of page 1 is dropped in the reading text; 'recommendation' stands once at the head of page 2"}
+- {pad: iiihamdaiiinr12368-001, page: 2, find: "the recommendation of appropriate measures,", replace: "recommendation of appropriate measures,", why: "joins to 'As regards the' at the end of page 1; the word is the next-page occurrence of the catchword 'Bevorwortung'"}

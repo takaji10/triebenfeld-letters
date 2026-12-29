@@ -4,9 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-29: Voice and catchword candidates settled; voice_audit clean
+
+All 23 candidates from the voice and catchword audit are settled and `pipeline/review/voice_audit.py` reports 0 rows. III. HA MdA, III. Nr. 12368: 18 catchwords in `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is set apart in `office_notes.yml` and labelled in the English; the catchword of doc. 25 page 3 is in `catchwords.yml`. Oe 1 Bü 9454: the catchword of doc. 214 is in `catchwords.yml` with its English correction; the NB lines of docs 159 and 169 are the writer's own notes and are in `voice_audit_ignore.yml`. To-do `t1028-voice-catchword-audit` closed. Lessons in `docs/WORKING_NOTES.md`.
+
 ## 2026-12-29: Voice and catchword candidates triaged
 
-`pipeline/review/voice_audit.py` reported 27 candidates. Two ignore entries in `units/oe1bu9454/voice_audit_ignore.yml` were stale and are corrected (page 0389_b reads "NB der H. Frnd", not "Fried"; page 0458_a2 reads "NB die 18000 rt", not 180000), and two body-text false positives are accepted (pages 0058_a1 and 0304_a2). The remaining 23 are tracked in to-do `t1026-voice-catchword-audit`: 18 repeated words at page breaks in III. HA MdA, III. Nr. 12368, one catchword each in oe1bu14525 (doc. 25) and oe1bu9454 (doc. 214), the receiving mark "praes. d. 4ten August 1803." in oe1bu14525 (doc. 26), and two NB lines in oe1bu9454 (docs 159, 169). They wait on the page images. Lessons in `docs/WORKING_NOTES.md`.
+`pipeline/review/voice_audit.py` reported 27 candidates. Two ignore entries in `units/oe1bu9454/voice_audit_ignore.yml` were stale and are corrected (page 0389_b reads "NB der H. Frnd", not "Fried"; page 0458_a2 reads "NB die 18000 rt", not 180000), and two body-text false positives are accepted (pages 0058_a1 and 0304_a2). The remaining 23 are tracked in to-do `t1028-voice-catchword-audit`: 18 repeated words at page breaks in III. HA MdA, III. Nr. 12368, one catchword each in oe1bu14525 (doc. 25) and oe1bu9454 (doc. 214), the receiving mark "praes. d. 4ten August 1803." in oe1bu14525 (doc. 26), and two NB lines in oe1bu9454 (docs 159, 169). They wait on the page images. Lessons in `docs/WORKING_NOTES.md`.
 
 ## 2026-12-29: Place descriptors read and gated
 

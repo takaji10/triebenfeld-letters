@@ -7745,7 +7745,7 @@ seconds). It runs before a commit that changes content and prints the seven manu
 M1-M7. The deploy workflow runs `verify_site.py` and then `check_rules.py --ci`, which runs
 every read-only content gate except `verify_site.py` (already run). `docs/NEW_UNIT.md`
 section 7, `CLAUDE.md` and `docs/DEPLOY.md` point to it. The manual reading half is to-do
-item `t1025-lessons-review-manual-sweep`.
+item `t1027-lessons-review-manual-sweep`.
 
 - **Duplicate YAML keys are silent.** `yaml.safe_load` keeps the last of two keys without a
   word. `reference/people.yml` had a pasted duplicate `godlewski` block (commit `a9b94621b`,
@@ -7809,7 +7809,7 @@ item `t1025-lessons-review-manual-sweep`.
   were fixed: page 0389_b is "NB der H. Frnd" (the entry said "Fried") and page 0458_a2 is
   "NB die 18000 rt" (the entry said 180000). Four body-text false positives are accepted with
   reasons (0058_a1 and 0304_a2 added; the two repaired entries now match). The remaining 23
-  are tracked in `t1026-voice-catchword-audit`: 18 repeated words at page breaks in III. HA
+  are tracked in `t1028-voice-catchword-audit`: 18 repeated words at page breaks in III. HA
   MdA, III. Nr. 12368 (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), one in
   oe1bu14525 document 25, the receiving mark "praes. d. 4ten August 1803." in oe1bu14525
   document 26, one catchword in oe1bu9454 document 214 and two NB lines (documents 159, 169).
@@ -7817,3 +7817,14 @@ item `t1025-lessons-review-manual-sweep`.
   `catchwords.yml` and its English correction into `reference/english_corrections.yml`; a
   voice mark goes into the unit's voice file; a genuine repetition is accepted in
   `voice_audit_ignore.yml` with its reason.
+- **Voice and catchword candidates settled (2026-12-29).** All 23 rows are settled and
+  `voice_audit.py` reports 0 candidates. III. HA MdA, III. Nr. 12368: 18 catchwords are in
+  `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27,
+  28, 29), with English corrections in documents 1, 9, 11, 23 and 27; the readers' page files
+  already carried `{catchword}` marks, and doc. 1's line 39 is the foot catchword recorded in
+  `intake/settle.py`. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is in
+  `office_notes.yml` with the receiving-office label in the English; the `des` at the foot of
+  doc. 25 page 3 is in `catchwords.yml` (the English already had one "of"). Oe 1 Bü 9454: the
+  `nur` at the foot of doc. 214 page 2 is in `catchwords.yml` with the English correction;
+  the NB lines of docs 159 and 169 are the writer's own notes and are accepted in
+  `voice_audit_ignore.yml`. To-do `t1028-voice-catchword-audit` is closed.

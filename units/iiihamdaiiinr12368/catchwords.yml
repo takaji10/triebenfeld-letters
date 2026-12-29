@@ -1,0 +1,67 @@
+# Catchwords in III. HA MdA, III. Nr. 12368.
+#
+# The two readers of these draft and fair pages marked the catchword at the
+# foot of each page (`intake/readers/<page>_r1.txt` and `_r2.txt`, the lines
+# `{catchword} ...`); the transcription keeps it, as the editorial rule has it
+# (docs/EDITORIAL_RULES.md, "Catchwords"). These entries make the reading text
+# drop it so the word is said once; the English pages were already translated
+# across the break in most places, and reference/english_corrections.yml
+# removes the few doubled renderings.
+#
+# Fields as in units/oe1bu14525/catchwords.yml: letter, page, line, text,
+# next (the line following in the corpus, here often a margin note), drop.
+
+- {letter: "1", page: 1, line: 39, drop: line,
+   text: "Bevorwortung",
+   next: "e. a."}
+- {letter: "6", page: 1, line: 347, drop: line,
+   text: "bald",
+   next: "An"}
+- {letter: "9", page: 1, line: 516, drop: line,
+   text: "wiederholentlich",
+   next: "Zu Nro. 8453 B."}
+- {letter: "11", page: 2, line: 679, drop: line,
+   text: "ergebenst",
+   next: "[u'trz.?]"}
+- {letter: "13", page: 1, line: 1010, drop: line,
+   text: "Mittheilung",
+   next: "Berlin, den 5. December 1835"}
+- {letter: "13", page: 2, line: 1064, drop: line,
+   text: "Gerichten",
+   next: "2."}
+- {letter: "14", page: 3, line: 1228, drop: line,
+   text: "Trąpczyn",
+   next: "fiat [Adjung.?] [wp?]. dr"}
+- {letter: "14", page: 4, line: 1264, drop: line,
+   text: "Sache",
+   next: "8."}
+- {letter: "14", page: 5, line: 1297, drop: line,
+   text: "hoffen",
+   next: "9."}
+- {letter: "15", page: 1, line: 1350, drop: line,
+   text: "bekannt",
+   next: "An"}
+- {letter: "15", page: 2, line: 1388, drop: line,
+   text: "abzusehen",
+   next: "11."}
+- {letter: "15", page: 3, line: 1422, drop: line,
+   text: "anhängig",
+   next: "12."}
+- {letter: "15", page: 5, line: 1488, drop: line,
+   text: "wegen",
+   next: "14"}
+- {letter: "17", page: 1, line: 1687, drop: line,
+   text: "stehende",
+   next: "Berlin, den 23.ten December 1835."}
+- {letter: "23", page: 1, line: 2044, drop: line,
+   text: "Letztere",
+   next: "Lit. A."}
+- {letter: "27", page: 4, line: 2544, drop: line,
+   text: "falls",
+   next: "2."}
+- {letter: "28", page: 5, line: 2768, drop: line,
+   text: "wie",
+   next: "9543 B[dc?] 41"}
+- {letter: "29", page: 1, line: 3170, drop: line,
+   text: "Ratibor",
+   next: "/Miączynska/"}
