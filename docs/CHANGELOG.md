@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-29: The content ruleset, its check, and the first lesson-audit fixes
+
+Added `docs/RULESET.md` (the short rules for any content change: automated rules A01-A07 and manual checks M1-M7) and `pipeline/check_rules.py`, one command that runs the new invariant checks and the read-only gates, prints the manual list, and is wired into the deploy workflow as `--fast` after `verify_site.py`. The new checks cover authored YAML parsing with duplicate-key rejection, holding metadata and `about` pages, and placeholders/private paths/Liquid leftovers in the built site. The first audit found and fixed duplicate YAML keys: a pasted duplicate `godlewski` block in `reference/people.yml` that had shadowed the editor's ruled `Godłewski` spelling (the `not_in` ruling is kept) and a duplicate `page_de: true` in `reference/eras.yml`. Open manual half of the review: to-do `t1025-lessons-review-manual-sweep`. Lessons recorded in `docs/WORKING_NOTES.md`.
+
 ## 2026-12-28: t1021 narrowed to the nine unruled photographs
 
 The editor: t1021 should record only the photographs not yet ruled on, not every photograph not used. The item now lists the nine photographs of the `place_photos/_pending` group ("Pending — for later texts": `Ditch in forest along new Kalisz road` `_MG_7217`-`_MG_7221` and `Koszuty Windmills` `IMG_5620`-`IMG_5623`); the other 97 hidden photographs are the editor's rulings and are no longer tracked.

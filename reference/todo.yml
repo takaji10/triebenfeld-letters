@@ -1,6 +1,16 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1025-lessons-review-manual-sweep
+  group: The content ruleset (2026-12-29)
+  title: 'Finish the manual half of the lessons review across the edition'
+  kind: claude
+  text: 'The automated part of the lessons review is built and live: docs/RULESET.md is the short content ruleset, pipeline/check_rules.py runs its checks and every read-only gate, and the deploy workflow runs the fast check after verify_site.py. The first pass found and fixed duplicate YAML keys in reference/people.yml and reference/eras.yml, and added duplicate-key, holding-metadata and public-placeholder checks. Still to do is the reading part: go through the current edition surface by surface for the manual rules in docs/RULESET.md (evidence and text, propagation of old corrections, house style, citations, what new sources owe the site), add any lesson that has no rule or check, and record findings with evidence before fixing them. Work in waves and report in batches; no paid model run is needed.'
+  points: []
+  options: []
+  links: []
+  nc: ''
+  audit_note: 'The ruleset and check tool are docs/RULESET.md and pipeline/check_rules.py; the machine-checked rules are A01-A07 and the manual list is M1-M7. This item covers the manual sweep only.'
 - id: t1021-place-photographs-tracking
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the nine photographs in the Pending — for later texts group'

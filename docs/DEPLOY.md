@@ -46,7 +46,11 @@ this one lives in `site/`, so the build is explicit.
 
 The workflow runs `pipeline/verify_site.py` against the built HTML **before** deploying, so
 a build whose diplomatic text has drifted from the corpus, or whose links no
-longer resolve, fails instead of publishing.
+longer resolve, fails instead of publishing. It then runs
+`pipeline/check_rules.py --fast` (docs/RULESET.md), which fails on duplicate
+YAML keys, incomplete holding metadata, placeholders or private paths in the
+built site, holding facts written into pipeline code, unjoined index slugs or a
+broken gazetteer link.
 
 `base_path` comes from `actions/configure-pages`, so one workflow serves both
 layouts without editing `_config.yml`:

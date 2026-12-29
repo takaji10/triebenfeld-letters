@@ -6,7 +6,21 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 4 decision, 3 task, 15 claude, 8 waiting.
+31 open: 4 decision, 3 task, 16 claude, 8 waiting.
+
+## The content ruleset (2026-12-29)
+
+- [ ] **Finish the manual half of the lessons review across the edition** (`t1025-lessons-review-manual-sweep`, claude). The automated part of the lessons review is built and live: docs/RULESET.md is the short
+      content ruleset, pipeline/check_rules.py runs its checks and every read-only gate,
+      and the deploy workflow runs the fast check after verify_site.py. The first pass
+      found and fixed duplicate YAML keys in reference/people.yml and
+      reference/eras.yml, and added duplicate-key, holding-metadata and public-
+      placeholder checks. Still to do is the reading part: go through the current
+      edition surface by surface for the manual rules in docs/RULESET.md (evidence and
+      text, propagation of old corrections, house style, citations, what new sources owe
+      the site), add any lesson that has no rule or check, and record findings with
+      evidence before fixing them. Work in waves and report in batches; no paid model
+      run is needed.
 
 ## The editor's place photographs (2026-12-28)
 

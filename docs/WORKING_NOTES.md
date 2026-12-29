@@ -7735,3 +7735,43 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
   in the `place_photos/_pending` group ("Pending — for later texts": `_MG_7217`-`_MG_7221` and
   `IMG_5620`-`IMG_5623`), which the editor will help identify. Hidden photographs are already the editor's
   rulings and need no tracking; `docs/PLACE_PHOTOS_PLAN.md`, section 4, and NEEDS_CONFIRMATION say so too.
+
+## The content ruleset and the first lessons audit (2026-12-29)
+
+The short rule sheet is `docs/RULESET.md`; the one command is
+`python pipeline/check_rules.py` (about two minutes; `--fast` runs its own checks plus the
+pipeline, mention-join and gazetteer gates, about five seconds). It runs before a commit that
+changes content and prints the seven manual checks M1-M7. The deploy workflow runs
+`verify_site.py` and then `check_rules.py --fast`. `docs/NEW_UNIT.md` section 7, `CLAUDE.md`
+and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
+`t1025-lessons-review-manual-sweep`.
+
+- **Duplicate YAML keys are silent.** `yaml.safe_load` keeps the last of two keys without a
+  word. `reference/people.yml` had a pasted duplicate `godlewski` block (commit `a9b94621b`,
+  2026-10-21) that shadowed the editor's ruled `Godłewski` spelling with `Godlewski`; a later
+  `not_in` was attached to the second block. `reference/eras.yml` had `page_de: true` twice in
+  the Hohenlohe era. Both fixed in the source (the `not_in` kept in the first block).
+  `check_rules.py` now parses every authored YAML file with a loader that fails on repeated
+  keys (R01). A temporary duplicate file and a temporary `TODO` in the built site both made
+  the check fail and were removed. `units/*/intake/claim_check.yml` are hand notes in another
+  shape, not YAML the pipeline reads, and are excluded.
+- **R02 and R03.** R02 checks each `unit.yml` for the required fields, known languages, types,
+  eras and `prepared` keys, no TODO and both about pages once it has text. Exceptions allowed:
+  `kdw` has no `types` (it is `listed_in: literature`) and `app539680545` has an empty
+  `date_span` (the unit is undated). R03 scans the built site for TODO/FIXME/PLACEHOLDER,
+  unrendered Liquid, Windows drive paths and `file://`; none was found when added.
+- **`regenerate.py --help` is not a help command.** It has no argument parser, so the flag was
+  ignored and a full rebuild started; stopped, it had rewritten the working CSVs of 12
+  untouched holdings (the lesson of 2026-12-22, "A full site rebuild touches other holdings'
+  working files"). Restored with `git checkout --`; M7 now says never to pass flags to it and
+  always inspect `git status units/` after a rebuild.
+- **Building only `build_site_data.py` drops `year_min`/`year_max` from `site/_data/stats.yml`**
+  until `pipeline/build/search_indexes.py` runs again; run the two together when rebuilding data
+  without a full regenerate.
+- **The two Claude Code hooks still do not run in an OpenCode session** (the section above,
+  2026-12-28): this ruleset check is the manual gate there. It is free and needs no API key.
+- **One source for the manual list.** The first draft repeated M1-M7 in `check_rules.py` and
+  `docs/RULESET.md`, and they drifted at once; the script now parses the list from `RULESET.md`.
+  An independent review also caught that `pipeline/regenerate.py` does accept `--unit <slug>`
+  and `--site`: only an unknown argument such as `--help` is silently ignored and starts a full
+  rebuild. Do not restate the rules in two places.

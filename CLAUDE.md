@@ -30,6 +30,11 @@ files it points to.
   `reference/bibliography.yml` (WORKING_NOTES, "The bibliography page").
 - `docs/WORKING_NOTES.md`: how the editor works, the mistakes already made
   once, and the traps in the tools. **Read it.**
+- `docs/RULESET.md`: the short content ruleset. Before committing any change to
+  content, rebuild what it touches and run `python pipeline/check_rules.py`
+  (one command: the automated checks plus the existing gates), then read the
+  short manual list the script prints. The deploy workflow runs the same
+  invariant check after `verify_site.py`.
 - No paid model run without the editor's agreement to that run; free checks
   need none (WORKING_NOTES, "Working with the editor").
 - **NEVER MAKE ANYTHING UP** (the editor, 2026-12-03, in capitals: "a VERY
