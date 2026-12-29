@@ -47,7 +47,8 @@ this one lives in `site/`, so the build is explicit.
 The workflow runs `pipeline/verify_site.py` against the built HTML **before** deploying, so
 a build whose diplomatic text has drifted from the corpus, or whose links no
 longer resolve, fails instead of publishing. It then runs
-`pipeline/check_rules.py --fast` (docs/RULESET.md), which fails on duplicate
+`pipeline/check_rules.py --ci` (docs/RULESET.md), which runs every read-only
+content gate except `verify_site.py` (already run), failing on duplicate
 YAML keys, incomplete holding metadata, placeholders or private paths in the
 built site, holding facts written into pipeline code, unjoined index slugs or a
 broken gazetteer link.

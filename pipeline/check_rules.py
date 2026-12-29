@@ -4,7 +4,8 @@ The content ruleset check. Run this before committing a change that adds or
 changes anything on the site.
 
     python pipeline/check_rules.py           # rules + every read-only gate
-    python pipeline/check_rules.py --fast    # rules + the fast gates (CI)
+    python pipeline/check_rules.py --fast    # rules + the fast gates
+    python pipeline/check_rules.py --ci      # rules + all gates except verify_site
     python pipeline/check_rules.py --list    # the rules and the manual list
 
 The short rule sheet is docs/RULESET.md. The checks here do not repeat the
@@ -310,8 +311,10 @@ def print_manual():
 def main():
     ap = argparse.ArgumentParser(description='Check the content ruleset.')
     ap.add_argument('--fast', action='store_true',
-                    help='only the checks in this script and the fast gates '
-                         '(CI, after verify_site)')
+                    help='only the checks in this script and the fast gates')
+    ap.add_argument('--ci', action='store_true',
+                    help='the checks plus every read-only gate except verify_site '
+                         '(the deploy workflow runs verify_site first)')
     ap.add_argument('--list', action='store_true',
                     help='print the manual checklist and exit')
     args = ap.parse_args()
@@ -339,11 +342,15 @@ def main():
         else:
             print(f'  ok   {rid} {label} ({n} checked)')
 
-    gates = FAST_GATES if args.fast else GATES
-    if not args.fast:
-        print('\nExisting gates:')
-    else:
+    if args.fast:
+        gates = FAST_GATES
         print('\nFast gates:')
+    elif args.ci:
+        gates = tuple(g for g in GATES if g[0] != 'pipeline/verify_site.py')
+        print('\nContent gates (verify_site runs separately):')
+    else:
+        gates = GATES
+        print('\nExisting gates:')
     failed += run_gates(gates)
 
     print_manual()

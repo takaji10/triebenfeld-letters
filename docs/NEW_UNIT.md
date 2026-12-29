@@ -566,7 +566,8 @@ It runs the checks replacing the traps that had no gate yet (duplicate YAML
 keys, incomplete holding metadata, placeholders and private paths in the built
 site) and all the read-only gates, then prints the short manual list of
 `docs/RULESET.md` (evidence, propagation, prose, what the holding owes, the
-editor's rules, the record, build hygiene). `--fast` runs the new checks only.
+editor's rules, the record, build hygiene). `--fast` runs its own checks and the fast gates
+only; the deploy workflow runs `--ci`, every gate except `verify_site.py`.
 
 Check by hand, once, that the new holding did not disturb the old one: rebuild
 and diff the other unit's `corpus.txt` against its committed state. The expected

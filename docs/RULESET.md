@@ -19,9 +19,11 @@ python pipeline/check_rules.py --fast   # the new checks + the fast gates (secon
 
 The last lines print the seven manual checks (`M1` to `M7`) that need a
 person's eye. Read the relevant ones, not all seven every time. The deploy
-workflow runs `verify_site.py` and then `check_rules.py --fast`, which also
-runs `check_pipeline.py`, the mention joins, the canonical-name check, the
-place-descriptor check and the gazetteer check.
+workflow runs `verify_site.py` and then `check_rules.py --ci`, which runs every
+read-only content gate: the pipeline self-check, the literature/news/newspaper/
+place indexes, the mention joins, the canonical-name and place-descriptor
+checks and the gazetteer check. `--fast` runs only the newest checks plus the
+pipeline, mention-join, canonical-name, place-descriptor and gazetteer gates.
 
 ## Automated checks
 

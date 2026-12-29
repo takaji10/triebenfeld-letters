@@ -7740,11 +7740,12 @@ Plan: `docs/PLACE_PHOTOS_PLAN.md`; source `J:/Documents/Archive/Genealogy/Refere
 
 The short rule sheet is `docs/RULESET.md`; the one command is
 `python pipeline/check_rules.py` (about two minutes; `--fast` runs its own checks plus the
-pipeline, mention-join and gazetteer gates, about five seconds). It runs before a commit that
-changes content and prints the seven manual checks M1-M7. The deploy workflow runs
-`verify_site.py` and then `check_rules.py --fast`. `docs/NEW_UNIT.md` section 7, `CLAUDE.md`
-and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
-`t1025-lessons-review-manual-sweep`.
+pipeline, mention-join, canonical-name, place-descriptor and gazetteer gates, about 25
+seconds). It runs before a commit that changes content and prints the seven manual checks
+M1-M7. The deploy workflow runs `verify_site.py` and then `check_rules.py --ci`, which runs
+every read-only content gate except `verify_site.py` (already run). `docs/NEW_UNIT.md`
+section 7, `CLAUDE.md` and `docs/DEPLOY.md` point to it. The manual reading half is to-do
+item `t1025-lessons-review-manual-sweep`.
 
 - **Duplicate YAML keys are silent.** `yaml.safe_load` keeps the last of two keys without a
   word. `reference/people.yml` had a pasted duplicate `godlewski` block (commit `a9b94621b`,
