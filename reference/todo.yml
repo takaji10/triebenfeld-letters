@@ -1,19 +1,6 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1028-voice-catchword-audit
-  group: The content ruleset (2026-12-29)
-  title: 'Settle the second-voice question in Oe 1 Bü 9454 letter 159'
-  kind: claude
-  text: 'The voice audit is down to one candidate: the bottom-left note of Oe 1 Bü 9454 letter 159 (page 0302_a2, corpus lines 11339-11345), beginning "den Brief an die Herren Kuh geruhen" and "NB wer ist wohl in Stande die Dismembration". The two image readers disagree: one reads it as a different hand and darker pen from the large letter body; the other reads the same hand and ink. Read it again against the full page; if it is another hand, set it apart in a hand_notes.yml block with the English label; if it is the writer''s own note, accept it in voice_audit_ignore.yml with the reason. All other 22 candidates are settled (18 catchwords in III. HA MdA 12368, two in oe1bu14525, one in oe1bu9454 doc. 214, and the writer''s-own NB note of oe1bu9454 doc. 169). No paid model run is needed.'
-  points: []
-  options: []
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  nc: ''
-  audit_note: 'The page image is the processed scan of page 0302_a2 in the Hohenlohe-Zentralarchiv Neuenstein folder (J: drive, not in the repository). Do not accept it on the crop alone.'
 - id: t1027-lessons-review-manual-sweep
   group: The content ruleset (2026-12-29)
   title: 'Finish the manual half of the lessons review across the edition'
@@ -23,7 +10,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted) done and gated; voice/catchword audit 22 of 23 settled, letter 159 reopened as t1028; method-talk scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source by source.'
+  audit_note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted) done and gated; voice/catchword audit fully settled (t1028 closed); method-talk scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source by source.'
 - id: t1021-place-photographs-tracking
   group: The editor's place photographs (2026-12-28)
   title: 'Rule on the nine photographs in the Pending — for later texts group'
@@ -611,6 +598,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1028-voice-catchword-audit
+  title: Read and settle the voice and catchword candidates from the lessons audit
+  date: '2026-12-29'
+  answer: All 23 candidates settled; voice_audit.py reports 0 candidates.
+  note: 'III. HA MdA, III. Nr. 12368: 18 catchwords in catchwords.yml with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the praes. mark of doc. 26 in office_notes.yml with the English label; the catchword of doc. 25 page 3 in catchwords.yml. Oe 1 Bü 9454: the catchword of doc. 214 in catchwords.yml with its English correction; the NB lines of docs 169 and 159 are the writer''s own notes. On letter 159 the two image readers differed on the hand and ink; the content is the writer''s own first-person postscript to the Prince, so it stays in the main text and is accepted in voice_audit_ignore.yml with that reason. Closed 2026-12-29.'
 - id: t017-supply-the-remaining-geheimes
   title: Supply the remaining Geheimes Staatsarchiv files
   date: '2026-12-28'

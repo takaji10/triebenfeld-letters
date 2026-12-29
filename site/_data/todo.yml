@@ -2,27 +2,6 @@
 groups:
 - name: The content ruleset (2026-12-29)
   items:
-  - id: t1028-voice-catchword-audit
-    title: Settle the second-voice question in Oe 1 Bü 9454 letter 159
-    kind: claude
-    text: 'The voice audit is down to one candidate: the bottom-left note of Oe 1 Bü 9454 letter 159 (page
-      0302_a2, corpus lines 11339-11345), beginning "den Brief an die Herren Kuh geruhen" and "NB wer
-      ist wohl in Stande die Dismembration". The two image readers disagree: one reads it as a different
-      hand and darker pen from the large letter body; the other reads the same hand and ink. Read it again
-      against the full page; if it is another hand, set it apart in a hand_notes.yml block with the English
-      label; if it is the writer''s own note, accept it in voice_audit_ignore.yml with the reason. All
-      other 22 candidates are settled (18 catchwords in III. HA MdA 12368, two in oe1bu14525, one in oe1bu9454
-      doc. 214, and the writer''s-own NB note of oe1bu9454 doc. 169). No paid model run is needed.'
-    points: []
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    nc: ''
-    note: 'The page image is the processed scan of page 0302_a2 in the Hohenlohe-Zentralarchiv Neuenstein
-      folder (J: drive, not in the repository). Do not accept it on the crop alone.'
-    editor_note: ''
-    h: faa7e4f9
   - id: t1027-lessons-review-manual-sweep
     title: Finish the manual half of the lessons review across the edition
     kind: claude
@@ -43,12 +22,12 @@ groups:
     links: []
     nc: ''
     note: 'Progress 2026-12-29: canonical names (54 fixed, 32 accepted) and place descriptors (32 accepted)
-      done and gated; voice/catchword audit 22 of 23 settled, letter 159 reopened as t1028; method-talk
-      scan of reader-facing prose has only the permitted About/Rights/README/todo/place-project mentions;
-      prose_lint R1/R4 reports 18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py
-      --check and the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text
-      open items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked
-      source by source.'
+      done and gated; voice/catchword audit fully settled (t1028 closed); method-talk scan of reader-facing
+      prose has only the permitted About/Rights/README/todo/place-project mentions; prose_lint R1/R4 reports
+      18 heuristic rows, all read as ordinary narrative or source wording; bibliography.py --check and
+      the guide quotation check pass. Remaining: full prose and citation reading, the evidence/text open
+      items (t1016, t954, t997), and the cross-source obligations (section 8 of NEW_UNIT) checked source
+      by source.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)
@@ -693,6 +672,6 @@ counts:
   question: 0
   decision: 4
   task: 3
-  claude: 17
+  claude: 16
   waiting: 8
-total: 32
+total: 31

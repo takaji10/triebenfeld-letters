@@ -6,21 +6,9 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 4 decision, 3 task, 17 claude, 8 waiting.
+31 open: 4 decision, 3 task, 16 claude, 8 waiting.
 
 ## The content ruleset (2026-12-29)
-
-- [ ] **Settle the second-voice question in Oe 1 Bü 9454 letter 159** (`t1028-voice-catchword-audit`, claude). The voice audit is down to one candidate: the bottom-left note of Oe 1 Bü 9454 letter
-      159 (page 0302_a2, corpus lines 11339-11345), beginning "den Brief an die Herren
-      Kuh geruhen" and "NB wer ist wohl in Stande die Dismembration". The two image
-      readers disagree: one reads it as a different hand and darker pen from the large
-      letter body; the other reads the same hand and ink. Read it again against the full
-      page; if it is another hand, set it apart in a hand_notes.yml block with the
-      English label; if it is the writer's own note, accept it in voice_audit_ignore.yml
-      with the reason. All other 22 candidates are settled (18 catchwords in III. HA MdA
-      12368, two in oe1bu14525, one in oe1bu9454 doc. 214, and the writer's-own NB note
-      of oe1bu9454 doc. 169). No paid model run is needed.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 - [ ] **Finish the manual half of the lessons review across the edition** (`t1027-lessons-review-manual-sweep`, claude). The automated part of the lessons review is built and live: docs/RULESET.md is the short
       content ruleset, pipeline/check_rules.py runs its checks and every read-only gate,

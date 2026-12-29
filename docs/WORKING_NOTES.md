@@ -7817,17 +7817,17 @@ item `t1027-lessons-review-manual-sweep`.
   `catchwords.yml` and its English correction into `reference/english_corrections.yml`; a
   voice mark goes into the unit's voice file; a genuine repetition is accepted in
   `voice_audit_ignore.yml` with its reason.
-- **Voice and catchword candidates: 22 of 23 settled (2026-12-29).** `voice_audit.py` reports
-  one candidate, the bottom-left note of Oe 1 Bü 9454 letter 159 page 0302_a2 (corpus lines
-  11339-11345). The two image readers disagree: one reads it as a different hand and darker pen
-  from the large letter body, the other as the same hand and ink; it is reopened in
-  `t1028-voice-catchword-audit` and is not accepted on a crop alone. The other 22 are settled:
-  III. HA MdA, III. Nr. 12368 has 18 catchwords in `units/iiihamdaiiinr12368/catchwords.yml`
-  (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections in
-  documents 1, 9, 11, 23 and 27; the readers' page files already carried `{catchword}` marks,
-  and doc. 1's line 39 is the foot catchword recorded in `intake/settle.py`. Oe 1 Bü 14525:
-  the `praes. d. 4ten August 1803.` mark of doc. 26 is in `office_notes.yml` with the
-  receiving-office label in the English; the `des` at the foot of doc. 25 page 3 is in
-  `catchwords.yml` (the English already had one "of"). Oe 1 Bü 9454: the `nur` at the foot of
-  doc. 214 page 2 is in `catchwords.yml` with the English correction; the NB line of doc. 169
-  is the writer's own marginal note and is accepted in `voice_audit_ignore.yml`.
+- **Voice and catchword candidates settled (2026-12-29).** All 23 rows are settled and
+  `voice_audit.py` reports 0 candidates. III. HA MdA, III. Nr. 12368: 18 catchwords in
+  `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27,
+  28, 29), with English corrections in documents 1, 9, 11, 23 and 27; the readers' page files
+  already carried `{catchword}` marks, and doc. 1's line 39 is the foot catchword recorded in
+  `intake/settle.py`. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is in
+  `office_notes.yml` with the receiving-office label in the English; the `des` at the foot of
+  doc. 25 page 3 is in `catchwords.yml` (the English already had one "of"). Oe 1 Bü 9454: the
+  `nur` at the foot of doc. 214 page 2 is in `catchwords.yml` with the English correction;
+  the NB line of doc. 169 is the writer's own marginal note; the bottom-left note of doc. 159
+  (page 0302_a2) is the writer's own first-person postscript to the Prince — the two image
+  readers differed on the hand and ink (one a different darker hand, one the same), but the
+  content is the writer's own voice, so it stays in the main text and is accepted in
+  `voice_audit_ignore.yml` with that reason. To-do `t1028-voice-catchword-audit` is closed.

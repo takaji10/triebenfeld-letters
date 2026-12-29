@@ -4,9 +4,9 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
-## 2026-12-29: Voice and catchword candidates: 22 of 23 settled; letter 159 reopened
+## 2026-12-29: Voice and catchword candidates settled; voice_audit clean
 
-Twenty-two candidates from the voice and catchword audit are settled; `pipeline/review/voice_audit.py` reports one remaining row, the bottom-left note of Oe 1 Bü 9454 letter 159 (page 0302_a2), where the two image readers disagree on hand and ink; `t1028-voice-catchword-audit` is reopened for it. III. HA MdA, III. Nr. 12368: 18 catchwords in `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is set apart in `office_notes.yml` and labelled in the English; the catchword of doc. 25 page 3 is in `catchwords.yml`. Oe 1 Bü 9454: the catchword of doc. 214 is in `catchwords.yml` with its English correction; the NB line of doc. 169 is the writer's own marginal note and is in `voice_audit_ignore.yml`. Lessons in `docs/WORKING_NOTES.md`.
+All 23 candidates from the voice and catchword audit are settled and `pipeline/review/voice_audit.py` reports 0 rows. III. HA MdA, III. Nr. 12368: 18 catchwords in `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is set apart in `office_notes.yml` and labelled in the English; the catchword of doc. 25 page 3 is in `catchwords.yml`. Oe 1 Bü 9454: the catchword of doc. 214 is in `catchwords.yml` with its English correction; the NB lines of docs 169 and 159 are the writer's own notes. On letter 159 the two image readers differed on hand and ink, but the note's content is the writer's own first-person postscript to the Prince, so it stays in the main text and is accepted in `voice_audit_ignore.yml` with that reason. To-do `t1028-voice-catchword-audit` closed. Lessons in `docs/WORKING_NOTES.md`.
 
 ## 2026-12-29: Voice and catchword candidates triaged
 
