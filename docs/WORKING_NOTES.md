@@ -7803,3 +7803,16 @@ and `docs/DEPLOY.md` point to it. The manual reading half is to-do item
   recorded with reasons in `reference/place_descriptor_allowed.yml`; the script now takes
   `--check` and fails on a new row, and it is a gate in `check_rules.py` (`--fast` too). Do not
   accept a new row without reading its sentence.
+- **Voice and catchword audit, first triage (2026-12-29).** `pipeline/review/voice_audit.py`
+  reported 27 candidates. Two stale ignore entries in `units/oe1bu9454/voice_audit_ignore.yml`
+  were fixed: page 0389_b is "NB der H. Frnd" (the entry said "Fried") and page 0458_a2 is
+  "NB die 18000 rt" (the entry said 180000). Four body-text false positives are accepted with
+  reasons (0058_a1 and 0304_a2 added; the two repaired entries now match). The remaining 23
+  are tracked in `t1026-voice-catchword-audit`: 18 repeated words at page breaks in III. HA
+  MdA, III. Nr. 12368 (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), one in
+  oe1bu14525 document 25, the receiving mark "praes. d. 4ten August 1803." in oe1bu14525
+  document 26, one catchword in oe1bu9454 document 214 and two NB lines (documents 159, 169).
+  Do not settle these without the page images: a catchword goes into the unit's
+  `catchwords.yml` and its English correction into `reference/english_corrections.yml`; a
+  voice mark goes into the unit's voice file; a genuine repetition is accepted in
+  `voice_audit_ignore.yml` with its reason.

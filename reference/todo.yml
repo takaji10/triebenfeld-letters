@@ -1,6 +1,25 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1026-voice-catchword-audit
+  group: The content ruleset (2026-12-29)
+  title: 'Read and settle the voice and catchword candidates from the lessons audit'
+  kind: claude
+  text: 'pipeline/review/voice_audit.py lists 23 candidates after the stale ignore entries were corrected and four body-text false positives accepted in units/oe1bu9454/voice_audit_ignore.yml. They are: 18 repeated words at page breaks in III. HA MdA, III. Nr. 12368 (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29; pages listed in review/voice_audit/findings.csv); one repeated word in oe1bu14525 document 25 page 0113_a2; one in oe1bu9454 document 214 page 0400_a1; the receiving mark "praes. d. 4ten August 1803." before the royal rescript in oe1bu14525 document 26 page 0117_b; and two NB lines in oe1bu9454 (documents 159 page 0302_a2 and 169 page 0318_a1). Read each against the page images; a catchword goes into the unit''s catchwords.yml and the English correction to reference/english_corrections.yml; a voice mark goes into the unit''s voice file (office, margin, hand or sideways); a genuine repetition is accepted in voice_audit_ignore.yml with its reason. No paid model run is needed.'
+  points: []
+  options: []
+  links:
+  - type: unit
+    slug: iiihamdaiiinr12368
+    label: III. HA MdA, III. Nr. 12368
+  - type: unit
+    slug: oe1bu14525
+    label: Oe 1 Bü 14525
+  - type: unit
+    slug: oe1bu9454
+    label: Oe 1 Bü 9454
+  nc: ''
+  audit_note: 'The 18 rows in Nr. 12368 are the largest group; their German repeats a word across a page break before the office note block. Do not add them to catchwords.yml until the pages are read.'
 - id: t1025-lessons-review-manual-sweep
   group: The content ruleset (2026-12-29)
   title: 'Finish the manual half of the lessons review across the edition'

@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-29: Voice and catchword candidates triaged
+
+`pipeline/review/voice_audit.py` reported 27 candidates. Two ignore entries in `units/oe1bu9454/voice_audit_ignore.yml` were stale and are corrected (page 0389_b reads "NB der H. Frnd", not "Fried"; page 0458_a2 reads "NB die 18000 rt", not 180000), and two body-text false positives are accepted (pages 0058_a1 and 0304_a2). The remaining 23 are tracked in to-do `t1026-voice-catchword-audit`: 18 repeated words at page breaks in III. HA MdA, III. Nr. 12368, one catchword each in oe1bu14525 (doc. 25) and oe1bu9454 (doc. 214), the receiving mark "praes. d. 4ten August 1803." in oe1bu14525 (doc. 26), and two NB lines in oe1bu9454 (docs 159, 169). They wait on the page images. Lessons in `docs/WORKING_NOTES.md`.
+
 ## 2026-12-29: Place descriptors read and gated
 
 The place-descriptor report listed 32 descriptors whose word disagrees with the kind recorded in `reference/places.yml` or the gazetteer. Each was read against its sentence and all 32 stand: the pre-1407 village of Zagórów, the 1796 charter's town of Kamionna and market town of Kolno, the 1673 inscription's market town of Kolno, the source's villages of Pawłów, the Kodeks's hamlet Wrąbczynek, the source's village of Łukomia and hamlet of Święcia, the source's town of Włocławek (a city now), and `Bürger und Dörfer von Pszczew` (townspeople and villages, not a village descriptor). They are recorded with reasons in `reference/place_descriptor_allowed.yml`; `check_place_descriptors.py --check` fails on a new row and is now a gate in `pipeline/check_rules.py` (`--fast` too). Lessons in `docs/WORKING_NOTES.md`.
