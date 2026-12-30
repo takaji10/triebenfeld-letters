@@ -98,8 +98,9 @@ groups:
     nc: ''
     note: 'For the session that does it: scratch/scan_check/doubts/ (on the editor''s PC only). items.json
       holds 380 rows (24 to a batch, led_NN.txt and blind_NN.txt are the readers'' question files, brief.md
-      their instructions); out/ holds the readings of batch 1 only. Rows whose key is in items_names.json
-      are done.'
+      their instructions); out/ holds batch 1 and, as of 2026-12-30, the two batch-2 reports led_02.txt
+      and blind_02.txt (5 agreements, 18 differences to settle on the crops); no batch-2 correction has
+      been applied. Rows whose key is in items_names.json are done.'
     editor_note: ''
     h: 74ad3f70
   - id: t954-check-against-scans
