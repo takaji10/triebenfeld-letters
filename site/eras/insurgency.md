@@ -16,8 +16,7 @@ Prussia under Tadeusz Kościuszko, and Antoni Prusimski,
 [starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice, owner of Trąbczyn, Kamionna and Kolno,
 joined them. The rising failed, and in 1795 Russia, Prussia and Austria divided what was
 left of Poland. The Prussian crown confiscated the estates of those who had taken part. The Prussian authorities named Prusimski as one of the rising's leaders ([the grant proposal]({{ '/documents/ihagrrep7cnr3570/1/' | relative_url }})), and he went abroad to Venice ([the dispatch]({{ '/documents/ihagrrep7cnr1414/2/' | relative_url }})). In 1796
-the King of Prussia gave Trąbczyn, Kamionna and Kolno to one of his generals, Prince
-Friedrich Ludwig of Hohenlohe-Ingelfingen.
+the King of Prussia gave Trąbczyn, Kamionna and Kolno to one of his generals, Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.
 
 Prusimski spent the years that followed abroad. In December 1796 the Prussian resident,
 the King's diplomatic agent, at Venice reported that Prusimski had come to him ill and

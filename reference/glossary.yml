@@ -62,7 +62,7 @@ entries:
   match_en: '\bRthl\b|\bReichsthaler\w*'
   short_en: >-
     The Prussian unit of account, a silver thaler, written Rthl or rt. It was
-    divided into 24 Groschen of 12 Pfennig each. Nearly every sum in the Prince of Hohenlohe-Ingelfingen's affairs, 1796 to 1816, is reckoned in it.
+    divided into 24 Groschen of 12 Pfennig each. Nearly every sum in Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's affairs, 1796 to 1816, is reckoned in it.
   short_de: >-
     Die preußische Rechnungseinheit, ein Silbertaler, abgekürzt Rthl oder rt.
     Er galt 24 Groschen zu je 12 Pfennig. Fast jede Summe in den Briefen ist in
@@ -167,7 +167,7 @@ entries:
   match_en: '\bducats?\b'
   short_en: >-
     A gold coin of standard weight, current across central Europe, and the
-    money of large payments and of travel. At the Congress of Vienna in 1814–15 the Prince's agent, Peter Friedrich von Triebenfeld, counted his expenses in ducats and gulden.
+    money of large payments and of travel. At the Congress of Vienna in 1814–15 Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's agent, Peter Friedrich von Triebenfeld, counted his expenses in ducats and gulden.
   short_de: >-
     Eine Goldmünze von festem Gewicht, in ganz Mitteleuropa gängig, das Geld
     großer Zahlungen und der Reise. In Wien 1814/15 rechnen die Briefe in
@@ -190,7 +190,7 @@ entries:
   match_de: '\bGulden\b|(?:\d\.? ?)?(?P<w>fl)(?:\b|\.(?=\s))'
   match_en: '\bgulden\b'
   short_en: >-
-    The florin, written fl. In Vienna, the Austrian gulden of 60 kreuzer, in which the Prince's agent, Triebenfeld, paid his way at the Congress of 1814–15. In Polish contracts, "Polish gulden" is the złoty, a money of account of 30
+    The florin, written fl. In Vienna, the Austrian gulden of 60 kreuzer, in which Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's agent, Triebenfeld, paid his way at the Congress of 1814–15. In Polish contracts, "Polish gulden" is the złoty, a money of account of 30
     Polish groschen.
   short_de: >-
     Der Gulden (Florin), abgekürzt fl. In den Briefen vom Wiener Kongress der
@@ -1025,7 +1025,7 @@ entries:
   short_en: >-
     A member of a Chamber (Kriegs- und Domänenrat), or the title alone,
     granted as an honour. It had long ceased to mean anything military.
-    Peter Friedrich von Triebenfeld, the Prince of Hohenlohe-Ingelfingen's agent, held the title of Councillor of War and Forests.
+    Peter Friedrich von Triebenfeld, Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's agent, held the title of Councillor of War and Forests.
   short_de: >-
     Mitglied einer Kammer (Kriegs- und Domänenrat) oder der Titel allein, als
     Auszeichnung verliehen. Mit dem Militär hatte er längst nichts mehr zu tun.
@@ -1045,8 +1045,7 @@ entries:
   short_en: >-
     Properly a councillor at a prince's court, the Hof being his household and
     government; by this time often a mere title of rank, given to officials,
-    lawyers and agents in his service with no post attached. The court is the
-    prince's, not a court of law.
+    lawyers and agents in his service with no post attached. The court is Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's, not a court of law.
   short_de: >-
     Eigentlich ein Rat am Hof eines Fürsten, also bei seiner Hofhaltung und
     Regierung; inzwischen oft ein bloßer Rangtitel, an Beamte, Juristen und
@@ -1171,7 +1170,7 @@ entries:
     (komornik graniczny), who acted for the sub-chamberlain as judge of
     boundaries, had to be a surveyor: the decree that fixed the boundary between Trąbczyn and Łukom in 1775 names several. In the
     Duchy of Warsaw the komornik served writs and carried out judgments,
-    seizures and sales, and appear so in the Prince of Hohenlohe-Ingelfingen's lawsuits there. Not the lodger
+    seizures and sales, and appear so in Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's lawsuits there. Not the lodger
     komornik, who has his own entry.
   short_de: >-
     Ein polnischer Gerichtsbeamter. In der alten Adelsrepublik ließen Richter
@@ -1490,7 +1489,7 @@ entries:
   short_en: >-
     A copy that a notary or an authorised official has compared with the
     original and certified as true, from the Latin vidimus, "we have seen".
-    Such a copy could stay in the files in place of the original, and many of the deeds of the Hohenlohe-Ingelfingen estates survive only in such copies.
+    Such a copy could stay in the files in place of the original, and many of the deeds of the estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen survive only in such copies.
   short_de: >-
     Eine Abschrift, die ein Notar oder eine dazu befugte Amtsperson mit dem
     Original verglichen und als richtig beglaubigt hat, vom lateinischen
@@ -1645,7 +1644,7 @@ entries:
   short_en: >-
     A trained technical official of the Prussian building administration, who
     oversaw works for the Crown; sworn Conducteurs also measured and mapped
-    land. On the Hohenlohe-Ingelfingen estates they surveyed land for valuation, sale or settlement.
+    land. On the estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen they surveyed land for valuation, sale or settlement.
   short_de: >-
     Ein ausgebildeter Baubeamter der preußischen Verwaltung, der Bauten für den
     Staat beaufsichtigte; vereidigte Conducteure vermaßen und kartierten auch
@@ -2034,7 +2033,7 @@ entries:
   match_en: '\bKammergericht\w*'
   short_en: >-
     The supreme court in Berlin, for the Mark Brandenburg and for cases the
-    Crown sent to it. The Invalids' Fund sued there over its loan of 1805 on the Prince of Hohenlohe-Ingelfingen's estate of Zagórów.
+    Crown sent to it. The Invalids' Fund sued there over its loan of 1805 on Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's estate of Zagórów.
     Not a court of the Chamber.
   short_de: >-
     Das oberste Gericht in Berlin, für die Mark Brandenburg und für Sachen,
@@ -2353,7 +2352,7 @@ entries:
     hardest questions: Russia wanted it whole, Prussia wanted its Polish
     provinces back. The compromise gave most of it to Russia as the Kingdom of
     Poland and the west to Prussia as the Grand Duchy of Posen, with the
-    border along the Prosna. In Vienna Triebenfeld pressed the Prince's claim to his lost estates and followed the border question that decided on which side Trąbczyn would lie.
+    border along the Prosna. In Vienna Triebenfeld pressed Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's claim to his lost estates and followed the border question that decided on which side Trąbczyn would lie.
   long_de: >-
     Von September 1814 bis Juni 1815 berieten die Sieger über Napoleon in Wien
     über die Neuordnung Europas. Das Schicksal des Herzogtums Warschau gehörte
@@ -2447,8 +2446,7 @@ entries:
     A settlement founded on an estate's land for newcomers, in this area mostly
     Germans, who took the land on lease. A place the maps letter Kol., Kolonia
     or Kolonie (Russian Колонія) is a colony: Adelhof, Sophienthal, Ludwigslust
-    and the other colonies on the Zagórów and Trąbczyn estates of Prince
-    Hohenlohe-Ingelfingen are of this kind. The maps keep it apart from an
+    and the other colonies on the Zagórów and Trąbczyn estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen are of this kind. The maps keep it apart from an
     Olęder settlement (Hol., Holendry), the older kind settled under "Dutch
     law".
   short_de: >-

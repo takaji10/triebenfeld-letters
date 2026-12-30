@@ -1,4 +1,4 @@
-In 1796 and 1797 the Prussian crown gave Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, a Prussian general, estates in South Prussia – Prussia's share of partitioned Poland – that had been confiscated from their Polish owners. The Prince's own papers show what he was given, how he was put in possession and his title registered, and what the land was worth. <!-- context -->
+In 1796 and 1797 the Prussian crown gave Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, a Prussian general, estates in South Prussia – Prussia's share of partitioned Poland – that had been confiscated from their Polish owners. Hohenlohe-Ingelfingen's own papers show what he was given, how he was put in possession and his title registered, and what the land was worth. <!-- context -->
 
 ### Historical background
 
@@ -16,13 +16,13 @@ A second charter, of 19 June 1797, grants sixteen villages formerly owned by the
 
 #### Handover
 
-The estates were at first handed over only on paper; those who held parts of them on pledge or lease stayed where they were. The King ordered the war and domains chambers at Poznań and Petrikau, which administered the crown's property in the province, to examine their claims and put the Prince's agents in possession [[40]]. Hoym explained the delay, and the position of the clergy, who had been managing the former church estates for the Treasury [[41]].
+The estates were at first handed over only on paper; those who held parts of them on pledge or lease stayed where they were. The King ordered the war and domains chambers at Poznań and Petrikau, which administered the crown's property in the province, to examine their claims and put Hohenlohe-Ingelfingen's agents in possession [[40]]. Hoym explained the delay, and the position of the clergy, who had been managing the former church estates for the Treasury [[41]].
 
 #### Registration
 
 Hohenlohe-Ingelfingen was registered as owner of Szetlewek, Kolno, Pszczew, Zagórów and Bątkowo, and the debts on them with him [[2, 12, 15, 21, 25, 28]]. On Zagórów these were 250,000 Rthl owed to von Triebenfeld, parts of it passed on to other creditors [[21]]; on Pszczew they were debts to Johann Wilhelm Glenck and others [[25, 26]].
 
-Glenck, the Prince's building and economy councillor at Wrocław, saw to the registration. The governments at Kalisz and Poznań set and extended deadlines for proving the Prince's title, and Glenck pressed the Treasury to resign its title to the estates of Pszczew and Kuyavia [[19, 20, 29, 30, 33, 34, 35, 36, 37, 38]]. The government at Kalisz wanted a certified copy of the judgment confiscating Prusimski's property, which Poznań could not give, the judgment having been given at Toruń [[31, 42, 43, 44]]. Hohenlohe-Ingelfingen was also to swear the oath of homage for the granted estates [[32]].
+Glenck, Hohenlohe-Ingelfingen's building and economy councillor at Wrocław, saw to the registration. The governments at Kalisz and Poznań set and extended deadlines for proving Hohenlohe-Ingelfingen's title, and Glenck pressed the Treasury to resign its title to the estates of Pszczew and Kuyavia [[19, 20, 29, 30, 33, 34, 35, 36, 37, 38]]. The government at Kalisz wanted a certified copy of the judgment confiscating Prusimski's property, which Poznań could not give, the judgment having been given at Toruń [[31, 42, 43, 44]]. Hohenlohe-Ingelfingen was also to swear the oath of homage for the granted estates [[32]].
 
 #### Valuations
 

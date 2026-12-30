@@ -14,7 +14,7 @@ Miączyński; how it came to him none of the documents says; according to
 [Żychliński 1891]({{ '/literature/zychlinski1891/#p-222' | relative_url }}), he bought it
 from his brother Mieczysław. What he held was a settlement landscape with a flaw in its title, because the
 [Olęder]({{ '/glossary/#haulaender' | relative_url }}) colonies on the estate, Staro-Łazińska and
-Nowo-Łazińska, held their farms on contracts made between 1805 and 1807 by Prince Hohenlohe-Ingelfingen,
+Nowo-Łazińska, held their farms on contracts made between 1805 and 1807 by Prince Friedrich Ludwig of Hohenlohe-Ingelfingen,
 to whom Prussia had given the estate before Michalina recovered it, and his family had never signed them, though in 1828 Michalina agreed terms with seven of the rent-payers ([the summons]({{ '/documents/app539680783/1/' | relative_url }})).
 
 The colonists sued him in 1859 over their rights of pasture and wood in his forest. His
@@ -23,7 +23,7 @@ Tribunal at Kalisz. The court was asked to hold that the contract Hohenlohe-Inge
 had made with fourteen colonists on 18 May 1805 did not bind him, because the return of
 the estate in 1807 had cancelled what Hohenlohe-Ingelfingen had undertaken
 ([the printed summons]({{ '/documents/app539680783/1/' | relative_url }})). It was the
-argument by which the Supreme Tribunal had freed his mother of the Prince's mortgages in
+argument by which the Supreme Tribunal had freed his mother of Hohenlohe-Ingelfingen's mortgages in
 1826, now turned against the colonists' rights. How the court decided is not known.
 
 The Russian reform of 1864 made the peasants

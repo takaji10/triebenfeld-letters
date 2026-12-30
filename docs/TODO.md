@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 4 decision, 3 task, 15 claude, 8 waiting.
+31 open: 4 decision, 3 task, 16 claude, 8 waiting.
 
 ## The content ruleset (2026-12-29)
 
@@ -25,6 +25,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       style, citations, what new sources owe the site), add any lesson that has no rule
       or check, and record findings with evidence before fixing them. Work in waves and
       report in batches; no paid model run is needed.
+
+- [ ] **Align the German mirror pages of the site with the English** (`t1029-german-site-mirrors`, claude). The German mirror pages of the site are older than the English sources: the seven era
+      pages (site/de/epochen/*.md), the About and Rights pages (site/de/ueber.md,
+      site/de/rechte.md), the German era intros and blurbs in reference/eras.yml
+      (intro_de, blurb_de), and the German home-page paragraphs in site/_data/i18n.yml
+      (home_p2, home_p3). They carry old facts (for example the end date 1834 and the
+      old inheritance claim on the home page), old wording and long descriptive
+      headings, and they differ from the English in their links. The editor said on
+      2026-12-30 to hold off on updating them and make this a separate to-do. When the
+      word is given, rewrite each German page from the current English page, sentence
+      for sentence, with the same section structure and links (German links to the
+      German pages), no additions or omissions; check every figure against the English
+      and use German typography (spaced en dashes).
 
 ## The editor's place photographs (2026-12-28)
 

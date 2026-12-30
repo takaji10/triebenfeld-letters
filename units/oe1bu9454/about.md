@@ -1,4 +1,4 @@
-Peter Friedrich von Triebenfeld, a Prussian Councillor of War and Forests, managed the estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen in South Prussia – Prussia's share of partitioned Poland – and wrote to the Prince about them for eighteen years, from 1798 to 1816. His letters tell, as they happened, how the Prince's estates of Trąbczyn, Zagórów and others were sold, mortgaged and fought over in the courts; the Prince's own drafts and letters of other people stand with them. <!-- context -->
+Peter Friedrich von Triebenfeld, a Prussian Councillor of War and Forests, managed the estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen in South Prussia – Prussia's share of partitioned Poland – and wrote to Hohenlohe-Ingelfingen about them for eighteen years, from 1798 to 1816. His letters tell, as they happened, how Hohenlohe-Ingelfingen's estates of Trąbczyn, Zagórów and others were sold, mortgaged and fought over in the courts; Hohenlohe-Ingelfingen's own drafts and letters of other people stand with them. <!-- context -->
 
 ### Historical background
 
@@ -10,7 +10,7 @@ Three events outside the correspondence shape it. In October 1806 Hohenlohe-Inge
 
 ### Correspondents
 
-Triebenfeld writes from Wrocław, Berlin, Kalisz, the estates, his own properties and, during the congress, Vienna [[242]]. Other writers include Hahn, the Prince's agent in Breslau [[155, 176]]; Amelang, his legal agent in Berlin [[138, 144]]; Michaelis and Eysenhardt, agents in Berlin in 1798 [[78, 82]]; the cabinet councillor Beyme and General von Zastrow [[91, 94]]; the sub-prefect Brzechffa [[72d]]; and, at Vienna, Wilhelm von Humboldt and the State Chancellor Hardenberg [[250, 252]]. Hohenlohe-Ingelfingen himself wrote to the King, to ministers and to Triebenfeld [[86, 87, 88, 50, 223, 230, 73, 238, 1]].
+Triebenfeld writes from Wrocław, Berlin, Kalisz, the estates, his own properties and, during the congress, Vienna [[242]]. Other writers include Hahn, Hohenlohe-Ingelfingen's agent in Breslau [[155, 176]]; Amelang, his legal agent in Berlin [[138, 144]]; Michaelis and Eysenhardt, agents in Berlin in 1798 [[78, 82]]; the cabinet councillor Beyme and General von Zastrow [[91, 94]]; the sub-prefect Brzechffa [[72d]]; and, at Vienna, Wilhelm von Humboldt and the State Chancellor Hardenberg [[250, 252]]. Hohenlohe-Ingelfingen himself wrote to the King, to ministers and to Triebenfeld [[86, 87, 88, 50, 223, 230, 73, 238, 1]].
 
 ### Contents
 
@@ -20,7 +20,7 @@ In 1798 Hohenlohe-Ingelfingen proposed to exchange his South Prussian estates fo
 
 #### Debts
 
-The Prince lived on credit. Triebenfeld had signed a bill of 11,000 Rthl for Hohenlohe-Ingelfingen and was threatened with arrest for it [[112, 113]]. He reports on a settlement with Countess Schlabrendorff, who agreed to wait until 1 January 1805 for 50,000 Rthl [[118b, 118c, 120]], and on the debts Prince George of Hessen had left unpaid on estates Triebenfeld had sold him, which exposed Triebenfeld to lawsuits [[104, 108, 127]]. In December 1803 he advised on an offer from one Walichnowski to buy the Trąbczyn estates [[116]].
+Hohenlohe-Ingelfingen lived on credit. Triebenfeld had signed a bill of 11,000 Rthl for Hohenlohe-Ingelfingen and was threatened with arrest for it [[112, 113]]. He reports on a settlement with Countess Schlabrendorff, who agreed to wait until 1 January 1805 for 50,000 Rthl [[118b, 118c, 120]], and on the debts Prince George of Hessen had left unpaid on estates Triebenfeld had sold him, which exposed Triebenfeld to lawsuits [[104, 108, 127]]. In December 1803 he advised on an offer from one Walichnowski to buy the Trąbczyn estates [[116]].
 
 #### Sale
 
@@ -60,7 +60,7 @@ The first concerns the Silesian estates. Under a settlement of 1811 the entailed
 
 The second matter is the claim to Trąbczyn and Kamionna. Hardenberg answered in November 1814 that it would be settled with the general arrangement for the Duchy of Warsaw [[252, 253]]. As it became clear that the district would fall to Russia, Triebenfeld reported that the estates could not be recovered [[266, 270, 284]]. He then submitted a calculation of the loss and asked for compensation, proposing the crown estate of Sokolnik [[285, 286, 6, 290]]. The ministry's side of this claim is preserved in a separate holding.
 
-From Vienna Triebenfeld also reported the congress's negotiations on Poland and Saxony, the affairs of the mediatised house of Hohenlohe in Württemberg, and the return of Napoleon in March 1815 [[242, 244, 247, 271, 277, 4, 286]]. Nearly every letter asked the Prince for money for his expenses [[243, 254, 13, 12]]. A letter from Triebenfeld's daughter Charlotte asks Hohenlohe-Ingelfingen for her father's address [[7]].
+From Vienna Triebenfeld also reported the congress's negotiations on Poland and Saxony, the affairs of the mediatised house of Hohenlohe in Württemberg, and the return of Napoleon in March 1815 [[242, 244, 247, 271, 277, 4, 286]]. Nearly every letter asked Hohenlohe-Ingelfingen for money for his expenses [[243, 254, 13, 12]]. A letter from Triebenfeld's daughter Charlotte asks Hohenlohe-Ingelfingen for her father's address [[7]].
 
 #### Last letters
 
@@ -73,9 +73,9 @@ Hohenlohe-Ingelfingen's creditors registered 142 claims against him [[303]].
 Triebenfeld wrote in haste and often when ill. <!-- context -->
 
 
-The price of Triebenfeld's estates. In his letter of 22 July 1800 Triebenfeld says he sold his estates to Prince George of Hessen for 280,000 Reichsthaler (letter 108). Elsewhere the price differs. His memoir, printed by Dorow in 1843, says the Prince bought for about 230,000 Reichsthaler, without saying that the writer was the seller; Łukasiewicz (1997) says Triebenfeld sold them in 1801 for 450,000 Reichsthaler; and a pamphlet of 1807, repeated in the Materialien of 1861, says 400,000. The letter, written at the time and by the seller, is the document that stands. <!-- context -->
+The price of Triebenfeld's estates. In his letter of 22 July 1800 Triebenfeld says he sold his estates to Prince George of Hessen for 280,000 Reichsthaler (letter 108). Elsewhere the price differs. His memoir, printed by Dorow in 1843, says Hohenlohe-Ingelfingen bought for about 230,000 Reichsthaler, without saying that the writer was the seller; Łukasiewicz (1997) says Triebenfeld sold them in 1801 for 450,000 Reichsthaler; and a pamphlet of 1807, repeated in the Materialien of 1861, says 400,000. The letter, written at the time and by the seller, is the document that stands. <!-- context -->
 
-The Prince's debts in 1806. A draft petition to the King of April 1806, drafted by Triebenfeld in the Prince's name (letter 179a), puts all the Prince's debts without exception at 698,000 Reichsthaler, with a debt of 300,000 to the Courland heirs among them. A letter in the Prince's name of 25 September 1806 asking for a loan (letter 24) puts all his debts without exception at 400,000 Reichsthaler, and the list it gives, which comes to 366,000, leaves the Courland debt out. The lender was being asked to lend on that smaller figure. <!-- context -->
+Hohenlohe-Ingelfingen's debts in 1806. A draft petition to the King of April 1806, drafted by Triebenfeld in Hohenlohe-Ingelfingen's name (letter 179a), puts all Hohenlohe-Ingelfingen's debts without exception at 698,000 Reichsthaler, with a debt of 300,000 to the Courland heirs among them. A letter in Hohenlohe-Ingelfingen's name of 25 September 1806 asking for a loan (letter 24) puts all his debts without exception at 400,000 Reichsthaler, and the list it gives, which comes to 366,000, leaves the Courland debt out. The lender was being asked to lend on that smaller figure. <!-- context -->
 
 ### Related holdings
 

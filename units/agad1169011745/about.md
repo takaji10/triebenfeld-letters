@@ -14,4 +14,4 @@ In 1796 the King gave the confiscated estate of Trąbczyn to Prince Friedrich Lu
 
 ### Related holdings
 
-The grant of Trąbczyn to Hohenlohe-Ingelfingen in 1796 ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). The parcelling of Zagórów and Trąbczyn among settlers in 1805 and 1806 ([[unit:app539680801]]). The boundary between Trąbczyn and Łukom, as the commission of 1775 and the Crown Tribunal in 1782 fixed it ([[unit:app53170koningr145]] and [[unit:app53170koningr153]]). The letters of the Prince's agent Triebenfeld on the management of the estates ([[unit:oe1bu9454]]). <!-- context -->
+The grant of Trąbczyn to Hohenlohe-Ingelfingen in 1796 ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). The parcelling of Zagórów and Trąbczyn among settlers in 1805 and 1806 ([[unit:app539680801]]). The boundary between Trąbczyn and Łukom, as the commission of 1775 and the Crown Tribunal in 1782 fixed it ([[unit:app53170koningr145]] and [[unit:app53170koningr153]]). The letters of Hohenlohe-Ingelfingen's agent Triebenfeld on the management of the estates ([[unit:oe1bu9454]]). <!-- context -->

@@ -10,22 +10,20 @@ era: restitution
 *One of the seven eras of the [Timeline]({{ '/timeline/' | relative_url }}).*
 
 In 1796 Prussia had confiscated the estates of Antoni Prusimski, Starost of Niszczewice, for
-his part in the Polish rising of 1794, and given Trąbczyn to a Prussian general, Prince
-Friedrich Ludwig of Hohenlohe-Ingelfingen, who borrowed heavily against it. When Napoleon
+his part in the Polish rising of 1794, and given Trąbczyn to a Prussian general, Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, who borrowed heavily against it. When Napoleon
 drove Prussia out, the estates came back to Prusimski's daughter without a court's judgment.
 In July 1807 the Governing Commission, the provisional Polish government of the new Duchy
 of Warsaw, extended to Michalina Dąbska, born Prusimska, the decree by which Napoleon had
 returned Józef Wybicki's confiscated estates to him. The estates were to return to their
 true owners
-([the resolution]({{ '/documents/agad1174016/2/' | relative_url }})). The resolution named no estate and said nothing of the
-Prince's debts. In October a judge took Trąbczyn from the Prince's officials; he never got
+([the resolution]({{ '/documents/agad1174016/2/' | relative_url }})). The resolution named no estate and said nothing of Hohenlohe-Ingelfingen's debts. In October a judge took Trąbczyn from Hohenlohe-Ingelfingen's officials; he never got
 it back.
 
-The debts stayed. The mortgages the Prince had raised on the estates, 156,000 Reichsthaler
+The debts stayed. The mortgages Hohenlohe-Ingelfingen had raised on the estates, 156,000 Reichsthaler
 by Michalina's count, still stood in the registers, and the men who had lent the money
 wanted to be paid. Her answer, and her family's for thirty years, was that the confiscation
 and the grant had lasted only as long as the Prussian rule that made them, so the debts of
-the Prince fell with his title when the estates were returned.
+Hohenlohe-Ingelfingen fell with his title when the estates were returned.
 
 In 1811 she had asked the King of Saxony, then Duke of Warsaw, to have the debts struck from the register, and was referred to the courts. In June 1817 she turned to Prussia and asked the State Chancellor, Prince Hardenberg, to compensate her for the debts on the estates she had back ([her petition]({{ '/documents/iharep74nr4680/7/' | relative_url }})); in January 1818 the King answered that he could not grant it ([the answer]({{ '/documents/iharep74nr4680/13/' | relative_url }})). In January 1819 the Russian envoy in Berlin, speaking
 for her as a subject of the Kingdom of Poland, which the Tsar ruled, asked that Prussia,
@@ -63,11 +61,11 @@ over his claim from him
 
 Other Prussian creditors were still in court, among them two brothers von Lichnowski of Brzeg,
 who claimed 42,000 Reichsthaler. On 15 June 1835 the Tsar ruled that the decree of 1807 had taken from
-the Prince only the ownership of the estates. Debts entered in good faith and due form after the
+Hohenlohe-Ingelfingen only the ownership of the estates. Debts entered in good faith and due form after the
 confiscation stood, and the present owners had to pay them; mortgages that judgments had already
 finally marked for deletion stayed deleted
 ([the decree]({{ '/documents/iiihamdaiiinr12368/12/' | relative_url }})). Weigel's mortgage was one of those, so the Treasury turned to the heirs of
-the Prince to recover its 180,000 złoty. The court at Ratibor that was winding up the Prince's
+Hohenlohe-Ingelfingen to recover its 180,000 złoty. The court at Ratibor that was winding up Hohenlohe-Ingelfingen's
 estate answered in 1836 that a creditor coming so late had no prospect of payment
 ([the court's report]({{ '/documents/iiihamdaiiinr12368/23/' | relative_url }})).
 

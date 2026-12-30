@@ -14,30 +14,30 @@ era: hohenlohe
 [the story]({{ '/the-story/' | relative_url }}) tells all seven in order.*
 
 In 1796 the King of Prussia gave the confiscated estates of Trąbczyn to one of his generals,
-Prince Friedrich Ludwig of Hohenlohe-Ingelfingen. The Prince was deep in debt, and for
+Prince Friedrich Ludwig of Hohenlohe-Ingelfingen. Hohenlohe-Ingelfingen was deep in debt, and for
 eleven years he and his agent, Peter Friedrich von Triebenfeld, tried to turn the land into
 money. They sold parts of it, let the rest to settlers, and borrowed on all of it. In 1807,
 after Napoleon had driven Prussia out, the estates went back to the daughter of their
-Polish owner, and the Prince spent the rest of his life trying to recover them or to be
-compensated. Triebenfeld told the Prince of all this in his letters, from 1798 to 1816;
+Polish owner, and Hohenlohe-Ingelfingen spent the rest of his life trying to recover them or to be
+compensated. Triebenfeld told Hohenlohe-Ingelfingen of all this in his letters, from 1798 to 1816;
 the contracts show what was agreed, and the files of the Prussian ministries how the case
 looked from Berlin.
 
 ## Who is who
 
-**Prince Friedrich Ludwig of Hohenlohe-Ingelfingen** (1746 to 1818) was a Prussian general
+**Hohenlohe-Ingelfingen** (1746 to 1818) was a Prussian general
 and governor of Wrocław, with estates and ironworks in Silesia. In 1796 and 1797 the
 Prussian crown granted him estates in South Prussia, the province formed from Prussia's
 share of the partitions of Poland. They lay around Konin, east of Poznań, with outlying
 parts further west. He never lived on them, and he was in debt throughout.
 
 **Johann Wilhelm Glenck**, his building and economy councillor at Wrocław, saw to the
-estates first. He had the Prince registered as their owner and made some of the earliest
+estates first. He had Hohenlohe-Ingelfingen registered as their owner and made some of the earliest
 sales.
 
 **Peter Friedrich von Triebenfeld**, a Prussian Councillor of War and Forests (*Kriegs- und
 Forstrath*) with estates of his own in Silesia, acted for Hohenlohe-Ingelfingen from 1798
-and held his general power of attorney from 1805. He signed for several of the Prince's
+and held his general power of attorney from 1805. He signed for several of Hohenlohe-Ingelfingen's
 debts himself, and so went on working for him, and being pursued by his creditors, long
 after the estates were lost.
 
@@ -85,40 +85,39 @@ in Kuyavia, the region around Włocławek. Hoym put their yearly income at 4,000
 A second grant, of 19 June 1797, added sixteen villages that the state had taken from the
 church, among them Zagórów, Pszczew (in German, Betsche), Kopojno and Drzewce, because
 Prusimski's estates had turned out to be heavily in debt
-([the grant]({{ '/documents/oe1bu14525/5/' | relative_url }})). For the church villages the Prince was to pay the crown a fixed sum each year and to keep the clergy who had held them.
+([the grant]({{ '/documents/oe1bu14525/5/' | relative_url }})). For the church villages Hohenlohe-Ingelfingen was to pay the crown a fixed sum each year and to keep the clergy who had held them.
 
 Putting him in possession was slow. In October 1797 the King ordered the war and domains
 chambers at Poznań and Petrikau, which administered the crown's property in the province,
 to finish the business. The handover had been a mere formality, and those who held parts
 of the estates on pledge or lease had stayed where they were
-([the King's order]({{ '/documents/oe1bu14525/40/' | relative_url }})). Registering the
-Prince as owner took years. The government at Kalisz wanted a certified copy of the judgment
+([the King's order]({{ '/documents/oe1bu14525/40/' | relative_url }})). Registering Hohenlohe-Ingelfingen as owner took years. The government at Kalisz wanted a certified copy of the judgment
 confiscating Prusimski's estates, and Poznań could not supply it, the judgment having been
 given at Toruń ([December 1798]({{ '/documents/oe1bu14525/42/' | relative_url }})).
 
 ## II. Exchange
 
-The Prince's first plan was to be rid of the estates. They were scattered, burdened with
+Hohenlohe-Ingelfingen's first plan was to be rid of the estates. They were scattered, burdened with
 debts and hard to manage from Silesia, and he wanted to exchange them with the crown for two
 compact Prussian royal estates, Krotoszyn and Polajewo, and so clear his debts.
 
 Triebenfeld spent the autumn of 1798 in Berlin calling on everyone who could help, namely
 [Cabinet Councillor Beyme]({{ '/documents/oe1bu9454/77/' | relative_url }}), the finance
 minister [Struensee]({{ '/documents/oe1bu9454/79/' | relative_url }}), Count Hoym, and
-Colonel von Köckritz, the King's adjutant-general, who became the Prince's most useful
+Colonel von Köckritz, the King's adjutant-general, who became Hohenlohe-Ingelfingen's most useful
 friend at court. The report on the exchange had to come from the minister for South
 Prussia, von Voss, and it was slow in coming.
 
-Voss reported that the state would lose 17,400 Reichsthaler a year, on a valuation by a war councillor named Nöldichen. On 4 December 1798 [the King refused]({{ '/documents/oe1bu9454/85/' | relative_url }}), and the Prince protested that Nöldichen had [never inspected the properties]({{ '/documents/oe1bu9454/87/' | relative_url }}). On 1 January 1799 Köckritz sent word that the business [could be counted as good as concluded]({{ '/documents/oe1bu9454/96/' | relative_url }}). It was not, and the Prince went on [petitioning against the refusal]({{ '/documents/oe1bu9454/101/' | relative_url }}).
+Voss reported that the state would lose 17,400 Reichsthaler a year, on a valuation by a war councillor named Nöldichen. On 4 December 1798 [the King refused]({{ '/documents/oe1bu9454/85/' | relative_url }}), and Hohenlohe-Ingelfingen protested that Nöldichen had [never inspected the properties]({{ '/documents/oe1bu9454/87/' | relative_url }}). On 1 January 1799 Köckritz sent word that the business [could be counted as good as concluded]({{ '/documents/oe1bu9454/96/' | relative_url }}). It was not, and Hohenlohe-Ingelfingen went on [petitioning against the refusal]({{ '/documents/oe1bu9454/101/' | relative_url }}).
 
 > The honest Cabinet Councillor Beyme let me read the papers in the Cabinet itself.
 > <cite>[Letter 96]({{ '/documents/oe1bu9454/96/' | relative_url }})</cite>
 {: .pull}
 
-From then on the Prince kept estates he could not afford, and turned from trying to
+From then on Hohenlohe-Ingelfingen kept estates he could not afford, and turned from trying to
 exchange them to raising money on them.
 
-The Prince also had to fend off Antoni Prusimski's creditors. Before joining the rising,
+Hohenlohe-Ingelfingen also had to fend off Antoni Prusimski's creditors. Before joining the rising,
 Prusimski had borrowed 12,000 ducats in gold from his neighbour Stanisław Chełmski of Łukom
 on 16 June 1794, giving a written undertaking that Chełmski might enter Trąbczyn and its
 villages if the loan was not repaid by St John's Day 1795
@@ -137,13 +136,13 @@ memorandum of 1815 Triebenfeld recalled the pledge of Trąbczyn to Chełmski as 
 government file's 12,000 ducats, backed by the copy of Prusimski's own bond, is likely the
 right figure, though it is not known why Triebenfeld wrote a different sum.
 
-The Prince's title was challenged too. In November 1796, when Michalina's uncle, Count Caspar von Skarbek, claimed her mother's estates for her, the Grand Chancellor had her placed under guardianship ([the orders]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), and in March 1798 the court of wards at Posen reported that the guardians had sued the Prince for the Kuyavian estates ([its report]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})). Michalina Prusimska, Antoni Prusimski's daughter and still a
+Hohenlohe-Ingelfingen's title was challenged too. In November 1796, when Michalina's uncle, Count Caspar von Skarbek, claimed her mother's estates for her, the Grand Chancellor had her placed under guardianship ([the orders]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), and in March 1798 the court of wards at Posen reported that the guardians had sued Hohenlohe-Ingelfingen for the Kuyavian estates ([its report]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})). Michalina Prusimska, Antoni Prusimski's daughter and still a
 minor, sued him through her guardian before the Government at Poznań, the province's high
 court, for the Brzyce estates, which she claimed as her mother's property
-([the Prince's letter]({{ '/documents/ihagrrep7cnr3709/3/' | relative_url }})). On her
+([Hohenlohe-Ingelfingen's letter]({{ '/documents/ihagrrep7cnr3709/3/' | relative_url }})). On her
 complaint the King called in the files in June 1800 and then ordered the case hurried and a
 settlement tried ([1]({{ '/documents/ihagrrep7cnr3709/1/' | relative_url }}),
-[2]({{ '/documents/ihagrrep7cnr3709/2/' | relative_url }})). In November the Prince asked
+[2]({{ '/documents/ihagrrep7cnr3709/2/' | relative_url }})). In November Hohenlohe-Ingelfingen asked
 the Grand Chancellor, the head of the Prussian judiciary, for other judges, since the
 councillors at Poznań also sat on the board that supervised guardianships, which conducted
 the orphan's suit. The order giving the case to the Government at Warsaw came too late.
@@ -154,11 +153,11 @@ In January 1802 Michalina petitioned the King from Dresden to hasten the appeal
 
 ## III. Division
 
-The Prince's answer to his debts was to sell what would sell and to let the rest in
+Hohenlohe-Ingelfingen's answer to his debts was to sell what would sell and to let the rest in
 hereditary lease. Under such a lease the settler paid a sum to enter, then a fixed
 rent every year, and held the land as heritable property.
 
-The outlying estates went first. In October 1798 Glenck agreed to sell the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of which 8,333 were to go to Ignatz von Radzinski, who had lent money on the farm and held it as security, subject to the Prince's ratification ([the contract]({{ '/documents/oe1bu14526/24/' | relative_url }})). Lucke and two partners gave up their plan of parcelling the farm out in July 1799, and it was still the Prince's in 1806 ([their renunciation]({{ '/documents/oe1bu14526/25/' | relative_url }})). Kamionna and Kolno were sold
+The outlying estates went first. In October 1798 Glenck agreed to sell the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of which 8,333 were to go to Ignatz von Radzinski, who had lent money on the farm and held it as security, subject to Hohenlohe-Ingelfingen's ratification ([the contract]({{ '/documents/oe1bu14526/24/' | relative_url }})). Lucke and two partners gave up their plan of parcelling the farm out in July 1799, and it was still Hohenlohe-Ingelfingen's in 1806 ([their renunciation]({{ '/documents/oe1bu14526/25/' | relative_url }})). Kamionna and Kolno were sold
 in 1804 to George Conrad Leixner, an official of the bank at Frankfurt an der Oder, for
 142,000 Rthl ([the sale]({{ '/documents/oe1bu14526/5/' | relative_url }});
 [Triebenfeld's letter]({{ '/documents/oe1bu9454/136/' | relative_url }})). In July 1804 the whole
@@ -222,12 +221,12 @@ Trąbczyn and Zagórów at
 hereditary rents from the newly divided land at nearly three times the dues from the old
 manorial tenants; sixteen new villages and five hundred families were promised to the King.
 
-The debts grew faster than the rents. Countess Schlabrendorff, one of the Prince's creditors,
+The debts grew faster than the rents. Countess Schlabrendorff, one of Hohenlohe-Ingelfingen's creditors,
 [would not wait past Christmas]({{ '/documents/oe1bu9454/118b/' | relative_url }}) for
 the 50,000 Reichsthaler he owed her. In January 1805, through Köckritz, the Invalids' Fund, the Prussian
 military pension fund, agreed to advance
 [150,000 Reichsthaler]({{ '/documents/oe1bu9454/158/' | relative_url }}), 50,000 of it at once
-against a mortgage and Triebenfeld's own signature. The Prince had given Triebenfeld a bond
+against a mortgage and Triebenfeld's own signature. Hohenlohe-Ingelfingen had given Triebenfeld a bond
 for 250,000 Reichsthaler, registered on Zagórów, which Triebenfeld could pledge to lenders
 piece by piece ([the register]({{ '/documents/oe1bu14525/21/' | relative_url }})). At Berlin
 on 28 January 1805 he pledged the first 50,000 of it to the Invalids' Fund
@@ -239,7 +238,7 @@ registered on the town
 > <cite>[Letter 158]({{ '/documents/oe1bu9454/158/' | relative_url }})</cite>
 {: .pull}
 
-In April 1804 Triebenfeld sent the Prince a draft letter for approval, and asked that
+In April 1804 Triebenfeld sent Hohenlohe-Ingelfingen a draft letter for approval, and asked that
 someone else make the fair copies:
 
 > I am as though crushed, and, since my good wife is being laid to rest today, I have
@@ -266,7 +265,7 @@ at Jena and surrendered at Prenzlau at the end of the month, and held no further
 
 Triebenfeld never names the battle. At the end of October 1806 he wrote from Wrocław
 [in relief]({{ '/documents/oe1bu9454/26/' | relative_url }}) that he had learned through a
-secretary that the Prince was alive, after rumours, presumably of Jena and Prenzlau, had made
+secretary that Hohenlohe-Ingelfingen was alive, after rumours, presumably of Jena and Prenzlau, had made
 things sound worse.
 
 > My joy was now greater than my grief had been before, and I thank God only that you live.
@@ -282,7 +281,7 @@ Michalina Dąbska, followed it to Dresden, where Napoleon was then dictating the
 a decree of Napoleon that had given Józef Wybicki, a member of the commission, his confiscated
 estates back. On 21 July 1807 the commission
 [extended that decree to her]({{ '/documents/agad1174016/2/' | relative_url }}). The estates were to return
-to their true owners. On 5 October 1807 Hawich, an official of the Prince's estates, reported from Pyzdry that
+to their true owners. On 5 October 1807 Hawich, an official of Hohenlohe-Ingelfingen's estates, reported from Pyzdry that
 the Trąbczyn estates had been
 [taken over by an appellate judge from Kalisz]({{ '/documents/oe1bu9454/28/' | relative_url }})
 and handed to the heirs of the former owner, and two weeks later Triebenfeld wrote that
@@ -303,7 +302,7 @@ objection was always that she had taken possession
 Her own tenure of the estates, and the thirty years' dispute over the debts left on them, belong to
 the next era, [The Miączyńska restitution]({{ '/eras/restitution/' | relative_url }}).
 
-Even so, on 28 January 1808, three months after the estates were taken, the Prince's estate
+Even so, on 28 January 1808, three months after the estates were taken, Hohenlohe-Ingelfingen's estate
 court was still issuing settlers their papers;
 [at Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}), under the seal of the "Hohenlohesches Patrimonial Gericht amt Zagorow", it confirmed Blazy Kukulski in a *Hufe* at Osiny, and [at Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}), in Polish, as *Sąd Patrimonialny Maiętnosći Zagurowskiey*, Hawich confirmed a man named Gottlieb Sarre in a *Hufe* and a half
 of cleared forest.
@@ -323,18 +322,17 @@ worth 800 Reichsthaler, and had bailiffs in his house.
 > <cite>[Letter 57]({{ '/documents/oe1bu9454/57/' | relative_url }})</cite>
 {: .pull}
 
-On 7 March 1809, at Konotop, he gave Hawich thirteen powers of attorney to act for the
-Prince in the Duchy of Warsaw, namely to sue to have Michalina Dąbska removed from Trąbczyn; to have
-the court's management of the estates left to the Prince, imposed for unpaid interest,
+On 7 March 1809, at Konotop, he gave Hawich thirteen powers of attorney to act for Hohenlohe-Ingelfingen in the Duchy of Warsaw, namely to sue to have Michalina Dąbska removed from Trąbczyn; to have
+the court's management of the estates left to Hohenlohe-Ingelfingen, imposed for unpaid interest,
 lifted, the King of
 Saxony having granted debtors three years' grace; to remove Honrichs, an estate official who had had himself
-appointed its administrator and had sold land without authority; to sue two of the Prince's creditors,
+appointed its administrator and had sold land without authority; to sue two of Hohenlohe-Ingelfingen's creditors,
 Oppenheimer and Wolff, over 72,000 Reichsthaler; to collect the arrears; and to appear for
 Hohenlohe-Ingelfingen at the Diet in Warsaw, where every landowner now had to appear in
 person or lose his estates
 ([the powers of attorney]({{ '/documents/oe1bu9454/48/' | relative_url }}),
 [a second copy]({{ '/documents/oe1bu9454/302/' | relative_url }})).
-The Prince also sued for the estates themselves; the tribunal at Kalisz, the Duchy's court
+Hohenlohe-Ingelfingen also sued for the estates themselves; the tribunal at Kalisz, the Duchy's court
 for the department, declared that it had no authority to set aside the commission's order
 ([Triebenfeld's petition of 1815]({{ '/documents/iiihamdaiiinr12765/2/' | relative_url }})).
 
@@ -369,7 +367,7 @@ Congress of Vienna.
 
 He [reached Vienna in October 1814]({{ '/documents/oe1bu9454/242/' | relative_url }}), after
 three days on the road, lodged at the Golden Duck in the Schulerstraße, and found prices far
-beyond his means. Asking the Prince for another 300 Reichsthaler in gold, he
+beyond his means. Asking Hohenlohe-Ingelfingen for another 300 Reichsthaler in gold, he
 [listed his expenses]({{ '/documents/oe1bu9454/243/' | relative_url }}) line by line, namely the
 room, the coffee, the one glass of wine he took for the sake of appearances, the servant and
 the carriage.
@@ -403,7 +401,7 @@ that Napoleon stood
 [almost at the Rhine with 200,000 men]({{ '/documents/oe1bu9454/286/' | relative_url }}).
 
 In Berlin, Hardenberg asked Zerboni di Sposetti, the senior Prussian official at Poznań, for
-a report. Zerboni went against the claim on 2 November 1815. The Prince's figures were wrong, he
+a report. Zerboni went against the claim on 2 November 1815. Hohenlohe-Ingelfingen's figures were wrong, he
 had let Trąbczyn decline and loaded it with debt, and Prussia could do no more than ask the
 Russian government to decide
 ([his report]({{ '/documents/iiihamdaiiinr12765/10/' | relative_url }})). In April 1816 the
@@ -420,15 +418,15 @@ of which neither capital nor interest had been paid
 the ministry thought that any compensation from Russia should go to the creditors registered
 on the estates.
 
-By 1815 the Prince's letters to Triebenfeld had turned cold, and Triebenfeld wrote that in three of them [a very cold tone prevailed]({{ '/documents/oe1bu9454/273/' | relative_url }}), and he answered the latest point by point, defending his conduct and saying that he had nothing to live on.
+By 1815 Hohenlohe-Ingelfingen's letters to Triebenfeld had turned cold, and Triebenfeld wrote that in three of them [a very cold tone prevailed]({{ '/documents/oe1bu9454/273/' | relative_url }}), and he answered the latest point by point, defending his conduct and saying that he had nothing to live on.
 
 > Your word was sacred to me; upon this foundation I raised the building.
 > <cite>[Letter 273]({{ '/documents/oe1bu9454/273/' | relative_url }})</cite>
 {: .pull}
 
-In March 1815 Triebenfeld's daughter Charlotte wrote to the Prince from Wrocław for the
+In March 1815 Triebenfeld's daughter Charlotte wrote to Hohenlohe-Ingelfingen from Wrocław for the
 third time, unanswered; she did not know where her father was and could reach him only
-through the Prince:
+through Hohenlohe-Ingelfingen:
 
 > My misery has now passed all bounds, the more so since I must now also give up the
 > hope of making my situation known to my father by a spoken account of it.
@@ -436,16 +434,16 @@ through the Prince:
 
 In December 1815, back at Blizanów and recovering from an illness, Triebenfeld wrote that a
 daughter had died four days after giving birth, and that Barbe, a friend in Vienna who had
-lent him money there, had also died. He wrote, he said, so that the Prince might
+lent him money there, had also died. He wrote, he said, so that Hohenlohe-Ingelfingen might
 know [that he was still alive and where he was]({{ '/documents/oe1bu9454/297/' | relative_url }}).
 He wrote for the last time on 31 January 1816, and by April he was dead.
 
-The Prince's creditors registered
+Hohenlohe-Ingelfingen's creditors registered
 [142 claims]({{ '/documents/oe1bu9454/303/' | relative_url }}) against him, from the saddler Gleisberger
 at Potsdam and the gardener Nickel to bankers and noble heirs, in all 1,414,377
 Reichsthaler in silver and 17,874 in gold. The largest private creditor was a *Frau Charlotte
 von Triebenfeld*, owed 112,000 Reichsthaler, the sum of an advance Triebenfeld had often
-mentioned to the Prince; whether it is the same money, and whether she is his daughter, is
+mentioned to Hohenlohe-Ingelfingen; whether it is the same money, and whether she is his daughter, is
 not known.
 
 ## VIII. Heirs
@@ -458,7 +456,7 @@ in 1816 and that the Emperor could not act on the recommendation
 step and passed the matter to its Minister of the Interior
 ([May 1820]({{ '/documents/iiihamdaiiinr12765/23/' | relative_url }})).
 
-The debts the Prince had raised on Trąbczyn outlasted him. Countess Miączyńska asked Prussia
+The debts Hohenlohe-Ingelfingen had raised on Trąbczyn outlasted him. Countess Miączyńska asked Prussia
 in 1819 to pay them off, 156,000 Reichsthaler by her count, and was refused
 ([her claim]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }}),
 [the refusal]({{ '/documents/iiihamdaiiinr12366/2/' | relative_url }})). The Polish courts then
@@ -477,14 +475,14 @@ of Trąbczyn sued its owner, Count Włodzimierz Miączyński, over their rights 
 October 1860 he answered with a counterclaim against 97 of them, asking the Civil Tribunal at
 Kalisz to hold that the contract Hohenlohe-Ingelfingen had made with fourteen colonists on 18
 May 1805, which had sold them forest and marsh and given them free pasture and wood in his
-forest, did not bind him, because what the Prince had undertaken had fallen with his title in 1807
+forest, did not bind him, because what Hohenlohe-Ingelfingen had undertaken had fallen with his title in 1807
 ([the summons]({{ '/documents/app539680783/1/' | relative_url }})). How the court decided is
 not known.
 
 ## People
 
 On Hohenlohe-Ingelfingen's side, Glenck manages the estates at first and later appears, in
-Triebenfeld's account, as an obstacle. Hahn, the Prince's agent in Wrocław, writes when the Prince does not. Amelang is the agent in Berlin. Honrichs and Hawich are two
+Triebenfeld's account, as an obstacle. Hahn, Hohenlohe-Ingelfingen's agent in Wrocław, writes when Hohenlohe-Ingelfingen does not. Amelang is the agent in Berlin. Honrichs and Hawich are two
 different men, easily confused, both officials of the estates, and each accused the other of
 fraud.
 

@@ -7948,3 +7948,31 @@ zagorow.pl English is a source translation shown beside its original.
   `bibliography.py`, `search_indexes.py` and Jekyll before `check_rules.py`. `build_site_data.py`
   alone does not regenerate `dataset/literature/index.json` or the literature pages, and the
   rule check may pass against stale generated data.
+
+## German mirror alignment held off (2026-12-30)
+
+- The editor, 2026-12-30: "Hold off on updating the German pages. Make this a separate to-do." The
+  German mirror pages of the site (the seven era pages in site/de/epochen/, site/de/ueber.md and
+  site/de/rechte.md, the German era intros and blurbs in reference/eras.yml, and the German home
+  paragraphs in site/_data/i18n.yml) are therefore not to be aligned as part of the lessons review.
+  The rewritten German drafts made during that wave were withdrawn (restored to HEAD) and the work is
+  tracked as to-do t1029-german-site-mirrors. Do not update the German mirror pages without the word.
+
+## Hohenlohe-Ingelfingen naming pass (2026-12-30, t1027 wave 12)
+
+- Reader-facing English now introduces the person in full ("Prince Friedrich Ludwig of
+  Hohenlohe-Ingelfingen") at the first mention in a unit and calls him
+  "Hohenlohe-Ingelfingen" after; the variants "the Prince", "Prince Hohenlohe-Ingelfingen",
+  "the Prince of Hohenlohe(-Ingelfingen)" and "Friedrich Ludwig, Prince of
+  Hohenlohe-Ingelfingen" were replaced. Check every "the Prince" before changing it: in
+  III. HA MdA III Nr. 12367 summary 007 it is Prince Lubecki, and other princes
+  (Hohenlohe-Neuenstein, Hohenlohe-Kirchberg, Hohenlohe-Bartenstein) and the era name "The
+  Hohenlohe-Ingelfingen years" are not the person.
+- YAML folded block scalars can wrap "Hohenlohe-" at a line end, leaving "Prince
+  Hohenlohe- Ingelfingen" when folded. A regex for the unbroken name misses it: match the
+  hyphen with whitespace and scan parsed values for "Hohenlohe- Ingelfingen".
+- "the Hohenlohe-Ingelfingen estates" uses the name adjectivally; expanding the first
+  mention there gives "the Prince Friedrich Ludwig ... estates". Write "the estates of
+  Prince Friedrich Ludwig of Hohenlohe-Ingelfingen".
+- Run the transform on the body only, not YAML front matter or titles (the era page title
+  "The Hohenlohe-Ingelfingen years" is not a person mention).

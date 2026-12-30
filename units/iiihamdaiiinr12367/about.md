@@ -2,7 +2,7 @@ The Polish courts struck out the mortgage of 30,000 Reichsthaler that Weigel, a 
 
 ### Historical background
 
-Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746-1818), a Prussian general, received the Trąbczyn estates in 1796, after Prussia had confiscated them from the Starost Antoni Prusimski. He borrowed 30,000 Reichsthaler on them from Grotowski, and the mortgage passed to Weigel. In 1807 the estates were returned to Prusimski's daughter, Michalina Miączyńska. Between 1819 and 1826 the Polish courts held that the return had cancelled the debts raised in the meantime, and ordered Weigel's mortgage struck out of the register. Prussia protested at St Petersburg in 1827. <!-- context -->
+Hohenlohe-Ingelfingen (1746-1818), a Prussian general, received the Trąbczyn estates in 1796, after Prussia had confiscated them from the Starost Antoni Prusimski. He borrowed 30,000 Reichsthaler on them from Grotowski, and the mortgage passed to Weigel. In 1807 the estates were returned to Prusimski's daughter, Michalina Miączyńska. Between 1819 and 1826 the Polish courts held that the return had cancelled the debts raised in the meantime, and ordered Weigel's mortgage struck out of the register. Prussia protested at St Petersburg in 1827. <!-- context -->
 
 Trąbczyn lay in the Kingdom of Poland, of which the Russian Emperor was king. His brother, Grand Duke Constantine, resided at Warsaw, and Baron Mohrenheim directed the Grand Duke's diplomatic chancellery. Prussia was represented at Warsaw by a consul general, Schmidt. On 29 November 1830 a rising against Russian rule began at Warsaw. It was put down in September 1831, and a provisional government under Engel administered the Kingdom until March 1832. <!-- context -->
 
@@ -18,4 +18,4 @@ This volume does not show how the claim ended. The third volume records that the
 
 ### Related holdings
 
-The first volume of the same file, 1818 to 1827, with Miączyńska's claim against Prussia and the judgments against the creditors ([[unit:iiihamdaiiinr12366]]). The claim of Hohenlohe-Ingelfingen and his heirs to be compensated for the same estates, 1814 to 1820, kept by the same ministry ([[unit:iiihamdaiiinr12765]]). The grant of 1796 ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). The letters of the Prince's agent Triebenfeld ([[unit:oe1bu9454]]), which follow the loans from Grotowski and Weigel. <!-- context -->
+The first volume of the same file, 1818 to 1827, with Miączyńska's claim against Prussia and the judgments against the creditors ([[unit:iiihamdaiiinr12366]]). The claim of Hohenlohe-Ingelfingen and his heirs to be compensated for the same estates, 1814 to 1820, kept by the same ministry ([[unit:iiihamdaiiinr12765]]). The grant of 1796 ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). The letters of Hohenlohe-Ingelfingen's agent Triebenfeld ([[unit:oe1bu9454]]), which follow the loans from Grotowski and Weigel. <!-- context -->

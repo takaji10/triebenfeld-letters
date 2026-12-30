@@ -128,7 +128,7 @@ In 1766 Ignacy sold his share of the family estates of Łukomia, Łomów, Mielno
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki (1900) names Franciszek, who left no issue, and Józef as the sons of Andrzej Ścibor Chełmski, who held Łukomia alone in 1703, he knows of them from a judgment of the Crown Tribunal of 1748 in the suit over Łukomia. In the land court's decree of 1728 the brothers Franciszek and Józef Ścibor Chełmski, heirs of Łukom and Łomowo, sued Krzysztof Prusimski of Trąbczyn, his son Antoni and their people, Józef acting in his own and his brother's name.</p>
+<p>Boniecki (1900) gives Franciszek (who left no issue) and Józef as the sons of Andrzej Ścibor Chełmski, who held Łukomia alone in 1703; he knows of them from a judgment of the Crown Tribunal of 1748 in the suit over Łukomia. In the land court's decree of 1728 the brothers Franciszek and Józef Ścibor Chełmski, heirs of Łukom and Łomowo, sued Krzysztof Prusimski of Trąbczyn, his son Antoni and their servants and subjects over burnt shingles, seized oxen and an armed raid for hay, Józef acting in his own and his brother's name.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app536040/1/' | relative_url }}">53/6/0/-/40, document 1 (26 January 1728)</a></p>
 </aside>{% raw %}
 </section>
@@ -150,7 +150,7 @@ Józef had a daughter Katarzyna and sons, Heliodor and Stanisław, as an agreeme
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki (1900) gives Józef Chełmski's sons as Heliodor and Stanisław, and calls Heliodor parish priest of Jaksice in 1757 and canon of Poznań in 1765. The boundary decree of 1775 (Konin Gr.145) records the citations served on "the Reverend Heliodor, Canon of Chełmno, and Stanisław, brothers by birth of the Chełmski family, heirs of the estates of Łukomia". In 1775 Heliodor was a canon of Chełmno, as the decree has it. The posts Boniecki gives Heliodor are of earlier years, so his account and the decree do not contradict each other.</p>
+<p>Boniecki (1900) gives Józef Chełmski's sons as Heliodor and Stanisław, and calls Heliodor parish priest of Jaksice in 1757 and canon of Poznań in 1765. The boundary decree of 1775 (Konin Gr.145) records the citations (the court's summonses) served on "the Reverend Heliodor, Canon of Chełmno, and Stanisław, brothers by birth of the Chełmski family, heirs of the estates of Łukomia". In 1775 Heliodor was a canon of Chełmno, as the decree has it. The posts Boniecki gives Heliodor are of earlier years, so his account and the decree do not contradict each other.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app53170koningr145/1/' | relative_url }}">53/17/0/-/Konin Gr.145, document 1 (23 September 1776)</a></p>
 </aside>{% raw %}
 </section>

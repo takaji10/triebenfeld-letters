@@ -13,7 +13,7 @@ In 1807 Michalina Prusimska had her father's estates back, but they came back wi
 
 ### Historical background
 
-Antoni Prusimski's property had been confiscated after the rising of 1794 and given away in 1796, Trąbczyn, Kolno and Kamionna among it to Prince Hohenlohe, Pawłów to General von Sanitz. The new state that Napoleon set up in 1807 returned it to his daughter, and the Congress of Vienna of 1815 confirmed the property as it then stood. Prussia meanwhile had the Grand Duchy of Poznań back, with a president at Poznań. <!-- context -->
+Antoni Prusimski's property had been confiscated after the rising of 1794 and given away in 1796, Trąbczyn, Kolno and Kamionna among it to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, Pawłów to General von Sanitz. The new state that Napoleon set up in 1807 returned it to his daughter, and the Congress of Vienna of 1815 confirmed the property as it then stood. Prussia meanwhile had the Grand Duchy of Poznań back, with a president at Poznań. <!-- context -->
 
 ### Contents
 
@@ -23,7 +23,7 @@ Antoni Prusimski's property had been confiscated after the rising of 1794 and gi
 
 **Refusal and appeal.** Hardenberg first put her off <span class="cite">[<a href="{{ '/documents/iharep74nr4680/4/' | relative_url }}">4</a>]</span> and then refused, sending her Kircheisen's opinion <span class="cite">[<a href="{{ '/documents/iharep74nr4680/8/' | relative_url }}">8</a>]</span>. She thanked him before she had it <span class="cite">[<a href="{{ '/documents/iharep74nr4680/9/' | relative_url }}">9</a>]</span>, then wrote to the King <span class="cite">[<a href="{{ '/documents/iharep74nr4680/10/' | relative_url }}">10</a>]</span> and again to Hardenberg, saying that the events held against her father had happened in her childhood and that others had been compensated <span class="cite">[<a href="{{ '/documents/iharep74nr4680/11/' | relative_url }}">11</a>]</span>. Princess Luise Radziwill took up her cause and enclosed Michalina's own letter to her <span class="cite">[<a href="{{ '/documents/iharep74nr4680/12/' | relative_url }}">12</a>]</span>.
 
-**The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners <span class="cite">[<a href="{{ '/documents/iharep74nr4680/13/' | relative_url }}">13</a>]</span>. He told the Princess that the King had refused <span class="cite">[<a href="{{ '/documents/iharep74nr4680/14/' | relative_url }}">14</a>]</span>, and she acknowledged it <span class="cite">[<a href="{{ '/documents/iharep74nr4680/15/' | relative_url }}">15</a>]</span>.
+**The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners <span class="cite">[<a href="{{ '/documents/iharep74nr4680/13/' | relative_url }}">13</a>]</span>. He told Prince Friedrich Ludwig of Hohenlohe-Ingelfingenss that the King had refused <span class="cite">[<a href="{{ '/documents/iharep74nr4680/14/' | relative_url }}">14</a>]</span>, and she acknowledged it <span class="cite">[<a href="{{ '/documents/iharep74nr4680/15/' | relative_url }}">15</a>]</span>.
 
 ### Her account
 

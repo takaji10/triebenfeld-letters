@@ -89,12 +89,42 @@ groups:
       all 40 literature links again with three independent readers; applied many verified fixes (names,
       currency, terms, glosses, which source says what, the broken sentence and wrong attribution), findings
       in scratch/lessons_audit/wave10_*.md. Repaired wave 9 damage to non-prose fields (the Materialien
-      page-mark regex, two URLs, one source title). Remaining: the German mirror alignment of the era
-      and top-level pages and reference/eras.yml intros, the long tail of stylistic suggestions in the
-      two Słowiński summaries and links, the mass Hohenlohe naming variants, t954 (Oe 1 Bü 14526) and
-      t997.'
+      page-mark regex, two URLs, one source title). Remaining: t954 (Oe 1 Bü 14526), t997, and the editor/source
+      questions recorded at the end of the wave 12 reports (the Slowinski 2023 photograph count, the Wehrmacht
+      uniform sentence, the 1718 attribution, Wallensen; the Slowinski & Polom annex note ''Andrzej i
+      Paweł'', Gulke''s first name, Erdmann dates, Luśnie Olędry; the link facts on 207,000 vs 25,000
+      Friedrichsd''or, the 1728 summons names, Paweł Prusimski''s king, Beerenbusch, the Trąmpczyńskie
+      Olędry, and the 1768 boundary rule). The German mirror alignment of the site pages was held off
+      at the editor''s word (2026-12-30) and is t1029. Wave 12 (2026-12-30), the long tail of the Slowinski
+      summaries and literature links, and the Hohenlohe naming variants: 66 verified fixes to the Slowinski
+      2023 summary_en and 68 to Slowinski & Polom 2024 summary_en (currency, glosses, first mentions,
+      names, colon clauses, garbled sentences and factual flags), and the remaining link sentences fixed;
+      all reader-facing English now calls Hohenlohe-Ingelfingen "Prince Friedrich Ludwig of Hohenlohe-Ingelfingen"
+      at first mention and "Hohenlohe-Ingelfingen" after, across summaries, bios, genealogy, holdings
+      About pages, era pages, home text, era intros and reference prose (the other Hohenlohe princes and
+      the era name were left); findings and reports in scratch/lessons_audit/wave10_* and wave12_*.'
     editor_note: ''
     h: 022a4124
+  - id: t1029-german-site-mirrors
+    title: Align the German mirror pages of the site with the English
+    kind: claude
+    text: 'The German mirror pages of the site are older than the English sources: the seven era pages
+      (site/de/epochen/*.md), the About and Rights pages (site/de/ueber.md, site/de/rechte.md), the German
+      era intros and blurbs in reference/eras.yml (intro_de, blurb_de), and the German home-page paragraphs
+      in site/_data/i18n.yml (home_p2, home_p3). They carry old facts (for example the end date 1834 and
+      the old inheritance claim on the home page), old wording and long descriptive headings, and they
+      differ from the English in their links. The editor said on 2026-12-30 to hold off on updating them
+      and make this a separate to-do. When the word is given, rewrite each German page from the current
+      English page, sentence for sentence, with the same section structure and links (German links to
+      the German pages), no additions or omissions; check every figure against the English and use German
+      typography (spaced en dashes).'
+    points: []
+    options: []
+    links: []
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 7f834a59
 - name: The editor's place photographs (2026-12-28)
   items:
   - id: t1021-place-photographs-tracking
@@ -715,6 +745,6 @@ counts:
   question: 0
   decision: 4
   task: 3
-  claude: 15
+  claude: 16
   waiting: 8
-total: 30
+total: 31
