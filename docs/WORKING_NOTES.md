@@ -7843,3 +7843,8 @@ item `t1027-lessons-review-manual-sweep`.
   now read "Prince … of Hohenlohe". The remaining `zu Hohenlohe` hits are German prose. The
   summaries were rewritten by `english_forms.py --apply`, the literature pages and search indexes
   rebuilt, and the site rebuilt.
+- **R04, the forbidden-render gate (2026-12-30).** `check_rules.py` now scans English translations,
+  English summaries and English reader-facing prose and record fields against the unconditional
+  `forbidden_renders` of `reference/translation_glossary.yml`. Conditional rules (`when:` without an
+  `english:` overlay) still belong to `check_translations.py`; German pages are excluded. The check
+  passes now and runs in `--fast`, `--ci` and the full check.

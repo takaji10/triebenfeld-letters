@@ -23,8 +23,11 @@ What is checked here:
        pages once it holds text.
   R03  the built site carries no TODO/FIXME/PLACEHOLDER, unrendered Liquid,
        Windows drive path or file:// address.
+  R04  published English (translations, summaries, reader-facing prose) has no
+       unconditional forbidden render from reference/translation_glossary.yml.
 """
 import argparse
+import glob
 import io
 import os
 import re
@@ -262,6 +265,108 @@ def check_site_clean():
     return n, problems
 
 
+def _flatten_en(value, out):
+    """Yield English strings from nested YAML: keys ending _en, bio, heading."""
+    if isinstance(value, dict):
+        for k, v in value.items():
+            if isinstance(v, str) and (str(k).endswith('_en') or k in ('bio', 'heading')):
+                out.append(v)
+            elif isinstance(v, (dict, list)):
+                _flatten_en(v, out)
+    elif isinstance(value, list):
+        for v in value:
+            _flatten_en(v, out)
+
+
+def check_forbidden_english():
+    """R04: no unconditional forbidden render in published English text.
+
+    Scans the English translations and summaries, the English reader-facing
+    prose and the English fields of the source records. Conditional rules
+    (`when:` without an `english:` overlay) need the source page and are left
+    to check_translations; the German pages are not English and are not scanned.
+    """
+    try:
+        g = load_yaml(os.path.join(ROOT, 'reference', 'translation_glossary.yml'))
+    except Exception as e:
+        return 0, [f'reference/translation_glossary.yml: {e}']
+    pats = []
+    for e in g.get('forbidden_renders') or []:
+        if isinstance(e, str):
+            e = {'render': e}
+        render = e.get('render') or ''
+        if not render:
+            continue
+        when = e.get('when')
+        eng = e.get('english')
+        if when and not eng:
+            continue
+        rx = re.compile(eng if eng else r'\b' + re.escape(render) + r'\w*', re.I)
+        pats.append((render, rx))
+    hits = []
+    checked = 0
+
+    def scan(where, text):
+        nonlocal checked
+        if not isinstance(text, str):
+            return
+        checked += 1
+        for label, rx in pats:
+            m = rx.search(text)
+            if m:
+                lo = max(0, m.start() - 50)
+                hi = min(len(text), m.end() + 50)
+                hits.append(f'{where}: {label!r}: …{text[lo:hi]}…')
+
+    tdir = os.path.join(ROOT, 'site', '_data', 'translations')
+    if os.path.isdir(tdir):
+        for fn in sorted(os.listdir(tdir)):
+            if fn.endswith('.yml'):
+                try:
+                    d = load_yaml(os.path.join(tdir, fn)) or {}
+                except Exception as e:
+                    hits.append(f'site/_data/translations/{fn}: {e}')
+                    continue
+                for s in d.get('segments') or []:
+                    scan(f'translations/{fn}:p{s.get("page")}', s.get('en'))
+    sp = os.path.join(ROOT, 'site', '_data', 'summaries.yml')
+    if os.path.isfile(sp):
+        try:
+            d = load_yaml(sp) or {}
+            for k, v in d.items():
+                if isinstance(v, str):
+                    scan(f'summaries.yml:{k}', v)
+        except Exception as e:
+            hits.append(f'site/_data/summaries.yml: {e}')
+    for pat in ('units/*/about.md', 'site/*.md', 'site/eras/*.md'):
+        for path in sorted(glob.glob(os.path.join(ROOT, pat))):
+            try:
+                scan(os.path.relpath(path, ROOT).replace('\\', '/'),
+                     io.open(path, encoding='utf-8').read())
+            except OSError:
+                pass
+    for pat in ('literature/*/work.yml', 'newspapers/*/item.yml',
+                'places/*/place.yml'):
+        for path in sorted(glob.glob(os.path.join(ROOT, pat))):
+            try:
+                texts = []
+                _flatten_en(load_yaml(path) or {}, texts)
+                for t in texts:
+                    scan(os.path.relpath(path, ROOT).replace('\\', '/'), t)
+            except Exception as e:
+                hits.append(f'{os.path.relpath(path, ROOT)}: {e}')
+    for rel in ('reference/eras.yml', 'reference/people_bios.yml',
+                'reference/genealogy.yml'):
+        try:
+            texts = []
+            _flatten_en(load_yaml(os.path.join(ROOT, rel)) or {}, texts)
+            for t in texts:
+                scan(rel, t)
+        except Exception as e:
+            hits.append(f'{rel}: {e}')
+    return checked, hits
+
+
 def run_gates(gates):
     failures = []
     for script, args in gates:
@@ -327,7 +432,8 @@ def main():
     for rid, fn, label in (
             ('R01', check_yml_unique, 'authored YAML parses, no duplicate keys'),
             ('R02', check_units, 'holding metadata complete and valid'),
-            ('R03', check_site_clean, 'built site has no placeholders or private paths')):
+            ('R03', check_site_clean, 'built site has no placeholders or private paths'),
+            ('R04', check_forbidden_english, 'published English has no forbidden render')):
         try:
             n, problems = fn()
         except Exception as e:

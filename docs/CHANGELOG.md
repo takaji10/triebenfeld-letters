@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-30: R04 added: forbidden renders are a content gate
+
+`pipeline/check_rules.py` R04 scans published English (translations, English summaries, English reader-facing prose and English fields of source records) against the unconditional `forbidden_renders` in `reference/translation_glossary.yml`. Conditional rules stay with `check_translations.py`; German pages are not scanned. It passes now and runs in every check mode. `docs/RULESET.md` A08 records it. Lessons in `docs/WORKING_NOTES.md`.
+
 ## 2026-12-30: Forbidden renders in frozen summaries and prose corrected
 
 The forbidden-render scan (`reference/translation_glossary.yml`, `forbidden_renders`) found "engrossed" in the English summaries of `app539680801-003` and `ihagrrep7cnr3132-003`, "had it engrossed" in the latter, "the engrossment" in `oe1bu14526-022`, and "engrossed" in `units/app5371057/about.md`; three rules in `reference/english_forms.yml` now replace them with "made out by", "had the fair copy made" and "the official copy", and the about page was edited. `reference/people_bios.yml` (`zakrzewski`) now says "municipal court" for "castle court". The English literature summaries for `ostensacken2001` and `slowinskipolom2024` now say "Prince … of Hohenlohe" for "Fürst zu Hohenlohe"/"prince zu Hohenlohe". Literature pages, search indexes and the site were rebuilt; `check_rules.py` passes. Lessons in `docs/WORKING_NOTES.md`.
