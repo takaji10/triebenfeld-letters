@@ -10,7 +10,7 @@ On 14 July 1796 Hoym proposed the grants to the King, who approved them by a cab
 
 For Hohenlohe-Ingelfingen Hoym proposed the estates confiscated from Anton von Prusimski, namely Kamionna, Kolno, Trąbczyn, Szetlewek, Nowawies, Łazy, Old and New Laski, Osiny, the Trąbczyn Hauland and Brzyce [[1]]. The six other officers who received estates were von Sanitz, Blücher, von Dolffs, von Pontanus, von Holtzendorff and von Larisch [[1]].
 
-In 1826 the papers were looked out again when von Sanitz claimed compensation for the estates he had lost. The deeds for the six other officers are shown as scans only. <!-- context -->
+In 1826 the papers were looked out again when von Sanitz claimed compensation for the estates he had lost. The deeds for the six other officers are not transcribed. <!-- context -->
 
 ### Related holdings
 

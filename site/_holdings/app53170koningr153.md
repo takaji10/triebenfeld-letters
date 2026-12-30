@@ -15,7 +15,7 @@ In late 1782 the boundary between Trąbczyn and Łukomia was finally marked on t
 
 The commission of 1775 had ended in two decrees, one by the parliament's commissioners, for Antoni Prusimski of Trąbczyn, and one by commissioners whom Stanisław Ścibor Chełmski of Łukomia had brought, for Chełmski (<a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>, <a href="{{ '/sources/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>). A law of 1776 sent causes left in that state to the Crown Tribunal. An attempt to carry it out in May and June 1782 failed, as the Konin register shows from the protests of both sides (<a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>). <!-- context -->
 
-The line had "corner" mounds where the lands of Trąbczyn, Łukom and the abbey of Ląd's village of Drzewce met, "aciales" mounds at the other end, where Trąbczyn and Łukom met Biskupice, and "wall" mounds between the two. <!-- context -->
+The line had "corner" mounds where the lands of Trąbczyn, Łukom and the abbey of Ląd's village of Drzewce met, "axial" mounds at the other end, where Trąbczyn and Łukom met Biskupice, and "wall" mounds between the two. <!-- context -->
 
 ### Contents
 
@@ -31,7 +31,7 @@ The Tribunal now rules that the line stands as drawn. A sworn surveyor, it says,
 
 The Konin register for the same weeks has one-line notes of both acts being brought in, and a report and a protest of 7 December on 221 pines that Chełmski's people cut on the Trąbczyn side of the new line on 28 November, the day the court opened (<a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>). <!-- context -->
 
-**The acts.** Both acts are originals on stamped paper, signed by the officers who made them, and were bound into the court's book instead of being copied into it. <!-- context -->
+**The acts.** Both acts are originals, signed by the officers who made them, and were bound into the court's book instead of being copied into it. <!-- context -->
 
 ### Related holdings
 

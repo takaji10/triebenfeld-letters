@@ -25,7 +25,7 @@ The tax was due at midsummer (St John's) 1789. Part of it went to the treasury; 
 
 Trąbczyn, written "Trąpczyn", paid 80 złoty. The rest of the estate followed, namely the subjects of the parish priest at Trąbczyn, 20 złoty; Łazy, 12 złoty 15 groszy; Osiny, 17 złoty 15 groszy; Nowa Wieś, 12 złoty 15 groszy; and "Olendry Trąbczynskie", the Olęder settlers of Trąbczyn, 35 złoty. Łukom paid 97 złoty 15 groszy to the army, and "Olędry Lusnie", the Olęder settlement in the Lusnia wood, 35 złoty. Szetlewo, held by four owners, paid in four parts, and Szetlewek 55 złoty <span class="cite">[<a href="{{ '/documents/app53640kalisztab21/1/' | relative_url }}">1</a>]</span>.
 
-The sums show the rate of the tax. In the Pyzdry and Kalisz districts every village paid a multiple of 3 złoty 15 groszy, and around Konin a multiple of 2 złoty 15 groszy; only the towns, and two other places, depart from it. <!-- context -->
+The sums show the rate of the tax. In the Pyzdry and Kalisz districts every village paid a multiple of 3 złoty 15 groszy, and around Konin a multiple of 2 złoty 15 groszy. Only the towns depart from these rates, together with two other entries, the village Dobrzyca and the parish priest's subjects at Iwanowice. <!-- context -->
 
 ### Related holdings
 

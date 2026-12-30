@@ -1,4 +1,4 @@
-In 1775 a boundary commission sat on the disputed ground between Trąbczyn and Łukomia to fix the line once and for all. The register of the municipal court at Konin records the notices of its coming, the protests the commissioners, Antoni Prusimski and Stanisław Chełmski made while it sat, and the searches each side made afterwards for a decree that could not be found at Konin. <!-- context -->
+In 1775 a boundary commission sat on the disputed ground between Trąbczyn and Łukomia to fix the line once and for all. The register of the municipal court at Konin records the notices of its coming, the protests of the commissioners, and of Antoni Prusimski and Stanisław Chełmski, made while it sat, and the searches each side made afterwards for a decree that could not be found at Konin. <!-- context -->
 
 ### Historical background
 

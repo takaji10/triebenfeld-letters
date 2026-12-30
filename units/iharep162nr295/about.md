@@ -2,7 +2,7 @@ In January 1805 Peter Friedrich von Triebenfeld, the agent of Prince Friedrich L
 
 ### Historical background
 
-Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746-1818), a Prussian general, owned the lordship of Zagórów in South Prussia, the part of Poland that Prussia had taken in 1793. His agent there was the War and Forest Councillor Peter Friedrich von Triebenfeld. The Prince's debts grew faster than the rents of the estates. In June 1804 he gave Triebenfeld a bond for 250,000 Reichsthaler and had it registered on the Zagórów estates; Triebenfeld could pledge parts of it to lenders. In January 1805 the Invalids' Fund, the pension fund of the Prussian army, administered by a department of the army's Supreme War College, lent 50,000 Reichsthaler on this security. The letters of Triebenfeld show how the loan was arranged and that he was later pursued for its interest, since he had signed for it himself ([[unit:oe1bu9454]]). <!-- context -->
+Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746–1818), a Prussian general, owned the lordship of Zagórów in South Prussia, the part of Poland that Prussia had taken in 1793. His agent there was the War and Forest Councillor Peter Friedrich von Triebenfeld. The Prince's debts grew faster than the rents of the estates. In June 1804 he gave Triebenfeld a bond for 250,000 Reichsthaler and had it registered on the Zagórów estates; Triebenfeld could pledge parts of it to lenders. In January 1805 the Invalids' Fund, the pension fund of the Prussian army, administered by a department of the army's Supreme War College, lent 50,000 Reichsthaler on this security. The letters of Triebenfeld show how the loan was arranged and that he was later pursued for its interest, since he had signed for it himself ([[unit:oe1bu9454]]). <!-- context -->
 
 ### Contents
 
@@ -17,4 +17,4 @@ Whether any money was lent. The mortgage register records the bond of 1 June 180
 
 ### Related holdings
 
-The mortgage register extract for Zagórów, which records the same 250,000 Reichsthaler and the parts of it ceded to other creditors, and the grant of 1797 ([[unit:oe1bu14525]]). Triebenfeld's letters on the Invalids' Fund loan and its consequences for him ([[unit:oe1bu9454]]). The petition of 1805 about the three lessees of Oleśnica named in the certificate ([[unit:ihagrrep7cnr3705]]). The later claims of Lichnowski and other creditors against the estates ([[unit:iiihamdaiiinr12366]]). <!-- context -->
+The mortgage register extract for Zagórów, which records the same 250,000 Reichsthaler and the parts of it ceded to other creditors, and the grant of 1797 ([[unit:oe1bu14525]]). Triebenfeld's letters on the Invalids' Fund loan and its consequences for him ([[unit:oe1bu9454]]). The petition of 1805 about the three lessees of Oleśnica named in the mortgage certificate ([[unit:ihagrrep7cnr3705]]). The later claims of Lichnowski and other creditors against the estates ([[unit:iiihamdaiiinr12366]]). <!-- context -->

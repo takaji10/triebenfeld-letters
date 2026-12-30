@@ -4,7 +4,7 @@ After Prussia took the country around Konin in 1793, its officials set about cou
 
 Prussia formed the province of South Prussia from the Polish lands it took in the partitions of 1793 and 1795. The province was governed from Berlin by a department of the General Directory, the central authority for finance, war and the royal domains, and in the province itself by war and domain chambers at Poznań, Kalisz and Warsaw. The territory of each chamber was divided into districts, each under a district councillor (Landrat); Konin was one of the eleven districts of the Kalisz chamber. The new administration collected returns like this one on the places of the province. <!-- context -->
 
-In 1796 the King gave the confiscated estate of Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746-1818). The survey counts the estate's villages as the Prussian administration found them in the first years of his ownership. <!-- context -->
+In 1796 the King gave the confiscated estate of Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746–1818). The survey counts the estate's villages as the Prussian administration found them in the first years of his ownership. <!-- context -->
 
 ### Contents
 

@@ -6,7 +6,7 @@ Hohenlohe-Ingelfingen owned estates and ironworks in Silesia and, by royal grant
 
 ### Contents
 
-The will placed under entail the houses of Hohenlohe-Ingelfingen in Wrocław and the park at Szczytniki; the estate of Bytków; the lordship of Koszęcin with Boronów, Olszyna, Harbultowitz and Cieszowa; and the South Prussian lordships of Zagórów, Trąbczyn, Pszczew, Wieniec and Bątkowo [[1]]. If the Prince's male line died out, the estates were to be divided among his daughters. Auguste, the third, was to have the South Prussian estates, Adelheid the Silesian ironworks, and Emilie Koszęcin [[1]]. The King confirmed the will with reservations of his own rights [[1]].
+The will placed under entail the houses of Hohenlohe-Ingelfingen in Wrocław and the park at Szczytniki; the estate of Bytków; the lordship of Koszęcin with Boronów, Olszyna, Harbultowitz and Cieszowa; and the South Prussian lordships of Zagórów, Trąbczyn, Pszczew, Wieniec and Bątkowo [[1]]. If the Prince's male line died out, the estates were to be divided among his daughters. Auguste, the third daughter, was to have the South Prussian estates, Adelheid the Silesian ironworks, and Emilie Koszęcin [[1]]. The King confirmed the will with reservations of his own rights [[1]].
 
 ### Related holdings
 

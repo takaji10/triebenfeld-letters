@@ -7887,3 +7887,10 @@ each new holding is a chance to repeat the old habits; scan the about pages when
 starts. Their longer subheadings (for the larger holdings, about twenty distinct) still
 wait for a heading sweep; the standard three (`Historical background`, `Contents`,
 `Related holdings`) are short and stay.
+
+- **A footnote citation covers the sentences since the citation before it in the same paragraph.**
+  check_unit_text.py checks every figure in that stretch against the cited document. Moving an
+  orphaned [[2]] into an earlier sentence (to give it a home) made two figures of the first
+  sentence fail against document 2; the fix is to put [[1]] at the end of the first sentence,
+  then [[2]] at the end of its own sentence (ihagrrep7cnr421, wave 6). The notes cannot catch a
+  misplaced citation by itself: check each citation's sentence and figures.

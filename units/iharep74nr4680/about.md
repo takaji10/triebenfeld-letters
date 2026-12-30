@@ -14,7 +14,7 @@ Antoni Prusimski's property had been confiscated after the rising of 1794 and gi
 
 **The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners [[13]]. He told the Princess that the King had refused [[14]], and she acknowledged it [[15]].
 
-### Her account and the other documents
+### Her account
 
 In her petition of June 1817 Michalina wrote that her father had gone to Italy in 1795 only for her mother's illness, had taken no part in the rising, and had died on his hurried way home before he knew for certain that his property was confiscated. Her mother had died at Padua in September 1796, so the account places his death soon after [[7]].
 

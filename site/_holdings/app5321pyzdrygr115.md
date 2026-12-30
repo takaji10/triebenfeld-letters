@@ -19,7 +19,7 @@ The municipal court took shape at the end of the fourteenth century and, as conc
 
 The village of Trąbczyn had 21 hearths; the parsonage (Plebania) 4; Nowawieś 5; Osiny 6; Łazy 5; Kuznia Maryantów, the smithy, 1; and "Hollendry Luzne Stare i nowe z Hutą", the scattered Hollander settlements old and new with the glassworks (Huta), 31. Two further columns, headed "gara zyta" and "gara owcza", give each place twice and four times its number of hearths, namely the parsonage 8 and 16, Nowa Wieś 10 and 20, Osiny 12 and 24, Łazy 10 and 20, the smithy 2 and 4, the Hollanders 62 and 124. Only the first figure for the village of Trąbczyn breaks the pattern. It is 22, not 42; the second, 84, is four times 21 <span class="cite">[<a href="{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}">1</a>]</span>. What the two columns measured is not certain; "zyta" is rye. <!-- context -->
 
-### The places of the table
+### Places
 
 The smithy "Kuznia Maryantów" is Marianton, later Mariantów, where the patrimonial court of the Hohenlohe estate of Trąbczyn sat <span class="cite">[<a href="{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}">1</a>]</span>. "Hollendry Luzne Stare i nowe z Hutą" takes both Olęder colonies of the estate together, the old and the new <span class="cite">[<a href="{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}">1</a>]</span>.
 

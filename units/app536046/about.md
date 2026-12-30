@@ -1,4 +1,4 @@
-In October 1777 the land court at Konin gave two decrees in the quarrel between Antoni Prusimski of Trąbczyn and Stanisław Chełmski of Łukom. The first orders Prusimski to enter at Konin, within four weeks, the boundary decree of 1775 given for him; the second sends a claim for money, which Chełmski had bought from the merchant Tracholz, to a hearing on the ground of Trąbczyn. The reading is made from a microfilm and is uncertain in places. <!-- context -->
+In October 1777 the land court at Konin gave two decrees in the quarrel between Antoni Prusimski of Trąbczyn and Stanisław Chełmski of Łukom. The first orders Prusimski to enter at Konin, within four weeks, the boundary decree of 1775 given for him; the second sends a claim for money, which Chełmski had bought from the merchant Tracholz, to a hearing on the ground of Trąbczyn. <!-- context -->
 
 ### Historical background
 
@@ -10,9 +10,9 @@ The land court at Konin was a court of the nobility. The starost or his deputy, 
 
 ### Contents
 
-**The claim.** At the land court's sitting at Konin on 20 October 1777 Stanisław Chełmski, heir of Łukomia, demanded that Antoni Prusimski, Starost of Niszczewice, produce the "so-called boundary act" between Łukom and Trąbczyn that the commissioners appointed by parliament had given on his side. Searches made for Chełmski at the court offices of Kalisz in November 1776, Kościan in January 1777 and Konin in October 1777 had found that it was not registered in its own province [[1]].
+**The claim.** At the land court's sitting at Konin on 20 October 1777 Stanisław Chełmski, heir of Łukomia, demanded that Antoni Prusimski, Starost of Niszczewice, produce the "so-called boundary act" between Łukom and Trąbczyn that the commissioners appointed by parliament had given on Prusimski's side. Searches made for Chełmski at the court offices of Kalisz in November 1776, Kościan in January 1777 and Konin in October 1777 had found that it was not registered in its own province [[1]].
 
-**The answer.** Prusimski answered with a search of his own, made at the municipal court of Brześć in Kuyavia on 10 October 1777 and entered at Konin on 16 October. It shows that the commission's decree, between the estates of Trąbczyn Minus or Nowa Wieś, Łukom and Drzewce, was entered at Brześć in September 1776 [[1]].
+**The answer.** Prusimski answered with a search of his own, made at the municipal court of Brześć in Kuyavia on 10 October 1777 and entered at Konin on 16 October. It shows that the commission's decree, between the estates of Trąbczynek Mały or Nowa Wieś, Łukom and Drzewce, was entered at Brześć in September 1776 [[1]].
 
 **The decree.** Rights, settlements and decrees must be brought in for entry in their own province. The court therefore orders Prusimski to bring the decree to the municipal court records at Konin within four weeks, on pain of outlawry [[1]].
 

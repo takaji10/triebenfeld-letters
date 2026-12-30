@@ -29,7 +29,7 @@ The municipal court and office of Konin was the starost's court for the nobility
 
 **Who asked, and who went.** Katarzyna Prusimska was the widow of Paweł Prusimski, the King's chamberlain and heir of Trąbczyn, not long dead, and held her dower and a life interest in all his estates. At her request the court messenger Bartłomiej Szeptycki of Trąbczyn went with the two noblemen on 9 July 1754 to Trąbczyn, the villages of Osiny, Łazy and Nowa Wieś, the Olęder settlement, the glassworks and the woods, and declared what he had seen at the court office in Konin three days later <span class="cite">[<a href="{{ '/documents/app53170koningr136/1/' | relative_url }}">1</a>]</span>.
 
-The whole entry was printed, in modernised spelling, by J. Deresiewicz in *Materiały do dziejów chłopa wielkopolskiego w drugiej połowie XVIII wieku*, vol. III (Wrocław, 1957), pp. 8-13. <!-- context -->
+The whole entry was printed, in modernised spelling, by J. Deresiewicz in *Materiały do dziejów chłopa wielkopolskiego w drugiej połowie XVIII wieku*, vol. III (Wrocław, 1957), pp. 8–13. <!-- context -->
 
 ### Related holdings
 

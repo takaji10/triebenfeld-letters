@@ -18,9 +18,9 @@ The municipal court and office of Konin was the starost's court for the nobility
 
 **Prusimski's count of felled trees, February 1773.** On 26 February 1773 the Trąbczyn messenger Bartłomiej Szepczyński reported for Prusimski that there were fifty-one stumps of building pine in the wood beyond Lusnia, carted off by Chełmski's subjects, and thirty-two alder stumps on the meadows called Kąty, cut by men of the neighbouring estate of Podbiele [[8]].
 
-**The inn wrecked, January 1773.** In March 1773 Chełmski lodged a protest that Prusimski, knowing that the settlers of Lusnia were adjudged to Chełmski, had let his steward Lipiński and his chamber servant Marzęcki ride upon the inn and the settlers [[9]]. Bikierski reported the damage, namely stove, three windows and four doors, newly put in by Chełmski, hacked out, the chimney ruined, the vessels smashed, in the night of 29 January [[10]].
+**The inn wrecked, January 1773.** In March 1773 Chełmski lodged a protest that Prusimski, knowing that the settlers of Lusnia were adjudged to Chełmski, had let his steward Lipiński and his chamber servant Marzęcki ride upon the inn and the settlers [[9]]. Bikierski reported the damage, namely a stove, three windows and four doors, newly put in by Chełmski, hacked out, the chimney ruined, the vessels smashed, in the night of 29 January [[10]].
 
-**Notes on the entries.** Two of the notes of 1768 are transcribed only as far as they could be read, and "…" marks what is left out. Chełmski's signature stands under his protest, and twice more at the foot of the page with the entries of 20 December 1771. Three entries stand under a sitting whose dated heading is on a page that was not photographed; they are dated to the month from the headings before and after them. <!-- context -->
+**Notes on the entries.** Two of the notes of 1768 are incomplete, and "…" marks what is left out. Chełmski's signature stands under his protest, and twice more at the foot of the page with the entries of 20 December 1771. Three entries stand under a sitting whose dated heading is missing; they are dated to the month from the headings before and after them. <!-- context -->
 
 ### Related holdings
 
