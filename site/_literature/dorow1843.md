@@ -191,7 +191,7 @@ Count Hoym had wished only 5 per cent more, and was very much surprised when the
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The memoir's classification story: the Poles, warned by "an honest man, War Councillor v. Triebenfeld", volunteer 24 per cent where Hoym asked five, and the tax in kind is dropped. The memoir's honest man is the writer of the letters to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen; what the same years brought him stands in his own hand — the estates he sold taxed at over 700,000 rt (April 1799) against the 500,000 he says he let the buyer have them on.</p>
+<p>The memoir's classification story: the Poles, warned by "an honest man, War Councillor v. Triebenfeld", volunteer 24 per cent where Hoym asked five, and the tax in kind is dropped. The memoir's honest man is the writer of the letters to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen; what the same years brought him stands in his own hand – the estates he sold taxed at over 700,000 rt (April 1799) against the 500,000 he says he let the buyer have them on.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -214,7 +214,7 @@ Meanwhile in the course of time all the starosties and clerical estates had been
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The memoir closes on its hero's reward: Hoym commended, and the patriot got "for his pains and outlay … nothing but leave to rejoice in secret and worship in the dust", though it was his branch that set the cabinet orders bestowing the confiscated estates aside. The letters show what the same career had made by then: the estates sold to Prince George encumbered with 270,000 rt of debt at a price of 280,000 (July 1800), and resold for 750,000 (February 1801) — their writer petitioning to be kept out of arrest.</p>
+<p>The memoir closes on its hero's reward: Hoym commended, and the patriot got "for his pains and outlay … nothing but leave to rejoice in secret and worship in the dust", though it was his branch that set the cabinet orders bestowing the confiscated estates aside. The letters show what the same career had made by then: the estates sold to Prince George encumbered with 270,000 rt of debt at a price of 280,000 (July 1800), and resold for 750,000 (February 1801) – their writer petitioning to be kept out of arrest.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, document 108 (22 July 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, document 112 (10 February 1801)</a></p>
 </aside>{% raw %}
 </section>

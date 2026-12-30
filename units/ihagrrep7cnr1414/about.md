@@ -6,11 +6,11 @@ Antoni Prusimski, Starost of Niszczewice, owned the Trąbczyn and Kamionna estat
 
 ### Contents
 
-**The resident's report, 14 December 1796.** Antoine Prusimski, a Polish gentleman, had come to Count Cattaneo, the Prussian resident at Venice, in ruined health and dulled almost to stupor by the death of his wife, and had asked for a certificate that he could not travel at present and in that season. Cattaneo did not think he could refuse it; a man exhausted by going from one house to another could not go from one country to another [[2]].
+**The resident's report.** Antoine Prusimski, a Polish gentleman, had come to Count Cattaneo, the Prussian resident at Venice, in ruined health and dulled almost to stupor by the death of his wife, and had asked for a certificate that he could not travel at present and in that season. Cattaneo did not think he could refuse it; a man exhausted by going from one house to another could not go from one country to another [[2]].
 
 **Berlin, January 1797.** On the instruction of its councillor Raumer, the department of foreign affairs sent copies of the report to the two ministers for the Polish provinces, Hoym and Schroetter, and to the Grand Chancellor, von Goldbeck, the head of the Prussian judiciary. The letter was signed by Haugwitz and by a second minister whose initial is A, probably Alvensleben [[1]].
 
-**Schrötter's reply, 29 January 1797.** Schrötter passed the news on to Hoym, since it was not established whether Prusimski belonged to New East Prussia or to South Prussia [[3]].
+**Schrötter's reply.** Schrötter passed the news on to Hoym, since it was not established whether Prusimski belonged to New East Prussia or to South Prussia [[3]].
 
 Why Prusimski wanted the certificate comes out in a later document. The statement of his daughter's claim, drawn up at Warsaw in 1818, that the Russian envoy handed to the Prussian government in January 1819 says that the Prussian authorities had summoned Prusimski in October 1795 and February 1796 to justify his leaving the country. The summonses reached him at Venice only months later; he sent a certificate, legalised by the Prussian legation councillor at Venice, Count "Cathane", and asked for more time to answer, and he died before he obtained it ([[unit:iiihamdaiiinr12366]], document 2). That statement calls it a certificate of his wife's illness and death; the resident speaks of Prusimski's own condition. <!-- context -->
 

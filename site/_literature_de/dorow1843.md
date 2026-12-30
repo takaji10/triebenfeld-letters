@@ -191,7 +191,7 @@ Count Hoym had wished only 5 per cent more, and was very much surprised when the
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die Klassifikationsgeschichte der Denkschrift: Die Polen, von „einem ehrlichen Mann, dem Kriegsrat v. Triebenfeld" gewarnt, bieten 24 Prozent, wo Hoym fünf verlangte, und die Naturalsteuer fällt hinweg. Der ehrliche Mann der Denkschrift ist der Schreiber der Briefe an Fürst Friedrich Ludwig zu Hohenlohe-Ingelfingen; was dieselben Jahre ihm brachten, steht in eigener Hand — die Güter, die er verkaufte, mit über 700.000 rt taxiert (April 1799), gegen die 500.000, auf die er sie, wie er sagt, dem Käufer überließ.</p>
+<p>Die Klassifikationsgeschichte der Denkschrift: Die Polen, von „einem ehrlichen Mann, dem Kriegsrat v. Triebenfeld" gewarnt, bieten 24 Prozent, wo Hoym fünf verlangte, und die Naturalsteuer fällt hinweg. Der ehrliche Mann der Denkschrift ist der Schreiber der Briefe an Fürst Friedrich Ludwig zu Hohenlohe-Ingelfingen; was dieselben Jahre ihm brachten, steht in eigener Hand – die Güter, die er verkaufte, mit über 700.000 rt taxiert (April 1799), gegen die 500.000, auf die er sie, wie er sagt, dem Käufer überließ.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, Dokument 104 (3. April 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -214,7 +214,7 @@ Meanwhile in the course of time all the starosties and clerical estates had been
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die Denkschrift schließt auf den Lohn ihres Helden: Hoym belobt, und der Patriot bekam ‚für seine Bemühung und Kostenaufwand weiter nichts als die Erlaubniß, sich im Stillen zu freuen und im Staube anzubeten', obwohl es seine Stelle war, die die Kabinettsorderen, womit die konfiszierten Güter verschenkt wurden, beiseite setzte. Die Briefe zeigen, was dieselbe Laufbahn bis dahin gemacht hatte: die an den Prinzen Georg verkauften Güter mit 270.000 rt Schulden bei einem Preis von 280.000 beschwert (Juli 1800) und für 750.000 weiterverkauft (Februar 1801) — ihr Schreiber bittet, vor der Verhaftung bewahrt zu bleiben.</p>
+<p>Die Denkschrift schließt auf den Lohn ihres Helden: Hoym belobt, und der Patriot bekam ‚für seine Bemühung und Kostenaufwand weiter nichts als die Erlaubniß, sich im Stillen zu freuen und im Staube anzubeten', obwohl es seine Stelle war, die die Kabinettsorderen, womit die konfiszierten Güter verschenkt wurden, beiseite setzte. Die Briefe zeigen, was dieselbe Laufbahn bis dahin gemacht hatte: die an den Prinzen Georg verkauften Güter mit 270.000 rt Schulden bei einem Preis von 280.000 beschwert (Juli 1800) und für 750.000 weiterverkauft (Februar 1801) – ihr Schreiber bittet, vor der Verhaftung bewahrt zu bleiben.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, Dokument 108 (22. Juli 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, Dokument 112 (10. Februar 1801)</a></p>
 </aside>{% raw %}
 </section>

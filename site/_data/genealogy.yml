@@ -34,10 +34,12 @@ people:
       - text: 53/17/0/-/Konin Gr.153, document 1
         url: /documents/app53170koningr153/1/
     - text: In June 1794 he borrowed 12,000 ducats from Chełmski, who might take Trąbczyn and hold it
-        until repaid if the money was not paid by St John's Day 1795. That August, by the Prussian charge,
-        he went to his estate of Smiłowice in Kuyavia, where the Kuyavian insurrection was concluded with
-        him on 21 August. He fled; Prussia confiscated his estates and in 1796 gave them to Prince Hohenlohe-Ingelfingen.
-        In December 1796 he was at Venice, ill and grieving for his wife.
+        until repaid if the money was not paid by St John's Day 1795. In August 1794 he was accused of
+        having gone on the 2nd of that month, before the outbreak of the South Prussian insurrection,
+        from his estates near Kalisz to his Smiłowice estate in Kuyavia, where on 21 August the so-called
+        Kuyavian insurrection was concluded with him. He fled; Prussia confiscated his estates and in
+        1796 gave them to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen. In December 1796 he was at
+        Venice, ill and grieving for his wife.
       source: ihagrrep7cnr421-6; ihagrrep7cnr3132-5; ihagrrep7cnr3570-1; ihagrrep7cnr1414-2
       sources_en:
       - text: I. HA GR, Rep. 7 C, Nr. 421, document 6
@@ -217,13 +219,14 @@ people:
       children_sources_de:
       - text: Minakowska (2026, Antoni Prusimski), Enkel
         url: /de/literatur/minakowska2026prusimski/#p-c04
-    notes: The database's page names its own sources in its Uwagi, namely Boniecki's Herbarz polski (t.
-      IV, the Dąmbscy article), the Polski Słownik Biograficzny entry, the Czartoryski database, Konarski's
-      Kanoniczki warszawskie (Paris 1952), Łuszczyński's Silva Heraldica, Żychliński's Złota księga rocznik
-      13 (the Miączyński pedigree), the marriage record of Warsaw of 1810, and a regest of the Poznań
-      municipal court's record of the division of the Prusimski estates of 29 March 1784 – the court's
-      confirmation of the division of 1740 among Krzysztof Prusimski's sons, by which the whole paternal
-      estate was given to Antoni as the only successor of his dead uncles Paweł and Antoni.
+    notes: The Minakowska database page names its own sources in its Uwagi (notes), namely Boniecki's
+      Herbarz polski (t. IV, the Dąmbscy article), the Polski Słownik Biograficzny entry, the Czartoryski
+      database, Konarski's Kanoniczki warszawskie (Paris 1952), Łuszczyński's Silva Heraldica, Żychliński's
+      Złota księga rocznik 13 (the Miączyński pedigree), the marriage record of Warsaw of 1810, and a
+      regest of the Poznań municipal court's record of the division of the Prusimski estates of 29 March
+      1784 – the court's confirmation of the division of 1740 among Krzysztof Prusimski's sons, by which
+      the whole paternal estate was given to Antoni as the only successor of his dead uncles Paweł and
+      Antoni.
     notes_de: Die Seite der Datenbank nennt ihre eigenen Quellen in ihren Uwagi, nämlich Bonieckis Herbarz
       polski (T. IV, der Artikel Dąmbscy), den Polski Słownik Biograficzny-Eintrag, die Czartoryski-Datenbank,
       Konarskis Kanoniczki warszawskie (Paris 1952), Łuszczyńskis Silva Heraldica, Żychlińkins Złota księga
@@ -268,10 +271,11 @@ people:
     bio: Helena Zielonacka, daughter of Andrzej Zielonacki and Joanna née Wierusz-Kowalska, and the wife
       of Józef Ścibor-Chełmski of Chełm and Wola, arms Ostoja, heir of Łukomia and Łomowo – the Józef
       whom the decree of 1728 names with his brother Franciszek, and whom Boniecki's article records as
-      her husband. Through her the database's page carries the Chełmski line, namely the canon Heliodor
-      and Stanisław, Treasurer of Wschowa, the brothers named in the boundary decree of 1775, and Tomasz's
-      line to the Stanisław of 1795–1867 and the Stanisław Józef of 1807–1877. The database gives her
-      no certain dates – "born possibly in 1700" is its estimate; the record of 1727 has her already married.
+      her husband. Through her the Minakowska database page carries the Chełmski line, namely the canon
+      Heliodor and Stanisław, Treasurer of Wschowa, the brothers named in the boundary decree of 1775,
+      and Tomasz's line to the Stanisław of 1795–1867 and the Stanisław Józef of 1807–1877. That page
+      gives her no certain dates – "born possibly in 1700" is its estimate; the record of 1727 has her
+      already married.
     bio_de: Helena Zielonacka, Tochter des Andrzej Zielonacki und der Joanna geb. Wierusz-Kowalska, und
       die Frau des Józef Ścibor-Chełmski von Chełm und Wola, Wappen Ostoja, Erbe von Łukomia und Łomowo
       – der Józef, den das Dekret von 1728 neben seinem Bruder Franciszek nennt, und den Bonieckis Artikel
@@ -577,8 +581,8 @@ people:
     children:
     - name: Franciszek Ksawery
       note: married Małgorzata Mielęcka, daughter of the general Andrzej Mielęcki; their son Stanisław
-        (d. 1877) and grandson Władysław held Łukomia. The database's page puts a Franciszek Ksawery among
-        the children of Stanisław's brother Tomasz instead
+        (d. 1877) and grandson Władysław held Łukomia. The Minakowska database page puts a Franciszek
+        Ksawery among the children of Stanisław's brother Tomasz instead
       source: boniecki1900/c06
       note_source: boniecki1900/c06; minakowska2026zielonacka/c02
       sources_en:
@@ -710,9 +714,6 @@ people:
           dates: 1885–1913
         - name: Maria Miączyńska
           dates: 1888–1919
-          note: married Władysław Karski (1859–1916)
-        - name: Jerzy Bernard Miączyński
-          dates: 1860–1913
       sources_en:
       - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
@@ -795,19 +796,25 @@ people:
           dates: 1886–1932
         - name: Olga Klementyna Maria Miączyńska
           dates: ca 1888–
+      - name: Jerzy Bernard Miączyński
+        dates: 1860–1913
+      - name: Maria Miączyńska
+        dates: 1862–1919
+        note: married her cousin Tadeusz Franciszek Władysław Miączyński (1857–1923), and Władysław Karski
+          (1859–1916)
       sources_en:
       - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
       sources_de:
       - text: Minakowska (2026, Stanisław Adam Miączyński), Enkel
         url: /de/literatur/minakowska2026miaczynski/#p-c04
-    notes: 'The page''s Uwagi name Boniecki''s Herbarz polski (t. IV, s. 157, the article Dąmbscy v. Dąbscy
-      h. Godziemba – his wife''s family), Sęczys''s Szlachta wylegitymowana (le.2259.3.8, his legitymacja
-      of 1838: "płk WP, dz. d. Trąbczyn, pow. koniński i Wieniec, pow. brzeski"), the Nekrolog of the
-      Kurier Warszawski 111/1845 (died 12 IV 1845 at Berlin, in his 65th year), the Polski Słownik Biograficzny
-      t. 20 s. 562 (psb.17772.5), the Czartoryski database, Dworzaczek''s Genealogia, Łuszczyński''s Silva
-      Heraldica, the Nekrologia Minakowskiej, and the marriage act of Warsaw ASC Cyrkuł IV 67/1810 with
-      its archive link.'
+    notes: 'The Minakowska database page''s Uwagi (notes) name Boniecki''s Herbarz polski (t. IV, s. 157,
+      the article Dąmbscy v. Dąbscy h. Godziemba – his wife''s family), Sęczys''s Szlachta wylegitymowana
+      (le.2259.3.8, his proof of nobility (legitymacja) of 1838: "płk WP, dz. d. Trąbczyn, pow. koniński
+      i Wieniec, pow. brzeski"), the Nekrolog of the Kurier Warszawski 111/1845 (died 12 IV 1845 at Berlin,
+      in his 65th year), the Polski Słownik Biograficzny t. 20 s. 562 (psb.17772.5), the Czartoryski database,
+      Dworzaczek''s Genealogia, Łuszczyński''s Silva Heraldica, the Nekrologia Minakowskiej, and the marriage
+      act of Warsaw ASC Cyrkuł IV 67/1810 with its archive link.'
     notes_de: 'Die Uwagi der Seite nennen Bonieckis Herbarz polski (T. IV, S. 157, den Artikel Dąmbscy
       v. Dąbscy h. Godziemba – die Familie seiner Frau), Sęczys'' Szlachta wylegitymowana (le.2259.3.8,
       seinen Legitationsakt von 1838: "płk WP, dz. d. Trąbczyn, pow. koniński i Wieniec, pow. brzeski"),
@@ -1912,9 +1919,9 @@ people:
       - text: III. HA MdA, III Nr. 12765, document 6
         url: /documents/iiihamdaiiinr12765/6/
     - text: In April 1816 he told the Prince that he had instructed the Prussian envoy at St Petersburg,
-        Schöler, to put the request for compensation to the Tsar, while the ministry told Schöler to raise
-        it only in general terms, as a matter of grace. Russia refused, and the Prince was sent the Russian
-        note in December 1816.
+        Schöler, to put the request for compensation to the Tsar, while the foreign ministry's instruction
+        to Schöler was to raise it only in general terms, as a matter of grace. Russia refused, and the
+        Prince was sent the Russian note in December 1816.
       source: iiihamdaiiinr12765-12; iiihamdaiiinr12765-13; iiihamdaiiinr12765-21
       sources_en:
       - text: III. HA MdA, III Nr. 12765, document 12
@@ -1937,10 +1944,11 @@ people:
     - text: On 7 March 1809 the Prince's agent, Triebenfeld, gave him and the chief inspector Hecker thirteen
         powers of attorney for the Prince's lawsuits in the Duchy, namely against Dąbska's claim to Trąbczyn
         and the sequestration of the estates, against the bankers Oppenheim and Wolff, and against the
-        administrator Honrichs. Within weeks Triebenfeld suspected him of keeping back original papers;
-        in 1810 Hawich, Honrichs and Hecker in 1810 Hawich called Honrichs an arch-swindler, and Triebenfeld
-        came to believe that all three had taken Hufen of the estates for themselves; by 1811 he held
-        Honrichs cleared and Hawich unmasked, and in 1811 Hawich and Hecker were to be dismissed.
+        administrator Honrichs. On 21 April 1809 Triebenfeld feared that Hawich was keeping back the original
+        papers entrusted to him. On 1 January 1810 Hawich wrote that Honrichs was an arch-swindler, and
+        Triebenfeld believed that Hawich, Honrichs and Hecker had appropriated Hufen of the estates and
+        built on them; by July 1811 he held Honrichs cleared and Hawich unmasked, and Hawich and Hecker
+        were to be dismissed.
       source: oe1bu9454-48; oe1bu9454-51; oe1bu9454-67; oe1bu9454-215
       sources_en:
       - text: Oe 1 Bü 9454, document 48
@@ -2015,8 +2023,8 @@ people:
         and Kolno before 1806 but not Trąbczyn, that the estates had passed back to their former owner's
         heirs in 1806 and 1807, that the claim of 318,500 Reichsthaler was nonsense, and that the Prince
         had let Trąbczyn decay and loaded it with debts. Prussia, he advised, could only ask Russia to
-        compensate the Prince; on his proposal the envoy at St Petersburg was told in April 1816 to raise
-        the matter only in general terms, as one of grace.
+        compensate the Prince; on Zerboni's proposal the envoy at St Petersburg was told in April 1816
+        to raise the matter only in general terms, as one of grace.
       source: iiihamdaiiinr12765-6; iiihamdaiiinr12765-10; iiihamdaiiinr12765-11
       sources_en:
       - text: III. HA MdA, III Nr. 12765, document 6
@@ -2124,8 +2132,9 @@ people:
         url: /documents/oe1bu9454/235/
   weigel-carl-gottlieb:
     biography:
-    - text: 'Carl Gottlieb Weigel signed the agreement of 26 April 1803 over the estate of Witów "in the
-        name and as partner of his father Carl Ferdinand Weigel": he is the son of "Weigel und Sohn".'
+    - text: Carl Gottlieb Weigel, a son of Carl Ferdinand Weigel of the Breslau banking house Weigel und
+        Sohn, signed the cession of 26 April 1803 of 8,000 Reichsthaler of the price of the estate of
+        Witów "in the name and as partner of his father Carl Ferdinand Weigel".
       source: oe1bu14526-2
       sources_en:
       - text: Oe 1 Bü 14526, document 2

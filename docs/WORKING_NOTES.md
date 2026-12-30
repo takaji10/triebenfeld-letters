@@ -7929,3 +7929,22 @@ zagorow.pl English is a source translation shown beside its original.
 - After editing a work record's bib/title fields, run `python pipeline/build/bibliography.py`
   before verify_site; the generated bibliography must equal the records. Then rebuild the
   site and run check_rules.
+
+## A blind dash pass corrupts code-like YAML fields (2026-12-30, t1027 wave 10)
+
+- A global em-dash/hyphen sweep over a YAML record also hits fields that are not prose:
+  `pages.mark` regexes (the Materialien's `'^— (?P<page>\d+) —\s*$'` became an en-dash
+  pattern, so `build_literature.py` found no pages and removed the work's 472 generated
+  passage files), URLs (the rostworowski1918 `scan` URL's 1864-1940, a Polona UUID) and
+  quoted source titles ("Ewangelicko - Augsburskiej"). Edit prose fields only; after any sweep
+  compare the non-prose fields with `git show HEAD^:<file>`, and beware a rebuild that deletes
+  or rewrites hundreds of generated files. Restore the field from git and rebuild.
+- The entries of `site/_data/summaries.yml` are plain YAML scalars: a `: ` (colon and space)
+  in new text ends the scalar and breaks the parse. Use a comma or semicolon, and parse the
+  file after editing.
+- When `literature/*/work.yml`, `literature/links.yml`, `reference/genealogy.yml` or
+  `site/_data/summaries.yml` changes, rebuild what reads it: `build_literature.py --quiet`,
+  `literature_site.py`, `related_site.py`, then `build_site_data.py`, `person_pages.py`,
+  `bibliography.py`, `search_indexes.py` and Jekyll before `check_rules.py`. `build_site_data.py`
+  alone does not regenerate `dataset/literature/index.json` or the literature pages, and the
+  rule check may pass against stale generated data.

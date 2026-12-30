@@ -50,7 +50,7 @@ After deliberating the queries of the Administrative Chamber of the Department o
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die Sitzung vom 13. Februar überweist Dąbskas Memorial dem Justizdirektor, damit er allgemeine Regeln für die unter der früheren Regierung konfiszierten Güter vorschlage. Die Akte hält ihre Briefe vom Juli 1807, nicht aber dieses Memorial; ihr Brief vom 20. Juli an die Kommission in Dresden sagt, sie habe schon zweimal um die Güter gebeten, die ihrem Vater zugunsten der preußischen Generale genommen waren — das Bitten, das die Februareinträge des Dziennik verzeichnen.</p>
+<p>Die Sitzung vom 13. Februar überweist Dąbskas Memorial dem Justizdirektor, damit er allgemeine Regeln für die unter der früheren Regierung konfiszierten Güter vorschlage. Die Akte hält ihre Briefe vom Juli 1807, nicht aber dieses Memorial; ihr Brief vom 20. Juli an die Kommission in Dresden sagt, sie habe schon zweimal um die Güter gebeten, die ihrem Vater zugunsten der preußischen Generale genommen waren – das Bitten, das die Februareinträge des Dziennik verzeichnen.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/agad11740273/2/' | relative_url }}">1/174/0/2/73, Dokument 2 (20. Juli 1807)</a></p>
 </aside>{% raw %}
 </section>
@@ -93,7 +93,7 @@ Stanisław Małachowski, President.
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag schließt die Überweisung ab: das Memorial, mit der Empfehlung, der Direktor lege einen Entwurf allgemeiner Regeln über die Konfiskationen vor. Ihr Brief vom 20. Juli 1807 — das erneute Bitten um Trąbczyn, Kamionna, Kolna, Pawłowa, Pawłówka und das Magazin in Włocławek — ist dieselbe Bittschrift in Dresden, nachdem die Kommission dorthin gezogen war.</p>
+<p>Der Eintrag schließt die Überweisung ab: das Memorial, mit der Empfehlung, der Direktor lege einen Entwurf allgemeiner Regeln über die Konfiskationen vor. Ihr Brief vom 20. Juli 1807 – das erneute Bitten um Trąbczyn, Kamionna, Kolna, Pawłowa, Pawłówka und das Magazin in Włocławek – ist dieselbe Bittschrift in Dresden, nachdem die Kommission dorthin gezogen war.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/agad11740273/2/' | relative_url }}">1/174/0/2/73, Dokument 2 (20. Juli 1807)</a></p>
 </aside>{% raw %}
 </section>
@@ -132,7 +132,7 @@ Upon receiving from His Excellency the Director of Justice, on the memorial of M
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die Meinung des Justizdirektors vom 18. Februar — die Rückgabe der Güter „eine Sache von rein politischem Charakter", die nicht den gewöhnlichen Weg der Gerichte gehen könne — ist der Eintrag, den der Entwurf der Resolution vom 21. Juli beantwortet: er erstreckt das kaiserliche Dekret von Finckenstein auf ihren Fall und schickt die konfiszierten Güter an ihre wahren Eigentümer zurück.</p>
+<p>Die Meinung des Justizdirektors vom 18. Februar – die Rückgabe der Güter „eine Sache von rein politischem Charakter", die nicht den gewöhnlichen Weg der Gerichte gehen könne – ist der Eintrag, den der Entwurf der Resolution vom 21. Juli beantwortet: er erstreckt das kaiserliche Dekret von Finckenstein auf ihren Fall und schickt die konfiszierten Güter an ihre wahren Eigentümer zurück.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/agad11740273/1/' | relative_url }}">1/174/0/2/73, Dokument 1 (21. Juli 1807)</a></p>
 </aside>{% raw %}
 </section>
@@ -167,7 +167,7 @@ Stanisław Małachowski, President.
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Beschluss der Kommission — den Kaiser um Aufhebung der Konfiskationen zu bitten, und die Administrativen Kammern die Güter beaufsichtigen zu lassen — ist, was der Entwurf des Dekrets vom 21. Juli 1807 ausführt: das kaiserliche Dekret für Wybicki auf Dąbska erstreckt, damit ihre erblichen Güter an ihre wahren Eigentümer zurückkehren.</p>
+<p>Der Beschluss der Kommission – den Kaiser um Aufhebung der Konfiskationen zu bitten, und die Administrativen Kammern die Güter beaufsichtigen zu lassen – ist, was der Entwurf des Dekrets vom 21. Juli 1807 ausführt: das kaiserliche Dekret für Wybicki auf Dąbska erstreckt, damit ihre erblichen Güter an ihre wahren Eigentümer zurückkehren.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/agad11740273/1/' | relative_url }}">1/174/0/2/73, Dokument 1 (21. Juli 1807)</a></p>
 </aside>{% raw %}
 </section>

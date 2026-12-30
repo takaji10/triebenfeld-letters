@@ -10,8 +10,9 @@ era: wlodzimierz
 *One of the seven eras of the [Timeline]({{ '/timeline/' | relative_url }}).*
 
 By 1860 the estate was held by Michalina Miączyńska's son, Count Włodzimierz
-Miączyński; how it came to him none of the documents says (Żychliński, 1891, has him
-buy it from his brother Mieczysław). What he held was a settlement landscape with a flaw in its title, because the
+Miączyński; how it came to him none of the documents says; according to
+[Żychliński 1891]({{ '/literature/zychlinski1891/#p-222' | relative_url }}), he bought it
+from his brother Mieczysław. What he held was a settlement landscape with a flaw in its title, because the
 [Olęder]({{ '/glossary/#haulaender' | relative_url }}) colonies on the estate, Staro-Łazińska and
 Nowo-Łazińska, held their farms on contracts made between 1805 and 1807 by Prince Hohenlohe-Ingelfingen,
 to whom Prussia had given the estate before Michalina recovered it, and his family had never signed them, though in 1828 Michalina agreed terms with seven of the rent-payers ([the summons]({{ '/documents/app539680783/1/' | relative_url }})).

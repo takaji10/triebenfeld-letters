@@ -5373,7 +5373,7 @@ Note. Since the annual revenues certainly amount to 6000 thalers, one may withou
 <p class="lit-related-head">Bezüge</p>
 <p>Der Eintrag wiederholt die Bemerkung, die das Register zu Bischofswerder druckt: die vier Güter an Lüttichau für 25.000 Friedrichsd'or verkauft. Der Brief vom 13. März 1799 läßt Triebenfeld selbst sie verkaufen, für 207.000 rt, nach einem Anschlag von höchstens 1.500 rt jährlich.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
-<p>Der Eintrag über Blücher (28000 Thlr., das Einkommen gewiss 6.000): der Vorschlag der Akte gibt den Duninower Gütern einen Ertrag von 1.500 rt und einen Wert von 30.000 rt, unter den Urkunden vom 9. August 1796 — der Ertrag des Vorschlags und das Einkommen der Anmerkung des Registers stimmen nicht überein.</p>
+<p>Der Eintrag über Blücher (28000 Reichsthaler, das Einkommen gewiss 6.000): der Vorschlag der Akte gibt den Duninower Gütern einen Ertrag von 1.500 rt und einen Wert von 30.000 rt, unter den Urkunden vom 9. August 1796 – der Ertrag des Vorschlags und das Einkommen der Anmerkung des Registers stimmen nicht überein.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a></p>
 </aside>{% raw %}
 </section>
@@ -5957,7 +5957,7 @@ Czermno
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag über Zastrow (87650 Thlr., noch nicht taxiert, wert zum Mindesten 200.000): die Rechnung des Briefes — sollte etwa 2.000 rt tragen, bringt ohnstreitig etliche zwanzig tausend.</p>
+<p>Der Eintrag über Zastrow (87650 Reichsthaler, noch nicht taxiert, wert zum Mindesten 200.000): die Rechnung des Briefes – sollte etwa 2.000 rt tragen, bringt ohnstreitig etliche zwanzig tausend.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -6184,7 +6184,7 @@ Note. Not granted hereditarily; but only a confirmation of the grant made in Pol
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag gibt des Fürsten Koniner Dörfer — Trobozyn, Nowa-Wies, Oszyni, Lazy, Szellewen — mit 12.000 Talern, den Anteil des Registers an einer amtlichen Taxe, deren Posener Eintrag 77250 Thlr. trägt (zusammen 89.250), wo Hoyms Vorschlag vom 14. Juli 1796 alle Posten des Fürsten auf 120.000 rt gerechnet hatte; und wo das Register eine Taxe druckt, geben die Briefe einen Ertrag: Triebenfeld meldet, die Trąbczyner Güter allein brächten im März 1799 schon 8.400 rt.</p>
+<p>Der Eintrag gibt des Fürsten Koniner Dörfer – Trobozyn, Nowa-Wies, Oszyni, Lazy, Szellewen – mit 12.000 Talern, den Anteil des Registers an einer amtlichen Taxe, deren Posener Eintrag 77250 Reichsthaler trägt (zusammen 89.250), wo Hoyms Vorschlag vom 14. Juli 1796 alle Posten des Fürsten auf 120.000 rt gerechnet hatte; und wo das Register eine Taxe druckt, geben die Briefe einen Ertrag: Triebenfeld meldet, die Trąbczyner Güter allein brächten im März 1799 schon 8.400 rt.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -6431,7 +6431,7 @@ Note. True value 50,000 thalers. Stromberg now sells alder-wood year in, year ou
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die einzeln aufgeführte Taxe (684.496 Thlr. 17 Gr. 8 Pf. für die fünf genannten, Nowa Wies und Schmardke noch fehlend), der Verkauf an den Prinzen Georg für 400.000 und der Weiterverkauf durch Vertrag vom 9. März 1801 für 750.000. Die Briefe erzählen es, wie ihr Schreiber rechnete: über 700.000 rt an der Taxe gegen seine eigene Grundlage von etwa 500.000 (April 1799); sein Preis an den Prinzen Georg 280.000, die Güter mit 270.000 Schulden beschwert (Juli 1800); und der Prinz Georg verkaufe sie für 750.000 rt (Februar 1801).</p>
+<p>Die einzeln aufgeführte Taxe (684.496 Reichsthaler 17 Gr. 8 Pf. für die fünf genannten, Nowa Wies und Schmardke noch fehlend), der Verkauf an den Prinzen Georg für 400.000 und der Weiterverkauf durch Vertrag vom 9. März 1801 für 750.000. Die Briefe erzählen es, wie ihr Schreiber rechnete: über 700.000 rt an der Taxe gegen seine eigene Grundlage von etwa 500.000 (April 1799); sein Preis an den Prinzen Georg 280.000, die Güter mit 270.000 Schulden beschwert (Juli 1800); und der Prinz Georg verkaufe sie für 750.000 rt (Februar 1801).</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, Dokument 104 (3. April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, Dokument 108 (22. Juli 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, Dokument 112 (10. Februar 1801)</a></p>
 </aside>{% raw %}
 </section>
@@ -6656,7 +6656,7 @@ Note. He received this estate merely through an oversight. The Grand Chancellor 
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag über Dolffs (fünf Güter mit 20000 Thlr., die Urkunde datiert Berlin, den 9. August 1796) und der Goldbeck-Eintrag, in den er übergeht: die Akte hält die Urkunde selbst — Strzelec zwischen Gostinin und Kutno, ein Ertrag von 1.000 rt, ein Wert von 20.000 rt — und zeigt den Großkanzler Goldbeck, der ein Gut eben dieser Runde für seinen Sohn bestimmt hatte, wie er die Urkunden vom 9. August 1796 expediert.</p>
+<p>Der Eintrag über Dolffs (fünf Güter mit 20000 Reichsthaler, die Urkunde datiert Berlin, den 9. August 1796) und der Goldbeck-Eintrag, in den er übergeht: die Akte hält die Urkunde selbst – Strzelec zwischen Gostinin und Kutno, ein Ertrag von 1.000 rt, ein Wert von 20.000 rt – und zeigt den Großkanzler Goldbeck, der ein Gut eben dieser Runde für seinen Sohn bestimmt hatte, wie er die Urkunden vom 9. August 1796 expediert.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a></p>
 </aside>{% raw %}
 </section>

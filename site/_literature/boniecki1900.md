@@ -54,7 +54,7 @@ excerpt_separator: ""
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki doubts the old pedigree that makes Jerzy Chełmski the father of Krzysztof Ścibor and Andrzej Ścibor. The Konin land court's judgment of 1644 shows a Jerzy Chełmski holding Łukom in that year — he sues the Trąbczyński brothers for the boundary marks cut into his own wood by the village of Łukom — but it does not say whose father he was.</p>
+<p>Boniecki doubts the old pedigree that makes Jerzy Chełmski the father of Krzysztof Ścibor and Andrzej Ścibor. The Konin land court's judgment of 1644 shows a Jerzy Chełmski holding Łukom in that year – he sues the Trąbczyński brothers for the boundary marks cut into his own wood by the village of Łukom – but it does not say whose father he was.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app536036/1/' | relative_url }}">53/6/0/-/36, document 1 (6 June 1644)</a><a href="{{ '/documents/app536040/1/' | relative_url }}">53/6/0/-/40, document 1 (26 January 1728)</a></p>
 </aside>{% raw %}
 </section>
@@ -106,7 +106,7 @@ In 1766 Ignacy sold his share of the family estates of Łukomia, Łomów, Mielno
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki's one line on the sale — in 1766 Ignacy sold his share of the family estates of Łukomia, Łomów, Mielno and Bukowe to his cousin Stanisław — is answered by the protest of April 1778 (Konin Gr. 117), where Stanisław Ścibor Chełmski stands as Treasurer of Wschowa, heir of "Łukomia, Łomów, Imielno and Bukowo": the same four estates, Mielno being Imielno, and the title a year earlier than Boniecki's 1779. The decree of 1763 (APP 53/6/0/-/45) shows him already at law with Katarzyna Prusimska while the Trąbczyn–Łukom boundary was before the Crown Tribunal.</p>
+<p>Boniecki's one line on the sale – in 1766 Ignacy sold his share of the family estates of Łukomia, Łomów, Mielno and Bukowe to his cousin Stanisław – is answered by the protest of April 1778 (Konin Gr. 117), where Stanisław Ścibor Chełmski stands as Treasurer of Wschowa, heir of "Łukomia, Łomów, Imielno and Bukowo": the same four estates, Mielno being Imielno, and the title a year earlier than Boniecki's 1779. The decree of 1763 (APP 53/6/0/-/45) shows him already at law with Katarzyna Prusimska while the Trąbczyn–Łukom boundary was before the Crown Tribunal.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app53170koningr117/4/' | relative_url }}">53/17/0/-/Konin Gr.117, document 4 (1 April 1778)</a><a href="{{ '/documents/app536045/1/' | relative_url }}">53/6/0/-/45, document 1 (30 May 1763)</a></p>
 </aside>{% raw %}
 </section>
@@ -128,7 +128,7 @@ In 1766 Ignacy sold his share of the family estates of Łukomia, Łomów, Mielno
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki (1900) names Franciszek, who left no issue, and Józef as the sons of Andrzej Ścibor Chełmski, who held Łukomia alone in 1703, and knows them from a judgment of the Crown Tribunal of 1748 in the suit over Łukomia. In the land court's decree of 1728 the brothers Franciszek and Józef Ścibor Chełmski, heirs of Łukom and Łomowo, sue Krzysztof Prusimski of Trąbczyn, his son Antoni and their people, Józef acting in his own and his brother's name.</p>
+<p>Boniecki (1900) names Franciszek, who left no issue, and Józef as the sons of Andrzej Ścibor Chełmski, who held Łukomia alone in 1703, he knows of them from a judgment of the Crown Tribunal of 1748 in the suit over Łukomia. In the land court's decree of 1728 the brothers Franciszek and Józef Ścibor Chełmski, heirs of Łukom and Łomowo, sued Krzysztof Prusimski of Trąbczyn, his son Antoni and their people, Józef acting in his own and his brother's name.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app536040/1/' | relative_url }}">53/6/0/-/40, document 1 (26 January 1728)</a></p>
 </aside>{% raw %}
 </section>
@@ -150,7 +150,7 @@ Józef had a daughter Katarzyna and sons, Heliodor and Stanisław, as an agreeme
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Boniecki (1900) gives Józef Chełmski's sons as Heliodor and Stanisław, and has Heliodor parish priest of Jaksice in 1757 and canon of Poznań in 1765. The boundary decree of 1775 (Konin Gr.145) records the citations served on "the Reverend Heliodor, Canon of Chełmno, and Stanisław, brothers by birth of the Chełmski family, heirs of the estates of Łukomia". In 1775 Heliodor was a canon of Chełmno, as the decree has it. Boniecki's offices are of earlier years, and the two need not contradict each other.</p>
+<p>Boniecki (1900) gives Józef Chełmski's sons as Heliodor and Stanisław, and calls Heliodor parish priest of Jaksice in 1757 and canon of Poznań in 1765. The boundary decree of 1775 (Konin Gr.145) records the citations served on "the Reverend Heliodor, Canon of Chełmno, and Stanisław, brothers by birth of the Chełmski family, heirs of the estates of Łukomia". In 1775 Heliodor was a canon of Chełmno, as the decree has it. The posts Boniecki gives Heliodor are of earlier years, so his account and the decree do not contradict each other.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app53170koningr145/1/' | relative_url }}">53/17/0/-/Konin Gr.145, document 1 (23 September 1776)</a></p>
 </aside>{% raw %}
 </section>

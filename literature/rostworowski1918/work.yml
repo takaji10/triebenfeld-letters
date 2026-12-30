@@ -23,7 +23,7 @@ published_card: "Kraków: nakładem Akademii Umiejętności i Towarzystwa Popier
 year: 1918
 language: pl
 english_by: Claude
-scan: "https://sbc.org.pl/dlibra/publication/94492/edition/89178/materyaly-do-dziejow-komisyi-rzadzacej-z-r-1807-t-1-dziennik-czynnosci-komisyi-rzadzacej-rostworowski-michal-1864–1940"
+scan: "https://sbc.org.pl/dlibra/publication/94492/edition/89178/materyaly-do-dziejow-komisyi-rzadzacej-z-r-1807-t-1-dziennik-czynnosci-komisyi-rzadzacej-rostworowski-michal-1864-1940"
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-

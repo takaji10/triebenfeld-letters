@@ -6,7 +6,7 @@ Antoni Prusimski's property had been confiscated after the rising of 1794 and gi
 
 ### Contents
 
-**The request, June and July 1817.** Michalina told the story of her parents: her mother's illness, the journey to Italy, her father's condemnation in his absence and his death. She had the estates back burdened with 160,000 Reichsthaler charged on Kolno, the woods of Pawłów cut down, and a suit from General von Sanitz [[7]]. She also wrote in French before leaving Berlin [[3]]. Hardenberg passed the petition to the Justice Minister Kircheisen [[1, 2]].
+**The request, 1817.** Michalina told the story of her parents: her mother's illness, the journey to Italy, her father's condemnation in his absence and his death. She had the estates back burdened with 160,000 Reichsthaler charged on Kolno, the woods of Pawłów cut down, and a suit from General von Sanitz [[7]]. She also wrote in French before leaving Berlin [[3]]. Hardenberg passed the petition to the Justice Minister Kircheisen [[1, 2]].
 
 **Two opinions.** The president at Poznań, Zerboni di Sposetti, found that Kolno and Kamionna were worth about 120,000 Reichsthaler and burdened with 160,000, and suggested that the bank holding the debt cancel part of it against compensation [[6]]. Kircheisen rejected this and the whole request: Prusimski had been a chief insurgent, his daughter had been treated leniently, and she was asking a present from the state her father had fought [[5]]. He sent with it an extract naming the nobles who met at Smiłowice in August 1794, from where the rising in Kuyavia set out [[5]].
 

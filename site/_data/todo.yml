@@ -76,7 +76,23 @@ groups:
       ranges, Reichsthaler, złoty, units, issued), and many verified prose fixes (method sentences, colons,
       names, grammar, plain terms); findings in scratch/lessons_audit/wave9_findings.md. Left some detailed
       line edits in the two long Slowinski summaries and link quotes split across lines, plus systemic
-      short prince-name forms.'
+      short prince-name forms. Wave 10 (2026-12-30), the leftovers of waves 8-9 and the source checks:
+      resolved the three era-page source points (restitution''s Council named the Council of Administration
+      and the Commission of Instruction; Hohenlohe''s uncle named Count Caspar von Skarbek; the Żychliński
+      link points to p. 222), shortened 61 bold run-in paragraph leads in the holdings'' About pages to
+      four words or fewer, fixed the genealogy items from sources (the Hawich/Honrichs paragraph, Antoni
+      Prusimski''s 1794 accusation, the Weigel und Sohn sentence, Zerboni''s proposal, the foreign ministry,
+      Jerzy Bernard Miączyński''s parentage in the miaczynski block, the database notes glossed), fixed
+      app539680716-001 from the 1858 sheet (the two entries at 1 złoty 3 groszy each make 2 złoty 6 groszy,
+      separate from 27 at 1 złoty 50 groszy = 40 złoty 50 groszy), deferred app539680801-003 as the contract''s
+      own date contradiction already in NEEDS_CONFIRMATION, and reviewed the two Słowiński summaries and
+      all 40 literature links again with three independent readers; applied many verified fixes (names,
+      currency, terms, glosses, which source says what, the broken sentence and wrong attribution), findings
+      in scratch/lessons_audit/wave10_*.md. Repaired wave 9 damage to non-prose fields (the Materialien
+      page-mark regex, two URLs, one source title). Remaining: the German mirror alignment of the era
+      and top-level pages and reference/eras.yml intros, the long tail of stylistic suggestions in the
+      two Słowiński summaries and links, the mass Hohenlohe naming variants, t954 (Oe 1 Bü 14526) and
+      t997.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)

@@ -1773,7 +1773,7 @@ hired labourers were settled. The initiative in winning further settlers and set
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die 100 łany für nur achtzehn Familien, die Wąsicki merkwürdig findet: der Vertrag verpachtet 100 Magdeburgische Hufen an achtzehn Annehmer, sechzehn zu 5 Hufen und zwei zu 10.</p>
+<p>Die 100 Hufen für nur achtzehn Familien, die Wąsicki merkwürdig findet: der Vertrag verpachtet 100 Magdeburgische Hufen an achtzehn Annehmer, sechzehn zu 5 Hufen und zwei zu 10.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app539680801/3/' | relative_url }}">53/968/0/-/801, Dokument 3 (21. März 1806)</a></p>
 </aside>{% raw %}
 </section>

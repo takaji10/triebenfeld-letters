@@ -14,7 +14,7 @@ year: 1861
 language: de
 english_by: Claude
 pages:
-  mark: '^ – (?P<page>\d+) – \s*$'
+  mark: '^— (?P<page>\d+) —\s*$'
 # The book's notes, gathered after page 236, are cut off as one passage.
 notes:
   original: '^## Anmerkungen'

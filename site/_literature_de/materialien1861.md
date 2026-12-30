@@ -4505,7 +4505,7 @@ The infamy of this so understated valuation is notorious; for *Bischofswerder* s
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag eröffnet den Vergleich mit Bischofswerder: vier Güter mit 18000 Thlr. taxiert, die Unterreibung notorisch. Triebenfelds Brief vom 13. März 1799 gibt die Seite des Briefes für denselben Vergleich: die Bischofswerderschen Güter sollten nach dem Anschlag höchstens 1.500 rt tragen, und er habe sie für 207.000 rt verkauft.</p>
+<p>Der Eintrag eröffnet den Vergleich mit Bischofswerder: vier Güter mit 18000 Reichsthaler taxiert, die Unterreibung notorisch. Triebenfelds Brief vom 13. März 1799 gibt die Seite des Briefes für denselben Vergleich: die Bischofswerderschen Güter sollten nach dem Anschlag höchstens 1.500 rt tragen, und er habe sie für 207.000 rt verkauft.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -4597,7 +4597,7 @@ True value between 40,000 and 50,000 thalers. Deed of donation dated Berlin, 25 
 <p class="lit-related-head">Bezüge</p>
 <p>Die Seite führt die Geschichte fort, die der Eintrag begann: Bischofswerder verkaufte die vier Güter an den Grafen Lüttichau für 25.000 Friedrichsd'or, der ihm seine Donationen dafür wieder für 50.000 abkaufte. Der Vergleich des Briefes geht hier weiter: Triebenfeld war es, der die Bischofswerderschen Güter verkaufte, für 207.000 rt, nach einem Anschlag, der ihnen höchstens 1.500 rt jährlich gab.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
-<p>Der Eintrag über Blücher gibt fünf Güter im Kreis Kowal mit 28000 Thlr. an, deren Einkommen „gewiss 6000 Thaler" betrage. Die Akte hält die Zuweisung selbst: die Duninower Güter im Kreis Kowal, für Blücher mit einem Ertrag von 1.500 rt und einem Wert von 30.000 rt vorgeschlagen, unter den Urkunden vom 9. August 1796 — der Ertrag des Vorschlags und das Einkommen der Anmerkung des Registers stimmen nicht überein.</p>
+<p>Der Eintrag über Blücher gibt fünf Güter im Kreis Kowal mit 28000 Reichsthaler an, deren Einkommen „gewiss 6000 Reichsthaler" betrage. Die Akte hält die Zuweisung selbst: die Duninower Güter im Kreis Kowal, für Blücher mit einem Ertrag von 1.500 rt und einem Wert von 30.000 rt vorgeschlagen, unter den Urkunden vom 9. August 1796 – der Ertrag des Vorschlags und das Einkommen der Anmerkung des Registers stimmen nicht überein.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a></p>
 </aside>{% raw %}
 </section>
@@ -4804,7 +4804,7 @@ These and the estates designated *sub* No. 8 in the Department of Kalisch are to
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag gibt die Güter des Fürsten mit etwa 800.000 Talern Wert und 50.000 Talern Jahresertrag an, wo der verstorbene König nur eine Schenkung von 6.000 gemeint habe, und sagt, Beyme habe den Tausch des Fürsten gegen Krotoszyn verhindert. Die Papiere der Schenkung selbst sind erhalten: Hoyms Vorschlag vom 14. Juli 1796 und die Kabinettsorder vom 23. Juli weisen dem Fürsten die von Prusimski konfiszierten Güter zu — Trąbczyn, Szetlewek, Nowa Wieś, Łazy, Osiny, die Laski und der Hauland von Trąbczyn unter ihnen — auf einen vorgeschlagenen Wert von 120.000 rt und einen Ertrag von 4 bis 6.000, und die Urkunde vom 9. August 1796 folgt darauf. Die Ablehnung des Königs vom 4. Dezember 1798 beantwortet den Tausch mit anders gerechnetem Ertrag, und Triebenfeld schreibt im Januar 1799 aus Berlin, nur „B[eyme] und K[öckritz]" hätten sich felsenfest dagegen gestellt, den Tausch rundweg zu verweigern.</p>
+<p>Der Eintrag gibt die Güter des Fürsten mit etwa 800.000 Talern Wert und 50.000 Talern Jahresertrag an, wo der verstorbene König nur eine Schenkung von 6.000 gemeint habe, und sagt, Beyme habe den Tausch des Fürsten gegen Krotoszyn verhindert. Die Papiere der Schenkung selbst sind erhalten: Hoyms Vorschlag vom 14. Juli 1796 und die Kabinettsorder vom 23. Juli weisen dem Fürsten die von Prusimski konfiszierten Güter zu – Trąbczyn, Szetlewek, Nowa Wieś, Łazy, Osiny, die Laski und der Hauland von Trąbczyn unter ihnen – auf einen vorgeschlagenen Wert von 120.000 rt und einen Ertrag von 4 bis 6.000, und die Urkunde vom 9. August 1796 folgt darauf. Die Ablehnung des Königs vom 4. Dezember 1798 beantwortet den Tausch mit anders gerechnetem Ertrag, und Triebenfeld schreibt im Januar 1799 aus Berlin, nur „B[eyme] und K[öckritz]" hätten sich felsenfest dagegen gestellt, den Tausch rundweg zu verweigern.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a><a href="{{ '/documents/oe1bu9454/85/' | relative_url }}">Oe 1 Bü 9454, Dokument 85 (4. Dezember 1798)</a><a href="{{ '/documents/oe1bu9454/97/' | relative_url }}">Oe 1 Bü 9454, Dokument 97 (Januar 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -5407,7 +5407,7 @@ The cabinet order of 20 April 1797 begins, like most similar ones to Hoym, with:
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag über Zastrow gibt acht Güter mit 87650 Thlr. an, die er „sehr klüglich" noch nicht habe taxieren lassen, wert zum Mindesten 200.000. Der Brief antwortet mit derselben Rechnung: die Zastrowschen Güter sollten etwa 2.000 rt tragen und bringen „ohnstreitig etliche zwanzig tausend".</p>
+<p>Der Eintrag über Zastrow gibt acht Güter mit 87650 Reichsthaler an, die er „sehr klüglich" noch nicht habe taxieren lassen, wert zum Mindesten 200.000. Der Brief antwortet mit derselben Rechnung: die Zastrowschen Güter sollten etwa 2.000 rt tragen und bringen „ohnstreitig etliche zwanzig tausend".</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -5646,7 +5646,7 @@ The shameless fraud in the accompanying valuation is proven; for the estate Kuch
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag der Kalischer Abteilung zählt Trombczyn, Nowa-Wies, Oswiery, Lazy und Szetlewek mit 12000 Thlr. auf — Dörfer der Zuweisung, die die Urkunde vom 9. August 1796 dem Fürsten, von Prusimski konfisziert, zuspricht (die Urkunde nennt dazu Alt- und Neu Laske und das Hauland von Trąbczyn, die die Zeile nicht führt). Mit den 77250 Thlr. des Posener Eintrags kommt das Register auf eine amtliche Taxe der ganzen Schenkung von 89.250 Talern, wo Hoyms Vorschlag vom 14. Juli 1796 alle Posten des Fürsten auf 120.000 rt gerechnet hatte; und wo das Register eine Taxe druckt, geben die Briefe einen Ertrag: Triebenfeld meldet, die Trąbczyner Güter allein brächten im März 1799 schon 8.400 rt.</p>
+<p>Der Eintrag der Kalischer Abteilung zählt Trombczyn, Nowa-Wies, Oswiery, Lazy und Szetlewek mit 12000 Reichsthaler auf – Dörfer der Zuweisung, die die Urkunde vom 9. August 1796 dem Fürsten, von Prusimski konfisziert, zuspricht (die Urkunde nennt dazu Alt- und Neu Laske und das Hauland von Trąbczyn, die die Zeile nicht führt). Mit den 77250 Reichsthaler des Posener Eintrags kommt das Register auf eine amtliche Taxe der ganzen Schenkung von 89.250 Talern, wo Hoyms Vorschlag vom 14. Juli 1796 alle Posten des Fürsten auf 120.000 rt gerechnet hatte; und wo das Register eine Taxe druckt, geben die Briefe einen Ertrag: Triebenfeld meldet, die Trąbczyner Güter allein brächten im März 1799 schon 8.400 rt.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -5761,7 +5761,7 @@ The judicial valuation by the Regierung at Kalisch stands at 200,000 thalers. Po
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag über Rüchel hebt hier an: acht Güter, die Herrschaft Ostrzeszow an der Spitze, mit 30000 Thlr. Der Vergleich des Briefes nennt ihn: die Rüchelschen Güter sollten 940 rt jährlich tragen und sind für 140.000 verkauft.</p>
+<p>Der Eintrag über Rüchel hebt hier an: acht Güter, die Herrschaft Ostrzeszow an der Spitze, mit 30000 Reichsthaler Der Vergleich des Briefes nennt ihn: die Rüchelschen Güter sollten 940 rt jährlich tragen und sind für 140.000 verkauft.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 <p>Der Eintrag über Pontanus druckt neben der gerichtlichen Taxe von 200.000 Talern in Kalisch keine Taxe („Unknown"). Die Akte hält seine Zuweisung: Dziejorzew, Borchkowe und Jacubie im Kreis Sieradz, durch den Tod des von Biernacka frei geworden, mit einem Ertrag von 600 rt und einem Wert von 12.000 rt vorgeschlagen, unter den Urkunden vom 9. August 1796.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a></p>
@@ -5786,7 +5786,7 @@ Euclid teaches that the part is smaller than the whole, and God Himself cannot a
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag erzählt Rüchels Verkauf: alle acht Güter, von ihrem Empfänger nie gesehen, an Reibnitz für 130.000 Taler verkauft, danach auf 341.000 und 39.000 — zusammen 380.000 — taxiert. Der Vergleich des Briefes setzt denselben Verkauf auf 140.000, die Güter sollten 940 rt jährlich tragen.</p>
+<p>Der Eintrag erzählt Rüchels Verkauf: alle acht Güter, von ihrem Empfänger nie gesehen, an Reibnitz für 130.000 Taler verkauft, danach auf 341.000 und 39.000 – zusammen 380.000 – taxiert. Der Vergleich des Briefes setzt denselben Verkauf auf 140.000, die Güter sollten 940 rt jährlich tragen.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -5867,7 +5867,7 @@ Still missing here, however, is the valuation of Nowa Wies and Szmardzice. On th
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag gibt die ersten vier Güter bei der Schenkung mit 31.000 Talern taxiert, die Herrschaft Laski für eine Erbstandsumme von 20.000 erkauft, und die Taxe des Frühlings 1797 auf über 700.000. Die Briefe stimmen in der Taxe aus eigener Hand überein: Im April 1799 schreibt er, die Güter, die er an den Prinzen Georg verkaufte, ständen nach Justiz- und Kammerratstaxe jetzt über 700.000 rt — während er rechnet, er habe sie den Herrn auf einer Grundlage von etwa 500.000 überlassen lassen.</p>
+<p>Der Eintrag gibt die ersten vier Güter bei der Schenkung mit 31.000 Talern taxiert, die Herrschaft Laski für eine Erbstandsumme von 20.000 erkauft, und die Taxe des Frühlings 1797 auf über 700.000. Die Briefe stimmen in der Taxe aus eigener Hand überein: Im April 1799 schreibt er, die Güter, die er an den Prinzen Georg verkaufte, ständen nach Justiz- und Kammerratstaxe jetzt über 700.000 rt – während er rechnet, er habe sie den Herrn auf einer Grundlage von etwa 500.000 überlassen lassen.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, Dokument 104 (3. April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, Dokument 108 (22. Juli 1800)</a></p>
 </aside>{% raw %}
 </section>
@@ -6227,7 +6227,7 @@ He received this estate merely through an oversight. The Grand Chancellor von Go
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Der Eintrag über Dolffs gibt fünf Güter im Kreis Gostinin mit 20000 Thlr. an und datiert seine Donationsurkunde auf Berlin, den 9. August 1796 — die Urkunde selbst liegt in der Akte: das Gratialgut Strzelec zwischen Gostinin und Kutno, mit einem Ertrag von 1.000 rt und einem Wert von 20.000 rt vorgeschlagen. Der Goldbeck-Eintrag der Seite (das „lediglich durch ein Versehen" erhaltene Gut, die Urkunde mit demselben Datum) gehört zu derselben Akte: sie zeigt die Kanzlei des Großkanzlers, die die sieben Urkunden vom 9. August 1796 expediert.</p>
+<p>Der Eintrag über Dolffs gibt fünf Güter im Kreis Gostinin mit 20000 Reichsthaler an und datiert seine Donationsurkunde auf Berlin, den 9. August 1796 – die Urkunde selbst liegt in der Akte: das Gratialgut Strzelec zwischen Gostinin und Kutno, mit einem Ertrag von 1.000 rt und einem Wert von 20.000 rt vorgeschlagen. Der Goldbeck-Eintrag der Seite (das „lediglich durch ein Versehen" erhaltene Gut, die Urkunde mit demselben Datum) gehört zu derselben Akte: sie zeigt die Kanzlei des Großkanzlers, die die sieben Urkunden vom 9. August 1796 expediert.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)</a></p>
 </aside>{% raw %}
 </section>

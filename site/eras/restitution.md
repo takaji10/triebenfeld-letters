@@ -42,7 +42,7 @@ burden her with debts she had never contracted
 
 Prussia protested. Its envoy at St Petersburg asked in 1827 that the judgment be annulled;
 no answer is known
-([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw Baron Mohrenheim, an official of Grand Duke Constantine's diplomatic chancellery, wrote privately to the Prussian consul that the Council had agreed unanimously that Weigel must be paid, and the Polish government in 1829 allowed its finance commission to argue before the
+([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw Baron Mohrenheim, an official of Grand Duke Constantine's diplomatic chancellery, wrote privately to the Prussian consul that the Council of Administration had agreed unanimously that Weigel must be paid, and the Polish government in 1829 allowed its finance commission to argue before the
 Council of State that the courts had had no right to decide the case
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})). Weigel's claim had grown
 to 63,100 Reichsthaler with interest; the finance minister, Prince Lubecki, called the sum
@@ -54,7 +54,7 @@ Trąbczyn was ordered again
 the president of the Bank of Poland, charged with carrying out a convention between the two
 states, was empowered to settle the questions of the claim as well
 ([the notice]({{ '/documents/iiihamdaiiinr12367/9/' | relative_url }})). Only in October 1834
-did the Council's reporting committee answer. The courts had been entitled to judge, what
+did the Commission of Instruction of the Council of State answer. The courts had been entitled to judge, what
 the finance commission wanted was a further appeal, and the Council of State was no court of
 appeal; the demand should be rejected
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})). But Weigel had by then been paid. By a settlement of 25 July 1832 the Polish treasury had taken

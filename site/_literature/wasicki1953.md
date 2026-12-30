@@ -1773,7 +1773,7 @@ hired labourers were settled. The initiative in winning further settlers and set
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The 100 łany set aside for only eighteen families, which Wąsicki finds curious: the lease lets 100 Magdeburg Hufen to eighteen takers, sixteen of 5 Hufen and two of 10.</p>
+<p>The 100 Hufen set aside for only eighteen families, which Wąsicki finds curious: the lease lets 100 Magdeburg Hufen to eighteen takers, sixteen of 5 Hufen and two of 10.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app539680801/3/' | relative_url }}">53/968/0/-/801, document 3 (21 March 1806)</a></p>
 </aside>{% raw %}
 </section>
@@ -1836,7 +1836,7 @@ Already in 1793, immediately after the entry of the Prussian troops, when the ac
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The terms Wąsicki gives, four free years, 30 thalers a Magdeburg łan at Christmas and St John's, 21 morgen for the teacher, the sołtys and the cemetery, are the lease's own.</p>
+<p>The terms Wąsicki gives, four free years, 30 Reichsthaler a Magdeburg łan at Christmas and St John's, 21 morgen for the teacher, the sołtys and the cemetery, are the lease's own.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app539680801/3/' | relative_url }}">53/968/0/-/801, document 3 (21 March 1806)</a></p>
 </aside>{% raw %}
 </section>

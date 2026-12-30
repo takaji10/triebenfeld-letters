@@ -9,7 +9,7 @@ slug: luteraniezagorow
 # footer reading "Projekt i wykonanie © Walrom 2011".
 ref: >-
   Luteranie Konin (luteranie.konin.pl), bd. [bez daty]: "Zagórów filiał
-  Parafii Ewangelicko – Augsburskiej w Koninie"
+  Parafii Ewangelicko - Augsburskiej w Koninie"
 newspaper: Luteranie Konin
 published: >-
   Luteranie Konin (luteranie.konin.pl), the website of the Parafia
@@ -18,7 +18,7 @@ published: >-
 # The title of the item (editor, 2026-10-30): the headline as the paper prints it
 # (empty where it has none), then the title in each language of the site. The
 # long description that stood here is kept as long_title and shown nowhere.
-title: "Zagórów filiał Parafii Ewangelicko – Augsburskiej w Koninie"
+title: "Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie"
 title_en: "Zagórów, the filial of the Evangelical-Augsburg Parish in Konin"
 title_de: "Zagórów, Filial der Evangelisch-Augsburgischen Pfarrei in Konin"
 issue_en: "luteranie.konin.pl · undated"
@@ -104,7 +104,7 @@ brief_de: >-
 # item (kept even though the item is shown whole: the summaries are what a
 # question is put to first).
 summary_en: >-
-  The page "Zagórów filiał Parafii Ewangelicko – Augsburskiej w Koninie"
+  The page "Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie"
   ("Zagórów, the filial of the Evangelical-Augsburg Parish in Konin") on
   Luteranie Konin, the Konin parish's website, headed "Ważniejsze
   wydarzenia z życia Parafii w Zagórowie" ("The more important events in
@@ -132,7 +132,7 @@ summary_en: >-
   w Zagórowie"; the page's small print credits the photographs to the
   studio Foto Sypniewski.
 summary_de: >-
-  Die Seite „Zagórów filiał Parafii Ewangelicko – Augsburskiej w Koninie"
+  Die Seite „Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie"
   („Zagórów, die Filiale der Evangelisch-Augsburgischen Parafie in
   Konin") auf Luteranie Konin, der Website der Gemeinde Konin, mit der
   Überschrift „Ważniejsze wydarzenia z życia Parafii w Zagórowie" („Die
@@ -165,7 +165,7 @@ summary_de: >-
 # pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
 bib:
   kind: web
-  title: Zagórów filiał Parafii Ewangelicko – Augsburskiej w Koninie
+  title: Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie
   tr: Zagórów, branch of the Evangelical-Augsburg parish in Konin
   site: Luteranie Konin, website of the Parafia Ewangelicko-Augsburska w Koninie
   date: '[2011]'

@@ -8,11 +8,11 @@ slug: zdrowie1914z6
 # copy is Polona's (the National Library's portal); the editor gave the
 # address with the file.
 ref: >-
-  Zdrowie, R. XXX, z. 6 (1914), s. 432-440
+  Zdrowie, R. XXX, z. 6 (1914), s. 432–440
 newspaper: Zdrowie
 published: >-
   Zdrowie: organ Warsz. Towarzystwa Hygienicznego, poświęcony hygienie
-  publicznej i prywatnej, R. XXX, z. 6, Warsaw, 1914, pp. 432-440 ("Jak
+  publicznej i prywatnej, R. XXX, z. 6, Warsaw, 1914, pp. 432–440 ("Jak
   mieszka lud nasz?")
 # The title of the item (editor, 2026-10-30): the headline as the paper prints it
 # (empty where it has none), then the title in each language of the site. The
@@ -20,7 +20,7 @@ published: >-
 title: "Jak mieszka lud nasz?"
 title_en: "How does our people live?"
 title_de: "Wie wohnt unser Volk?"
-issue_en: "R. XXX, z. 6 · 1914 · pp. 432-440"
+issue_en: "R. XXX, z. 6 · 1914 · pp. 432–440"
 issue_de: "Jg. XXX, H. 6 · 1914 · S. 432-440"
 long_title: >-
   "Jak mieszka lud nasz?" ("How does our people live?"): the survey of the
@@ -51,7 +51,7 @@ visible: true
 
 # Where the item comes from: Polona, the National Library's digitisation
 # portal (the issue the editor gave with the file).
-source: https://polona.pl/item-view/93a25386-9781–4518-835b-e222ca5678c3?page=0
+source: https://polona.pl/item-view/93a25386-9781-4518-835b-e222ca5678c3?page=0
 
 # No image: the texts came with the editor's file, and no page image is
 # carried (the editor's word of 2026-10-22, the scans not needed — "the
@@ -101,7 +101,7 @@ brief_de: >-
 # item (kept even though the item is shown whole: the summaries are what a
 # question is put to first).
 summary_en: >-
-  "Jak mieszka lud nasz?", Zdrowie R. XXX, z. 6 (1914), pp. 432-440, by Dr.
+  "Jak mieszka lud nasz?", Zdrowie R. XXX, z. 6 (1914), pp. 432–440, by Dr.
   Konstanty Lidmanowski of Zagórów. The Polish village stands huddled to
   the earth, its cottages clay huts that mock hygiene; the peasant is
   ignorant, and therefore poor, and has never heard of the rules of
@@ -206,4 +206,4 @@ bib:
   issue: '6'
   year: 1914
   pages: 432–40
-  url: https://polona.pl/item-view/93a25386-9781–4518-835b-e222ca5678c3?page=0
+  url: https://polona.pl/item-view/93a25386-9781-4518-835b-e222ca5678c3?page=0

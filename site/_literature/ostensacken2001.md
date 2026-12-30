@@ -383,7 +383,7 @@ in order to preserve them "zum Flor beiderseitiger künftiger Descendenz" [for t
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Kraus (2001), p. 42, records that the prince, to come by "ready means" ("baare Mittel"), sold on far below their worth the lordships Betsche, Zogorowo, Trobczyn, Botkowo and Winiec he had acquired, the book's spellings of Zagórów and Trąbczyn among them. The royal consent of 28 January 1806 (APP 53/968/0/-/801, document 2) shows the prince parcelling the "Herrschaften Zagurowo und Trompczyn" in the same years, while the book describes his finances as collapsing. The document does not say what the parcelling brought in, and the book does not date the sales.</p>
+<p>Kraus (2001), p. 42, records that Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, to come by "ready means" ("baare Mittel"), sold on far below their worth the lordships Betsche, Zogorowo, Trobczyn, Botkowo and Winiec he had acquired (the book's spellings; Zogorowo is Zagórów and Trobczyn is Trąbczyn). The royal consent of 28 January 1806 (APP 53/968/0/-/801, document 2) shows Hohenlohe-Ingelfingen parcelling the "Herrschaften Zagurowo und Trompczyn" in 1806, while Kraus describes his finances as collapsing. The document does not say what the parcelling brought in, and the book does not date the sales.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app539680801/2/' | relative_url }}">53/968/0/-/801, document 2 (28 January 1806)</a></p>
 </aside>{% raw %}
 </section>

@@ -1747,7 +1747,7 @@ Notes to Tabela 4:
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Bezüge</p>
-<p>Die Zeile der Tabelle für Triebenfeld — amtlich 51.000, verkauft 400.000–750.000 (1801) — und ihre Zeile für Rüchel (30.000 und 130.000) stehen gegen die Briefe: die Taxe vom April 1799 über 700.000 rt, der Preis an den Prinzen Georg 280.000 (Juli 1800), der Weiterverkauf 750.000 (Februar 1801); und Rüchels Güter, nach dem Brief vom 13. März 1799, für 140.000 verkauft, wo die Tabelle 130.000 gibt.</p>
+<p>Die Zeile der Tabelle für Triebenfeld – amtlich 51.000, verkauft 400.000–750.000 (1801) – und ihre Zeile für Rüchel (30.000 und 130.000) stehen gegen die Briefe: die Taxe vom April 1799 über 700.000 rt, der Preis an den Prinzen Georg 280.000 (Juli 1800), der Weiterverkauf 750.000 (Februar 1801); und Rüchels Güter, nach dem Brief vom 13. März 1799, für 140.000 verkauft, wo die Tabelle 130.000 gibt.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, Dokument 104 (3. April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, Dokument 108 (22. Juli 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, Dokument 112 (10. Februar 1801)</a><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, Dokument 103 (13. März 1799)</a></p>
 </aside>{% raw %}
 </section>

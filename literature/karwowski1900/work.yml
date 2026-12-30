@@ -13,7 +13,7 @@ title_en: "The convent of the Cistercian Nuns at Ołobok"
 cite: "Karwowski (1900)"
 author: "Stanisław Karwowski"
 author_sort: "Karwowski, Stanisław"
-published: "Roczniki Towarzystwa Przyjaciół Nauk Poznańskiego, T. XXVI, pp. 1-114 (Poznań: nakładem Towarzystwa, 1900)"
+published: "Roczniki Towarzystwa Przyjaciół Nauk Poznańskiego, T. XXVI, pp. 1–114 (Poznań: nakładem Towarzystwa, 1900)"
 year: 1900
 language: pl
 english_by: Claude
@@ -22,11 +22,9 @@ pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
   From a monograph on the Cistercian convent at Ołobok in Great Poland, page
-  87 records a loan the nuns lost on the Zagórów estates. Prince
-  Hohenlohe-Ingelfingen had burdened Zagórów and its estates with debts of
+  87 records a loan the nuns lost on the Zagórów estates. Prince Friedrich Ludwig of Hohenlohe-Ingelfingen had burdened Zagórów and its estates with debts of
   2,000,000 złoty, and Ignacy Trzciński bought them with those debts
-  in 1812. On 1 September 1827 they went at auction for 1,000,000 Polish
-  gulden to the Wrocław banker Karol Bogumił Weygel, who recovered 56,879 of
+  in 1812. On 1 September 1827 they went at auction for 1,000,000 złoty to the Wrocław banker Karol Bogumił Weygel, who recovered 56,879 of
   the 120,000 he had lent and lost the rest, along with all other mortgage
   creditors. The nuns' 40,000 złoty were lost with the interest owing
   since 1806, as Minister Sobolewski informed the Prussian government from

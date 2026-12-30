@@ -1188,7 +1188,7 @@ Tabela 1. PRUSSIAN DONATIONS — THE VALUE OF THE ESTATES<sup class="lit-fn"><a 
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Łukasiewicz's Tabela 1 sets out the register's row for the Prince of Hohenlohe: officially 89,250 Thaler, "true value" 800,000, and the register's own note that the estates bring 50,000 Thlr. of income a year, where the late King had consented only to a gift yielding 6,000. The letters bear the same figures out and go past them: the King's refusal of December 1798 on Voss's report (estates valued at a yield of 8,650 a year now bring 40,500), the Prince's answer (his estates yield 41,500, Krotoszyn's rent is 30,100) and his later petition.</p>
+<p>Łukasiewicz's Tabela 1 sets out the register's row for Prince Friedrich Ludwig of Hohenlohe-Ingelfingen: officially 89,250 Reichsthaler, "true value" 800,000, and the register's own note that the estates bring 50,000 Reichsthaler of income a year, where the late King had consented only to a gift yielding 6,000. The letters bear the same figures out and go past them. They hold the King's refusal of December 1798 on Voss's report (estates valued at a yield of 8,650 a year now brought 40,500), Hohenlohe-Ingelfingen's answer (his estates yielded 41,500, Krotoszyn's rent was 30,100) and a later petition of his.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/85/' | relative_url }}">Oe 1 Bü 9454, document 85 (4 December 1798)</a><a href="{{ '/documents/oe1bu9454/86/' | relative_url }}">Oe 1 Bü 9454, document 86 (7 December 1798)</a><a href="{{ '/documents/oe1bu9454/87/' | relative_url }}">Oe 1 Bü 9454, document 87 (7 December 1798)</a><a href="{{ '/documents/oe1bu9454/97/' | relative_url }}">Oe 1 Bü 9454, document 97 (January 1799)</a><a href="{{ '/documents/oe1bu9454/101/' | relative_url }}">Oe 1 Bü 9454, document 101 (December 1798)</a></p>
 </aside>{% raw %}
 </section>
@@ -1747,7 +1747,7 @@ Notes to Tabela 4:
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The table's Triebenfeld row — officially 51,000, sold 400,000–750,000 (1801) — and its Rüchel row (30,000 and 130,000) stand against the letters: the tax of April 1799 at over 700,000 rt, the price to Prince George at 280,000 (July 1800), the resale at 750,000 (February 1801); and Rüchel's estates sold, by the letter of 13 March 1799, for 140,000, where the table gives 130,000.</p>
+<p>The table's Triebenfeld row – officially 51,000, sold 400,000–750,000 (1801) – and its Rüchel row (30,000 and 130,000) stand against the letters: the tax of April 1799 at over 700,000 rt, the price to Prince George at 280,000 (July 1800), the resale at 750,000 (February 1801); and Rüchel's estates sold, by the letter of 13 March 1799, for 140,000, where the table gives 130,000.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, document 108 (22 July 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, document 112 (10 February 1801)</a><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
 </aside>{% raw %}
 </section>

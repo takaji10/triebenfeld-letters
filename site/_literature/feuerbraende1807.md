@@ -5373,7 +5373,7 @@ Note. Since the annual revenues certainly amount to 6000 thalers, one may withou
 <p class="lit-related-head">Related</p>
 <p>The entry repeats the note the register prints with Bischofswerder: the four estates sold to Lüttichau for 25,000 Friedrichsd'or. The letter of 13 March 1799 has Triebenfeld himself selling them, for 207,000 rt, after an assessment of at most 1,500 rt a year.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
-<p>The entry on Blücher (28000 Thlr., the income certainly 6,000): the dossier's proposal gives the Duninow estates a yield of 1,500 rt and a value of 30,000 rt, among the deeds of 9 August 1796 — the yield of the proposal and the income of the register's note do not agree.</p>
+<p>The entry on Blücher (28000 Reichsthaler, the income certainly 6,000): the dossier's proposal gives the Duninow estates a yield of 1,500 rt and a value of 30,000 rt, among the deeds of 9 August 1796 – the yield of the proposal and the income of the register's note do not agree.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)</a></p>
 </aside>{% raw %}
 </section>
@@ -5582,7 +5582,7 @@ Note. These estates, together with those designated under No. 8 in the Departmen
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The entry is the one the Materialien reprints: the estates worth about 800,000 Thlr. and yielding 50,000, the exchange for Krotoschin stopped by Beyme, the late King having consented to a gift of 6,000 a year. Both ends survive: the dossier of July and August 1796 with Hoym's proposal (a yield of 4 to 6,000 rt) and the deed of 9 August, and the King's refusal of 4 December 1798 with its yield of 40,500 against 8,650.</p>
+<p>The entry is the one the Materialien reprints: the estates worth about 800,000 Reichsthaler and yielding 50,000, the exchange for Krotoschin stopped by Beyme, the late King having consented to a gift of 6,000 a year. Both ends survive: the dossier of July and August 1796 with Hoym's proposal (a yield of 4 to 6,000 rt) and the deed of 9 August, and the King's refusal of 4 December 1798 with its yield of 40,500 against 8,650.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)</a><a href="{{ '/documents/oe1bu9454/85/' | relative_url }}">Oe 1 Bü 9454, document 85 (4 December 1798)</a></p>
 </aside>{% raw %}
 </section>
@@ -5957,7 +5957,7 @@ Czermno
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The entry on Zastrow (87650 Thlr., not yet valued, worth at least 200,000): the letter's reckoning — meant to bear some 2,000 rt, bringing beyond doubt some twenty thousand.</p>
+<p>The entry on Zastrow (87650 Reichsthaler, not yet valued, worth at least 200,000): the letter's reckoning – meant to bear some 2,000 rt, bringing beyond doubt some twenty thousand.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -6184,7 +6184,7 @@ Note. Not granted hereditarily; but only a confirmation of the grant made in Pol
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The entry gives the Prince's Konin villages — Trobozyn, Nowa-Wies, Oszyni, Lazy, Szellewen — at 12,000 Thlr., the register's share of an official valuation its Posen entry carries at 77250 Thlr. (89,250 together), where Hoym's proposal of 14 July 1796 had counted all the Prince's items at 120,000 rt; and where the register prints a valuation, the letters give a yield: Triebenfeld reports the Trąbczyn estates alone bringing 8,400 rt by March 1799.</p>
+<p>The entry gives the Prince's Konin villages – Trobozyn, Nowa-Wies, Oszyni, Lazy, Szellewen – at 12,000 Reichsthaler, the register's share of an official valuation its Posen entry carries at 77250 Reichsthaler (89,250 together), where Hoym's proposal of 14 July 1796 had counted all the Prince's items at 120,000 rt; and where the register prints a valuation, the letters give a yield: Triebenfeld reports the Trąbczyn estates alone bringing 8,400 rt by March 1799.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)</a><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -6315,7 +6315,7 @@ Note. Rüchel received the lordship of Osterczeczow, or the first 7 numbers, acc
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The entry gives Rüchel's eight estates at 30,000 Thlr. and tells the making of the gift (an assessment of 20,000, Kalischkowice added for the windfall timber at 10,000), then the sale to Reibnitz for 130,000 and the judicial valuation of 380,000. The letter: the Rüchel estates were to bear 940 rt a year and were sold for 140,000.</p>
+<p>The entry gives Rüchel's eight estates at 30,000 Reichsthaler and tells the making of the gift (an assessment of 20,000, Kalischkowice added for the windfall timber at 10,000), then the sale to Reibnitz for 130,000 and the judicial valuation of 380,000. The letter: the Rüchel estates were to bear 940 rt a year and were sold for 140,000.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
 </aside>{% raw %}
 </section>
@@ -6368,7 +6368,7 @@ Note. In the spring of 1797 these exceedingly excellent estates were assessed by
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The Triebenfeld entry opens here: the first four numbers assessed at 31,000 thalers at the donation, the lordship of Lasky taken for a hereditary-tenure sum of 20,000, and the Kalisch assessment of spring 1797 at over 700,000 thalers. Triebenfeld's letter of April 1799 gives the same tax from his own hand: the estates he sold to Prince George stand at over 700,000 rt, and he reckons that the Prince gains 500,000 through him.</p>
+<p>The Triebenfeld entry opens here: the first four numbers assessed at 31,000 Reichsthaler at the donation, the lordship of Lasky taken for a hereditary-tenure sum of 20,000, and the Kalisch assessment of spring 1797 at over 700,000 Reichsthaler. Triebenfeld's letter of April 1799 gives the same tax from his own hand: the estates he sold to Prince George stand at over 700,000 rt, and he reckons that the Prince gains 500,000 through him.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a></p>
 <p>The entry ends with the sale's reckoning: Reibnitz drawing 12,000 a year and still owing Rüchel 90,000 at 5 per cent, and the Euclid sarcasm on an assessment of 20,000 against forest damage of 40,000. The letter's comparison stands beside it: the Rüchel estates, meant to bear 940 rt a year, sold for 140,000.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
@@ -6431,7 +6431,7 @@ Note. True value 50,000 thalers. Stromberg now sells alder-wood year in, year ou
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The itemized assessment (684,496 Thlr. 17 Gr. 8 Pf. for the five named, Nowa Wies and Schmardke still lacking), the sale to Prince George for 400,000 and the resale by contract of 9 March 1801 for 750,000. The letters tell it as their writer counted: over 700,000 rt at the tax, the buyer gaining 500,000 through him (April 1799); his price to Prince George 280,000, the estates encumbered with 270,000 of debt (July 1800); and Prince George selling them for 750,000 rt (February 1801).</p>
+<p>The itemized assessment (684,496 Reichsthaler 17 Gr. 8 Pf. for the five named, Nowa Wies and Schmardke still lacking), the sale to Prince George for 400,000 and the resale by contract of 9 March 1801 for 750,000. The letters tell it as their writer counted: over 700,000 rt at the tax, the buyer gaining 500,000 through him (April 1799); his price to Prince George 280,000, the estates encumbered with 270,000 of debt (July 1800); and Prince George selling them for 750,000 rt (February 1801).</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, document 108 (22 July 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, document 112 (10 February 1801)</a></p>
 </aside>{% raw %}
 </section>
@@ -6656,7 +6656,7 @@ Note. He received this estate merely through an oversight. The Grand Chancellor 
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The entry on Dolffs (five estates at 20000 Thlr., the deed dated Berlin 9 August 1796) and the Goldbeck entry it leads into: the dossier holds the deed itself — Strzelec between Gostinin and Kutno, a yield of 1,000 rt, a value of 20,000 rt — and shows the Grand Chancellor Goldbeck, who had meant one of the estates of this very round for his son, expediting the deeds of 9 August 1796.</p>
+<p>The entry on Dolffs (five estates at 20000 Reichsthaler, the deed dated Berlin 9 August 1796) and the Goldbeck entry it leads into: the dossier holds the deed itself – Strzelec between Gostinin and Kutno, a yield of 1,000 rt, a value of 20,000 rt – and shows the Grand Chancellor Goldbeck, who had meant one of the estates of this very round for his son, expediting the deeds of 9 August 1796.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)</a></p>
 </aside>{% raw %}
 </section>
