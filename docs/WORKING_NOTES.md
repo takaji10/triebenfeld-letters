@@ -7831,3 +7831,15 @@ item `t1027-lessons-review-manual-sweep`.
   readers differed on the hand and ink (one a different darker hand, one the same), but the
   content is the writer's own voice, so it stays in the main text and is accepted in
   `voice_audit_ignore.yml` with that reason. To-do `t1028-voice-catchword-audit` is closed.
+- **Forbidden renders found in frozen prose (2026-12-30).** Scanning reader-facing English against
+  `forbidden_renders` in `reference/translation_glossary.yml` found four cases the translation checks
+  had not reached: the English summaries of `app539680801-003` and `ihagrrep7cnr3132-003` still said
+  "engrossed", `ihagrrep7cnr3132-003` said "had it engrossed", `oe1bu14526-022` said "the
+  engrossment", and `units/app5371057/about.md` said "engrossed". Three rules in
+  `reference/english_forms.yml` now say "made out by", "had the fair copy made" and "the official
+  copy"; the about page says "made out by". `reference/people_bios.yml` (`zakrzewski`) had "judge of
+  the castle court of Radziejów", now "municipal court"; two literature English summaries
+  (`ostensacken2001`, `slowinskipolom2024`) said "Fürst zu Hohenlohe"/"prince zu Hohenlohe"; both
+  now read "Prince … of Hohenlohe". The remaining `zu Hohenlohe` hits are German prose. The
+  summaries were rewritten by `english_forms.py --apply`, the literature pages and search indexes
+  rebuilt, and the site rebuilt.

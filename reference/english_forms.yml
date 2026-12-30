@@ -414,3 +414,27 @@ rules:
     (reference/people.yml, zelmer; the editor, 2026-10-15: "Zelmer is always
     Цельмеръ"). The table wrote the German form Zellmer; the English
     standardises it.
+
+# Forbidden renders found in the summaries or prose (lessons audit, 2026-12-29):
+# HOUSE_STYLE's plain English for an Ausfertigung and for the sąd grodzki.
+- id: engrossed-made-out
+  pattern: "\\bengrossed by the\\b"
+  replace: "made out by the"
+  why: >-
+    "Engrossed" is the conveyancer's word banned in HOUSE_STYLE, "English":
+    an instrument is made out or issued. The frozen summaries still had it
+    (app539680801-003) after the translations were corrected.
+
+- id: had-it-engrossed
+  pattern: "\\bhad it engrossed\\b"
+  replace: "had the fair copy made"
+  why: >-
+    ihagrrep7cnr3132-003's summary kept "had it engrossed" after the translation
+    was corrected to "had the fair copy made" (units/ihagrrep7cnr3132/notes.md).
+
+- id: engrossment-official-copy
+  pattern: "\\bthe engrossment\\b"
+  replace: "the official copy"
+  why: >-
+    oe1bu14526-022's summary kept "the engrossment"; an Ausfertigung is an
+    official copy (HOUSE_STYLE, "English").

@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-30: Forbidden renders in frozen summaries and prose corrected
+
+The forbidden-render scan (`reference/translation_glossary.yml`, `forbidden_renders`) found "engrossed" in the English summaries of `app539680801-003` and `ihagrrep7cnr3132-003`, "had it engrossed" in the latter, "the engrossment" in `oe1bu14526-022`, and "engrossed" in `units/app5371057/about.md`; three rules in `reference/english_forms.yml` now replace them with "made out by", "had the fair copy made" and "the official copy", and the about page was edited. `reference/people_bios.yml` (`zakrzewski`) now says "municipal court" for "castle court". The English literature summaries for `ostensacken2001` and `slowinskipolom2024` now say "Prince … of Hohenlohe" for "Fürst zu Hohenlohe"/"prince zu Hohenlohe". Literature pages, search indexes and the site were rebuilt; `check_rules.py` passes. Lessons in `docs/WORKING_NOTES.md`.
+
 ## 2026-12-29: Voice and catchword candidates settled; voice_audit clean
 
 All 23 candidates from the voice and catchword audit are settled and `pipeline/review/voice_audit.py` reports 0 rows. III. HA MdA, III. Nr. 12368: 18 catchwords in `units/iiihamdaiiinr12368/catchwords.yml` (documents 1, 6, 9, 11, 13, 14, 15, 17, 23, 27, 28, 29), with English corrections for documents 1, 9, 11, 23 and 27. Oe 1 Bü 14525: the `praes. d. 4ten August 1803.` mark of doc. 26 is set apart in `office_notes.yml` and labelled in the English; the catchword of doc. 25 page 3 is in `catchwords.yml`. Oe 1 Bü 9454: the catchword of doc. 214 is in `catchwords.yml` with its English correction; the NB lines of docs 169 and 159 are the writer's own notes. On letter 159 the two image readers differed on hand and ink, but the note's content is the writer's own first-person postscript to the Prince, so it stays in the main text and is accepted in `voice_audit_ignore.yml` with that reason. To-do `t1028-voice-catchword-audit` closed. Lessons in `docs/WORKING_NOTES.md`.
