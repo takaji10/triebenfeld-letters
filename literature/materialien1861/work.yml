@@ -14,7 +14,7 @@ year: 1861
 language: de
 english_by: Claude
 pages:
-  mark: '^— (?P<page>\d+) —\s*$'
+  mark: '^ – (?P<page>\d+) – \s*$'
 # The book's notes, gathered after page 236, are cut off as one passage.
 notes:
   original: '^## Anmerkungen'
@@ -23,9 +23,9 @@ account_en: >-
   An anonymous collection of extracts from official papers and Prussian
   officials' accounts on German settlements in the province of Posen, the
   Prussian kings' dealings with Poland, and estates given to Prussian
-  favourites. It prints the "black register" (pp. 140–171)—the list of South
-  Prussian Crown and church estates given away in 1794–1798—from a manuscript
-  among Hans von Held's papers, with Triebenfeld's entry on pp. 162–164 and
+  favourites. It prints the "black register" (pp. 140–171) – the list of South
+  Prussian Crown and church estates given away in 1794–1798 – from a manuscript
+  among Hans von Held's papers, with von Triebenfeld's entry on pp. 162–164 and
   Cölln's six corrections of 1807 as notes. The compiler writes openly against
   Prussian rule.
 account_de: >-
@@ -33,8 +33,8 @@ account_de: >-
   preußischer Beamter über die deutschen Siedlungen in der Provinz Posen, die
   Politik der preußischen Könige gegenüber Polen und die an preußische
   Günstlinge verschenkten Güter. Sie druckt das „schwarze Register“ (S.
-  140–171) — die Liste der 1794–1798 verschenkten Kron- und Kirchengüter
-  Südpreußens — nach einer Handschrift aus Hans von Helds Papieren, mit
+  140–171) – die Liste der 1794–1798 verschenkten Kron- und Kirchengüter
+  Südpreußens – nach einer Handschrift aus Hans von Helds Papieren, mit
   Triebenfelds Eintrag auf S. 162–164 und Cöllns sechs Berichtigungen von 1807
   als Anmerkungen. Der Herausgeber schreibt offen gegen die preußische
   Herrschaft.
@@ -42,11 +42,11 @@ account_de: >-
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-
   An anonymous Leipzig collection of 1861 on the Polish lands under Prussia,
-  which prints the "black register" of the estates given away in 1794-1798,
-  Triebenfeld's entry among them.
+  which prints the "black register" of the estates given away in 1794–1798,
+  von Triebenfeld's entry among them.
 brief_de: >-
   Eine anonyme Leipziger Sammlung von 1861 über die polnischen Lande unter
-  Preußen, die das „schwarze Register“ der 1794-1798 verschenkten Güter
+  Preußen, die das „schwarze Register“ der 1794–1798 verschenkten Güter
   druckt, mit Triebenfelds Eintrag.
 
 # The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in

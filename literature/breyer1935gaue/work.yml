@@ -23,8 +23,7 @@ scan: "http://www.UpstreamVistula.org"
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Chapters V and VI of a survey of the German settlements of central Poland:
-  chapter V covers the Warthe marshes between Koło, Konin and Uniejów, chapter
+  Chapters V and VI of a survey of the German settlements of central Poland. Chapter V covers the Warthe marshes between Koło, Konin and Uniejów, chapter
   VI the sandy, wooded country south of Zagórów and Konin and north of Kalisz.
   Each describes the landscape and villages, their founding, where the
   settlers came from, and their schools and churches. Page 41 tells how Paul

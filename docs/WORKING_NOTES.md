@@ -7917,3 +7917,15 @@ shown here") and one dated editor's ruling in the Jezierski biography; they are 
 clean when the pages are read. Place pages: only `places/<slug>/place.yml` is authored
 prose; `reference/gazetteer/*.yml` is the editor's own text kept as written and the
 zagorow.pl English is a source translation shown beside its original.
+
+## Literature and newspaper prose: YAML lists and the bibliography (2026-12-30, t1027 wave 9)
+
+- **Never run a blind " - " replacement over a YAML file:** an indented list marker is
+  itself "space hyphen space", so it turns every `- item` into `– item` and the file stops
+  parsing. Either replace only the prose value fields or skip lines whose content begins
+  with "- ". The same care applies to em dashes at the start of a continuation line: keep
+  the indentation when replacing them. (Repeated in wave 9 on literature/links.yml and one
+  newspaper item; both reverted before the careful pass.)
+- After editing a work record's bib/title fields, run `python pipeline/build/bibliography.py`
+  before verify_site; the generated bibliography must equal the records. Then rebuild the
+  site and run check_rules.

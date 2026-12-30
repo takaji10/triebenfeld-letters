@@ -1,7 +1,7 @@
 # One work of the literature (docs/LITERATURE_PLAN.md). An excerpt: the
 # memoir of the war councillor von Triebenfeld, "Pohlen unter Friedrich II.
 # und Friedrich Wilhelm II." (1813), as Wilhelm Dorow printed it in the
-# second part of his "Erlebtes aus den Jahren 1813-1820" (Leipzig 1843) -
+# second part of his "Erlebtes aus den Jahren 1813–1820" (Leipzig 1843) -
 # the memoir's title leaf and its Goethe motto leaf, unnumbered, then printed
 # pp. 13-24. The rest of the volume is not brought in. Read in session from
 # the Staatsbibliothek zu Berlin's digitisation (PPN 167107372X, Bibl.
@@ -17,8 +17,8 @@
 slug: dorow1843
 visible: true
 kind: collection
-title: "Erlebtes aus den Jahren 1813-1820. Zweiter Theil (the memoir of the war councillor von Triebenfeld)"
-title_en: "Experiences of the years 1813-1820. Part two (the memoir of the war councillor von Triebenfeld)"
+title: "Erlebtes aus den Jahren 1813–1820. Zweiter Theil (the memoir of the war councillor von Triebenfeld)"
+title_en: "Experiences of the years 1813–1820. Part two (the memoir of the war councillor von Triebenfeld)"
 cite: "Dorow (1843)"
 author: "Wilhelm Dorow"
 author_sort: "Dorow, Wilhelm"
@@ -32,19 +32,19 @@ pages:
 account_en: >-
   Peter August von Triebenfeld's memoir "Pohlen unter Friedrich II. und
   Friedrich Wilhelm II." ("Skizze, wie Pohlen von Preußen benutzt werden"),
-  printed by Dorow from a manuscript Triebenfeld submitted to him in 1813—the
+  printed by Dorow from a manuscript Triebenfeld submitted to him in 1813 – the
   longest text Triebenfeld is known to have written. Writing in the third
   person, the official who carried out the classifications describes the
   giveaway of South Prussian estates, Hoym's fall, Held's pamphlets, the
   credit schemes and rigged valuations; Dorow closes the piece with
   Hardenberg's verdict of November 1816. The Materialien (1861, pp. 205–216)
-  reprinted the memoir in extract from this edition, introducing a second
+  reprinted the memoir in extract from Dorow’s volume, introducing a second
   motto, parenthetical pointers and occasional omissions.
 account_de: >-
   Peter August von Triebenfelds Denkschrift „Pohlen unter Friedrich II. und
   Friedrich Wilhelm II.“ („Skizze, wie Pohlen von Preußen benutzt werden“),
   von Dorow nach einer Handschrift gedruckt, die Triebenfeld ihm 1813
-  einreichte — der längste bekannte Text aus seiner Feder. In der dritten
+  einreichte – der längste bekannte Text aus seiner Feder. In der dritten
   Person schildert der Beamte, der die Klassifikationen durchführte, die
   Verschenkung der südpreußischen Güter, Hoyms Sturz, die Flugschriften Helds,
   die Kreditpläne und gefälschten Taxen; Dorow schließt das Stück mit
@@ -56,11 +56,11 @@ account_de: >-
 brief_en: >-
   Dorow prints, from a manuscript Triebenfeld gave him in 1813, the war
   councillor's own memoir on the classification and giveaway of the estates
-  of South Prussia - the longest thing he is known to have written.
+  of South Prussia – the longest thing he is known to have written.
 brief_de: >-
   Dorow druckt nach einer Handschrift, die Triebenfeld ihm 1813 einreichte,
   die eigene Denkschrift des Kriegsrats über Klassifikation und
-  Güterverschenkung Südpreußens - das Längste, was von ihm bekannt ist.
+  Güterverschenkung Südpreußens – das Längste, was von ihm bekannt ist.
 
 # The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
 # pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.

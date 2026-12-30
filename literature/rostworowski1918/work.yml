@@ -23,12 +23,12 @@ published_card: "Kraków: nakładem Akademii Umiejętności i Towarzystwa Popier
 year: 1918
 language: pl
 english_by: Claude
-scan: "https://sbc.org.pl/dlibra/publication/94492/edition/89178/materyaly-do-dziejow-komisyi-rzadzacej-z-r-1807-t-1-dziennik-czynnosci-komisyi-rzadzacej-rostworowski-michal-1864-1940"
+scan: "https://sbc.org.pl/dlibra/publication/94492/edition/89178/materyaly-do-dziejow-komisyi-rzadzacej-z-r-1807-t-1-dziennik-czynnosci-komisyi-rzadzacej-rostworowski-michal-1864–1940"
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
   The day-by-day proceedings of the Governing Commission of the Duchy of
-  Warsaw—the body governing from January 1807 under Napoleon—first printed
+  Warsaw – the body governing from January 1807 under Napoleon – first printed
   from the manuscript, together with the protocols of the Directorium
   Generalne left in Warsaw while the Commission sat at Dresden in July 1807.
   Each sitting records the memorials received and referred, the resolutions
@@ -38,8 +38,8 @@ account_en: >-
   father's confiscated estates, from 13 February to the Dresden sitting of 21
   July 1807.
 account_de: >-
-  Das Sitzungstagebuch der Regierungskommission des Herzogtums Warschau — der
-  Behörde, die ab Januar 1807 unter Napoleon regierte — erstmals aus der
+  Das Sitzungstagebuch der Regierungskommission des Herzogtums Warschau – der
+  Behörde, die ab Januar 1807 unter Napoleon regierte – erstmals aus der
   Handschrift gedruckt, zusammen mit den Protokollen des Directorium
   Generalne, das in Warschau blieb, während die Kommission im Juli 1807 in
   Dresden tagte. Jede Sitzung verzeichnet die eingegangenen und überwiesenen

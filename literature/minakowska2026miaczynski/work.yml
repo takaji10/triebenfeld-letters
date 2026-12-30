@@ -27,7 +27,7 @@ pages:
   # no page marks in the database's page: cut at each heading
   chapter: '^# '
 account_en: >-
-  Genealogy database entry for Stanisław Adam Miączyński (1780–1845), son of
+  A genealogy database entry for Stanisław Adam Miączyński (1780–1845), son of
   Kajetan Miączyński and Teresa née Rafałowicz: captain in the army of the
   Duchy of Warsaw, adjutant to Prince Poniatowski, member of the Sejm of
   1830–1831, colonel, buried at Trąbczyn. It traces his ancestors back to his
@@ -50,11 +50,11 @@ account_de: >-
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-
-  Minakowska's genealogy page of Stanisław Adam Miączyński (1780-1845),
+  Minakowska's genealogy page of Stanisław Adam Miączyński (1780–1845),
   officer of the Duchy of Warsaw, buried at Trąbczyn, husband of Michalina
   Prusimska.
 brief_de: >-
-  Minakowskas Genealogieseite des Stanisław Adam Miączyński (1780-1845),
+  Minakowskas Genealogieseite des Stanisław Adam Miączyński (1780–1845),
   Offizier des Herzogtums Warschau, in Trąbczyn begraben, Gatte der Michalina
   Prusimska.
 
