@@ -60,7 +60,13 @@ groups:
       28 prusimski-boundary) read in full by three independent readers and every finding checked: fixed
       names, number ranges and separators, currency terms, ambiguous pronouns, method talk, cryptic references,
       citation placement and long markdown subheadings; all 64 holdings About pages have now been read
-      in full; findings in scratch/lessons_audit/wave6_findings.md.'
+      in full; findings in scratch/lessons_audit/wave6_findings.md. Wave 7 (2026-12-30), the English summaries
+      (site/_data/summaries.yml, all 718 entries) read by four independent readers and mechanically scanned:
+      fixed currency terms (Reichsthaler, Groschen, Polish złoty), number ranges, Fiscus, names and antecedents,
+      colon clauses, method talk, and clear grammar; findings in scratch/lessons_audit/wave7_findings.md.
+      Left: the mass summary variant Prince Hohenlohe-Ingelfingen, born as maiden-name wording, two arithmetic/date
+      questions (app539680716-001, app539680801-003) and a few terms awaiting source checks. Next: people
+      and place pages, then literature and newspaper prose.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)
