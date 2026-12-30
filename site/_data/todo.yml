@@ -101,7 +101,10 @@ groups:
       their instructions); out/ holds batch 1 and the two batch-2 reports led_02.txt and blind_02.txt.
       Batch 2 (2026-12-30): 5 rows already done through items_names.json (i030, i034, i043, i044, i048);
       4 confirmed by both readers (i025, i029, i031, i032); 15 left as transcribed with their existing
-      doubt marks; no reading changed. Next: batch 3. Rows whose key is in items_names.json are done.'
+      doubt marks. Batch 3 (2026-12-30): 8 rows already done through items_names.json (i053, i054, i059,
+      i062, i065, i066, i067, i070); 6 confirmed by both readers (i051, i052, i057, i058, i060, i063);
+      10 left as transcribed with existing doubt marks; no reading changed. Next: batch 4. Rows whose
+      key is in items_names.json are done.'
     editor_note: ''
     h: 74ad3f70
   - id: t954-check-against-scans
