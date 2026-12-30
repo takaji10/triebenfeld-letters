@@ -7848,3 +7848,18 @@ item `t1027-lessons-review-manual-sweep`.
   `forbidden_renders` of `reference/translation_glossary.yml`. Conditional rules (`when:` without an
   `english:` overlay) still belong to `check_translations.py`; German pages are excluded. The check
   passes now and runs in `--fast`, `--ci` and the full check.
+
+
+## The German era pages drift against the English (2026-12-30, t1027 wave 1)
+
+The seven German era pages were written on 2026-11-07 as translations of that day's English; the
+English was rewritten on 2026-11-24 and later, and no check keeps the two in step. Reading the era
+pages for the manual sweep found the German twentieth-century page still saying the manor "came out
+of the family", Breyer "from Königsberg", and Drommin 1940 (the register has 20 November 1939,
+confirmed 18 May 1943), with two sentences of site method talk; the other German pages carry older
+wording and verdicts too. Three things follow: when an era page is edited, its mirror is read in the
+same sitting (HOUSE_STYLE and the standing lesson "German and English change in the same sitting");
+German pages use the spaced en dash ( – ), not the em dash; and headings on the era pages are one
+or two words, as everywhere. Wave 1 fixed the English rule breaches, the headings, the dash typography
+and the twentieth-century German page; the remaining German pages wait for the next wave (the detail
+is in t1027's audit note and scratch/lessons_audit/era_review_findings.md).

@@ -42,10 +42,10 @@ burden her with debts she had never contracted
 
 Prussia protested. Its envoy at St Petersburg asked in 1827 that the judgment be annulled;
 no answer is known
-([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw Baron Mohrenheim, an official of Grand Duke Constantine's diplomatic chancellery, wrote privately to the Prussian consul that the Council had agreed unanimously that Weigel must be paid, and the Polish government and in 1829 allowed its finance commission to argue before the
+([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw Baron Mohrenheim, an official of Grand Duke Constantine's diplomatic chancellery, wrote privately to the Prussian consul that the Council had agreed unanimously that Weigel must be paid, and the Polish government in 1829 allowed its finance commission to argue before the
 Council of State that the courts had had no right to decide the case
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})). Weigel's claim had grown
-to 63,100 Thaler with interest; the finance minister, Prince Lubecki, called the sum
+to 63,100 Reichsthaler with interest; the finance minister, Prince Lubecki, called the sum
 excessive and had the estates valued
 ([the letters]({{ '/documents/iiihamdaiiinr12367/6/' | relative_url }})). The rising of
 November 1830 against Russian rule interrupted everything; in February 1832 the valuation of
@@ -62,7 +62,7 @@ over his claim from him
 ([the Commission's letter]({{ '/documents/iiihamdaiiinr12368/16/' | relative_url }})).
 
 Other Prussian creditors were still in court, among them two brothers von Lichnowski of Brzeg,
-who claimed 42,000 thalers. On 15 June 1835 the Tsar ruled that the decree of 1807 had taken from
+who claimed 42,000 Reichsthaler. On 15 June 1835 the Tsar ruled that the decree of 1807 had taken from
 the Prince only the ownership of the estates. Debts entered in good faith and due form after the
 confiscation stood, and the present owners had to pay them; mortgages that judgments had already
 finally marked for deletion stayed deleted

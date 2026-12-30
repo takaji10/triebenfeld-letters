@@ -89,7 +89,7 @@ cow and mare are shown at the court office at Konin as proof of the theft and gi
 Prusimski joined the Polish rising of 1794, and Prussia, which had taken the region in
 1793, confiscated his estates.
 
-### The succession of the Prusimski brothers
+### Succession
 
 A second quarrel of the same years ran inside the family. The brothers Antoni and Paweł
 Prusimski died without children, and their whole substance, paternal and maternal, had
@@ -102,7 +102,7 @@ mother's fortune was shared equally among all six children, and their father's e
 Antoni in Kolno Prusimski, [starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice
 ([the decree]({{ '/documents/app5320pozgr1181/1/' | relative_url }})).
 
-### The parish
+### Parish
 
 When the archbishop's visitors inspected the parishes of the Konin deanery in 1790 and
 1791, they found at Trąbczyn the church of St Martin, consecrated in 1546, built in part by the

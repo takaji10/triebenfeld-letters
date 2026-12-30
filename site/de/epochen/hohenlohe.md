@@ -52,7 +52,7 @@ anderes schreibt, ist es gesagt.
 Schenkung. Seine Tochter **Michalina Prusimska**, nach ihren beiden Ehen Dąbska und später
 Miączyńska, erhielt die Güter 1807 zurück.
 
-## I. Konfiskation und Schenkung, 1794 bis 1797
+## I. Konfiskation
 
 1794 erhoben sich die Polen gegen die Teilungsmächte. Nach der Niederschlagung des Aufstands
 zog die preußische Krone die Güter der Gutsbesitzer ein, die daran teilgenommen hatten. Die
@@ -107,7 +107,7 @@ beglaubigte Abschrift des Konfiskationsurteils; in Poznań wurde sie verweigert,
 Urteil in Toruń ergangen war
 ([Dezember 1798]({{ '/documents/oe1bu14525/42/' | relative_url }})).
 
-## II. Der Tauschplan, 1798 bis 1800, und die erste Anfechtung
+## II. Tausch
 
 Der Briefwechsel beginnt mit einem Plan, die Güter wieder loszuwerden. Sie lagen verstreut,
 waren belastet und von Schlesien aus schwer zu verwalten. Hohenlohe-Ingelfingen wollte sie
@@ -178,7 +178,7 @@ sagt die Akte nicht. Im Januar 1802 bat die Prusimska den König aus Dresden, di
 zu beschleunigen ([10]({{ '/documents/ihagrrep7cnr3709/10/' | relative_url }})).
 bekannt.
 
-## III. Die Aufteilung der Güter, 1798 bis 1806
+## III. Aufteilung
 
 Hohenlohe-Ingelfingens Antwort auf die Schulden war, zu verkaufen, was sich verkaufen ließ,
 und das Übrige in Erbpacht auszutun. Der Erbpächter zahlte beim Antritt ein Einkaufsgeld,
@@ -290,7 +290,7 @@ anderes möge die Reinschriften besorgen:
 
 Dann erledigte er die Geschäfte des Briefs.
 
-## IV. Das Majorat von 1805
+## IV. Majorat
 
 In seinem Testament vom 7. Oktober 1805 stiftete Hohenlohe-Ingelfingen über seine wichtigsten
 Besitzungen ein Familienmajorat. Sie sollten ungeteilt an einen Erben übergehen und durften
@@ -302,7 +302,7 @@ Sollte der Mannesstamm erlöschen, sollten die südpreußischen Güter an seine 
 Auguste fallen. Die Urkunde entstand in demselben Jahr, in dem diese Güter stückweise
 ausgetan wurden.
 
-## V. Krieg und der Verlust der Güter, 1806 bis 1807
+## V. Krieg
 
 Im Oktober 1806 wurde Preußen bei Jena und Auerstedt geschlagen. Hohenlohe-Ingelfingen
 befehligte bei Jena, kapitulierte Ende des Monats bei Prenzlau und erhielt kein Kommando mehr.
@@ -359,7 +359,7 @@ Erbpachtverträge tragen Ausfertigungen von diesem Tag, nämlich eine
 Patrimonialny Maiętnosći Zagurowskiey*. Beide unterzeichnet derselbe Beamte, Hawich; sie
 bestätigen einem Gottlieb Sarre anderthalb Hufen gerodeten Waldes.
 
-## VI. Prozesse und Rückstände, 1808 bis 1812
+## VI. Prozesse
 
 1808 hatten die Gläubiger Triebenfeld selbst erreicht. Als Generalbevollmächtigter
 Hohenlohe-Ingelfingens wurde er
@@ -412,7 +412,7 @@ führt sechs auf, mit den Dörfern, aus denen sie kamen, nämlich Martin Giering
 Daniel Schulz aus Krolikower Holländ, Gottfried und Michael Dumel aus Razoten, Gottfried Damt
 und Christoph Schoenfisch aus Trąbczyner Holländ. Unterzeichnet ist er mit Handzeichen.
 
-## VII. Die Forderung, 1814 bis 1816
+## VII. Forderung
 
 Nach Napoleons Niederlage war die Zukunft des Herzogtums Warschau offen, und
 Hohenlohe-Ingelfingen verlangte die Rückgabe der Güter oder eine Entschädigung. Triebenfeld
@@ -509,7 +509,7 @@ eine *Frau Charlotte von Triebenfeld* mit 112.000 Reichstalern, derselben Summe 
 Vorschuss, der sich durch den Briefwechsel zieht. Ob es dieselben 112.000 sind und ob diese
 Charlotte die Tochter ist, die Brief 7 schrieb, sagen die Dokumente nicht.
 
-## VIII. Nach Hohenlohe-Ingelfingens Tod, 1818 bis 1834
+## VIII. Erben
 
 Hohenlohe-Ingelfingen starb 1818 in Sławięcice in Oberschlesien. Seine Erben erneuerten die
 Forderung, und Herzog Eugen von Württemberg empfahl sie der russischen Regierung unter Hinweis
@@ -573,7 +573,7 @@ zurückgegeben wurde
 ([Vorladung]({{ '/documents/app539680783/1/' | relative_url }})). Wie das Gericht entschied,
 ist nicht überliefert.
 
-## Die Personen, denen Sie immer wieder begegnen
+## Personen
 
 Auf Hohenlohe-Ingelfingens Seite verwaltet Glenck zuerst die Güter und erscheint später, in
 Triebenfelds Darstellung, als Hindernis. Hahn ist der Hofrat, der schreibt, wenn
@@ -595,7 +595,7 @@ klagten. Auf der anderen Seite des Streits stehen Antoni Prusimski und seine Toc
 Die Seite [Personen]({{ '/de/personen/' | relative_url }}) führt alle auf, die die Dokumente
 nennen, mit den Belegen für jede Identifizierung.
 
-## Was zuerst zu lesen ist
+## Lektüre
 
 Fünfzehn Dokumente, in der Reihenfolge der Geschichte.
 

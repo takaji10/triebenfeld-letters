@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Der Grenzstreit zwischen Trąbczyn und Łukom
-standfirst: Zweihundert Jahre Streit zwischen benachbarten Gütern darüber, wo das eine endete und das andere begann — Hügel, gekerbte Bäume, ein überschwemmter Wald, und die Olęder-Siedler, die samt dem Land, auf dem sie standen, mitgenommen wurden.
+standfirst: Zweihundert Jahre Streit zwischen benachbarten Gütern darüber, wo das eine endete und das andere begann – Hügel, gekerbte Bäume, ein überschwemmter Wald, und die Olęder-Siedler, die samt dem Land, auf dem sie standen, mitgenommen wurden.
 permalink: /de/epochen/prusimski-boundary/
 lang: de
 alt_url: /eras/prusimski-boundary/
@@ -20,8 +20,8 @@ Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmt habe
 
 1644 hatte der Streit seine Gestalt gewechselt. Jerzy Chełmski, nun Besitzer von Łukom,
 wirft den Brüdern Trąmpczyński von Trąbczyn vor, sie hätten ihre Leute in seinen Wald
-geschickt, um etwa achtzig Grenzzeichen in die Bäume zu hauen — einen großen Teil seines
-Grundes an sich zu ziehen, wie er sagt —, und etwa hundert Bauhölzer fällen lassen; sie
+geschickt, um etwa achtzig Grenzzeichen in die Bäume zu hauen – einen großen Teil seines
+Grundes an sich zu ziehen, wie er sagt –, und etwa hundert Bauhölzer fällen lassen; sie
 erscheinen nicht, und das Gericht verurteilt sie in Abwesenheit
 ([die Urteile]({{ '/documents/app536036/1/' | relative_url }})). Von da an geht der Streit
 darum, wo die Grenze verläuft, und alles andere folgt aus dem.
@@ -39,14 +39,14 @@ aufgeworfener Damm das Wasser gestaut und die
 und Wiesen überschwemmt hat
 ([die Berichte]({{ '/documents/app53170koningr114/1/' | relative_url }})).
 
-Der Wald namens Lusnia — Kiefern, mit einer kürzlich darin angelegten Olęder-Siedlung,
-ein Krug und zwölf Siedler — wechselte 1771 kraft Dekrets den Besitzer. Stanisław
+Der Wald namens Lusnia – Kiefern, mit einer kürzlich darin angelegten Olęder-Siedlung,
+ein Krug und zwölf Siedler – wechselte 1771 kraft Dekrets den Besitzer. Stanisław
 Chełmski, der vor dem Krontribunal gewonnen hatte, wird in den Besitz gesetzt, und die
 Siedler werden angewiesen, ihm Gehorsam zu leisten
 ([die Besitzeinweisung]({{ '/documents/app53150kaliszgr414/1/' | relative_url }}); [die in Konin eingetragenen Exemplare]({{ '/documents/app53170koningr142/1/' | relative_url }})). Sechs
 Wochen später berichtet sein eigener Bote, der Damm am Teich sei durchstochen und das
 Wasser samt den Fischen abgelassen, Schießscharten in die Wände des Krugs gehauen und
-dessen Fenster zerschossen — das Werk, sagt er, von mehr als dreißig Untertanen aus
+dessen Fenster zerschossen – das Werk, sagt er, von mehr als dreißig Untertanen aus
 Trąbczyn in Prusimskis Gegenwart
 ([die Berichte]({{ '/documents/app53170koningr115/5/' | relative_url }})).
 
@@ -65,7 +65,7 @@ erkannten Antoni Prusimskis Grenzlinie als die bessere an, ließen entlang ihr H
 aufwerfen und verurteilten Stanisław Chełmski zu Turmhaft; die Kommissare, die Chełmski
 beigezogen hatte, gaben ein eigenes Dekret für seine Linie
 ([das Dekret]({{ '/documents/app53170koningr145/1/' | relative_url }})). Jede Seite
-protestierte gegen das Dekret der anderen, und nichts war entschieden — während sich
+protestierte gegen das Dekret der anderen, und nichts war entschieden – während sich
 eine zweite Front auf der Geldseite auftat. Chełmski hatte die Forderung eines Kaufmanns
 gegen Antonis verstorbenen Onkel Paweł übernommen und klagte daraus
 ([der Prozess]({{ '/documents/app536046/2/' | relative_url }})).
@@ -98,7 +98,7 @@ Ochsen, Kuh und Stute werden dem Amt in Konin vorgezeigt und zurückgegeben
 ([der Eintrag]({{ '/documents/app53170koningr121/1/' | relative_url }})). Sechs Jahre
 später wurden die Güter eingezogen.
 
-### Die Erbschaft der Brüder Prusimski
+### Erbschaft
 
 Ein zweiter Streit derselben Jahre lief in der Familie. Die Brüder Antoni und Paweł
 Prusimski starben ohne Kinder, und ihre ganze Habe, die väterliche und die mütterliche,
@@ -112,7 +112,7 @@ mütterliche Masse wurde unter die sechs Teile geteilt, die väterliche Substanz
 Brüder zugesprochen, Antoni in Kolno Prusimski, [Starost]({{ '/de/glossar/#starost' | relative_url }}) von
 Niszczewice ([das Dekret]({{ '/documents/app5320pozgr1181/1/' | relative_url }})).
 
-### Die Pfarrei
+### Pfarrei
 
 Die Visitation des Dekanats Konin von 1790 und 1791 beschreibt die Pfarrei, um die der
 Streit kreiste. Sie verzeichnet die Kirche des heiligen Martin, 1546 geweiht, zum Teil von der Familie

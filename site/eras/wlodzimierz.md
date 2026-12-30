@@ -10,7 +10,7 @@ era: wlodzimierz
 *One of the seven eras of the [Timeline]({{ '/timeline/' | relative_url }}).*
 
 By 1860 the estate was held by Michalina Miączyńska's son, Count Włodzimierz
-Miączyński; how it came to him none of the documents here says (Żychliński, 1891, has him
+Miączyński; how it came to him none of the documents says (Żychliński, 1891, has him
 buy it from his brother Mieczysław). What he held was a settlement landscape with a flaw in its title, because the
 [Olęder]({{ '/glossary/#haulaender' | relative_url }}) colonies on the estate, Staro-Łazińska and
 Nowo-Łazińska, held their farms on contracts made between 1805 and 1807 by Prince Hohenlohe-Ingelfingen,
@@ -38,7 +38,7 @@ the settlers what remained of their old rights, namely to graze their cattle in 
 ([the copy]({{ '/documents/apl399806603/2/' | relative_url }})).
 
 Even those rights were then measured out. In 1884 the fuel each farmstead might take from the forest, fixed by the governorate's board in 1882, was entered at 104 cloth-loads a year,
-about ten two-horse cartloads,
+about ten two-horse cartloads
 ([the inscription]({{ '/documents/apl399806603/3/' | relative_url }})). And in 1892 the
 colonists gave the rights up altogether, for land. By an agreement confirmed
 in 1894, their pasture and wood-gathering in "Studzianka" passed once and for all to the

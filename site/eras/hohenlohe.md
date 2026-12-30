@@ -39,19 +39,18 @@ sales.
 Forstrath*) with estates of his own in Silesia, acted for Hohenlohe-Ingelfingen from 1798
 and held his general power of attorney from 1805. He signed for several of the Prince's
 debts himself, and so went on working for him, and being pursued by his creditors, long
-after the estates were lost. Where this account says what Triebenfeld reported, it is from
-his letters to the Prince.
+after the estates were lost.
 
 **Antoni Prusimski**, Starost of Niszczewice, owned Trąbczyn and Kamionna before the grant.
 His daughter **Michalina Prusimska**, later Dąbska and then Miączyńska by her two marriages,
 recovered the estates in 1807.
 
-## I. Confiscation and grant, 1794 to 1797
+## I. Confiscation
 
 In 1794 the Poles rose against Russia and Prussia, which had divided much of their country
 between them the year before. After the rising was put down, the Prussian crown confiscated
 the estates of the landowners who had taken part. The Prussian authorities named Antoni
-Prusimski as one of its leaders; he fled, and a court at Toruń declared his estates forfeit
+Prusimski as one of the rising's leaders; he fled, and a court at Toruń declared his estates forfeit
 to the Treasury. In December 1796 he was at Venice, where he went to the Prussian resident,
 the King's diplomatic agent, ill and broken by the death of his wife, and asked for a
 certificate that he could not travel
@@ -79,7 +78,7 @@ other officers were granted estates at the same time, among them Blücher.
 Hohenlohe-Ingelfingen received what had been Prusimski's, namely the town of Kamionna and the
 market town of Kolno in the district of Poznań, the villages of Trąbczyn, Szetlewek,
 Nowawies, Łazy, Old and New Laski and Osiny with the Trąbczyn Hauland near Konin, and Brzyce
-in Kuyavia, the region around Włocławek. Hoym put their yearly income at 4,000 Thaler
+in Kuyavia, the region around Włocławek. Hoym put their yearly income at 4,000 Reichsthaler
 ([his letter of 30 July 1796]({{ '/documents/oe1bu14525/39/' | relative_url }}),
 [the deed of gift]({{ '/documents/oe1bu14525/1/' | relative_url }})).
 
@@ -97,7 +96,7 @@ Prince as owner took years. The government at Kalisz wanted a certified copy of 
 confiscating Prusimski's estates, and Poznań could not supply it, the judgment having been
 given at Toruń ([December 1798]({{ '/documents/oe1bu14525/42/' | relative_url }})).
 
-## II. The exchange scheme, 1798 to 1800, and the first challenge
+## II. Exchange
 
 The Prince's first plan was to be rid of the estates. They were scattered, burdened with
 debts and hard to manage from Silesia, and he wanted to exchange them with the crown for two
@@ -138,7 +137,7 @@ memorandum of 1815 Triebenfeld recalled the pledge of Trąbczyn to Chełmski as 
 government file's 12,000 ducats, backed by the copy of Prusimski's own bond, is likely the
 right figure, though it is not known why Triebenfeld wrote a different sum.
 
-His title was challenged too. In November 1796, when Michalina's uncle claimed her mother's estates for her, the Grand Chancellor had her placed under guardianship ([the orders]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), and in March 1798 the court of wards at Posen reported that the guardians had sued the Prince for the Kuyavian estates ([its report]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})). Michalina Prusimska, Antoni Prusimski's daughter and still a
+The Prince's title was challenged too. In November 1796, when Michalina's uncle claimed her mother's estates for her, the Grand Chancellor had her placed under guardianship ([the orders]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), and in March 1798 the court of wards at Posen reported that the guardians had sued the Prince for the Kuyavian estates ([its report]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})). Michalina Prusimska, Antoni Prusimski's daughter and still a
 minor, sued him through her guardian before the Government at Poznań, the province's high
 court, for the Brzyce estates, which she claimed as her mother's property
 ([the Prince's letter]({{ '/documents/ihagrrep7cnr3709/3/' | relative_url }})). On her
@@ -153,7 +152,7 @@ Poznań had given judgment on 9 December 1800
 In January 1802 Michalina petitioned the King from Dresden to hasten the appeal
 ([10]({{ '/documents/ihagrrep7cnr3709/10/' | relative_url }})).
 
-## III. Dividing the estates, 1798 to 1806
+## III. Division
 
 The Prince's answer to his debts was to sell what would sell and to let the rest in
 hereditary lease. Under such a lease the settler paid a sum to enter, then a fixed
@@ -249,7 +248,7 @@ someone else make the fair copies:
 
 The rest of the letter is business.
 
-## IV. The entail of 1805
+## IV. Entail
 
 In his will of 7 October 1805 Hohenlohe-Ingelfingen placed his principal properties under
 entail. They were to pass undivided to one heir and could not be sold or divided. The King
@@ -260,7 +259,7 @@ South Prussian lordships of Zagórów, Trąbczyn, Pszczew, Wieniec and Bątkowo.
 line ended, the South Prussian estates were to go to his third daughter, Auguste. He bound
 them to his heirs in the same year in which they were being let out in parcels.
 
-## V. War, and the loss of the estates, 1806 to 1807
+## V. War
 
 In October 1806 Prussia was defeated at Jena and Auerstedt. Hohenlohe-Ingelfingen commanded
 at Jena and surrendered at Prenzlau at the end of the month, and held no further command.
@@ -309,7 +308,7 @@ court was still issuing settlers their papers;
 [at Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}), under the seal of the "Hohenlohesches Patrimonial Gericht amt Zagorow", it confirmed Blazy Kukulski in a *Hufe* at Osiny, and [at Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}), in Polish, as *Sąd Patrimonialny Maiętnosći Zagurowskiey*, Hawich confirmed a man named Gottlieb Sarre in a *Hufe* and a half
 of cleared forest.
 
-## VI. Lawsuits and arrears, 1808 to 1812
+## VI. Lawsuits
 
 By 1808 the creditors had reached Triebenfeld himself. As Hohenlohe-Ingelfingen's general
 agent he was
@@ -360,7 +359,7 @@ The settlers' contracts barred any claim to relief. Six of them took the farm of
 Krolikower Holländ, Gottfried and Michael Dumel from Razoten, Gottfried Damt, and Christoph
 Schoenfisch from Trąbczyner Holländ, none of whom could write their names ([their contract of May 1804]({{ '/documents/oe1bu14526/17/' | relative_url }})); it was cancelled that December and replaced by [a new one]({{ '/documents/oe1bu14526/16/' | relative_url }}) in which they renounced every remission in cases of misfortune.
 
-## VII. The claim, 1814 to 1816
+## VII. Claim
 
 After Napoleon's defeat the future of the Duchy of Warsaw was open, and Hohenlohe-Ingelfingen
 pressed for the return of the estates or compensation for them. Triebenfeld petitioned the
@@ -449,7 +448,7 @@ von Triebenfeld*, owed 112,000 Reichsthaler, the sum of an advance Triebenfeld h
 mentioned to the Prince; whether it is the same money, and whether she is his daughter, is
 not known.
 
-## VIII. After Hohenlohe-Ingelfingen's death, 1818 to 1860
+## VIII. Heirs
 
 Hohenlohe-Ingelfingen died in 1818 at Sławięcice in Upper Silesia. His heirs renewed the
 claim, and Duke Eugen of Württemberg, a Russian general and the Emperor's cousin, recommended it to the Russian government; the heirs pointed to two Prussian generals, von Zastrow and von Sanitz, who had been compensated. On
@@ -482,7 +481,7 @@ forest, did not bind him, because what the Prince had undertaken had fallen with
 ([the summons]({{ '/documents/app539680783/1/' | relative_url }})). How the court decided is
 not known.
 
-## The people you will keep meeting
+## People
 
 On Hohenlohe-Ingelfingen's side, Glenck manages the estates at first and later appears, in
 Triebenfeld's account, as an obstacle. Hahn, the Prince's agent in Wrocław, writes when the Prince does not. Amelang is the agent in Berlin. Honrichs and Hawich are two
@@ -502,7 +501,7 @@ On the other side of the dispute stand Antoni Prusimski and his daughter.
 
 Each of them has an entry on the [People]({{ '/people/' | relative_url }}) page.
 
-## What to read first
+## Reading
 
 In the order of the story:
 

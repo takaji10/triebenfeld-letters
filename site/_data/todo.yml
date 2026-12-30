@@ -30,7 +30,15 @@ groups:
       the bibliography, index, link and verify gates; Grodziec has no source folder by design (its information
       board is shown as a photograph). Remaining: full prose and citation reading, the evidence/text open
       items (t954, t997; t1016 is closed), and the cross-source obligations (section 8 of NEW_UNIT) checked
-      source by source.'
+      source by source. Wave 1 (2026-12-30), the era pages (English and German) read against HOUSE_STYLE
+      and CITATION_STYLE: fixed English method talk, vague pronouns, currency names, punctuation and over-long
+      headings; fixed the German twentieth-century mirror (stale against the English, with method talk
+      and self-reference; rewritten from the English and places.yml) and German dash typography; the detailed
+      findings are in scratch/lessons_audit/era_review_findings.md. Remaining from that reading: the wider
+      German era-page staleness against the English (full alignment needed, noted examples), three source/antecedent
+      checks (restitution "the Council"; hohenlohe unnamed uncle; wlodzimierz Zychlinski link), and reference/eras.yml
+      intros/blurbs (em dashes and stale 1935/1936 and 1940 dates). Next wave: one of those, or another
+      surface.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)

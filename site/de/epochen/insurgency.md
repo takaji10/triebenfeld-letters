@@ -9,9 +9,9 @@ era: insurgency
 ---
 *Eine der sieben Epochen der [Zeitleiste]({{ '/de/zeitleiste/' | relative_url }}).*
 
-1794 erhoben sich die Polen gegen die Teilungsmächte, und Antoni Prusimski —
+1794 erhoben sich die Polen gegen die Teilungsmächte, und Antoni Prusimski –
 [Starost]({{ '/de/glossar/#starost' | relative_url }}) von Niszczewice, Besitzer von Trąbczyn, Kamionna und
-Kolno — schloss sich ihnen an. Der Aufstand scheiterte, und die preußische Krone zog die
+Kolno – schloss sich ihnen an. Der Aufstand scheiterte, und die preußische Krone zog die
 Güter derer ein, die sich an ihm beteiligt hatten. Prusimski wurde von den preußischen
 Behörden als einer ihrer Anführer genannt, und er floh
 ([der Hypothekenschein, der es verzeichnet]({{ '/documents/oe1bu14525/12/' | relative_url }})).

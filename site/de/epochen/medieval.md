@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Trąbczyn im Mittelalter
-standfirst: Wie Trąbczyn und seine Nachbarn in die Schriftlichkeit eintraten — die Schenkungen, Zehnten und Tauschgeschäfte, durch die das Kloster Ląd von dem Land um sie Besitz ergriff, und die Ritter, denen Trąbczyn selbst gehörte.
+standfirst: Wie Trąbczyn und seine Nachbarn in die Schriftlichkeit eintraten – die Schenkungen, Zehnten und Tauschgeschäfte, durch die das Kloster Ląd von dem Land um sie Besitz ergriff, und die Ritter, denen Trąbczyn selbst gehörte.
 permalink: /de/epochen/medieval/
 lang: de
 alt_url: /eras/medieval/
@@ -9,8 +9,8 @@ era: medieval
 ---
 *Eine der sieben Epochen der [Zeitleiste]({{ '/de/zeitleiste/' | relative_url }}).*
 
-Das Land in dieser Gegend wechselte per Urkunde den Besitzer — eine Grenze war eine
-Linie von Erdhügeln, die ein Gericht bezeugte, eine Schenkung eine Urkunde mit Siegel —,
+Das Land in dieser Gegend wechselte per Urkunde den Besitzer – eine Grenze war eine
+Linie von Erdhügeln, die ein Gericht bezeugte, eine Schenkung eine Urkunde mit Siegel –,
 und die Urkunden von Trąbczyn beginnen mit Schenkungen. 1173 gibt Herzog Mieszko den
 Weiler Wrąbczynek, bei Trąbczyn, dem Zisterzienserkloster, das er an der Warthe zu Ląd
 gegründet hat, mit seinem Salz, seinen Seen, seiner Fischerei und Jagd, frei von allen
@@ -38,8 +38,8 @@ Przedpełk, Erben von Trąbczyn, und legt ihnen ewiges Schweigen auf
 Des Klosters eigener Anteil an dem Land wuchs durch Kauf und Tausch, und 1407 trug er
 seine bleibendste Frucht. König Władysław erlaubt dem Kloster, in seinem Dorf Zagórów
 eine Stadt nach dem Recht von Magdeburg zu gründen, mit einem Wochenmarkt am Mittwoch
-([das Stadtprivileg]({{ '/documents/kdw/14/' | relative_url }})). Die Stadt Zagórów —
-nicht Trąbczyn — ist, was die Herrschaft des Klosters der Karte hinterließ.
+([das Stadtprivileg]({{ '/documents/kdw/14/' | relative_url }})). Die Stadt Zagórów –
+nicht Trąbczyn – ist, was die Herrschaft des Klosters der Karte hinterließ.
 
 Nichts davon hat sich als Archivalie erhalten; das Mittelalter dieses Landes kennt man
 aus der gedruckten Edition seiner Urkunden, dem Kodeks Dyplomatyczny Wielkopolski, und

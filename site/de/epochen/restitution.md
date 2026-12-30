@@ -12,13 +12,13 @@ era: restitution
 Die Güter kamen ohne Urteil an ihre rechtmäßige Besitzerin zurück. Im Juli 1807 dehnte
 die Regierungskommission des neuen Herzogtums Warschau auf Michalina Dąbska, geborene
 Prusimska, das Dekret aus, mit dem Napoleon Józef Wybicki seine eingezogenen Güter
-zurückgegeben hatte. Die Güter sollten an ihre wahren Eigentümer zurückfallen — ein
+zurückgegeben hatte. Die Güter sollten an ihre wahren Eigentümer zurückfallen – ein
 Beschluss, der kein Gut nannte und kein Wort über die Schulden sagte, die
 Hohenlohe-Ingelfingen auf sie hatte eintragen lassen. Im Oktober nahm ein Richter
 Trąbczyn den Beamten des Fürsten ab; er erhielt es nie zurück.
 
 Was mit dem Land kam, war das Papier. Die Hypotheken, die der Fürst auf die Güter
-aufgenommen hatte — nach Michalinas Rechnung 156.000 Reichsthaler —, standen noch in den
+aufgenommen hatte – nach Michalinas Rechnung 156.000 Reichsthaler –, standen noch in den
 Registern, und die Männer, die sie hielten, wollten bezahlt werden. Ihre Antwort, und die
 ihrer Familie dreißig Jahre lang, war die Lehre, die zur Doktrin der Epoche wurde.
 Konfiskation und Schenkung dauerten nur, solange die Ordnung dauerte, die sie
@@ -26,8 +26,8 @@ hervorbrachte, also fielen die Schulden des Zwischenbesitzers mit seinem Titel, 
 Güter zurückgegeben wurden.
 
 Sie eröffnete den Feldzug gegen Preußen selbst. Im Juni 1817 bat sie den Staatskanzler Fürst Hardenberg um Entschädigung für die Schulden auf den zurückerhaltenen Gütern ([ihre Bittschrift]({{ '/documents/iharep74nr4680/7/' | relative_url }})); im Januar 1818 antwortete der König, er könne sie nicht gewähren ([die Antwort]({{ '/documents/iharep74nr4680/13/' | relative_url }})). Im Januar 1819 verlangte sie, über den
-russischen Gesandten in Berlin, dass Preußen — das die Güter eingezogen und verschenkt
-hatte — die Hypotheken tilge; das Ministerium lehnte im Mai ab
+russischen Gesandten in Berlin, dass Preußen – das die Güter eingezogen und verschenkt
+hatte – die Hypotheken tilge; das Ministerium lehnte im Mai ab
 ([die Akte über ihre Forderung]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }})).
 Dann gaben die polnischen Gerichte der Lehre ihre Gestalt. Das Appellationsgericht in
 Posen entschied 1820, eine aus einer Hypothekenverbindlichkeit entstandene Forderung
@@ -44,7 +44,7 @@ Preußen ließ nicht los. Sein Gesandter in Petersburg bat 1827, das Urteil aufh
 lassen; die Akte enthält keine Antwort
 ([die Note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). In Warschau
 ermächtigte die polnische Regierung, von ihren eigenen Gerichten verlegen, 1829 einen
-Kompetenzkonflikt — und sagte dem preußischen Konsul zugleich, der Rat habe einstimmig
+Kompetenzkonflikt – und sagte dem preußischen Konsul zugleich, der Rat habe einstimmig
 anerkannt, dass gezahlt werden müsse
 ([der Bericht]({{ '/documents/agad118501169/1/' | relative_url }})). Weigels Forderung war
 auf 63.100 Taler mit Zinsen gewachsen; der Finanzminister, Fürst Lubecki, hielt die Summe
