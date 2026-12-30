@@ -5,9 +5,9 @@ permalink: /guide/court-books/
 lang: en
 ---
 
-The courts of the old Polish Commonwealth wrote down in large bound volumes what was done before them. A debt acknowledged, an estate handed over, a summons served or a face beaten black and blue was entered in a clerk's fast, abbreviated Latin. The clerks used the same formulas again and again, so a reader who knows perhaps thirty words can page through a volume, stop at the right entry and see what it is about. The examples here come from the courts of Konin and Kalisz in the eighteenth century. Other courts kept the same kinds of books, with habits of their own.
+The courts of the old Polish Commonwealth wrote down in large bound volumes what was done before them. A debt acknowledged, an estate handed over, a summons served or a face beaten black and blue was entered in a clerk's fast, abbreviated Latin. The clerks used the same formulas again and again, so a reader who knows perhaps thirty words can page through a volume, stop at the right entry and see what it is about. The examples come from the courts of Konin and Kalisz in the eighteenth century. Other courts kept the same kinds of books, with habits of their own.
 
-## 1. Where the books are
+## 1. Archives
 
 Two courts matter most. The **municipal court** (Polish *gród*, Latin *iudicium castrense*) was the starost's court, and its office took in reports, protests and contracts from anyone who came. The **land court** (*sąd ziemski*, *iudicium terrestre*) was the nobility's own court and ranked higher. In principle a permanent transfer of land belonged in the land court's books, but the municipal office took such entries too.[^1] It is worth looking in both.
 
@@ -18,7 +18,7 @@ Two websites show the books:
 
 Check both. In December 2026 Szukaj had scans of every volume of the Konin land court (53/6/0) and of no volume of the Konin municipal court (53/17/0), while Skanoteka had [22 volumes of the municipal court](https://sadowe.genealodzy.pl/id2098).
 
-### What the titles mean
+### Titles
 
 The catalogue gives most volumes a Latin title that names the kind of entry inside.
 
@@ -43,9 +43,9 @@ A word in square brackets often follows the title:
 
 Where both the protocollon and the inducta survive, the same entry can be read twice, and a word that is hopeless in one may be plain in the other. Often only one survives. For the inscriptiones and relationes of the Konin municipal court, the catalogue lists only fair copies from 1499 to 1623. After 1712 it is the other way round, and only the working books are listed.
 
-### When the book sends you to another book
+### Cross-references
 
-A volume may hold only a note that a document was handed in, while the document itself is in a different volume. The Konin book of reports for 1768–1774 has this at the foot of leaf 186. In the transcriptions on this page, letters in square brackets are the ones the clerk left out, and \| marks the end of a line.
+A volume may hold only a note that a document was handed in, while the document itself is in a different volume. The Konin book of reports for 1768–1774 has this at the foot of leaf 186. In the transcriptions, letters in square brackets are the ones the clerk left out, and \| marks the end of a line.
 
 <figure class="guide-fig">
 <img src="{{ '/assets/guide/note.jpg' | relative_url }}" alt="A dated heading, a line naming the party, and three lines of Latin in brown ink" loading="lazy">
@@ -59,18 +59,18 @@ On behalf of the Right Honourable Chełmski, the handing-over of the Lusnia wood
 
 *Videatur hoc loco*, "let there be seen in this place", means that the text is somewhere else. *In productis* says where, among the papers handed in. [This note]({{ '/documents/app53170koningr115/4/' | relative_url }}) is in Konin Gr.115, and [the document it points to]({{ '/documents/app53170koningr142/1/' | relative_url }}) is in Konin Gr.142, a volume of Relationes-oblatae. The date is the way across, since the office noted the same day on both.
 
-### A finding aid: the Teki Dworzaczka
+### Teki Dworzaczka
 
 Most volumes have no index. The nearest thing to one is the [Teki Dworzaczka](https://tekidworzaczka.bkpan.pl/), the files of the historian Włodzimierz Dworzaczek, which hold more than 190,000 short summaries of entries about the families of Greater Poland. To get from a summary to the page:
 
 1. **Search for part of a name.** The spelling varies, so *Czarnk* finds more than *Czarnkowski*.
 2. **Note the numbers.** A summary for Trąmpczyn in 1642 carries "Nr. 1420" and "f. 1174". The first is the volume and the second is the leaf.
-3. **Translate the volume number.** It is the old one. The site's [inventory of the books](https://tekidworzaczka.bkpan.pl/inwentarze.php) gives the old number under *Dawna* and today's under *Nowa*. Old number 1420 is now Poznań Gr.43.
+3. **Translate the volume number.** It is the old one. The [inventory of the books](https://tekidworzaczka.bkpan.pl/inwentarze.php) gives the old number under *Dawna* and today's under *Nowa*. Old number 1420 is now Poznań Gr.43.
 4. **Look up today's number** on Szukaj w Archiwach, here 53/20/0/-/Poznań Gr.43.
 
 Finding nothing proves little. An "x" in the column *Wyk.* marks the volumes Dworzaczek used. For the Konin municipal court he used 46 of 170, and none of the separate books of reports. Those have to be paged through.
 
-## 2. Finding your way in a volume
+## 2. Layout
 
 Paging through is quicker than it sounds, because only two lines need reading. One gives the date and the other names the people. This is leaf 63 of the Konin reports for 1785–1786:
 
@@ -85,11 +85,11 @@ Paging through is quicker than it sounds, because only two lines need reading. O
 5. The text of that entry.
 6. Another empty space, crossed through.
 
-### The heading: Actum
+### Actum
 
 *Actum in Conin* means "done in Konin". The clerk wrote it once, when a sitting opened, and **every entry after it belongs to that day until the next *Actum***. An entry with no date of its own is dated by turning back to the last heading. In a busy land-court book, the heading can be more than twenty leaves earlier.
 
-### The line that names the parties
+### Parties
 
 Run your eye down the page for the larger script. These are the words that show who is who:
 
@@ -102,7 +102,7 @@ Run your eye down the page for the larger script. These are the words that show 
 
 The last row is a trap. An entry headed *Eiusdem* does not name your family, though it may well be about them. When you find one entry, read the headings on either side of it.
 
-### The empty spaces
+### Blanks
 
 Large parts of some pages are blank. The clerk wrote the heading for an entry, left room for its text, and sometimes the text never came. The space was then crossed through or filled with one huge word, presumably so that nobody could write in it later:
 
@@ -130,7 +130,7 @@ An empty entry still tells you something. It shows that on that day the person c
 
 Paper was not always wasted. Now and then a clerk who ran out of room finished an entry in an empty space on an earlier leaf, and put matching signs at both places. If an entry stops in the middle of a sentence, look for such a sign.
 
-### Reading the date
+### Dates
 
 The date comes in one of three forms. The first counts the weekday from a feast of the Church:
 
@@ -176,7 +176,7 @@ The third form is a gift, because the two dates check each other. If they disagr
 
 Some feasts move with Easter, among them Ash Wednesday (*Cineres*) and the Sundays named after the opening word of their Mass, such as *Laetare*, *Cantate* and *Exaudi*. For those you need the date of Easter in that year, which any table of Easter dates gives.
 
-### The land court
+### Land court
 
 The land court sat in sessions, and its headings are longer. They name the court and the district, and may write the year in words:
 
@@ -190,7 +190,7 @@ Done in Konin in the particular land courts of the same district, on the Monday 
 
 The remaining lines say that the session had been adjourned from the September before. The judgments that follow are numbered, and each begins with *Inter* and the names of the two sides.
 
-## 3. What kind of entry is this?
+## 3. Entries
 
 The heading or the first line usually contains one word that decides it.
 
@@ -208,7 +208,7 @@ The heading or the first line usually contains one word that decides it.
 
 *Recognovit*, "he acknowledged", needs care. A person acknowledging a debt says it, and so does the court summoner (*ministerialis regni generalis*) making a report. If *ministerialis* stands near the beginning, the entry is a report.
 
-## 4. The shape of an entry
+## 4. Shape
 
 This is the entry from leaf 63 in full.
 
@@ -237,7 +237,7 @@ Most entries can be taken apart in the same way, however long they are. Find who
 
 A person's title shows their standing. *Magnificus* (M.) was a noble of high office, *Generosus* (G.) a landed noble and *Nobilis* (N.) a lesser one. *Providus*, "the Honest", went with townspeople and court summoners, and *Laboriosus*, "the Hard-working", with peasants. A doubled letter is a plural, so *MM.* means two or more Right Honourables.
 
-## 5. Deciphering it
+## 5. Reading
 
 Do not begin at the first word and struggle forward.
 
@@ -248,7 +248,7 @@ Do not begin at the first word and struggle forward.
 
 If a word defeats you, look for it elsewhere on the page. In a run of short upright strokes, *m*, *n*, *u* and *i* look alike, so count the strokes. A tall *s* looks like an *f* without its crossbar.
 
-### How the clerks shortened words
+### Abbreviations
 
 A clerk left letters out and usually put a sign in their place. The signs differ from hand to hand and the table is a rough guide. The ending has to fit the sentence, so a sign that stands for *-is* in one line may stand for *-em* or *-i* in the next.
 
@@ -267,7 +267,7 @@ A clerk left letters out and usually put a sign in their place. The signs differ
 
 When you write out a word, put the letters you have supplied in square brackets. You can then see later what the page said and what you added.
 
-## 6. Quick lookup
+## 6. Words
 
 | Latin | English | | Latin | English |
 |---|---|---|---|---|
@@ -295,4 +295,4 @@ To practise, read one of these against its scan, with the Latin and the English 
 
 Longer explanations of the legal words are in the [Glossary]({{ '/glossary/' | relative_url }}).
 
-[^1]: On the two courts, the kinds of book, and the protocollon and inducta: Jarosław Dumanowski, "[Księgi grodzkie i ziemskie](https://wilanow-palac.pl/pasaz-wiedzy/ksiegi-grodzkie-i-ziemskie)" [Municipal and land court books], Muzeum Pałacu Króla Jana III w Wilanowie, 11 March 2010.
+[^1]: On the two courts, the kinds of book, and the protocollon and inducta: Jarosław Dumanowski, "[Księgi grodzkie i ziemskie](https://wilanow-palac.pl/pasaz-wiedzy/ksiegi-grodzkie-i-ziemskie)" [Municipal and land court books], Muzeum Pałacu Króla Jana III w Wilanowie, March 11, 2010.
