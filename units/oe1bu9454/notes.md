@@ -1027,6 +1027,11 @@ Batches 10 to 13 (96 rows, letters 210 to 264), read 2026-12-30: 37 rows were al
 name batches; of 59 open rows, 11 were confirmed by both readers and match the text (10: i219,
 i222, i223, i234; 11: i253, i254, i261; 12: i267, i268, i272, i273) and 48 differ or are unresolved
 and stay as transcribed with existing doubt marks; no reading was changed.
+Batches 14 to 16 (68 rows, letters 264 to 303), read 2026-12-30: 23 rows were already done through the
+name batches; of 45 open rows, 14 were confirmed by both readers and match the text (14: i315, i321,
+i322, i324, i325, i327, i328, i330, i331, i332, i335, i336; 15: i337, i338), one was corrected
+(i361: "mit der Sache" for "auf der Bahn", letter 287, English and decision row updated), and 30 differ
+or are unresolved and stay as transcribed with existing doubt marks.
 Names batch 1 (23 rows, letters 34 to 67): changed "H v Stein" (41), "Lötzen[?]" for "Palzen" (41), "Bethusy"
 (51, the registered Graf Bethusy, not "Bethney"), "Wreda[?]" (63), "Liep Meyer Wolff" (67, as in letter 156);
 eight more names marked `[?]`. Both readers leaned to "Heiber" in letter 66; kept "Hecker", since this hand's

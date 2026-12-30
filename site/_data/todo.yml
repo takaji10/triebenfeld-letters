@@ -112,7 +112,10 @@ groups:
       open rows 16 confirmed by both readers and 40 left as transcribed with existing doubt marks; no
       reading changed. Batches 10-13 (2026-12-30): 37 rows already done through items_names.json; of 59
       open rows 11 confirmed by both readers and 48 left as transcribed with existing doubt marks; no
-      reading changed. Next: batches 14-16. Rows whose key is in items_names.json are done.'
+      reading changed. Batches 14-16 (2026-12-30): 23 rows already done through items_names.json; of 45
+      open rows 14 confirmed by both readers and one corrected (i361, letter 287 "mit der Sache"), 30
+      left as transcribed with existing doubt marks; all 16 batches are now read. Rows whose key is in
+      items_names.json are done.'
     editor_note: ''
     h: 74ad3f70
   - id: t954-check-against-scans
