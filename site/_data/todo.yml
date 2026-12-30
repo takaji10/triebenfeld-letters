@@ -48,7 +48,12 @@ groups:
       of the top-level pages were not read yet. Wave 3 (2026-12-30), the court-books guide (site/guide/court-books/index.md):
       read against HOUSE_STYLE and CITATION_STYLE; shortened its sentence-length headings to content words,
       removed three self-references ("here", "on this page", "the site''s"), and changed the web-page
-      footnote date to the English form; findings in scratch/lessons_audit/wave3_findings.md.'
+      footnote date to the English form; findings in scratch/lessons_audit/wave3_findings.md. Wave 4 (2026-12-30),
+      holdings About pages part 1: mechanical scan of all 64 about.md and full reading of the eleven holdings
+      of the four smaller eras; fixed 16 Thaler -> Reichsthaler, eight colon clauses, one editor named
+      on a page (apl399801333) and the liquidation-table date in app539680669; findings in scratch/lessons_audit/wave4_findings.md;
+      remaining: full reading of the other 53 holdings, the long holdings subheadings, and the Kneifel
+      inline link.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)

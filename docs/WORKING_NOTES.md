@@ -7876,3 +7876,14 @@ and the 1940 Drommin date (the register has 20 November 1939, confirmed 18 May 1
 an era's facts change, read the home page, About page and `reference/eras.yml` too. Trap:
 a folded YAML scalar (`>-`) turns "ninety-\n seven" into "ninety- seven"; keep a hyphenated
 word on one line.
+
+## Holdings About pages carry old habits too (2026-12-30, t1027 wave 4)
+
+A mechanical scan of the 64 `units/*/about.md` found old usages that the page checks do
+not catch: sixteen `Thaler`/`thalers` against the glossary head `Reichsthaler`, eight
+colon clauses or indirect speech after a colon, and one page naming the maker
+("the editor photographed them", apl399801333). The pages were written over months and
+each new holding is a chance to repeat the old habits; scan the about pages when a wave
+starts. Their longer subheadings (for the larger holdings, about twenty distinct) still
+wait for a heading sweep; the standard three (`Historical background`, `Contents`,
+`Related holdings`) are short and stay.

@@ -14,7 +14,7 @@ On 23 July 1865 Miączyński asked the commission to annul the decision of a com
 
 The colonists of Łazińsk wrote to the Constituent Committee on 6/18 December 1867 for the recognition of their servitudes of pasture in the Trąbczyn forest, litter and stumps, and asked for an impartial official [[5]]. On 10/22 August 1868 they wrote again that under Prince Hohenlohe's privilege of 1805 they might graze in the Studzienka forest section, rake litter, and use 6 Morgen of clay land; the owner had taken these from them since 1838, and had brought false witnesses before Commissioner Władimirow [[6]].
 
-The index gives these papers at its numbers 30, 59, 75, 102 and 112; the editor photographed them from the file [[1]]. The resolution the commission wrote in the margin of the petition of 1865, in Russian, is only partly read [[3]].
+The index gives these papers at its numbers 30, 59, 75, 102 and 112, and photographs from the file show them [[1]]. The resolution the commission wrote in the margin of the petition of 1865, in Russian, is only partly read [[3]].
 
 ### Related holdings
 

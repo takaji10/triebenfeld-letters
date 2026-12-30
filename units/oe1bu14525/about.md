@@ -8,7 +8,7 @@ South Prussia was the province formed from Prussia's share of the second and thi
 
 #### The grant of 1796
 
-The charter of 9 August 1796 grants Hohenlohe-Ingelfingen the town of Kamionna and the market town of Kolno in the district of Poznań, the villages of Trąbczyn, Szetlewek, Nowawies, Łazy, Old and New Laski, Osiny and the Trąbczyn Hauland in the district of Konin, and Brzyce in Kuyavia [[1, 2, 3, 4]]. The estates had been confiscated from Anton von Prusimski for his part in the uprising of 1794 [[12]]. A letter of Count Hoym, the minister for the province, reports the King's decision, puts the yearly income of the estates at at least 4,000 Thaler, and recommends a manager [[39]].
+The charter of 9 August 1796 grants Hohenlohe-Ingelfingen the town of Kamionna and the market town of Kolno in the district of Poznań, the villages of Trąbczyn, Szetlewek, Nowawies, Łazy, Old and New Laski, Osiny and the Trąbczyn Hauland in the district of Konin, and Brzyce in Kuyavia [[1, 2, 3, 4]]. The estates had been confiscated from Anton von Prusimski for his part in the uprising of 1794 [[12]]. A letter of Count Hoym, the minister for the province, reports the King's decision, puts the yearly income of the estates at at least 4,000 Reichsthaler, and recommends a manager [[39]].
 
 #### The grants of 1797
 
