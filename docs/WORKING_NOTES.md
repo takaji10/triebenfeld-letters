@@ -7905,3 +7905,15 @@ and had to be reverted. Edit only the value part of each key line and continuati
 Also: the glossary marks terms in the letter summary automatically (glossary.js), so
 propination, indult, Courant, Fiscus and the like need no parenthetical gloss there;
 uncertainty parentheticals are content, not method talk, and stay.
+
+## People bios and genealogy: replace prose only (2026-12-30, t1027 wave 8)
+
+`reference/people_bios.yml` is a flat list of `slug: bio` lines; a global digit-hyphen-digit
+run for en dashes is safe there (no source IDs). In `reference/genealogy.yml`, source fields
+carry `unit-doc` IDs with digit-hyphen-digit (`oe1bu9454-285`), so a blind range replacement
+would corrupt them; replace only prose strings (or filter the source/uid fields). The
+genealogy notes still carry method sentences ("kept in the work's folder; none of it is
+shown here") and one dated editor's ruling in the Jezierski biography; they are prose to
+clean when the pages are read. Place pages: only `places/<slug>/place.yml` is authored
+prose; `reference/gazetteer/*.yml` is the editor's own text kept as written and the
+zagorow.pl English is a source translation shown beside its original.

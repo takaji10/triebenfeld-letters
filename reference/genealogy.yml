@@ -14,7 +14,7 @@
 # left out, and where the source writes "ca" the date keeps its "ca" and
 # stays open to qualification from the documents; such an open date is
 # flagged in docs/NEEDS_CONFIRMATION.md. The database's trailing slash
-# ("1794-1821/") is its own notation and is not carried into the display.
+# ("1794–1821/") is its own notation and is not carried into the display.
 #
 # A block for a person who has no entry of the edition (`standalone: true`)
 # is one whose subject is in none of the documents: it carries its own
@@ -48,7 +48,7 @@ people:
           For twenty years he fought his neighbour Stanisław Chełmski of Łukom over
           their boundary, in disputes over the embankment that flooded the Trąbczyn Olęder
           settlers in 1767, the Lusnia wood handed to Chełmski in 1771, and felled
-          timber. The commission appointed by the Polish parliament split in 1775: the commissioners on his side found his line the better and condemned Chełmski to the tower at Konin, and those on Chełmski's side gave a contradicting decree; in 1782 the Crown Tribunal fixed the boundary for good, with 41 mounds raised
+          timber. The commission appointed by the Polish parliament split in 1775. The commissioners on his side found his line the better and condemned Chełmski to the tower at Konin, and those on Chełmski's side gave a contradicting decree; in 1782 the Crown Tribunal fixed the boundary for good, with 41 mounds raised
           along it.
         source: "app53170koningr114-1; app53150kaliszgr414-1; app53170koningr145-1; app53170koningr153-1"
       - text: >-
@@ -161,8 +161,7 @@ people:
       of the division of the Prusimski estates of 29 March 1784 – the court's
       confirmation of the division of 1740 among Krzysztof Prusimski's sons,
       by which the whole paternal estate was given to Antoni as the only
-      successor of his dead uncles Paweł and Antoni. The whole page, these
-      included, is kept in the work's folder; none of it is shown here.
+      successor of his dead uncles Paweł and Antoni.
     notes_de: >-
       Die Seite der Datenbank nennt ihre eigenen Quellen in ihren Uwagi, nämlich
       Bonieckis Herbarz polski (T. IV, der Artikel Dąmbscy), den
@@ -196,10 +195,10 @@ people:
       Wola, arms Ostoja, heir of Łukomia and Łomowo – the Józef whom the decree of 1728 names with his brother Franciszek, and whom
       Boniecki's article records as her husband. Through her the database's
       page carries the Chełmski line, namely the canon Heliodor and Stanisław,
-      Treasurer of Wschowa, the brothers of the boundary decree of 1775,
-      and Tomasz's line to the Stanisław of 1795-1867 and the Stanisław
-      Józef of 1807-1877. The database gives her no certain dates – "born
-      possibly in 1700" is its estimate, and none is shown here; the record
+      Treasurer of Wschowa, the brothers named in the boundary decree of 1775,
+      and Tomasz's line to the Stanisław of 1795–1867 and the Stanisław
+      Józef of 1807–1877. The database gives her no certain dates – "born
+      possibly in 1700" is its estimate; the record
       of 1727 has her already married.
     bio_de: >-
       Helena Zielonacka, Tochter des Andrzej Zielonacki und der Joanna geb.
@@ -209,8 +208,8 @@ people:
       den Bonieckis Artikel als ihren Mann verzeichnet. Durch sie trägt die
       Seite der Datenbank die Linie der Chełmski, nämlich den Domherrn Heliodor und
       Stanisław, Schatzmeister von Wschowa, die Brüder des Grenzdrechts von
-      1775, und die Linie des Tomasz zu dem Stanisław von 1795-1867 und dem
-      Stanisław Józef von 1807-1877. Die Datenbank gibt ihr keine sicheren
+      1775, und die Linie des Tomasz zu dem Stanisław von 1795–1867 und dem
+      Stanisław Józef von 1807–1877. Die Datenbank gibt ihr keine sicheren
       Daten – "vielleicht 1700 geboren" ist ihre Schätzung, und keines wird
       hier gezeigt; die Aufzeichnung von 1727 hat sie bereits verheiratet.
     parents:
@@ -232,37 +231,35 @@ people:
       - name: Katarzyna Ścibor-Chełmska
         source: "minakowska2026zielonacka/c02"
       - name: Heliodor
-        note: "canon of Poznań by 1765 (the page and Boniecki); the boundary decree of 1775 calls him canon of Chełmno - the offices may be of different years, and the decree is taken for 1775"
+        note: "canon of Poznań by 1765 (the page and Boniecki); the boundary decree of 1775 calls him canon of Chełmno; the offices may be of different years, and the decree is taken for 1775"
         source: "minakowska2026zielonacka/c02"
         note_source: "app53170koningr145-1"
       - name: Stanisław
         link: stanislaw-chelmski
-        note: "Treasurer of Wschowa, a title the page and Boniecki give under 1779, though a document of April 1778 already gives it; at law with Katarzyna Prusimska in 1761-1763, and from 1766 heir of Łukomia, Łomowo, Imielno and Bukowo"
+        note: "Treasurer of Wschowa, a title the page and Boniecki give under 1779, though a document of April 1778 already gives it; at law with Katarzyna Prusimska in 1761–1763, and from 1766 heir of Łukomia, Łomowo, Imielno and Bukowo"
         source: "minakowska2026zielonacka/c02"
         note_source: "app53170koningr117-4; app536045-1"
       - name: Józefa
-        note: "married Jakub Bieńkowski (1759-1806); children Cecylia, Marianna Dorota (born 1793) and Tadeusz (1794-1821)"
+        note: "married Jakub Bieńkowski (1759–1806); children Cecylia, Marianna Dorota (born 1793) and Tadeusz (1794–1821)"
         source: "minakowska2026zielonacka/c02"
       - name: Nepomucena
-        note: "married Kasper Bieńkowski (1767-1824); son Ignacy (1789-1845)"
+        note: "married Kasper Bieńkowski (1767–1824); son Ignacy (1789–1845)"
         source: "minakowska2026zielonacka/c02"
       - name: Tomasz
-        note: "married Ludwika née Skórzewska; children Stanisław (1795-1867), Izabela Honorata (ca 1799-1839) and Franciszek Ksawery (ca 1779-1844), whose son was Stanisław Józef (1807-1877)"
+        note: "married Ludwika née Skórzewska; children Stanisław (1795–1867), Izabela Honorata (ca 1799–1839) and Franciszek Ksawery (ca 1779–1844), whose son was Stanisław Józef (1807–1877)"
         source: "minakowska2026zielonacka/c02"
       - name: Agnieszka Rościszewska
-        note: "daughter of the second marriage; married Wojciech Bronisz, cup-bearer (cześnik) of Żytomierz by 1778, with the Bronisz line through her to Onufry (1794-1860) and Maria (1849-1913)"
+        note: "daughter of the second marriage; married Wojciech Bronisz, cup-bearer (cześnik) of Żytomierz by 1778, with the Bronisz line through her to Onufry (1794–1860) and Maria (1849–1913)"
         source: "minakowska2026zielonacka/c02"
     notes: >-
       The page's Notes name two sources, namely Boniecki's Herbarz polski (t. II,
       s. 364, the article Chełmscy h. Ostoja, where her marriage to Józef is
       recorded – the branch that concerns it is in Boniecki (1900)), and a regest of the Konin municipal court's record of
       1727 (Teki Dworzaczka, nr 13049, Nr. 76), in which Józef, "heir of the estates
-      of Łukom and Łomowo", having received 3,000 złp from Kazimierz
-      Zielonacki for Helena, daughter of the late Andr Zielonacki by Joanna
+      of Łukom and Łomowo", having received 3,000 złoty from Kazimierz
+      Zielonacki for Helena, daughter of the late Andrzej Zielonacki by Joanna
       Kowalska, now his wife, his ward as well, recorded the sum on his own
-      estates against her portion from her father's (fol. 196 verso). The
-      whole page, these included, is kept in the work's folder; none of it
-      is shown here.
+      estates against her portion from her father's (fol. 196 verso).
     notes_de: >-
       Die Notes der Seite nennen zwei Quellen, nämlich Bonieckis Herbarz polski
       (T. II, S. 364, den Artikel Chełmscy h. Ostoja, wo ihre Ehe mit Józef
@@ -294,7 +291,7 @@ people:
       - text: >-
           In November 1771 he had the Lusnia wood, with the Olęder settlement
           founded in it, delivered into his possession, and the two
-          sides raided the wood and its tavern for the next two years. The parliament's commission split in 1775: the commissioners on Prusimski's side decided against him, and their decree found Prusimski's line the better and condemned him to two weeks in the tower at Konin for the encroachments and the armed raid on the inn on the highway, in which shots were fired and the inn set on fire, and to 8,000 złoty for felled timber, flooding and other damage; those on his own side gave a contradicting decree. In 1782 the Crown Tribunal
+          sides raided the wood and its tavern for the next two years. The parliament's commission split in 1775. The commissioners on Prusimski's side decided against Chełmski, and their decree found Prusimski's line the better and condemned him to two weeks in the tower at Konin for the encroachments and the armed raid on the inn on the highway, in which shots were fired and the inn set on fire, and to 8,000 złoty for felled timber, flooding and other damage; those on Chełmski's side gave a contradicting decree. In 1782 the Crown Tribunal
           fixed the boundary for good and ordered the Lusnia settlers returned to
           Prusimski.
         source: "app53150kaliszgr414-1; app53170koningr142-1; app53170koningr115-7; app53170koningr145-1; app53170koningr153-1"
@@ -339,8 +336,7 @@ people:
           January 1815, while the Prince sought the estate's return through the
           Tsar, he wrote that he feared the influence "Moszinski" had with the
           Governor-General of the Duchy of Warsaw, Lanskoy, and his agent
-          Triebenfeld reported from Vienna that the two were bosom friends, so that
-          there was little good to hope.
+          Triebenfeld reported from Vienna that the two were bosom friends, so that there was little good to hope for.
         source: "oe1bu9454-265b; oe1bu9454-270; iiihamdaiiinr12765-4"
       - text: >-
           In the lawsuits over the debts the Prince had charged on Trąbczyn, his
@@ -412,7 +408,7 @@ people:
       - name: "Mieczysław Miączyński"
         dates: "1818–1887"
         source: "minakowska2026miaczynski/c04"
-        note: "an official of the Kingdom of Poland (1858-1859); married Maria Bibianna Franciszka née Słubicka (1828–1865)"
+        note: "an official of the Kingdom of Poland (1858–1859); married Maria Bibianna Franciszka née Słubicka (1828–1865)"
         children:
           - name: "Zdzisława Miączyńska"
             dates: "1845–1876"
@@ -472,8 +468,7 @@ people:
       (psb.17772.5), the Czartoryski database, Dworzaczek's Genealogia,
       Łuszczyński's Silva Heraldica, the Nekrologia Minakowskiej, and the
       marriage act of Warsaw ASC Cyrkuł IV 67/1810 with its archive link.
-      The whole page, these included, is kept in the work's folder; none of
-      it is shown here.
+
     notes_de: >-
       Die Uwagi der Seite nennen Bonieckis Herbarz polski (T. IV, S. 157, den
       Artikel Dąmbscy v. Dąbscy h. Godziemba – die Familie seiner Frau),
@@ -520,8 +515,7 @@ people:
           Wojciech, Władysław and Andrzej and their widowed mother Anna, at the suit
           of Jerzy Chełmski of Łukom, for cutting boundary marks into his pines. The brothers Andrzej, Jan and Władysław divided the
           estate again in 1693, and in 1698 Anna Bojanowska, their mother, sold
-          Trąbczyn with her sons to Jan Prusimski of Kolno, under a pledge of 90,000
-          złoty. Members of the family stayed in the neighbourhood, and a Stanisław
+          Trąbczyn with her sons to Jan Prusimski of Kolno, under a penalty of 90,000 złoty. Members of the family stayed in the neighbourhood, and a Stanisław
           Otto-Trąmpczyński sat on the boundary commission of 1775 and 1776.
         source: "adwl85-1; app536036-1; app53170koningr145-1; app53150kaliszgr425-1"
     # The family entry (people.yml `trampczynski`) given a page of its own,
@@ -538,7 +532,7 @@ people:
       - name: "Wojciech Otto-Trąmpczyński"
         link: wojciech-otto-trampczynski
         dates: "d. 1595–1614"
-        note: "co-heir of Trąbczyn, Jan's brother and his sons' guardian"
+        note: "co-heir of Trąbczyn, Jan's brother and guardian of Jan's sons"
       - name: "Stanisław Otto-Trąmpczyński"
         link: stanislaw-otto-trampczynski
         dates: "d. 1642–1644"
@@ -571,7 +565,7 @@ people:
       their uncle, held his sons in guardianship and shared the estate with
       them. In 1591 the sons, come of age, had Trąbczyn divided with
       Wojciech to have the part that had come to them from their father,
-      and in 1596 his widow Szczęsna of Popowo settled the division of that
+      and in 1596 Jan's widow Szczęsna of Popowo settled the division of that
       part with three of them.
     bio_de: >-
       Jan Otto-Trąmpczyński, Miterbe von Trąbczyn im 16. Jahrhundert und
@@ -587,7 +581,7 @@ people:
         source: "app53170koningr145-1"
     children:
       - name: "Wawrzyniec"
-        note: "with his brothers Wojciech's ward and co-heir from 1584, and party to the division of 1591; not named in his mother's settlement of 1596"
+        note: "with his brothers, Wojciech's ward and co-heir from 1584, and party to the division of 1591; not named in his mother's settlement of 1596"
         source: "app53170koningr145-1"
       - name: "Rachwał"
         note: "his son Andrzej was among the heirs of Trąbczyn in 1616"
@@ -673,7 +667,7 @@ people:
       Stanisław Otto-Trąmpczyński, son of Wojciech, heir of Trąbczyn in the
       first half of the seventeenth century. In 1614, before his wedding to
       Anna Słonecka, he undertook to secure her dowry on half his estates,
-      and in 1616 he was one of several heirs of Trąbczyn of the family. In
+      and in 1616 he was one of the family's several heirs of Trąbczyn. In
       1642, his wife consenting, he made over the villages of Trąbczyn, Nowa
       Wieś, Łazy and Osiny to Maciej Debrzyński for 20,000 złoty, most
       likely as a sale he could redeem, since Debrzyński stood beside the family
@@ -771,7 +765,7 @@ people:
         source: "app536036-1"
     marriages:
       - name: "Anna née Bojanowska"
-        note: "daughter of Mikołaj Bojanowski, who was dead by 1663; his wife by 1663, when with her cousins Stefan and Samuel Bojanowski she sold Baworówko and he recorded her dowry; his widow by 1671, married then to Jan Łoś Goliński, son of Stefan, burgrave of Konin, and by him mother of Paweł Goliński and Apollonia Golińska (his daughter Teresa by Konstancja Krusińska married Krzysztof Prusimski); a widow again by 1698, when she and her sons sold Trąbczyn"
+        note: "daughter of Mikołaj Bojanowski, who was dead by 1663; his wife by 1663, when with her cousins Stefan and Samuel Bojanowski she sold Baworówko and Władysław recorded her dowry; his widow by 1671, married then to Jan Łoś Goliński, burgrave of Konin and son of Stefan, and by him mother of Paweł Goliński and Apollonia Golińska (his daughter Teresa by Konstancja Krusińska married Krzysztof Prusimski); a widow again by 1698, when she and her sons sold Trąbczyn"
         source: "tekidworzaczka/c03; tekidworzaczka/c06; app53170koningr145-1; app5320pozgr1181-1"
     children:
       - name: "Andrzej"
@@ -1013,8 +1007,7 @@ people:
       - text: >-
           In 1761 her neighbour Stanisław Chełmski of Łukom stopped near Pyzdry the
           potash her burners were sending towards Gdańsk and had it sequestered; her
-          men took it back. In 1763 the land court at Konin suspended the cross-
-          suits between them until the boundary between Trąbczyn and Łukom was
+          men took it back. In 1763 the land court at Konin suspended the cross-suits between them until the boundary between Trąbczyn and Łukom was
           fixed. She enlarged the parish church of Trąbczyn, and her heirs were the
           Bogdańskis of Grab.
         source: "app536045-1; adwl85-1; app53170koningr118-14"
@@ -1071,7 +1064,7 @@ people:
           South Prussia, wrote to Prince Hohenlohe-Ingelfingen from Wrocław on 30
           July 1796 that the King had given him the estates confiscated from "the
           chief insurgent von Prusimski": Kamionna, Kolno, Trąbczyn and the villages
-          near Konin, and Brzyce. He reckoned they yielded at least 4,000 thalers a
+          near Konin, and Brzyce. He reckoned they yielded at least 4,000 Reichsthaler a
           year and recommended a councillor to value them.
         source: "oe1bu14525-39; ihagrrep7cnr3570-1"
       - text: >-
@@ -1091,9 +1084,8 @@ people:
           Prussia, was charged by the King in October 1798 to report on Prince
           Hohenlohe-Ingelfingen's proposed exchange of his Polish estates for the
           domain of Krotoszyn. His report, that Krotoszyn alone could yield 49,043
-          Reichsthaler and the state would lose 17,400 a year, led the King to
-          refuse on 4 December 1798. The Prince answered that Voss had relied on his
-          commissioners without inquiry on the spot, and that Krotoszyn paid only
+          Reichsthaler and the state would lose 17,400 Reichsthaler a year, led the King to
+          refuse on 4 December 1798. The Prince answered that Voss had relied on Voss's commissioners without inquiry on the spot, and that Krotoszyn paid only
           30,100 Reichsthaler in rent.
         source: "oe1bu9454-84; oe1bu9454-85; oe1bu9454-86; oe1bu9454-88"
       - text: >-
@@ -1136,7 +1128,7 @@ people:
           the Prince that, on the order of the Governing Commission of the Duchy of
           Warsaw, the appellate judge Lipski had taken the Trąbczyn estates and
           handed them to Canon Jezierski, agent of Michalina Dąbska, born Prusimska;
-          he had lodged a protest.
+          Hawich had lodged a protest.
         source: "oe1bu9454-28"
       - text: >-
           On 7 March 1809 the Prince's agent, Triebenfeld, gave him and the chief
@@ -1161,7 +1153,7 @@ people:
       - text: >-
           After 1807 the Prince gave him a general power of attorney, and he acted
           as sequestrator of the Zagórów estates. Triebenfeld complained in 1808
-          that he had answered none of 21 letters and sent neither money nor
+          that Honrichs had answered none of 21 letters and sent neither money nor
           account, and in 1809 instructed the Prince's lawyers to remove him and
           annul his sales of land. Honrichs was arrested in 1809 on a denunciation
           that its authors retracted, and again in 1810 on the order of the prefect
@@ -1246,9 +1238,9 @@ people:
           Grotowski's mortgage registered on Trąbczyn in his own name.
         source: "oe1bu14526-2; oe1bu9454-117; agad118501169-1; iiihamdaiiinr12366-4"
       - text: >-
-          With Baron Stössel he was one of the Prince's largest creditors, together owed some 470,000 Reichsthaler, and Triebenfeld hoped to settle with them and so save the Silesian estate of Koszęcin. From 1809 to
+          With Baron Stössel he was one of the Prince's largest creditors; together they were owed some 470,000 Reichsthaler, and Triebenfeld hoped to settle with them and so save the Silesian estate of Koszęcin. From 1809 to
           1812 Triebenfeld tried to pay them with other estates or with the Zagórów
-          estates; in June 1812 Triebenfeld proposed that Weigel lease the farm of Kopojno for nine years, and in July he reported that Weigel was willing to lease it and, on his advice, not disinclined to buy the Zagórów estates, but none of the plans was
+          estates; in June 1812 Triebenfeld proposed that Weigel lease the farm of Kopojno for nine years, and in July he reported that Weigel was willing to lease it and, on Triebenfeld's advice, not disinclined to buy the Zagórów estates, but none of the plans was
           carried out.
         source: "oe1bu9454-64; oe1bu9454-221; oe1bu9454-233; oe1bu9454-235"
 
@@ -1260,7 +1252,7 @@ people:
           Ferdinand Weigel": he is the son of "Weigel und Sohn".
         source: "oe1bu14526-2"
       - text: >-
-          He sued Michalina Prusimska, who held Trąbczyn again, for the interest
+          He sued Michalina Prusimska, who held Trąbczyn after its return to her in 1807, for the interest
           on the mortgage of 30,000 Reichsthaler on Trąbczyn. The tribunal at
           Kalisz struck the mortgage out in 1819, holding that the estate's return
           in 1807 had freed it of its debts, and the high court at Warsaw
@@ -1283,7 +1275,7 @@ people:
           the Council of State in July 1830.
         source: "agad118501169-1"
       - text: >-
-          In August 1830 Weigel wrote to him, and renewed the request in September, for compensation of 63,100 thalers, capital, interest and costs, for the mortgage the Polish courts
+          In August 1830 Weigel wrote to him, and renewed the request in September, for compensation of 63,100 Reichsthaler, capital, interest and costs, for the mortgage the Polish courts
           had struck out. Lubecki answered that the sum was excessive, since Weigel
           could never have recovered so much even had he won, and that he meant to
           make good real, not nominal, losses; he had the estates valued afresh,
@@ -1329,7 +1321,7 @@ people:
           Staro- and Nowo-Łazińska colonies over their pasture and wood-gathering in
           his forest; among them were Henryk Zelmer, Anna Elżbieta, the widow of
           Daniel Zelmer, with her five children, August Zelmer and Michał Zelmer.
-          When the colony's land was assigned to the settlers in 1868, five holdings
+          When the land of the Łazińsk colony was assigned to the settlers in 1868, five holdings
           stood under the name, namely Gottfried's, Heinrich's, Michael's, August's and
           that of Daniel's heirs, from 12 to 36 Morgen.
         source: "app539680783-1; apl399806603-1"
@@ -1345,8 +1337,7 @@ people:
           Zagórów, which served the German colonists of the Trąbczyn and Zagórów
           estates. His reports for 1882 to the consistory at Warsaw describe a brick
           church still without font, organ or bells, eight schools with about 240
-          children, eight cemeteries and 1,597 communicants; and for the filial
-          parish of Lissewo-Pyzdry, services held in a rented room at Pyzdry, five
+          children, eight cemeteries and 1,597 communicants. For the filial parish of Lissewo-Pyzdry his report describes services held in a rented room at Pyzdry, five
           schools with prayer houses and 734 communicants.
         source: "agad14320139-1; agad14320139-2"
 
@@ -1421,7 +1412,7 @@ people:
           Tadeusz Kościuszko led the Polish uprising of 1794 against Russia and
           Prussia as its commander-in-chief (Naczelnik). On 3 September 1798, in
           Paris, he answered a letter written to him from Dresden on 10 August by a
-          correspondent addressed only as "Citizen": he would stand with every Pole
+          correspondent addressed only as "Citizen". He would stand with every Pole
           of a truly republican soul, but the time to regain the country's
           independence was not yet in sight, and nothing should be done too soon to
           expose them to their enemies' persecution. A copy of the letter survives
@@ -1430,7 +1421,7 @@ people:
       - text: >-
           Antoni Prusimski, the exiled owner of Trąbczyn, sought him in England in
           1797, wrote to him in America that autumn to win him for the republican
-          camp, and greeted him with a letter on his arrival in Paris in 1798.
+          camp, and greeted him with a letter on Kościuszko's arrival in Paris in 1798 in Paris in 1798.
           Whether the letter of September 1798 is Kościuszko's answer to Prusimski
           cannot be shown, because the copy names no addressee.
         source: "pachonski1982/583"
@@ -1451,8 +1442,7 @@ people:
       - text: >-
           On 27 January 1803 he and Prusimski petitioned the King from Dresden for
           leave to return. Pachoński (1973) names him among the Polish émigrés at
-          Venice as General Xavier Jezierski (treated as one man with the canon at
-          the editor's word, 2026-12-01). The ministers Goldbeck and Haugwitz advised that
+          Venice as General Xavier Jezierski (treated as one man with the canon). The ministers Goldbeck and Haugwitz advised that
           confiscation and nine years' banishment had punished them enough, and on
           10 May 1803 the King granted leave, the confiscation standing and
           Jezierski remaining deprived of his offices and benefices; both were to
@@ -1467,7 +1457,7 @@ people:
           Johann Wilhelm Glenck, councillor for building and estate management at
           Wrocław, was Prince Hohenlohe-Ingelfingen's general agent and general
           tenant for the Polish estates from 1798, paying the Prince 44,500
-          Reichsthaler a year. In October 1798 he agreed to sell 1,000 Morgen of the home farm of Szetlewek to the miller Samuel Lucke of Białobrzeg, subject to the Prince's approval, and on 20 November he contracted with Lucke and two partners to parcel the estate of Szetlewek out among settlers; they gave that contract up in July 1799.
+          Reichsthaler a year. In October 1798 he agreed to sell 1,000 Morgen of the home farm of Szetlewek to the miller Samuel Lucke of Białobrzeg, subject to the Prince's approval, and on 20 November 1798 he contracted with Lucke and two partners to parcel the estate of Szetlewek out among settlers; they gave that contract up in July 1799.
         source: "oe1bu9454-89; oe1bu14526-24; oe1bu14526-25"
       - text: >-
           From 1800 to 1802 he dealt with the Governments at Kalisz and Poznań over entering the Prince's title to the former church villages and to Pszczew, asking Kalisz in 1800 for more time, and the
@@ -1533,7 +1523,7 @@ people:
       - text: >-
           Peter Friedrich August von Triebenfeld, Prussian Councillor of War and
           Forests at Wrocław and owner of Świniary and Konotop in Silesia, wrote to
-          Prince Hohenlohe-Ingelfingen about his Polish estates from April 1798.
+          Prince Hohenlohe-Ingelfingen about the Prince's Polish estates from April 1798.
           That autumn he lobbied the King's ministers in Berlin for the Prince's
           proposed exchange of the estates for the domain of Krotoszyn, which the
           King refused in December 1798.
@@ -1545,8 +1535,7 @@ people:
           general agent for Zagórów, Witów and Trąbczyn, with power to divide, sell,
           lease and mortgage them. That spring he made the first contracts with the
           old peasants of Trąbczyn and let the demesne farms to settlers on
-          hereditary leases; by September 1805 the new colonies held 21,407 Morgen
-          and 578 farmers.
+          hereditary leases; by September 1805 the new colonies covered 21,407 Morgen with 578 farmers.
         source: "iharep162nr295-1; app539680801-1; oe1bu9454-172; oe1bu9454-177"
       - text: >-
           When the Duchy of Warsaw took the estates in 1807 he was left answering

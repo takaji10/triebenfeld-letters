@@ -29,7 +29,7 @@ cantor's house and farm buildings beside it.</p>
 service attended by Superintendent A. von Modl of the Kalisz diocese, and
 completed in September 1866; the old church was pulled down and a new
 parsonage and cantor's house built in its place. Karl Köhler of Kalisz
-supplied the altar, pulpit, font and pews in 1852-3, and in 1883 a new organ
+supplied the altar, pulpit, font and pews in 1852–3, and in 1883 a new organ
 was bought from Schlag und Söhne of Świdnica. Pastors included Karl F.
 Orive, Karl Eduard Erdmann (from Zagórów), Rudolf Busse from 1900 and Adolf
 Gustav Ulbrich from 1 May 1922. In 1937 the parish had nearly 8,000 members,
