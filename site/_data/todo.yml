@@ -78,129 +78,6 @@ groups:
     note: ''
     editor_note: ''
     h: 4340f272
-- name: The holdings (found 2026-12-01)
-  items:
-  - id: t1016-oe1bu9454-scan-check-rest
-    title: 'Oe 1 Bü 9454: about 220 doubtful readings still to be read by Claude'
-    kind: claude
-    text: 'Comparing Peter Friedrich von Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen with the
-      scans left 413 places unsettled. As of 2026-12-26: you answered 33, all 136 doubtful names have
-      been read again, and so has the first of 16 batches of the other words, figures and dates; these
-      are on the site. About 220 words, figures and dates of batches 2 to 16 have not been read again,
-      nor one name of letter 27 (Hof, Hoyt or Höst), which was matched to the wrong word. They stand as
-      transcribed. Claude reads them when you say so (two Sonnet readers for each batch); no answer on
-      a sheet is needed from you.'
-    points: []
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    nc: ''
-    note: 'For the session that does it: scratch/scan_check/doubts/ (on the editor''s PC only). items.json
-      holds 380 rows (24 to a batch, led_NN.txt and blind_NN.txt are the readers'' question files, brief.md
-      their instructions); out/ holds batch 1 and the two batch-2 reports led_02.txt and blind_02.txt.
-      Batch 2 (2026-12-30): 5 rows already done through items_names.json (i030, i034, i043, i044, i048);
-      4 confirmed by both readers (i025, i029, i031, i032); 15 left as transcribed with their existing
-      doubt marks. Batch 3 (2026-12-30): 8 rows already done through items_names.json (i053, i054, i059,
-      i062, i065, i066, i067, i070); 6 confirmed by both readers (i051, i052, i057, i058, i060, i063);
-      10 left as transcribed with existing doubt marks. Batch 4 (2026-12-30): 14 rows already done through
-      items_names.json (i074, i076, i077, i081, i082, i083, i085, i086, i089, i090, i093, i094, i095,
-      i096); 10 open rows differ and stay as transcribed; no reading changed. Batch 5 (2026-12-30): 8
-      rows already done through items_names.json (i099, i100, i105, i106, i108, i109, i112, i116); 2 confirmed
-      by both readers (i101, i102); 14 left as transcribed (including i111 not found on the crop); no
-      reading changed. Batches 6-9 (2026-12-30): 40 rows already done through items_names.json; of 56
-      open rows 16 confirmed by both readers and 40 left as transcribed with existing doubt marks; no
-      reading changed. Batches 10-13 (2026-12-30): 37 rows already done through items_names.json; of 59
-      open rows 11 confirmed by both readers and 48 left as transcribed with existing doubt marks; no
-      reading changed. Batches 14-16 (2026-12-30): 23 rows already done through items_names.json; of 45
-      open rows 14 confirmed by both readers and one corrected (i361, letter 287 "mit der Sache"), 30
-      left as transcribed with existing doubt marks; all 16 batches are now read. Rows whose key is in
-      items_names.json are done.'
-    editor_note: ''
-    h: 74ad3f70
-  - id: t954-check-against-scans
-    title: Check the transcriptions never compared with their scans, group by group
-    kind: claude
-    text: 'Claude''s work, begun 2026-12-01 at your word: the transcriptions that were never compared
-      with their scans in full are read against them, word by word. Two readers (Sonnet) read each page
-      independently, Claude settles every difference on the image, what is plain is corrected and what
-      is not comes to you on a spot sheet; the English, the summaries and the pages follow, and nothing
-      is published before you say so. The plan, with the method and the progress, is docs/SCAN_CHECK_PLAN.md.
-      After each group Claude reports and asks whether to go on.'
-    points:
-    - 'Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed
-      ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz
-      Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)'
-    - 'Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47
-      pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages;
-      14 marks of doubt)'
-    - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its
-      61 open rows are prepared for the Latin audit'
-    - 'Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03,
-      questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03,
-      questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in
-      t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break,
-      are set aside unused'
-    - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
-      begun) and Oe 1 Bü 9454 (870; done 2026-12-25; its doubtful readings are in t1016)'
-    options: []
-    links:
-    - label: 53/968/0/-/545
-      href: /sources/app539680545/
-    - label: 53/4/0/-/62
-      href: /sources/app534062/
-    - label: Kalisz Gr.414
-      href: /sources/app53150kaliszgr414/
-    - label: Kalisz Gr.425
-      href: /sources/app53150kaliszgr425/
-    - label: Konin Gr.136
-      href: /sources/app53170koningr136/
-    - label: Nr. 12765
-      href: /sources/iiihamdaiiinr12765/
-    - label: Nr. 3709
-      href: /sources/ihagrrep7cnr3709/
-    - label: Poznań Gr.1181
-      href: /sources/app5320pozgr1181/
-    - label: 53/71/0/-/57
-      href: /sources/app5371057/
-    - label: Nr. 3570
-      href: /sources/ihagrrep7cnr3570/
-    - label: Nr. 3705
-      href: /sources/ihagrrep7cnr3705/
-    - label: Oe 1 U 199
-      href: /sources/oe1u199/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 039ffd47
-  - id: t961-rods-or-square-rods
-    title: Check whether the other "Ruthen" (rods) in the documents are square rods
-    kind: claude
-    text: 'In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to read
-      "14 □R.": the square sign before the R makes it square rods (Quadratruthen), a measure of area,
-      not rods, a measure of length (the scan check of 2026-12-03). The same slip may stand wherever the
-      documents give an area in Morgen and rods: the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr.
-      3705 (a second place, p. 10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and
-      the English says "rods" in 25 documents. Claude reads each one on its scan: where a square sign
-      stands, or the figure is part of an area, the transcription and the English become square rods;
-      a true length stays rods. Each change is logged and reported to you by document.'
-    points: []
-    options: []
-    links:
-    - label: Nr. 3705
-      href: /sources/ihagrrep7cnr3705/
-    - label: 53/71/0/-/57
-      href: /sources/app5371057/
-    - label: 53/968/0/-/801
-      href: /sources/app539680801/
-    - label: Oe 1 Bü 14525
-      href: /sources/oe1bu14525/
-    - label: Oe 1 Bü 14526
-      href: /sources/oe1bu14526/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 9fbbea4b
 - name: Manuscripts - other hands and catchwords (2026-12-17)
   items:
   - id: t997-mark-other-hands-and-catchwords
@@ -609,6 +486,91 @@ groups:
     note: ''
     editor_note: ''
     h: fc8dc30d
+- name: The holdings (found 2026-12-01)
+  items:
+  - id: t954-check-against-scans
+    title: Check the transcriptions never compared with their scans, group by group
+    kind: claude
+    text: 'Claude''s work, begun 2026-12-01 at your word: the transcriptions that were never compared
+      with their scans in full are read against them, word by word. Two readers (Sonnet) read each page
+      independently, Claude settles every difference on the image, what is plain is corrected and what
+      is not comes to you on a spot sheet; the English, the summaries and the pages follow, and nothing
+      is published before you say so. The plan, with the method and the progress, is docs/SCAN_CHECK_PLAN.md.
+      After each group Claude reports and asks whether to go on.'
+    points:
+    - 'Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed
+      ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz
+      Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)'
+    - 'Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47
+      pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages;
+      14 marks of doubt)'
+    - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its
+      61 open rows are prepared for the Latin audit'
+    - 'Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03,
+      questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03,
+      questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in
+      t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break,
+      are set aside unused'
+    - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
+      begun) and Oe 1 Bü 9454 (870; done 2026-12-25; its doubtful readings are in t1016)'
+    options: []
+    links:
+    - label: 53/968/0/-/545
+      href: /sources/app539680545/
+    - label: 53/4/0/-/62
+      href: /sources/app534062/
+    - label: Kalisz Gr.414
+      href: /sources/app53150kaliszgr414/
+    - label: Kalisz Gr.425
+      href: /sources/app53150kaliszgr425/
+    - label: Konin Gr.136
+      href: /sources/app53170koningr136/
+    - label: Nr. 12765
+      href: /sources/iiihamdaiiinr12765/
+    - label: Nr. 3709
+      href: /sources/ihagrrep7cnr3709/
+    - label: Poznań Gr.1181
+      href: /sources/app5320pozgr1181/
+    - label: 53/71/0/-/57
+      href: /sources/app5371057/
+    - label: Nr. 3570
+      href: /sources/ihagrrep7cnr3570/
+    - label: Nr. 3705
+      href: /sources/ihagrrep7cnr3705/
+    - label: Oe 1 U 199
+      href: /sources/oe1u199/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 039ffd47
+  - id: t961-rods-or-square-rods
+    title: Check whether the other "Ruthen" (rods) in the documents are square rods
+    kind: claude
+    text: 'In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to read
+      "14 □R.": the square sign before the R makes it square rods (Quadratruthen), a measure of area,
+      not rods, a measure of length (the scan check of 2026-12-03). The same slip may stand wherever the
+      documents give an area in Morgen and rods: the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr.
+      3705 (a second place, p. 10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and
+      the English says "rods" in 25 documents. Claude reads each one on its scan: where a square sign
+      stands, or the figure is part of an area, the transcription and the English become square rods;
+      a true length stays rods. Each change is logged and reported to you by document.'
+    points: []
+    options: []
+    links:
+    - label: Nr. 3705
+      href: /sources/ihagrrep7cnr3705/
+    - label: 53/71/0/-/57
+      href: /sources/app5371057/
+    - label: 53/968/0/-/801
+      href: /sources/app539680801/
+    - label: Oe 1 Bü 14525
+      href: /sources/oe1bu14525/
+    - label: Oe 1 Bü 14526
+      href: /sources/oe1bu14526/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 9fbbea4b
 - name: Where the sources disagree (pilot, 2026-12-13)
   items:
   - id: t971-flight-and-summons
@@ -691,6 +653,6 @@ counts:
   question: 0
   decision: 4
   task: 3
-  claude: 16
+  claude: 15
   waiting: 8
-total: 31
+total: 30

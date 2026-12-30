@@ -1000,7 +1000,8 @@ where they leave the text; a word neither reader is sure of gets `[?]`. Scripts 
 `scratch/scan_check/doubts/` (not in the repository). Batch 1 (24 rows, letters 4 to 27) done: letter 17
 "Cassenhalter" (not "lassen halten"), letter 19 "Anfang" (not "Anhang"), letter 22 "Dadenski[?]" (not
 "Badenski"), eight words marked `[?]`, the rest confirmed; its row on "Hof/Hoyt/Höst" (letter 27) matched the
-word "Hoffnung" and is still open. Fifteen batches remain. The site is not rebuilt since these changes.
+word "Hoffnung" and was re-cropped on its right line; it is settled below. The other fifteen batches were
+read on 2026-12-30.
 Batch 2 (24 rows, letters 27 to 42), read 2026-12-30: five rows were already done through the name
 batches (i030, i034, i043, i044, i048); four were confirmed by both readers and match the text
 (i025, i029, i031, i032); fifteen remain as transcribed (the LED reading matches the text, the blind
@@ -1052,6 +1053,10 @@ Names batch 6 (16 rows, letters 279 to 303), the last of the names: "J Bisenti" 
 (297, the sub-prefect, no doubt left), "Jeannert" (303, not "Feannert"); "Konin[?]" (299, not "Posen": Claude's
 reading of a short word on the scan, which both readers took for "Bonn"); "General Y[?]", "Draeger[?]",
 "Prubrechtschen[?]" and "Glaßer[?]" marked; the rest stand. All 136 doubtful names have now been read.
+The name row of letter 27 ("Hof/Hoyt/Höst", n001), whose first crop caught "Hoffnung", was re-cropped on the
+right line (1846, page 0048_a1) and read again on 2026-12-30: both readers read "Hof" (the court), and the
+German was corrected from "Höst" to "Hof" (English "Through our Hoyt" -> "Through our court", a
+transcription-decision row, rebuilt dataset/site); the key is in `settled.txt`.
 
 **Catchword of letter 214 (2026-12-29).** The word `nur` at the foot of page 2 of letter 214 is a
 catchword, now in `catchwords.yml` (line 15259); the reading text drops it and the English says

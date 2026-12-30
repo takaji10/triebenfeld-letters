@@ -44,42 +44,6 @@ items:
     label: Studzianka
   nc: ''
   audit_note: ''
-- id: t1016-oe1bu9454-scan-check-rest
-  group: The holdings (found 2026-12-01)
-  title: 'Oe 1 Bü 9454: about 220 doubtful readings still to be read by Claude'
-  kind: claude
-  text: 'Comparing Peter Friedrich von Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen with the scans
-    left 413 places unsettled. As of 2026-12-26: you answered 33, all 136 doubtful names have been read again,
-    and so has the first of 16 batches of the other words, figures and dates; these are on the site. About 220
-    words, figures and dates of batches 2 to 16 have not been read again, nor one name of letter 27 (Hof, Hoyt
-    or Höst), which was matched to the wrong word. They stand as transcribed. Claude reads them when you say
-    so (two Sonnet readers for each batch); no answer on a sheet is needed from you.'
-  options: []
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  nc: ''
-  audit_note: 'For the session that does it: scratch/scan_check/doubts/ (on the editor''s PC only). items.json
-    holds 380 rows (24 to a batch, led_NN.txt and blind_NN.txt are the readers'' question files, brief.md their
-    instructions); out/ holds batch 1 and the two batch-2 reports led_02.txt and blind_02.txt.
-    Batch 2 (2026-12-30): 5 rows already done through items_names.json (i030, i034, i043, i044,
-    i048); 4 confirmed by both readers (i025, i029, i031, i032); 15 left as transcribed with their
-    existing doubt marks. Batch 3 (2026-12-30): 8 rows already done through items_names.json
-    (i053, i054, i059, i062, i065, i066, i067, i070); 6 confirmed by both readers (i051, i052,
-    i057, i058, i060, i063); 10 left as transcribed with existing doubt marks. Batch 4 (2026-12-30):
-    14 rows already done through items_names.json (i074, i076, i077, i081, i082, i083, i085, i086,
-    i089, i090, i093, i094, i095, i096); 10 open rows differ and stay as transcribed; no reading
-    changed. Batch 5 (2026-12-30): 8 rows already done through items_names.json (i099, i100, i105,
-    i106, i108, i109, i112, i116); 2 confirmed by both readers (i101, i102); 14 left as transcribed
-    (including i111 not found on the crop); no reading changed. Batches 6-9 (2026-12-30): 40 rows
-    already done through items_names.json; of 56 open rows 16 confirmed by both readers and 40 left as
-    transcribed with existing doubt marks; no reading changed. Batches 10-13 (2026-12-30): 37 rows
-    already done through items_names.json; of 59 open rows 11 confirmed by both readers and 48 left
-    as transcribed with existing doubt marks; no reading changed. Batches 14-16 (2026-12-30): 23 rows
-    already done through items_names.json; of 45 open rows 14 confirmed by both readers and one
-    corrected (i361, letter 287 "mit der Sache"), 30 left as transcribed with existing doubt marks;
-    all 16 batches are now read. Rows whose key is in items_names.json are done.'
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings
@@ -615,6 +579,10 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1016-oe1bu9454-scan-check-rest
+  title: 'Oe 1 Bü 9454: about 220 doubtful readings still to be read by Claude'
+  date: '2026-12-30'
+  how: 'Two independent readers read each of the 16 batches of doubtful words (led and blind reports on crops; Claude settled differences on the crops). All 136 doubtful names were read, the 33 editor answers were applied, and the one name row of letter 27 (Hof, Hoyt or Höst) was re-cropped on the right line: both readers read Hof (the court) for Höst, corrected in the German and English. One other correction: letter 287, mit der Sache for auf der Bahn. The rest stand as transcribed with existing doubt marks; no answer on a sheet is needed.'
 - id: t1028-voice-catchword-audit
   title: Read and settle the voice and catchword candidates from the lessons audit
   date: '2026-12-29'
