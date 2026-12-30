@@ -16,4 +16,4 @@ Adolph bound himself to keep the Sunday school and teach the children as an hone
 
 ### Related holdings
 
-Breyer's notebook on Łazińsk, Emilienheim and Orliny, with its tables of the colony ([[unit:app539680716]] and [[unit:app539680669]]). His research sheets on the Polonisation of the German surnames of the gmina ([[unit:app539680545]]). The colonists' lawsuit of 1859 and Count Włodzimierz Miączyński's counterclaim of 1860, which carried the colonies' contracts into court ([[unit:app539680783]]). <!-- context -->
+Breyer's notebook on Łazińsk, Emilienheim and Orliny, with its tables of the colony ([[unit:app539680716]] and [[unit:app539680669]]). His research sheets on the Polonisation of the German surnames of the commune ([[unit:app539680545]]). The colonists' lawsuit of 1859 and Count Włodzimierz Miączyński's counterclaim of 1860, which carried the colonies' contracts into court ([[unit:app539680783]]). <!-- context -->
