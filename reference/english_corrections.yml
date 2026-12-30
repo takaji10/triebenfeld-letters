@@ -1192,6 +1192,7 @@ corrections:
 - {pad: app53170koningr120-001, page: 1, find: "by Right Honourable Martinus Sarzyński", replace: "by the Honourable Martinus Sarzyński", why: "per Generosum Martinum Sarzyński: Generosus is the Honourable, Magnificus the Right Honourable"}
 - {pad: oe1bu94525-026, page: 1, find: "Presented the 4th of August 1803.", replace: "[Written by the receiving office:] Presented the 4th of August 1803.", why: "praes. d. 4ten August 1803. before the royal rescript is the receiving office's presentation mark (units/oe1bu14525/office_notes.yml)"}
 - {pad: oe1bu9454-214, page: 2, find: "he could demand only", replace: "he could demand", why: "the German catchword 'nur' at the foot of page 2 is dropped in the reading text; the word is carried once at the head of page 3"}
+- {pad: oe1bu9454-287, page: 2, find: "does not suit the course we are on", replace: "does not fit the matter", why: "paßt mit der Sache nicht: both readers read 'mit der Sache' (i361); 'auf der Bahn' was a misreading"}
 
 # Canonical names left in the English, from uncanonical_names.py (the lessons
 # audit, 2026-12-29). Each is a spelling the register or the editor has settled;
