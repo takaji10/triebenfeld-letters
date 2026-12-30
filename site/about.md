@@ -15,7 +15,7 @@ and 1936. The oldest are medieval charters of the abbey of Ląd and of the knigh
 Entries from the court books of Konin and Kalisz follow, on the quarrel between Trąbczyn and its
 neighbour Łukom. In 1796 the King of Prussia granted the estates to Prince Friedrich Ludwig of
 Hohenlohe-Ingelfingen, and the disputes over them and over the debts he had secured on them ran
-on until 1832.
+on until 1836.
 
 Each document is shown in its original language, with an English translation, a short summary and
 the image of every manuscript page. Most are in German; the rest are in Latin, Polish and French,
@@ -59,7 +59,7 @@ document.** The image of each page is shown beside its text.
 The buttons above the text switch between three views:
 
 - **Transcription** follows the manuscript line for line. The lines are numbered, so a passage can
-  be cited by document, page and line. A few documents are transcribed by paragraph, and say so.
+  be cited by document, page and line. A few documents are transcribed by paragraph.
 - **Reading** is the same text run together as prose, with words that were broken at a line end
   joined.
 - **English** is the translation, page by page.
@@ -111,4 +111,4 @@ the thaler.
 ## Citing
 
 How to cite a document, who is responsible for the transcriptions and translations, and what may
-be reused: [Licences, credits and privacy]({{ '/rights/' | relative_url }}).
+be reused are set out under [Licences, credits and privacy]({{ '/rights/' | relative_url }}).

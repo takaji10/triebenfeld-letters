@@ -38,7 +38,14 @@ groups:
       German era-page staleness against the English (full alignment needed, noted examples), three source/antecedent
       checks (restitution "the Council"; hohenlohe unnamed uncle; wlodzimierz Zychlinski link), and reference/eras.yml
       intros/blurbs (em dashes and stale 1935/1936 and 1940 dates). Next wave: one of those, or another
-      surface.'
+      surface. Wave 2 (2026-12-30), top-level English prose (home page in i18n.yml, About, Rights, the
+      English reference/eras.yml intros and blurbs): fixed the home page inheritance claim that the wlodzimierz
+      documents do not support (the estate was held by Michalina''s son by 1860, how it came to him the
+      documents do not say), the About and home end date 1832/1834 -> 1836, the About colon and "and say
+      so", the English em dashes in the eras.yml intros, the twentieth-century intro verb/date/first mention,
+      the split "ninety-seven" and the ambiguous "until his death in 1816" (until Triebenfeld''s death);
+      findings in scratch/lessons_audit/wave2_findings.md; the long court-books guide and the German mirrors
+      of the top-level pages were not read yet.'
     editor_note: ''
     h: 022a4124
 - name: The editor's place photographs (2026-12-28)

@@ -7863,3 +7863,16 @@ German pages use the spaced en dash ( – ), not the em dash; and headings on th
 or two words, as everywhere. Wave 1 fixed the English rule breaches, the headings, the dash typography
 and the twentieth-century German page; the remaining German pages wait for the next wave (the detail
 is in t1027's audit note and scratch/lessons_audit/era_review_findings.md).
+
+## The top-level prose can carry its own stale facts (2026-12-30, t1027 wave 2)
+
+The era pages are not the whole narrative: the home page paragraphs in `site/_data/i18n.yml`
+and the Timeline intros/blurbs in `reference/eras.yml` repeat the story in brief and fall
+out of date quietly. Reading them found the home page saying Michalina's son "inherited the
+estate" in 1851 where the wlodzimierz page says the documents do not say how he came by it
+(and Zychlinski has him buy it from his brother), the About page ending the disputes in
+1832 where the restitution documents go to 1836, and the Timeline intro still using em dashes
+and the 1940 Drommin date (the register has 20 November 1939, confirmed 18 May 1943). When
+an era's facts change, read the home page, About page and `reference/eras.yml` too. Trap:
+a folded YAML scalar (`>-`) turns "ninety-\n seven" into "ninety- seven"; keep a hyphenated
+word on one line.
