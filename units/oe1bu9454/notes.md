@@ -1014,6 +1014,11 @@ Batch 4 (24 rows, letters 62 to 72), read 2026-12-30: fourteen rows were already
 name batches (i074, i076, i077, i081, i082, i083, i085, i086, i089, i090, i093, i094, i095, i096);
 the ten open rows differ between the readers and stay as transcribed (the LED reading matches the
 text, the blind reader's differs or is unsure, and existing doubt marks stand); no reading was changed.
+Batch 5 (24 rows, letters 72a to 95), read 2026-12-30: eight rows were already done through the name
+batches (i099, i100, i105, i106, i108, i109, i112, i116); two were confirmed by both readers and match
+the text (i101, i102); fourteen remain as transcribed (the LED reading matches the text, the blind
+reader's differs or is unsure, i111 is not on its crop, and existing doubt marks stand); no reading was
+changed.
 Names batch 1 (23 rows, letters 34 to 67): changed "H v Stein" (41), "Lötzen[?]" for "Palzen" (41), "Bethusy"
 (51, the registered Graf Bethusy, not "Bethney"), "Wreda[?]" (63), "Liep Meyer Wolff" (67, as in letter 156);
 eight more names marked `[?]`. Both readers leaned to "Heiber" in letter 66; kept "Hecker", since this hand's

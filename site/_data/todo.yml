@@ -105,8 +105,10 @@ groups:
       i062, i065, i066, i067, i070); 6 confirmed by both readers (i051, i052, i057, i058, i060, i063);
       10 left as transcribed with existing doubt marks. Batch 4 (2026-12-30): 14 rows already done through
       items_names.json (i074, i076, i077, i081, i082, i083, i085, i086, i089, i090, i093, i094, i095,
-      i096); 10 open rows differ and stay as transcribed; no reading changed. Next: batch 5. Rows whose
-      key is in items_names.json are done.'
+      i096); 10 open rows differ and stay as transcribed; no reading changed. Batch 5 (2026-12-30): 8
+      rows already done through items_names.json (i099, i100, i105, i106, i108, i109, i112, i116); 2 confirmed
+      by both readers (i101, i102); 14 left as transcribed (including i111 not found on the crop); no
+      reading changed. Next: batch 6. Rows whose key is in items_names.json are done.'
     editor_note: ''
     h: 74ad3f70
   - id: t954-check-against-scans
