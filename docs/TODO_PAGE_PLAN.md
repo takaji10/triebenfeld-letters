@@ -62,12 +62,11 @@ so the page stays an action list and not an inventory.
 - Address `/todo/` (a working page: `noindex`, English only; see Editor 1 and
   2). Linked from the footer, one line beside "Rights".
 - **Top:** the count ("38 for you, 61 in Claude's queue"), a search box (the
-  site's bar, so this is its first use on a non-source page), filters by group
-  (a holding, the literature, places, people, the site) and by kind, a
-  progress line ("12 answered, not yet handed in").
-- **Body:** the cards, grouped by holding or project, the group heading naming
-  it as the list does now ("I. HA GR, Rep. 7 C, Nr. 421: Chełmski's claim on
-  Prusimski, 1799"). A card is: the title; two or three sentences that say who
+  site's bar, so this is its first use on a non-source page), a filter by kind,
+  a progress line ("12 answered, not yet handed in").
+- **Body:** the cards flat, in the order of their `t####` id (the editor,
+  2026-12-30: no group headings; `group` stays in the YAML as a record only).
+  A card is: the title; two or three sentences that say who
   and what and why it matters; **links** as chips ("Nr. 421, document 3",
   "Prusimski", "Konin Gr.145 p. 12"), each a real page address the build checks;
   the answer controls; the note box; a link to the full discussion in

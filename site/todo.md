@@ -24,10 +24,6 @@ noindex: true
         <option value="waiting">Waiting ({{ d.counts.waiting }})</option>
         <option value="all">Everything ({{ d.total }})</option>
       </select></label>
-    <label class="f-type"><span>Group</span>
-      <select id="td-group"><option value="">All groups</option>
-        {%- for g in d.groups %}<option value="{{ forloop.index0 }}">{{ g.name | escape }} ({{ g.items.size }})</option>{% endfor -%}
-      </select></label>
   </div>
   <div class="f-bar">
     <p class="f-status"><span id="td-count" aria-live="polite">…</span></p>
@@ -43,11 +39,7 @@ noindex: true
 </form>
 
 <div class="todo" id="todo">
-{%- for g in d.groups %}
-{%- assign gi = forloop.index0 %}
-<section class="todo-group" data-group="{{ gi }}">
-  <h2>{{ g.name | escape }}</h2>
-  {%- for c in g.items %}
+{%- for c in d.items %}
   <article class="todo-card" id="{{ c.id }}" data-id="{{ c.id }}" data-kind="{{ c.kind }}" data-h="{{ c.h }}" data-title="{{ c.title | escape }}">
     <h3><span class="todo-id">{{ c.id | split: '-' | first }}:</span> {{ c.title | escape }} <span class="todo-kind todo-kind-{{ c.kind }}">{% case c.kind %}{% when 'question' %}question{% when 'decision' %}decision{% when 'task' %}your task{% when 'claude' %}Claude's{% else %}waiting{% endcase %}</span></h3>
     <p>{{ c.text | escape }}</p>
@@ -82,8 +74,6 @@ noindex: true
       <span class="todo-stale" hidden>The item changed after you answered.</span>
     </div>
   </article>
-  {%- endfor %}
-</section>
 {%- endfor %}
 </div>
 <p class="empty" id="td-empty" hidden>Nothing matches.</p>

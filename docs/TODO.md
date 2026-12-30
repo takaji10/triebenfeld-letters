@@ -6,62 +6,208 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 4 decision, 3 task, 16 claude, 8 waiting.
+31 open: 5 decision, 3 task, 15 claude, 8 waiting.
 
-## The content ruleset (2026-12-29)
+- [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
+      have supplied the missing transcriptions (your word, 2026-10-07). For now the era
+      has only a short introduction brought up to the facts. Nothing is needed from you
+      until the transcriptions are in.
+      Full discussion: NEEDS_CONFIRMATION, "The eras".
 
-- [ ] **Finish the manual half of the lessons review across the edition** (`t1027-lessons-review-manual-sweep`, claude). The automated part of the lessons review is built and live: docs/RULESET.md is the short
-      content ruleset, pipeline/check_rules.py runs its checks and every read-only gate,
-      and the deploy workflow runs the fast check after verify_site.py. The first pass
-      found and fixed duplicate YAML keys in reference/people.yml and
-      reference/eras.yml, added duplicate-key, holding-metadata and public-placeholder
-      checks, ran the canonical-name sweep (54 occurrences brought to settled spellings;
-      32 accepted with reasons in reference/uncanonical_allowed.yml;
-      uncanonical_names.py is now a gate), and read the 32 place-descriptor rows (all
-      accepted with reasons in reference/place_descriptor_allowed.yml;
-      check_place_descriptors.py --check is now a gate). Still to do is the rest of the
-      reading part: go through the current edition surface by surface for the manual
-      rules in docs/RULESET.md (evidence and text, propagation of old corrections, house
-      style, citations, what new sources owe the site), add any lesson that has no rule
-      or check, and record findings with evidence before fixing them. Work in waves and
-      report in batches; no paid model run is needed.
+- [ ] **Read the site's prose against your voice, at your word** (`t018-read-the-site-s`, waiting). Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing.
+      Nothing on the site is changed against it until you say so. Before that you rule
+      on the three places where your voice and HOUSE_STYLE differ, and on the side
+      roads.
 
-- [ ] **Align the German mirror pages of the site with the English** (`t1029-german-site-mirrors`, claude). The German mirror pages of the site are older than the English sources: the seven era
-      pages (site/de/epochen/*.md), the About and Rights pages (site/de/ueber.md,
-      site/de/rechte.md), the German era intros and blurbs in reference/eras.yml
-      (intro_de, blurb_de), and the German home-page paragraphs in site/_data/i18n.yml
-      (home_p2, home_p3). They carry old facts (for example the end date 1834 and the
-      old inheritance claim on the home page), old wording and long descriptive
-      headings, and they differ from the English in their links. The editor said on
-      2026-12-30 to hold off on updating them and make this a separate to-do. When the
-      word is given, rewrite each German page from the current English page, sentence
-      for sentence, with the same section structure and links (German links to the
-      German pages), no additions or omissions; check every figure against the English
-      and use German typography (spaced en dashes).
+- [ ] **Add a framed "side road" element, at your word** (`t019-add-a-framed-side`, waiting). You wished (2026-10-20) for a framed "side road": a brief contextual passage set visibly
+      apart from the main text (EDITORS_VOICE.md, "Side roads on the site"). The site
+      has no such element yet. Nothing is built until you say so.
 
-## The editor's place photographs (2026-12-28)
+- [ ] **Check Breyer (1938) pp. 38-47 against the Łazińsk holdings** (`t037-check-breyer-1938-pp`, claude). Breyer's 1938 book has a section on pp. 38-47 (Ludwigslust, Święcia, Schwenz, the
+      villages in 1921) on the German colonies near Łazińsk. Claude is to compare it
+      with the edition's Łazińsk holdings, reading each figure in the documents first
+      (the documents-first rule) and noting differences. No answer is needed from you.
+      Concerns: [Breyer (1938)](/literature/breyer1938/), [APŁ 39/98/0/-/6603](/sources/apl399806603/)
+      Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Rule on the nine photographs in the Pending — for later texts group** (`t1021-place-photographs-tracking`, task). The editor ruled that the to-do list tracks only the photographs not yet ruled on: the
-      nine photographs in the group the tool calls "Pending — for later texts"
-      (`place_photos/_pending`, docs/PLACE_PHOTOS_PLAN.md, section 4). The editor will
-      help identify these images. All other photographs are shown or hidden by the
-      editor's rulings and need no tracking. The tool at http://127.0.0.1:4180/ shows
-      every prepared photograph and lets you rotate, caption or promote any of them.
-      - Ditch in forest along new Kalisz road (5): _MG_7217, _MG_7218, _MG_7219, _MG_7220, _MG_7221.
-      - Koszuty Windmills (4): IMG_5620, IMG_5621, IMG_5622, IMG_5623.
+- [ ] **Claude reads the gazetteer import against the text** (`t067-claude-reads-the-gazetteer`, claude). Step 2 of the gazetteer plan (docs/GAZETTEER_PLAN.md) is Claude's own reading of the
+      import of your index of 112 places: the place names and map appearances checked
+      against your text, and the review notes cleared. Part of it is done (the kinds and
+      the bad OCR readings, 2026-11-06); the rest is not. No answer from you is needed.
+      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's bad OCR readings (2026-11-06)".
 
-## The site as a visitor meets it (2026-12-24)
+- [ ] **Build gazetteer downloads (JSON, CSV, GeoJSON)** (`t069-build-gazetteer-downloads-json`, claude). Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of
+      the 112 places, offered on the site. This is Claude's work and needs no answer
+      from you.
 
-- [ ] **Decide whether to build the trial of a new home page** (`t1017-site-experience-trial`, decision). Claude has written a plan for how a newcomer meets the site
-      (docs/SITE_EXPERIENCE_PLAN.md). It proposes a trial of three pages on a separate
-      branch: a home page that opens on your photographs, a guided walk through the
-      boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near
-      Studzianka, and the page of Łazińsk Pierwszy with photographs. The live site does
-      not change during the trial.
-      Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
-      Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
+- [ ] **Index new gazetteer places in the documents (waiting on your word)** (`t072-index-new-gazetteer-places`, waiting). Step 7 of the gazetteer plan is to index the places new to the register in the documents
+      and then run the enhancement pass that adds a sentence for each place. It starts
+      only at your word, once the outstanding sources are in. docs/MISSING_SOURCES.md
+      still lists sources you have not yet supplied. Nothing to do until you give the
+      word.
 
-## Manuscripts - other hands and catchwords (2026-12-17)
+- [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
+      in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
+      zagorow1841, pelzucki1901 and mapadrogi1890 (Kozłowski 1861, Pełzucki 1896 and the
+      Trójwiorstówka have theirs). Claude can add them from the maps' own legends. No
+      answer from you is needed.
+      Concerns: [Łukom 1766](/maps/lukom1766/), [Zagórów 1841](/maps/zagorow1841/), [Pełzucki 1901](/maps/pelzucki1901/), [Map of roads 1890](/maps/mapadrogi1890/)
+      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
+
+- [ ] **Build the interactive /map/ page** (`t079-build-the-interactive-map`, claude). The maps plan (docs/MAPS_SITE_PLAN.md) includes one interactive map page at /map/
+      showing the georeferenced old maps and the places together. It does not exist yet
+      (no site/map.html), but the place coordinates it needs are now in the register.
+      This is Claude's work.
+      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
+
+- [ ] **Add the documents' own population figures to place pages (later)** (`t091-add-the-documents-own`, waiting). You said the documents' own figures for places should be looked into "at a later point".
+      They are: the visitation of 1791 (ADWł 85) with the people of every place of the
+      parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and
+      Zagórów (24 places, e.g. Łukom 201, Łomów 150, Myszaków 82, Grądzeń 48, Kopojno
+      232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman aged 110");
+      the Prussian register of about 1797 (houses and people for entries 140-303); and
+      the 1789 hearth-tax sums (Kalisz Tab.21). A sentence per place citing the document
+      alone would be written as the gazetteer's enhancement pass (step 7). Waiting for
+      your word.
+      Concerns: [ADWł 85](/sources/adwl85/), [AGAD 1/169/0/1/1745](/sources/agad1169011745/), [Kalisz Tab.21](/sources/app53640kalisztab21/)
+
+- [ ] **Find where Wąsicki gives Lisewo's 1804 figures** (`t092-find-where-wasicki-gives`, claude). Chodyła cites Wąsicki (1953) p. 165 for Kolonia Lisewo in 1804 (20 families, 99 people),
+      but the edition's p. 165 of Wąsicki does not name Lisewo. Claude must find where
+      Wąsicki actually says it before the sentence on Lisewska Kolonia goes onto its
+      place page. No answer from you is needed.
+      Concerns: [Wąsicki (1953)](/literature/wasicki1953/), [Chodyła (2015)](/literature/chodyla2015/)
+
+- [ ] **Continue the Related-links sweep over the literature** (`t101-continue-the-related-links`, claude). Once you say go, Claude continues the sweep that links literature passages to the
+      documents that bear on them: first Paciorkowski's remaining 178 passages, then the
+      works of the edition's ground not yet linked (Werner, Mielewczyk, Muszyńska,
+      Mączak, Frost), then the rest. A document counts as relevant if it confirms,
+      corrects, extends or dates what the passage says, in that order of value. Waits
+      for your word.
+      Concerns: [Paciorkowski (1776)](/literature/paciorkowski1776/), [Werner (1904)](/literature/werner1904/), [Mielewczyk (2017)](/literature/mielewczyk2017/), [Muszyńska (1947)](/literature/muszynska1947/), [Mączak (1968)](/literature/maczak1968/), [Frost (2007)](/literature/frost2007/)
+
+- [ ] **Further sweeps for connections between holdings** (`t103-further-sweeps-for-connections`, claude). When you give the word, Claude will run the next passes of the sweep that finds links
+      between documents of different holdings: first the remaining chains the document
+      summaries suggest, then sweeps entity by entity from the people and places index
+      (the ones with fewest documents first), then the era essay read as a map of
+      connections. No answer is needed until you decide to start them.
+
+- [ ] **More scans of file 139 would help the readings** (`t106-more-scans-of-file`, waiting). The edition holds two burnt reports from Pastor Erdmann of Zagórów (1882) from file 139
+      of the Warsaw Evangelical-Augsburg consistory. Scans of the same file's other
+      parishes' reports would help read the damaged passages, since the reports follow a
+      common form (the plan's section 4, no. 2). They are not essential and none have
+      been supplied; nothing to do until you can get them.
+      Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
+      Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
+
+- [ ] **Supply the literature's title pages for thumbnails** (`t119-supply-the-literature-s`, waiting). On the redesigned Literature page each work is meant to show a thumbnail of its title
+      page. You said you would supply the title pages that exist; until then no typeset
+      tiles are shown instead. Nothing to do until you send them.
+
+- [ ] **German summaries to be written all at once, later** (`t124-german-summaries-to-be`, waiting). The English summaries were rewritten to the new house style on 2026-11-25, but the
+      German ones were not. At your word they will be redone together in one German
+      pass. Nothing to do until you give that word.
+
+- [ ] **Read the new one-page guide to the court books** (`t940-guide-one-page-review`, decision). The guide at /guide/court-books/ is now one page (your word, 2026-12-26) in place of the
+      planned fifteen chapters. It says where the books are (Szukaj w Archiwach,
+      Skanoteka, the Teki Dworzaczka), what the titles of the volumes mean, how to find
+      an entry and read its date, what kinds of entry there are, and how to work out the
+      abbreviations, each example with a picture of the writing. One thing you asked for
+      is not in it: that the land court named the sitting judges before its rulings. No
+      heading you have transcribed names them, and the scans of other sessions have not
+      been looked at.
+      Options: The page is good as it is / Good, but look for the judges in the land court scans first / Changes wanted (say which in the note)
+      Concerns: [Konin Gr.120, the entry the page reads in full](/documents/app53170koningr120/1/)
+
+- [ ] **Run a cross-corpus findings sweep across all eras for the era essays** (`t948-cross-corpus-findings-sweep`, task). Run a project-wide synthesis pass (one sub-agent per era, no paid API run) over the
+      edition's summaries, timeline, connections and holding notes to surface historical
+      findings that only appear when distant sources are read together: (1) lags and
+      overlaps across regime or ownership transitions (e.g. Hohenlohe's commissary
+      Honrichs and the patrimonial court still acting in 1808 after the July 1807
+      restitution), (2) long-running threads of people, debts and claims across archives
+      and decades, (3) meaningful discrepancies between witnesses, and (4) micro-level
+      local witnesses of macro events. Output a working ledger (docs/FINDINGS.md) giving
+      each finding in 1-2 sentences, the exact documents that prove it, and where it
+      belongs (era essay, person page, or connections.yml) for the editor to select for
+      the era essays. Worked one holding at a time (the editor, 2026-12-03), never as a
+      large batch: one sub-agent reads one holding's files and writes its findings,
+      Claude checks them against the files and commits, then the next; nothing is ever
+      filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
+      ANYTHING UP").
+
+- [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
+      the Places page's map as a layer of their own, but they are not yet marked on the
+      historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
+      the others). Where a cemetery's place appears on a map, mark its location there,
+      with the labelling page, so that a reader of the map can see where the burial
+      ground lay. The labelling page already offers the ten cemeteries by name in its
+      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
+
+- [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never
+      compared with their scans in full are read against them, word by word. Two readers
+      (Sonnet) read each page independently, Claude settles every difference on the
+      image, what is plain is corrected and what is not comes to you on a spot sheet;
+      the English, the summaries and the pages follow, and nothing is published before
+      you say so. The plan, with the method and the progress, is
+      docs/SCAN_CHECK_PLAN.md. After each group Claude reports and asks whether to go
+      on.
+      - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
+      - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
+      - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
+      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
+      - Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not begun) and Oe 1 Bü 9454 (870; done 2026-12-25; its doubtful readings are in t1016)
+      Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
+
+- [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
+      read "14 □R.": the square sign before the R makes it square rods (Quadratruthen),
+      a measure of area, not rods, a measure of length (the scan check of 2026-12-03).
+      The same slip may stand wherever the documents give an area in Morgen and rods:
+      the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr. 3705 (a second place, p.
+      10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and the
+      English says "rods" in 25 documents. Claude reads each one on its scan: where a
+      square sign stands, or the figure is part of an area, the transcription and the
+      English become square rods; a true length stays rods. Each change is logged and
+      reported to you by document.
+      Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
+
+- [ ] **Note that Prusimskis going abroad and his knowledge of the case are told differently?** (`t971-flight-and-summons`, decision). Antoni Prusimskis going abroad is told four ways. In 1798 his daughter Michalina wrote
+      that he left for fear of the governments severity, and his own petition of 1803
+      says much the same. In 1817 she wrote that he went in early 1795 only for his
+      wifes cure and first heard of the case in November 1796; a Warsaw report of 1818
+      or 1819 giving her account says 1794, for the health of both. The Justice Minister
+      answered that summonses were served from June 1795 and that an agent wrote for him
+      that August. It matters because the confiscation turned on whether he stayed away
+      knowingly. The description of Nr. 4680 gives the first part; the question of when
+      he learned is not stated.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [Her petition, 1817](/documents/iharep74nr4680/7/), [The Ministers answer](/documents/iharep74nr4680/5/), [The Warsaw report](/documents/iiihamdaiiinr12366/1/)
+
+- [ ] **Note how differently Prusimskis and his wifes part in the rising of 1794 is told?** (`t972-part-in-the-rising`, decision). Michalina wrote that her father never bore arms. The Justice Minister and the Polish
+      Biographical Dictionary make him an organiser of the rising in Kuyavia, and the
+      Grand Chancellor Goldbeck called him one of its chief authors in 1798; in 1803
+      Goldbeck and Haugwitz wrote that the accusations rested mostly on an anonymous
+      memoir not closely examined. Goldbeck also wrote in 1797 that her mother was a
+      mainspring of the rising, more guilty than her husband, which her daughters
+      account of an invalid does not mention. It matters because it is the ground of the
+      confiscation.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [The ministers, 1803](/documents/ihagrrep7cnr3132/5/), [Goldbeck on the mother](/documents/ihagrrep7cnr1413/8/), [The Minister, 1817](/documents/iharep74nr4680/5/)
+
+- [ ] **Show each place's type, small feature icons and type-based map pins on the Places page** (`t994-places-page-types-and-feature-icons`, claude). The main Places page (/places/) lists each place with the one kind the gazetteer gives
+      it, and its map pins are grouped by that kind alone. The maps now record more:
+      every label has a type of its own (village, colony, Olęder settlement, settlement,
+      folwark, manor house, mill, tavern, school and so on), the same place can have
+      different types on different maps, and the features of a place (manor house,
+      folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked
+      separately. The editor has ruled (2026-12-17) that the list and the pins show each
+      place as it is today, and that earlier designations belong in the description on
+      the place's page. Claude is to bring the list in line: the type beside each place
+      name, a small and simple icon after the name for each kind of feature the place
+      has (so as not to make the list harder to read, each icon with a short text on
+      hover), and map pins whose symbol follows the type shown in the list. The icons
+      are Claude's to design and show you before they are kept. This changes only the
+      Places page, in both languages. Built 2026-12-17 on your notes: the icons are on
+      the page (kept unpublished); the redesigned set is on the sheet at
+      http://localhost:8780/icons-1/ for your last look.
 
 - [ ] **Mark the other hands and the catchwords in the remaining manuscript holdings** (`t997-mark-other-hands-and-catchwords`, claude). Many manuscript pages carry writing in more than one hand (a decree or reply beside the
       letter, a note in the margin, the receiving office's marks), and some English
@@ -92,246 +238,65 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       you.
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
-## The reading guide to the court books
-
-- [ ] **Read the new one-page guide to the court books** (`t940-guide-one-page-review`, decision). The guide at /guide/court-books/ is now one page (your word, 2026-12-26) in place of the
-      planned fifteen chapters. It says where the books are (Szukaj w Archiwach,
-      Skanoteka, the Teki Dworzaczka), what the titles of the volumes mean, how to find
-      an entry and read its date, what kinds of entry there are, and how to work out the
-      abbreviations, each example with a picture of the writing. One thing you asked for
-      is not in it: that the land court named the sitting judges before its rulings. No
-      heading you have transcribed names them, and the scans of other sessions have not
-      been looked at.
-      Options: The page is good as it is / Good, but look for the judges in the land court scans first / Changes wanted (say which in the note)
-      Concerns: [Konin Gr.120, the entry the page reads in full](/documents/app53170koningr120/1/)
-
-## Prusimski-era court books, 1589-1788
-
-- [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
-      have supplied the missing transcriptions (your word, 2026-10-07). For now the era
-      has only a short introduction brought up to the facts. Nothing is needed from you
-      until the transcriptions are in.
-      Full discussion: NEEDS_CONFIRMATION, "The eras".
-
-## The site as a whole
-
-- [ ] **Read the site's prose against your voice, at your word** (`t018-read-the-site-s`, waiting). Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing.
-      Nothing on the site is changed against it until you say so. Before that you rule
-      on the three places where your voice and HOUSE_STYLE differ, and on the side
-      roads.
-
-- [ ] **Add a framed "side road" element, at your word** (`t019-add-a-framed-side`, waiting). You wished (2026-10-20) for a framed "side road": a brief contextual passage set visibly
-      apart from the main text (EDITORS_VOICE.md, "Side roads on the site"). The site
-      has no such element yet. Nothing is built until you say so.
-
-## The literature (begun 2026-10-19)
-
-- [ ] **Check Breyer (1938) pp. 38-47 against the Łazińsk holdings** (`t037-check-breyer-1938-pp`, claude). Breyer's 1938 book has a section on pp. 38-47 (Ludwigslust, Święcia, Schwenz, the
-      villages in 1921) on the German colonies near Łazińsk. Claude is to compare it
-      with the edition's Łazińsk holdings, reading each figure in the documents first
-      (the documents-first rule) and noting differences. No answer is needed from you.
-      Concerns: [Breyer (1938)](/literature/breyer1938/), [APŁ 39/98/0/-/6603](/sources/apl399806603/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-## The gazetteer: the editor's index of places (2026-10-23)
-
-- [ ] **Claude reads the gazetteer import against the text** (`t067-claude-reads-the-gazetteer`, claude). Step 2 of the gazetteer plan (docs/GAZETTEER_PLAN.md) is Claude's own reading of the
-      import of your index of 112 places: the place names and map appearances checked
-      against your text, and the review notes cleared. Part of it is done (the kinds and
-      the bad OCR readings, 2026-11-06); the rest is not. No answer from you is needed.
-      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's bad OCR readings (2026-11-06)".
-
-- [ ] **Build gazetteer downloads (JSON, CSV, GeoJSON)** (`t069-build-gazetteer-downloads-json`, claude). Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of
-      the 112 places, offered on the site. This is Claude's work and needs no answer
-      from you.
-
-- [ ] **Index new gazetteer places in the documents (waiting on your word)** (`t072-index-new-gazetteer-places`, waiting). Step 7 of the gazetteer plan is to index the places new to the register in the documents
-      and then run the enhancement pass that adds a sentence for each place. It starts
-      only at your word, once the outstanding sources are in. docs/MISSING_SOURCES.md
-      still lists sources you have not yet supplied. Nothing to do until you give the
-      word.
-
-- [ ] **Offered: read existing pages for method talk** (`t074-offered-read-existing-pages`, claude). HOUSE_STYLE ("No method talk") says a reader's page must not describe how the edition
-      was made. Claude offers to read the site's existing pages for such talk, beginning
-      with the Zagórów page, at your word.
-      Concerns: [Zagórów](/places/zagorowo/)
-
-## The maps (planned 2026-10-23)
-
-- [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
-      in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
-      zagorow1841, pelzucki1901 and mapadrogi1890 (Kozłowski 1861, Pełzucki 1896 and the
-      Trójwiorstówka have theirs). Claude can add them from the maps' own legends. No
-      answer from you is needed.
-      Concerns: [Łukom 1766](/maps/lukom1766/), [Zagórów 1841](/maps/zagorow1841/), [Pełzucki 1901](/maps/pelzucki1901/), [Map of roads 1890](/maps/mapadrogi1890/)
-      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
-
-- [ ] **Build the interactive /map/ page** (`t079-build-the-interactive-map`, claude). The maps plan (docs/MAPS_SITE_PLAN.md) includes one interactive map page at /map/
-      showing the georeferenced old maps and the places together. It does not exist yet
-      (no site/map.html), but the place coordinates it needs are now in the register.
-      This is Claude's work.
-      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
-
-- [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
-      the Places page's map as a layer of their own, but they are not yet marked on the
-      historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
-      the others). Where a cemetery's place appears on a map, mark its location there,
-      with the labelling page, so that a reader of the map can see where the burial
-      ground lay. The labelling page already offers the ten cemeteries by name in its
-      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
-
-## The place pages: Chodyła and the documents' own figures (2026-10-28)
-
-- [ ] **Add the documents' own population figures to place pages (later)** (`t091-add-the-documents-own`, waiting). You said the documents' own figures for places should be looked into "at a later point".
-      They are: the visitation of 1791 (ADWł 85) with the people of every place of the
-      parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and
-      Zagórów (24 places, e.g. Łukom 201, Łomów 150, Myszaków 82, Grądzeń 48, Kopojno
-      232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman aged 110");
-      the Prussian register of about 1797 (houses and people for entries 140-303); and
-      the 1789 hearth-tax sums (Kalisz Tab.21). A sentence per place citing the document
-      alone would be written as the gazetteer's enhancement pass (step 7). Waiting for
-      your word.
-      Concerns: [ADWł 85](/sources/adwl85/), [AGAD 1/169/0/1/1745](/sources/agad1169011745/), [Kalisz Tab.21](/sources/app53640kalisztab21/)
-
-- [ ] **Find where Wąsicki gives Lisewo's 1804 figures** (`t092-find-where-wasicki-gives`, claude). Chodyła cites Wąsicki (1953) p. 165 for Kolonia Lisewo in 1804 (20 families, 99 people),
-      but the edition's p. 165 of Wąsicki does not name Lisewo. Claude must find where
-      Wąsicki actually says it before the sentence on Lisewska Kolonia goes onto its
-      place page. No answer from you is needed.
-      Concerns: [Wąsicki (1953)](/literature/wasicki1953/), [Chodyła (2015)](/literature/chodyla2015/)
-
-## The literature's call-outs: "Related", per passage (2026-11-01)
-
-- [ ] **Continue the Related-links sweep over the literature** (`t101-continue-the-related-links`, claude). Once you say go, Claude continues the sweep that links literature passages to the
-      documents that bear on them: first Paciorkowski's remaining 178 passages, then the
-      works of the edition's ground not yet linked (Werner, Mielewczyk, Muszyńska,
-      Mączak, Frost), then the rest. A document counts as relevant if it confirms,
-      corrects, extends or dates what the passage says, in that order of value. Waits
-      for your word.
-      Concerns: [Paciorkowski (1776)](/literature/paciorkowski1776/), [Werner (1904)](/literature/werner1904/), [Mielewczyk (2017)](/literature/mielewczyk2017/), [Muszyńska (1947)](/literature/muszynska1947/), [Mączak (1968)](/literature/maczak1968/), [Frost (2007)](/literature/frost2007/)
-
-## Cross-holding connections between documents
-
-- [ ] **Further sweeps for connections between holdings** (`t103-further-sweeps-for-connections`, claude). When you give the word, Claude will run the next passes of the sweep that finds links
-      between documents of different holdings: first the remaining chains the document
-      summaries suggest, then sweeps entity by entity from the people and places index
-      (the ones with fewest documents first), then the era essay read as a map of
-      connections. No answer is needed until you decide to start them.
-
-## AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882
-
-- [ ] **More scans of file 139 would help the readings** (`t106-more-scans-of-file`, waiting). The edition holds two burnt reports from Pastor Erdmann of Zagórów (1882) from file 139
-      of the Warsaw Evangelical-Augsburg consistory. Scans of the same file's other
-      parishes' reports would help read the damaged passages, since the reports follow a
-      common form (the plan's section 4, no. 2). They are not essential and none have
-      been supplied; nothing to do until you can get them.
-      Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
-      Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
-
-## Places, people and the glossary (site overhaul, planned 2026-11-24)
-
-- [ ] **Supply the literature's title pages for thumbnails** (`t119-supply-the-literature-s`, waiting). On the redesigned Literature page each work is meant to show a thumbnail of its title
-      page. You said you would supply the title pages that exist; until then no typeset
-      tiles are shown instead. Nothing to do until you send them.
-
-- [ ] **German summaries to be written all at once, later** (`t124-german-summaries-to-be`, waiting). The English summaries were rewritten to the new house style on 2026-11-25, but the
-      German ones were not. At your word they will be redone together in one German
-      pass. Nothing to do until you give that word.
-
-## APP 53/968/0/-/669 - Breyer's notebooks
-
 - [ ] **Where did the Trąbczyn Olęders come from? Develop the theory** (`t1010-oleder-origins`, task). No document of the edition yet says where the settlers of the Trąbczyn Olędry came from.
       One clue: Bruntsch, a holder there in 1838, from "Benszen", very likely Bentschen
       (Zbąszyń). Next: bring in your early death records of the Trąbczyn Olędry and
       compare birthplaces and surnames. The clues collect in docs/OLEDER_ORIGINS.md.
       Concerns: [Breyer's notebooks, July 1936](/sources/app539680669/)
 
-## Cross-project synthesis and era essays
+- [ ] **Decide whether to build the trial of a new home page** (`t1017-site-experience-trial`, decision). Claude has written a plan for how a newcomer meets the site
+      (docs/SITE_EXPERIENCE_PLAN.md). It proposes a trial of three pages on a separate
+      branch: a home page that opens on your photographs, a guided walk through the
+      boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near
+      Studzianka, and the page of Łazińsk Pierwszy with photographs. The live site does
+      not change during the trial.
+      Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
+      Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
 
-- [ ] **Run a cross-corpus findings sweep across all eras for the era essays** (`t948-cross-corpus-findings-sweep`, task). Run a project-wide synthesis pass (one sub-agent per era, no paid API run) over the
-      edition's summaries, timeline, connections and holding notes to surface historical
-      findings that only appear when distant sources are read together: (1) lags and
-      overlaps across regime or ownership transitions (e.g. Hohenlohe's commissary
-      Honrichs and the patrimonial court still acting in 1808 after the July 1807
-      restitution), (2) long-running threads of people, debts and claims across archives
-      and decades, (3) meaningful discrepancies between witnesses, and (4) micro-level
-      local witnesses of macro events. Output a working ledger (docs/FINDINGS.md) giving
-      each finding in 1-2 sentences, the exact documents that prove it, and where it
-      belongs (era essay, person page, or connections.yml) for the editor to select for
-      the era essays. Worked one holding at a time (the editor, 2026-12-03), never as a
-      large batch: one sub-agent reads one holding's files and writes its findings,
-      Claude checks them against the files and commits, then the next; nothing is ever
-      filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
-      ANYTHING UP").
+- [ ] **Rule on the nine photographs in the Pending — for later texts group** (`t1021-place-photographs-tracking`, task). The editor ruled that the to-do list tracks only the photographs not yet ruled on: the
+      nine photographs in the group the tool calls "Pending — for later texts"
+      (`place_photos/_pending`, docs/PLACE_PHOTOS_PLAN.md, section 4). The editor will
+      help identify these images. All other photographs are shown or hidden by the
+      editor's rulings and need no tracking. The tool at http://127.0.0.1:4180/ shows
+      every prepared photograph and lets you rotate, caption or promote any of them.
+      - Ditch in forest along new Kalisz road (5): _MG_7217, _MG_7218, _MG_7219, _MG_7220, _MG_7221.
+      - Koszuty Windmills (4): IMG_5620, IMG_5621, IMG_5622, IMG_5623.
 
-## The holdings (found 2026-12-01)
+- [ ] **Align the German mirror pages of the site with the English** (`t1029-german-site-mirrors`, claude). The German mirror pages of the site are older than the English sources: the seven era
+      pages (site/de/epochen/*.md), the About and Rights pages (site/de/ueber.md,
+      site/de/rechte.md), the German era intros and blurbs in reference/eras.yml
+      (intro_de, blurb_de), and the German home-page paragraphs in site/_data/i18n.yml
+      (home_p2, home_p3). They carry old facts (for example the end date 1834 and the
+      old inheritance claim on the home page), old wording and long descriptive
+      headings, and they differ from the English in their links. The editor said on
+      2026-12-30 to hold off on updating them and make this a separate to-do. When the
+      word is given, rewrite each German page from the current English page, sentence
+      for sentence, with the same section structure and links (German links to the
+      German pages), no additions or omissions; check every figure against the English
+      and use German typography (spaced en dashes).
 
-- [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never
-      compared with their scans in full are read against them, word by word. Two readers
-      (Sonnet) read each page independently, Claude settles every difference on the
-      image, what is plain is corrected and what is not comes to you on a spot sheet;
-      the English, the summaries and the pages follow, and nothing is published before
-      you say so. The plan, with the method and the progress, is
-      docs/SCAN_CHECK_PLAN.md. After each group Claude reports and asks whether to go
-      on.
-      - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
-      - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
-      - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
-      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
-      - Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not begun) and Oe 1 Bü 9454 (870; done 2026-12-25; its doubtful readings are in t1016)
-      Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
+- [ ] **Rule on the doubtful points left in the Słowiński summaries** (`t1030-slowinski-editor-decisions`, decision). The review of the two Słowiński book summaries on 2026-12-30 left a few points the files
+      cannot settle, and some need your ruling. They are the points listed below; the
+      other source checks from that reading are t1031.
+      - The book's sentence that many of the minority stood to fight the invaders in the Wehrmacht's uniform: the book contradicts itself; keep, reword or drop.
+      - The annex note "Andrzej i Paweł": not found in the text on file; keep with a citation or drop.
+      - Wallensen: keep the book's form, or give a modern name.
+      - Luśnie Olędry: keep the book's printed form, or add a note that it is likely Luźne.
+      - The translator names in the acknowledgements differ from those on the title page.
+      Options: Keep the books' wording and flag the doubts / Check the printed books first / Correct only what the files verify
+      Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/)
 
-- [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
-      read "14 □R.": the square sign before the R makes it square rods (Quadratruthen),
-      a measure of area, not rods, a measure of length (the scan check of 2026-12-03).
-      The same slip may stand wherever the documents give an area in Morgen and rods:
-      the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr. 3705 (a second place, p.
-      10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and the
-      English says "rods" in 25 documents. Claude reads each one on its scan: where a
-      square sign stands, or the figure is part of an area, the transcription and the
-      English become square rods; a true length stays rods. Each change is logged and
-      reported to you by document.
-      Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
-
-## Where the sources disagree (pilot, 2026-12-13)
-
-- [ ] **Note that Prusimskis going abroad and his knowledge of the case are told differently?** (`t971-flight-and-summons`, decision). Antoni Prusimskis going abroad is told four ways. In 1798 his daughter Michalina wrote
-      that he left for fear of the governments severity, and his own petition of 1803
-      says much the same. In 1817 she wrote that he went in early 1795 only for his
-      wifes cure and first heard of the case in November 1796; a Warsaw report of 1818
-      or 1819 giving her account says 1794, for the health of both. The Justice Minister
-      answered that summonses were served from June 1795 and that an agent wrote for him
-      that August. It matters because the confiscation turned on whether he stayed away
-      knowingly. The description of Nr. 4680 gives the first part; the question of when
-      he learned is not stated.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [Her petition, 1817](/documents/iharep74nr4680/7/), [The Ministers answer](/documents/iharep74nr4680/5/), [The Warsaw report](/documents/iiihamdaiiinr12366/1/)
-
-- [ ] **Note how differently Prusimskis and his wifes part in the rising of 1794 is told?** (`t972-part-in-the-rising`, decision). Michalina wrote that her father never bore arms. The Justice Minister and the Polish
-      Biographical Dictionary make him an organiser of the rising in Kuyavia, and the
-      Grand Chancellor Goldbeck called him one of its chief authors in 1798; in 1803
-      Goldbeck and Haugwitz wrote that the accusations rested mostly on an anonymous
-      memoir not closely examined. Goldbeck also wrote in 1797 that her mother was a
-      mainspring of the rising, more guilty than her husband, which her daughters
-      account of an invalid does not mention. It matters because it is the ground of the
-      confiscation.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [The ministers, 1803](/documents/ihagrrep7cnr3132/5/), [Goldbeck on the mother](/documents/ihagrrep7cnr1413/8/), [The Minister, 1817](/documents/iharep74nr4680/5/)
-
-## Maps (2026-12-15)
-
-- [ ] **Show each place's type, small feature icons and type-based map pins on the Places page** (`t994-places-page-types-and-feature-icons`, claude). The main Places page (/places/) lists each place with the one kind the gazetteer gives
-      it, and its map pins are grouped by that kind alone. The maps now record more:
-      every label has a type of its own (village, colony, Olęder settlement, settlement,
-      folwark, manor house, mill, tavern, school and so on), the same place can have
-      different types on different maps, and the features of a place (manor house,
-      folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked
-      separately. The editor has ruled (2026-12-17) that the list and the pins show each
-      place as it is today, and that earlier designations belong in the description on
-      the place's page. Claude is to bring the list in line: the type beside each place
-      name, a small and simple icon after the name for each kind of feature the place
-      has (so as not to make the list harder to read, each icon with a short text on
-      hover), and map pins whose symbol follows the type shown in the list. The icons
-      are Claude's to design and show you before they are kept. This changes only the
-      Places page, in both languages. Built 2026-12-17 on your notes: the icons are on
-      the page (kept unpublished); the redesigned set is on the sheet at
-      http://localhost:8780/icons-1/ for your last look.
+- [ ] **Check the remaining source facts behind the literature links** (`t1031-link-source-facts`, claude). The 2026-12-30 reading of the literature links left source facts that no file in the
+      repository settles. Check each in the sources the edition holds and report what
+      can be corrected; no answer is needed from you. The editor decisions from the same
+      reading are t1030.
+      - Triebenfeld's estate figures: 207,000 Reichsthaler against 25,000 Friedrichsd'or; 450,000 against Table 4's 51,000 and 400,000–750,000.
+      - Antoni Prusimski's 1728 summons: its four names against Żychliński's three, and which Antoni is meant.
+      - The king who made Paweł Prusimski sub-chamberlain (the link says the King of Poland).
+      - The modern name of Beerenbusch and the identification of the book's Trąmpczyńskie Olędry with the Trąbczyńskie Stare Olędry.
+      - The 1768 boundary rule's inspection order, the Kalisz palatinate commissary and the oath sworn.
+      - Whether the Weigel of the letters is Breyer's K. G. von Weigel (and the 1827 auction).
+      - Włodzimierz Miączyński's place of exile; the author of the note on "Łazy H."; and the spellings Schürding/Schirnding.
+      - Słowiński (2023): the number "twenty-five" photographs; whether the 1718 date is the Ostdeutscher Beobachter's or the annex's; and Jacek Kin's share of the translations.
+      - Gulke's first name, and the Erdmann dates the book gives.
+      Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/), [Żychliński (1885)](/literature/zychlinski1885/), [Chodyła (2015)](/literature/chodyla2015/), [Łukasiewicz (1997)](/literature/lukasiewicz1997/), [Paciorkowski (1776)](/literature/paciorkowski1776/), [Karwowski (1900)](/literature/karwowski1900/)

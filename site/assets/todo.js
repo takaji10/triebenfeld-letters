@@ -8,6 +8,7 @@
   var FILE = bar.getAttribute('data-file') || 'todo_answers';
   var cards = Array.prototype.slice.call(document.querySelectorAll('.todo-card'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('.todo-group'));
+  var groupSel = document.getElementById('td-group');
   var $ = function (id) { return document.getElementById(id); };
   var ans = {};
   try { ans = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { ans = {}; }
@@ -55,7 +56,7 @@
   });
 
   function filter(keepScroll) {
-    var q = $('td-q').value.trim().toLowerCase(), kind = $('td-kind').value, g = $('td-group').value;
+    var q = $('td-q').value.trim().toLowerCase(), kind = $('td-kind').value, g = groupSel ? groupSel.value : '';
     var shown = 0, done = 0, total = 0;
     var open = Object.keys(ans).filter(function (id) { return onPage[id]; }).length;
     cards.forEach(function (c) {
@@ -76,7 +77,8 @@
     $('td-export').textContent = 'Export answers (' + Object.keys(ans).length + ')';
   }
 
-  ['td-q', 'td-kind', 'td-group'].forEach(function (id) { $(id).addEventListener('input', function () { filter(); }); });
+  ['td-q', 'td-kind'].forEach(function (id) { $(id).addEventListener('input', function () { filter(); }); });
+  if (groupSel) groupSel.addEventListener('input', function () { filter(); });
 
   function payload() {
     var out = {exported: new Date().toISOString(), answers: {}, closed_answers: {}};
