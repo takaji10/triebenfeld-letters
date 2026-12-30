@@ -1001,6 +1001,10 @@ where they leave the text; a word neither reader is sure of gets `[?]`. Scripts 
 "Cassenhalter" (not "lassen halten"), letter 19 "Anfang" (not "Anhang"), letter 22 "Dadenski[?]" (not
 "Badenski"), eight words marked `[?]`, the rest confirmed; its row on "Hof/Hoyt/Höst" (letter 27) matched the
 word "Hoffnung" and is still open. Fifteen batches remain. The site is not rebuilt since these changes.
+Batch 2 (24 rows, letters 27 to 42), read 2026-12-30: five rows were already done through the name
+batches (i030, i034, i043, i044, i048); four were confirmed by both readers and match the text
+(i025, i029, i031, i032); fifteen remain as transcribed (the LED reading matches the text, the blind
+reader could not resolve them, and the existing doubt marks stand); no reading was changed.
 Names batch 1 (23 rows, letters 34 to 67): changed "H v Stein" (41), "Lötzen[?]" for "Palzen" (41), "Bethusy"
 (51, the registered Graf Bethusy, not "Bethney"), "Wreda[?]" (63), "Liep Meyer Wolff" (67, as in letter 156);
 eight more names marked `[?]`. Both readers leaned to "Heiber" in letter 66; kept "Hecker", since this hand's

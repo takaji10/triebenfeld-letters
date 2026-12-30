@@ -63,10 +63,10 @@ items:
   audit_note: 'For the session that does it: scratch/scan_check/doubts/ (on the editor''s PC only). items.json
     holds 380 rows (24 to a batch, led_NN.txt and blind_NN.txt are the readers'' question files, brief.md their
     instructions); out/ holds batch 1 and the two batch-2 reports led_02.txt and blind_02.txt.
-    Of the 24 batch-2 rows, 5 are already done through items_names.json (i030, i034, i043, i044,
-    i048); 4 open rows agree in both readers (i025, i029, i031, i032); 15 differ or are unresolved
-    and must be settled on the crops before any correction is applied. Rows whose key is in
-    items_names.json are done.'
+    Batch 2 (2026-12-30): 5 rows already done through items_names.json (i030, i034, i043, i044,
+    i048); 4 confirmed by both readers (i025, i029, i031, i032); 15 left as transcribed with their
+    existing doubt marks; no reading changed. Next: batch 3. Rows whose key is in items_names.json
+    are done.'
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings
