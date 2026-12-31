@@ -7999,4 +7999,8 @@ zagorow.pl English is a source translation shown beside its original.
   1740-60); and medieval `app5314550221`, three findings f009-f011 (the 1761 Łukomia-Ląd
   compromise as the 1775 commission's cited decree and the root of the 1781 collusion charge;
   Grądzyń sold to Ląd in 1461 and still the abbey's in 1791; the Grądzeń place page's "German
-  Bochneth family" and "400 Cologne marks" against the 1461 copy). Next: `adwl85`.
+  Bochneth family" and "400 Cologne marks" against the 1461 copy); and prusimski-boundary `adwl85`,
+  six findings f012-f017 (the prior Paweł Wybieralski identified as Zagórów's parish priest; the
+  2,000 złoty Bienicki sum 1647/1661; the 1,000 złoty moved onto the Pyzdry synagogue in 1722;
+  the Łukom tithe 1754-1791; Zagórów 679 Catholic souls 1791 against 544 inhabitants 1793; the
+  Trąbczyn board's 1740 church against the visitation). Next: `app53150kaliszgr414`.

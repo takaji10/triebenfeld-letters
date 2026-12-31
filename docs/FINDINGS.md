@@ -27,8 +27,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 |---|---|---|---|
 | medieval | `kdw` | 2026-12-31 | f001–f008 |
 | medieval | `app5314550221` | 2026-12-31 | f009–f011 |
-| prusimski-boundary | `adwl85` | — | next |
-| prusimski-boundary | 27 more holdings | — | |
+| prusimski-boundary | `adwl85` | 2026-12-31 | f012–f017 |
+| prusimski-boundary | `app53150kaliszgr414` | — | next |
+| prusimski-boundary | 26 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -409,6 +410,224 @@ source for "Cologne marks" was found in the copy or its files.
 
 **Status.** Candidate.
 
+## prusimski-boundary
+
+### From `adwl85` (the visitation of the Konin deanery, 1790–1791)
+
+#### f012 — Paweł Wybieralski, prior of Ląd in 1782 and 1784, is the parish priest of Zagórów of the 1791 visitation
+
+**Finding.** The prior of Ląd who appeared in person for Abbot Benedykt
+Lubstowski and the convent at the raising of the boundary mounds on 30
+November 1782, and who is named with the abbot in the 1784 condescensio, is
+Paweł Wybieralski — the same prior of Ląd whom the 1791 visitation names as
+parish priest of Zagórów, instituted in 1779 on the presentation of the then
+abbot Lubstowski. The edition's `reference/people.yml` says "A Wybieralski in
+Konin Gr.153 is not known to be he"; the visitation supplies the
+identification.
+
+**Documents.** `adwl85-002` (site/_data/translations/adwl85-002.yml:
+"The rector, that is the parish priest, of this parish church is the Reverend
+Paweł Wybieralski, Doctor of Sacred Theology, professed monk and prior of the
+monastery of Ląd ... born in the year 1742 ... presented to this benefice ...
+by the late Most Illustrious Reverend Benedykt Lubstowski, cloistral abbot,
+and the whole community of Ląd, and instituted by a decree of the Consistory
+General of Gniezno in the year 1779"; corpus.txt line 122).
+`app53170koningr153-1` (dataset/text/app53170koningr153-1.txt line 68 and
+translation line 272: "Paweł Wybieralski, Prior, in his own name and in the
+name of the Most Honourable Abbot and the Reverend Convent", 30 November
+1782). `app5320pozgr1181-1` (dataset/text/app5320pozgr1181-1.txt line 45 and
+translation line 142: "Paweł Wybieralski, prior of the same convent, and the
+whole convent"). `reference/people.yml` line 3499 (the note to retire).
+
+**Belongs to.** `reference/people.yml` (drop the "not known" note; record the
+1782 and 1784 appearances and the 1791 visitation); a connection
+`adwl85-2` ↔ `app53170koningr153-1` ↔ `app5320pozgr1181-1` in
+`reference/connections.yml`; the `prusimski-boundary` essay.
+
+**Confidence.** High: same name, same office (prior of Ląd), same convent,
+same abbot Lubstowski, within nine years. The visitation's "of blessed
+memory" for Lubstowski puts his death between 29 March 1784 and 1791 (from
+the words "the late").
+
+**Status.** Candidate.
+
+#### f013 — The 2,000 złoty of Andrzej Bienicki on Szetlew Mniejszy: a 1647 origin the 1791 visitation no longer names, and interest withheld for ten years
+
+**Finding.** The 1791 visitation of Zagórów lists one of the parish priest's
+two founded sums as 2,000 złoty by Andrzej Bienicki, parish priest of
+Zagórów, "from his patrimony", on Szetlew Mniejszy, in the Pyzdry court, at 7
+per cent, 1661, adding that the interest "has been withheld and not paid for
+10 years" and that under Primate Ostrowski's reduction of 1783 the two weekly
+masses were said as 35 a year. The 1784 condescensio (Poznań Gr.1181)
+recites the same 2,000 from its earlier step: in 1647 Marcin Strzałkowski
+inscribed it on "Szetlewo minus" to Andrzej Bienicki, and Bienicki by his own
+separate inscription of 1661 gave it to the parish church of Zagórów in
+perpetuum. The visitation's own two references differ in the place name:
+"Szetlewo Mnieysze" in the sum, "Szetlewku" in the list of documents.
+
+**Documents.** `adwl85-002`
+(site/_data/translations/adwl85-002.yml: "The second, 2,000 złoty, by the
+Reverend Andrzej Bienicki, parish priest of Zagórów, from his patrimony, on
+the village of Szetlew Mniejszy, in the municipal court of Pyzdry, at 7 per
+cent, 1661 ... This interest has been withheld and not paid for 10 years,
+and ... the burden of two holy masses every week was reduced to 35 masses in
+the year 1783 by the late Prince Primate Ostrowski"; corpus.txt lines 198,
+223; the decree's order of recovery at lines 267 and translation 589–591).
+`app5320pozgr1181-1` (translation lines 714–724: "a fifth, of two thousand
+florins Polish, in the castellany acts of Kalisz, on Monday after the feast
+of St Lawrence the martyr, in the year 1647, by the Generous Marcin
+Strzałkowski, over the estates Szetlewo minus, to ... Andrzej Bienicki,
+parish priest of Zagórów ... by an inscription before the castellany acts of
+Pyzdry ... in the year 1661, to the parish church of Zagórów given and
+donated in perpetuum"). `reference/people.yml` line 3517 already records both
+inscriptions from the 1784 decree.
+
+**Belongs to.** `reference/connections.yml` (`adwl85-2` ↔
+`app5320pozgr1181-1`); the `prusimski-boundary` essay's parish section.
+
+**Identifications.** That the visitation's 2,000 (ex patrimonio, 1661,
+Szetlew Mniejszy) and the 1784 decree's fifth inscription (2,000, 1647 to
+Bienicki, 1661 by Bienicki to the church, Szetlewo minus) are the same sum is
+Claude's identification (same sum, founder, village, year 1661, court of
+Pyzdry). The visitation's omission of the 1647 Strzałkowski step is recorded,
+not corrected.
+
+**Status.** Candidate.
+
+#### f014 — The 1,000 złoty of 1646 moved onto the synagogue of Pyzdry in 1722: an earlier dated witness than Pinkas Hakehillot, and unpaid in 1791
+
+**Finding.** The visitation of Zagórów records that the first of the parish
+priest's two founded sums, 1,000 złoty left by Walenty Zagorowiusz in 1646 on
+Kasper Niemiatek's house in Kalisz, was moved at Pyzdry on 6 May 1722 "onto
+the synagogue of Pyzdry" ("na Synagoge Pyzdrską przeniesiona"), was at 3½ per
+cent by 1791, was then three years in arrears, and that the decree of
+reformation orders its recovery. Pinkas Hakehillot (Pyzdry entry) says only
+that "Even before the middle of the 18th century the community ran its own
+institutions: a synagogue, a Bet Midrash, and a cemetery": the visitation is
+a dated 1722 reference to the synagogue of Pyzdry.
+
+**Documents.** `adwl85-002`
+(site/_data/translations/adwl85-002.yml: "The first, 1,000 złoty, by the
+Reverend Walenty Zagorowiusz, parish priest of Pamięcin, on the property and
+the house formerly of Kasper Niemiatek, burgher of Kalisz, entered in the
+municipal court of Kalisz ... 1646, at 7 per cent ... later, on 6 May 1722,
+at Pyzdry, moved onto the synagogue of Pyzdry; now at three and a half per
+cent, paying the interest with difficulty, and for 3 years now they withhold
+it"; the list of documents at lines 399–401 and the decree at 589–591;
+corpus.txt lines 198, 223, 267). `literature/dabrowska1976/original.md` line
+56 (the Pyzdry entry: "Even before the middle of the 18th century the
+community ran its own institutions: a synagogue, a Bet Midrash, and a
+cemetery").
+
+**Belongs to.** the Pyzdry place page or its gazetteer entry; the
+`prusimski-boundary` essay's parish section; a line in
+`literature/dabrowska1976/notes.md`. Not a `reference/connections.yml` entry
+(no document on the other side).
+
+**Confidence.** High on the quoted words. The exact legal sense of
+"przeniesiona na Synagogę" (the synagogue or community as security) is
+Claude's reading, not a project ruling.
+
+**Status.** Candidate.
+
+#### f015 — The tithe of Łukom in 1754–1756: a Chełmski undertaking, a Konin decree never carried out, and the dispute still open in 1791
+
+**Finding.** The visitation of Zagórów lists among the church's documents a
+written undertaking of 20 June 1754 by the Chełmskis, heirs of Łukom,
+promising satisfaction for the tithe of Łukom due to the church of Zagórów,
+and a decree of the Konin land court of 1756 ordering the Gniezno prelates to
+arrange a composition for the Łukom tithe; in its own account the visitation
+says the tithe "has been in dispute for some decades" and the 1756 decree
+"has not been carried out to this day". The 1791 decree of reformation orders
+the recovery of the tithe from Adamierz but names no recovery at Łukom.
+
+**Documents.** `adwl85-002`
+(site/_data/translations/adwl85-002.yml: the 1754 undertaking and 1756 decree
+at lines 404–408; "But this having been in dispute for some decades ... a
+decree came out in the land court at Konin in 1756 ... to arrange a
+composition according to the bull of Urban VIII; but it has not been carried
+out to this day" at lines 468–472; "except Łukom, by some compounding" at
+lines 486–488; the decree of reformation at lines 591–592: "the recovery of
+the tithe from Adamierz, a crown village, is strongly recommended";
+corpus.txt lines 223, 236, 239, 267).
+
+**Belongs to.** the `prusimski-boundary` essay's parish section;
+`reference/connections.yml` (`adwl85-2` ↔ `app53170koningr145-1`, or added to
+the Ląd–Chełmski chain of f009); the Łukom place page and gazetteer entry.
+
+**Confidence.** High on the readings. The visitation names only "the noble
+Chełmskis, heirs of Łukom", not a person, so none is identified here. The
+thread links to f004 (Fulko's tithes at Zagórów and Łukom) and f009/f010 (the
+Chełmski–Ląd boundary).
+
+**Status.** Candidate.
+
+#### f016 — The town of Zagórów in 1791: 679 Catholic souls in the visitation against "544 inhabitants" in 1793 in the town's own presentation, after the great fire of 1790
+
+**Finding.** The visitation's table of the souls of the parish of Zagórów
+enters for the town itself 275 men, 298 women, 58 boys and 48 girls, no
+dissidents (679 Catholic souls by the row's own sum); the town's own
+presentation says that after "the great fire of 1790" the town in 1793
+"counted 544 inhabitants and 100 rebuilt houses". The visitation does not
+mention the fire of 1790, though its notes on the buildings describe a town
+in need of repair (the tower roof and leaning cross, the hospital "old,
+needing repair from the ground up"). The two figures are not of one kind,
+and the difference is recorded as an observation.
+
+**Documents.** `adwl85-002` (site/_data/translations/adwl85-002.yml line 79:
+"The town of Zagórów | 275 | 298 | 58 | 48 | — | — | — | —"; the parish total
+2,734 souls at line 62; the building notes at lines 171–175 and 454–455);
+`places/zagorowo/zagorowpl20220614/english.md` line 63 ("in 1793 ... it then
+counted 544 inhabitants and 100 rebuilt houses") and notes.md lines 88–91
+(the page's 1790 and 1793 dates listed as "spoken to by none").
+
+**Belongs to.** places/zagorowo/zagorowpl20220614/notes.md (beside the
+"spoken to by none" list, the place text itself staying as printed);
+possibly the `prusimski-boundary` essay's visitation paragraph or the Zagórów
+place page.
+
+**Confidence.** High on the quoted figures and on the visitation's silence
+about the fire. The difference of counting base or date is Claude's
+observation, not a ruling.
+
+**Status.** Candidate.
+
+#### f017 — The Trąbczyn information board's "1740 — a new church" against the 1791 visitation's "enlarged ... when, it cannot be known"
+
+**Finding.** The Trąbczyn information board "Historia Trąbczyna: Kalendarium
+1240–2015" (transcribed as the caption of the editor's photograph and shown
+on the Trąbczyn place page) says "1740 – erection of a new church founded by
+Katarzyna Prusimska née Rozrażewski (the previous one probably burned down)".
+The 1791 visitation of Trąbczyn describes the church of St Martin as built in
+part by the Trąmpczyński family and later enlarged by Katarzyna Prusimska,
+née Rozdrażewska, "when, it cannot be known", consecrated in 1546, and
+mentions no fire. The board's 1662 entry also says Władysław Trąbczyński was
+chosen prior of the confraternity the board names, whereas the visitation
+has the Confraternity of the Holy Scapular brought in on 14 February 1662 at
+the expense of Władysław Trąmbczyński and Anna his wife and of Jan and Anna
+Poliński, and joined by the present visitation of 1791.
+
+**Documents.** `site/_places/trabczyn.md` lines 132–135 and
+`place_photos/trabczyn/photos.yml` lines 73–75 and 103–105 (the board's text
+as transcribed); `adwl85-001`
+(site/_data/translations/adwl85-001.yml: "This church was built in part by
+the noble Trąmpczyński family, once heirs of the place, and later enlarged by
+the noble Lady Prusimska, née Rozdrażewska, the Chamberlain's wife, heiress
+(when, it cannot be known) ... It was consecrated in the year 1546, on 26
+September"; the 1662 confraternity at lines 210–215; corpus.txt lines 40,
+56).
+
+**Belongs to.** a note in `place_photos/trabczyn/photos.yml` or
+`site/_places/trabczyn.md` beside the board's caption (the caption is the
+board transcribed and stays as printed), and/or `docs/NEEDS_CONFIRMATION.md`
+("The places" section). Not a connection or era-essay entry.
+
+**Confidence.** High on the two texts. The board is a modern information
+board; its 1740 date and "probably burned down" are spoken to by no edition
+document opened in the sweep.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -461,3 +680,31 @@ Not read: the scan photographs (no image was opened; the Latin audit of
 2026-11-27 is recorded in notes.md); the German era essays; the full texts of
 other holdings beyond the summaries and the named passages; the map images
 and literature works beyond term searches.
+
+### prusimski-boundary — `adwl85` (swept 2026-12-31)
+
+Two documents (the visitation of Trąbczyn, `adwl85-001`, and of Zagórów,
+`adwl85-002`, 1790–91). The whole notes.md, unit.yml, rulings.yml, about.md
+and corpus.txt, all translations and summaries, checked against the other
+registers of the same villages and years (the 1789 hearth-tax register, the
+1791–92 grain table, the 1797 Prussian table), the 1782 and 1784 court books
+(`app53170koningr153-1`, `app5320pozgr1181-1`), the 1791 Zagórów and
+Trąbczyn place sources, the gazetteer and literature works named in the
+entries. Findings f012–f017.
+
+Checked without a finding: the visitation's own arithmetic (already
+recorded); the 1789 and 1791 registers against the visitation (different kinds
+of count, no contradiction found); the 1790 fire at Zagórów (no document
+mentions it — only the population observation of f016); the 1790 confirmation
+at Ciążeń (same event, wording and numbers of different parishes); the 1692
+consistory decree (already f006); the 1662 Scapular founders (dealt with in
+f017); the 1754 inspection and the Olęder villages (already on the record);
+the 1789 tax commission signatures (no other holding names the men); the
+other persons of the visitation (no other holding names them); the 1521,
+1640, 1668, 1617/1619/1657 and 1730 documents (only the visitation names
+them); the local lexicon and 1790 register figures.
+
+Not read: the scans; the German era essays and German about pages; the full
+texts of other holdings beyond word searches and summaries; the literature
+beyond phrase searches; the 1782/1784 scans (transcriptions and translations
+relied on).

@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, third holding: adwl85 (f012–f017)
+
+The 1790–91 visitation of the Konin deanery (`adwl85`) was swept: the prior Paweł Wybieralski of 1782 and 1784 is the parish priest of Zagórów of 1791, retiring the "not known" note in `reference/people.yml` (f012); the 2,000 złoty Bienicki sum of 1661 has a 1647 Strzałkowski step the visitation no longer names, with its interest withheld ten years (f013); the 1,000 złoty sum moved onto the synagogue of Pyzdry on 6 May 1722 is earlier than Pinkas Hakehillot's statement (f014); the tithe of Łukom stands from the 1754 Chełmski undertaking to the 1756 Konin decree never carried out (f015); the visitation counts 679 Catholic souls in Zagórów town in 1791 against 544 inhabitants in 1793 on the town's own page after the 1790 fire (f016); and the Trąbczyn information board's 1740 new church and 1662 prior differ from the 1791 visitation (f017). Entered in `docs/FINDINGS.md`, progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep, second holding: app5314550221 (f009–f011)
 
 The Ląd copy-book holding `app5314550221` was swept the same way: the 1761 compromissory decree copied at `app5314550221-006` is the same Łukomia–Ląd compromise that the 1775 boundary commission in Konin Gr.145 (document 1) repeatedly cites, made without Prusimski's appearance and the root of the 1781 collusion charge the convent answered at `app53170koningr118-008` (f009); the 1461 sale of three mansi at Łukom with the forest Grądzyń is recalled by name in the 1775 record and the land is still the abbey's "clearing of Grądzyń" in the 1791 visitation of Zagórów (f010); and the Grądzeń place page's "German Bochneth family ... 400 Cologne marks" differs from the 1461 copy it cites (the Wochneth brothers and Bochneth nephews, "brothers german", 400 marks of broad groschen, 48 to the mark) (f011). Entered in `docs/FINDINGS.md`, progress table and t948's points updated; `check_rules.py --fast` passes.
