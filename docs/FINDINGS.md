@@ -28,8 +28,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | medieval | `kdw` | 2026-12-31 | f001–f008 |
 | medieval | `app5314550221` | 2026-12-31 | f009–f011 |
 | prusimski-boundary | `adwl85` | 2026-12-31 | f012–f017 |
-| prusimski-boundary | `app53150kaliszgr414` | — | next |
-| prusimski-boundary | 26 more holdings | — | |
+| prusimski-boundary | `app53150kaliszgr414` | 2026-12-31 | f018–f022 |
+| prusimski-boundary | `app53150kaliszgr424` | — | next |
+| prusimski-boundary | 25 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -628,6 +629,241 @@ document opened in the sweep.
 
 **Status.** Candidate.
 
+### From `app53150kaliszgr414` (Kalisz Gr.414, the delivery of Lusnia, 1771)
+
+#### f018 — The 1775 commission's 6,169 złoty 14 grosze for the twelve Olęders' rent and the inn is the "sum already adjudged" the Crown Tribunal orders paid in January 1783; the stated total is five złoty short of its two parts
+
+**Finding.** The commission of 1775 adjudged Chełmski to pay Prusimski 6,169
+złoty 14 grosze — the four years' rent the twelve Olęders of the Lusnia wood
+paid him after the delivery of 4 November 1771 (2,688 zł 14 gr) together with
+3,486 złoty of the inn's income and the goods taken from the inn — and the
+Crown Tribunal's decree of 17 October 1782 still orders Chełmski to pay the
+identical sum, "the sum of six thousand one hundred and sixty-nine Polish
+florins and fourteen grosze", as "a sum from the revenue received from the
+olędry", by 20 January 1783 at the Poznań court. The 1782 order thus carries
+the 1775 award for the Lusnia delivery's rents and inn unchanged across seven
+years. As the edition prints the 1775 figures, the two parts do not add up to
+the total: 2,688 zł 14 gr + 3,486 zł = 6,174 zł 14 gr, five złoty more than
+the stated 6,169 zł 14 gr; and the annual rent the decree gives as "six
+hundred and seventy Polish złoty and twenty-six grosze" does not itself make
+2,688 zł 14 gr over four years (670.26 × 4 = 2,681 zł 4 gr). Whether these
+are slips of the document or of the reading of Konin Gr.145 was not tested
+against its scans.
+
+**Documents.** `app53150kaliszgr414-001` (units/app53150kaliszgr414/corpus.txt
+line 7: the Lusnia wood and its twelve Olęders, and "chałupa ... dla szynku
+trunków wystawiona z stajnią nową bez gospodarza").
+`app53170koningr145-1` (units/app53170koningr145/corpus.txt lines 410–415;
+site/_data/translations/app53170koningr145-001.yml: "the rent from the twelve
+olędry received in 1771 through the delivery of possession made in the Lusnia
+woodland ... collected for four years the sum of two thousand six hundred and
+eighty-eight Polish złoty and fourteen grosze ... the second sum of three
+thousand four hundred and eighty-six Polish złoty ... both sums into one total
+sum of six thousand one hundred and sixty-nine Polish złoty and fourteen
+grosze"; the annual rent "six hundred and seventy Polish złoty and twenty-six
+grosze"). `app53170koningr153-1` (dataset/text/app53170koningr153-1.txt line
+44; site/_data/translations/app53170koningr153-001.yml: "That the same Right
+Honourable Chełmski, Treasurer of Wschowa, shall pay — without interest, as a
+sum from the revenue received from the olędry — the sum of six thousand one
+hundred and sixty-nine Polish florins and fourteen grosze; and also the
+discharged penalty of fourteen Polish marks ... on and for the 20th of January
+of the coming year 1783, before the office and records of the Poznań Municipal
+Court"; summary: decree of 17 October 1782). `reference/connections.yml`
+`lusnia-delivery-1771` (the existing connection names Gr.414, the Konin copies
+and Gr.145, not Gr.153).
+
+**Belongs to.** `reference/connections.yml` (extend `lusnia-delivery-1771`
+with `app53170koningr153-1`, or a new connection `app53150kaliszgr414-1` ↔
+`app53170koningr145-1` ↔ `app53170koningr153-1`); the `prusimski-boundary`
+era essay (its 1782 paragraph has no sum); a note in
+`units/app53170koningr153/notes.md` and `units/app53150kaliszgr414/about.md`
+(which gives the repayment without the sum); the `lusnie-oledry` place page
+and gazetteer entry. The arithmetic slip is for the editor; the 1775 decree
+of Konin Gr.145 (a later holding) is its home.
+
+**Identifications.** That the 1782 "sum ... from the revenue received from the
+olędry" is the 1775 total is Claude's identification: the 1782 decree calls it
+"decreto eodem anteacti judicii sui" (the Tribunal's own prior decree of 23
+January 1782, not in the edition), and the identification rests on the
+identical figure to the grosz and the matching description. The arithmetic is
+computed from the edition's printed numbers.
+
+**Status.** Candidate.
+
+#### f019 — The 1761 condemnation recited in the 1771 delivery was against the Starost's uncle Antoni, not the Starost, and the 1775 commission quashed it as unlawfully obtained
+
+**Finding.** The 1771 delivery rests first on a condemnation of 1761 given "on
+the disputed ground" on the Monday after St Bartholomew and entered at Konin
+on the Wednesday after St Matthew (the act names no party in that clause);
+the commission of 1775 identifies that same condemnation (same weekday and
+Konin entry date) as obtained at the instance of both Chełmski brothers
+against the late Antoni Prusimski, the uncle of the present plaintiff, the
+Starost, after his court appearance and withdrawal at Trąbczyn on 22 April
+1761, and declares it unlawfully obtained without the nephew and co-heir,
+overturns it and quashes it without penalty. The delivery's first ground was
+therefore one the boundary commission later voided, and its 1761 party was
+the elder Antoni (Krzysztof's son), not the Starost; the delivery's own 1766
+clause does name the Starost ("Antonium Prusimski Capitaneum Niszczeviensem").
+
+**Documents.** `app53150kaliszgr414-001` (units/app53150kaliszgr414/corpus.txt
+line 4: "paenarum Banitionum ... 1mae quidem Feria 2da post Festum Sancti
+Bartholomei Apostoli in fundo Controverso Anno Domini 1761 et ad Acta
+Castrensia Coninensia Feria 4ta post Festum Sancti Mathaei Apostoli ...";
+the 1766 clause: "inter Eundem Magnificum Chełmski ab una et Magnificum
+Antonium Prusimski Capitaneum Niszczeviensem"). `app53170koningr145-1`
+(units/app53170koningr145/corpus.txt lines 419 and 422;
+site/_data/translations/app53170koningr145-001.yml: "the first default
+judgement of 1761 on Monday after Saint Bartholomew the Apostle, in the
+field, [obtained] on the late Honourable Antoni Prusimski, uncle of the
+present plaintiff ... the twenty-second April in Trąbczyn ... 1761 ... filed
+in the Konin municipal court on Wednesday after Saint Matthew the Apostle ...
+finds ... that default judgement unlawfully obtained and issued against the
+late Honourable Antoni Prusimski, uncle of the present plaintiff — overturns
+it and quashes it without penalty"). units/app53170koningr142/notes.md
+(lines 28–38, the 1775 decree's reading) and reference/people.yml (the
+`prusimski-krzysztof` entry, the elder Antoni the Starost's uncle).
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1771 delivery sentence
+and the 1775 paragraph); `units/app53150kaliszgr414/about.md` and
+`units/app53170koningr142/about.md` (which say "one given on the disputed
+ground in 1761" without a party); the existing `lusnia-delivery-1771`
+connection's sentence.
+
+**Identifications.** The identification of the delivery's unnamed 1761
+condemnation with the 1775 record's one is Claude's, resting on the identical
+weekday, place and entry date; it is already implied by the Gr.142 notes.
+Dates otherwise match exactly.
+
+**Status.** Candidate.
+
+#### f020 — Chełmski's citation of 10 March 1783 still pleads the one Oléder "hereditarily reserved and left" to Łukom as in his possession, after the Tribunal gave Martin Hunt to Prusimski and Hunt was delivered on 28 November 1782
+
+**Finding.** Chełmski's citation of 10 March 1783 (served and reported at
+Konin in March 1783) has Leon Maszewski breaking into "the pine forest line,
+assigned by the post-commissorial decree ... as marked on the map, together
+with the Hollandry, hereditarily reserved and left as belonging to the
+estates of Łukom as the plaintiff's property, and held in the plaintiff's
+continuous peaceful possession up to the present act now of the erection of
+the boundary mounds carried out under the Tribunal decree"; yet the Crown
+Tribunal's decree of 17 October 1782 had found that "the Freeborn olęder
+Martin Hunt in no way stands on the right side of the line ... and cannot
+belong to the Right Honourable Chełmski, yet that the Right Honourable
+Chełmski has possessed that same olęder until now", and ordered him restored
+to Prusimski, which commissioner Józef Łukaszewicz carried out at Hunt's
+house in the Trąbczyn Olędry settlement on 28 November 1782. That the
+"Hollander" of the March 1783 citation is Hunt is Claude's identification;
+the citation names no one.
+
+**Documents.** `app53170koningr119-1` (dataset/text/app53170koningr119-1.txt
+line 6; site/_data/translations/app53170koningr119-001.yml lines 20–31: the
+quotation above; summary line 13, "with one Oléder settler").
+`app53170koningr153-1` (dataset/text/app53170koningr153-1.txt lines 14, 39;
+site/_data/translations/app53170koningr153-001.yml: "except for one freeborn
+olęder, the Freeborn Martin Hunt, who had been as if adjudicated to the Right
+Honourable Chełmski by the resolution of that prior court"; "Since it is clear
+from the acts of the field offices that the Freeborn olęder Martin Hunt in no
+way stands on the right side of the line determined by the Tribunal court, and
+cannot belong to the Right Honourable Chełmski, yet that the Right Honourable
+Chełmski has possessed that same olęder until now ... it ordains that the
+said Right Honourable Chełmski shall return and restore that same Freeborn
+olęder Martin Hunt to the possession of the Most Honourable Prusimski").
+`app53170koningr153-2` (done at the Trąbczyn Olędry settlement and the house of
+Martin Hunt, 28 November 1782; translation lines 7–43 and the signature of
+"Józef Łukaszewicz, General Commissioner of the Greater Poland Voivodeship,
+by his own hand", line 46).
+
+**Belongs to.** the `prusimski-boundary` era essay at its 1782 paragraph and
+following quarrels; `units/app53170koningr119/about.md` and notes; a
+connection `app53170koningr119-1` ↔ `app53170koningr153-1` ↔
+`app53170koningr153-2` (or a note on the `chodyla2015-hunt-1782` chain in
+`literature/links.yml`); `docs/NEEDS_CONFIRMATION.md` or
+`reference/discrepancies.yml` if the editor wants it flagged; the
+`lusnie-oledry` place page.
+
+**Confidence.** High on the words of the three documents. That the March 1783
+citation's "Hollander" is Martin Hunt is Claude's identification (the same
+"one" Oléder exception runs through the January decree, the October decree
+and the delivery of 28 November 1782). The citation is Chełmski's own
+pleading, not a court finding.
+
+**Status.** Candidate.
+
+#### f021 — The date of the 1766 Crown Tribunal decree: "the day before St Giles" in all three copies of the delivery, "the day after" in the 1775 decree, and 1 September 1766 was a Monday
+
+**Finding.** All three copies of the 1771 delivery make the first Tribunal
+decree one of the "ordinary general sessions of the Crown Tribunal" on
+"Feria 3tia pridie festi Sancti Aegidii Abbatis anno Domini 1766" — Tuesday,
+the day before St Giles (31 August 1766); the commission of 1775 recites the
+same decree as "we wtorek postridie Festi Sancti Egidij" — the Tuesday after
+St Giles. St Giles (1 September 1766) was a Monday, so 31 August was a Sunday
+and not a Tuesday, whereas the Tuesday after is 2 September 1766; the reading
+"pridie" is one week out, and the 1775 decree has "postridie".
+
+**Documents.** `app53150kaliszgr414-001`
+(units/app53150kaliszgr414/corpus.txt line 4: "Decreti Condescensionis
+Tribunalitii in Judiciis Ordinariis Generalibus Tribunalis Regni Feria 3tia
+pridie festi Sancti Aegidii Abbatis anno Domini 1766 ... Bidgostiae";
+site/_data/translations/app53150kaliszgr414-001.yml lines 55–58: "on the
+Tuesday before the Feast of Saint Giles, Abbot, in the year of the Lord
+1766"). units/app53170koningr142/notes.md lines 31–34 (all three copies have
+"pridie"; 1 September 1766 was a Monday). `app53170koningr145-1`
+(units/app53170koningr145/corpus.txt line 426: "we wtorek postridie Festi
+Sancti Egidij"; site/_data/translations/app53170koningr145-001.yml lines
+3287–3288: "the Tribunal decree of Tuesday on the day after the Feast of Saint
+Aegidius of 1766").
+
+**Belongs to.** a note in `units/app53170koningr145/notes.md` (corpus line
+426) or the `prusimski-boundary` era essay; `docs/NEEDS_CONFIRMATION.md`
+under the Konin Gr.142 heading if the editor wants it flagged; the
+`units/app53170koningr142/notes.md` sentence where it now stands. Not a
+`reference/connections.yml` entry (the copies and recital are already in
+`lusnia-delivery-1771`).
+
+**Confidence.** High on all three readings. That "pridie" is a slip for
+"postridie" is Claude's inference from the weekday; the edition does not
+correct it and the copies stand as transcribed.
+
+**Status.** Candidate.
+
+#### f022 — The 1775 commission treated the commissioner Wawrzyniec Wstowski, who made the 1771 delivery, as having acted unlawfully, and fined Chełmski 1,000 grzywny "both for himself and standing for his official"
+
+**Finding.** The 1775 commission, quashing the 1771 delivery as unlawful, found
+that "the Honourable Chełmski and likewise the Honourable Wstowski,
+Commissioner of the Poznań and Kalisz voivodeships, unheard-of and not
+practised in a boundary cause — conducted such a delivery of possession in a
+woodland and rather violently than officially; and thereby transgressed and
+violated the law both on boundaries and on writs of execution", held Chełmski
+"subject to penalty — both for himself and for his official", and ordered him
+to pay 1,000 grzywny "both for himself and standing for his official". The
+officer who signed the 1771 delivery in Kalisz Gr.414 is thus named in the
+1775 decree as a party to the unlawful act, and the fine for the delivery
+falls on Chełmski for himself and for that official.
+
+**Documents.** `app53170koningr145-1`
+(units/app53170koningr145/corpus.txt lines 434 and 436;
+site/_data/translations/app53170koningr145-001.yml lines 3337–3347: the
+quotations above, "shall pay ... one thousand grzywny pursuant to the new law
+on boundaries"). `app53150kaliszgr414-001`
+(units/app53150kaliszgr414/corpus.txt line 8: "Laurentius Wstowski
+Commissarius Palatinatuum Posnaniensis et Calisiensis Generalis Juratus
+manupropria"; the summary names him Wawrzyniec Wstowski).
+units/app53150kaliszgr414/notes.md lines 24–27 (the delivery set aside);
+units/app53170koningr145/about.md (the penalties, without this 1,000 grzywny
+or Wstowski).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775 paragraph;
+`units/app53150kaliszgr414/about.md` and `units/app53170koningr145/about.md`;
+a note in the `lusnia-delivery-1771` connection (which says Wstowski made the
+delivery and the commission set it aside, not the finding against him or the
+fine). Wawrzyniec Wstowski has no `reference/people.yml` entry.
+
+**Confidence.** High on the quotation; "the official" of the fine is Wstowski
+by the decree's own association of him with Chełmski ("the Honourable Chełmski
+and likewise the Honourable Wstowski, Commissioner ... for himself and
+standing for his official").
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -708,3 +944,33 @@ Not read: the scans; the German era essays and German about pages; the full
 texts of other holdings beyond word searches and summaries; the literature
 beyond phrase searches; the 1782/1784 scans (transcriptions and translations
 relied on).
+
+### prusimski-boundary — `app53150kaliszgr414` (swept 2026-12-31)
+
+Kalisz Gr.414, one document on three pages: the delivery of the Lusnia wood
+and its twelve Olęders to Chełmski, 4 November 1771 (entered at Kalisz on 9
+November). The whole notes.md, unit.yml, rulings.yml, about.md, corpus.txt
+and translation were read, with the Konin Gr.142 copies and notes, the 1775
+decree (Konin Gr.145), the 1782 and 1783 records (Konin Gr.153, Gr.119), the
+era essay, the gazetteer and Chodyła's passages. Findings f018–f022.
+
+Checked without a finding: the three-copy relation and the 1770/1771 year of
+the third judgment (already in NEEDS_CONFIRMATION and `lusnia-delivery-1771`);
+the 1761 Ląd–Chełmski compromise (f009) against the 1761 condemnation (f019);
+Antoni Serlatkowski (named nowhere else); "the heir of Trąbczyn's description
+of the boundaries" (not identified in the 1775 decree or the 1782 record);
+the 1789 hearth-tax register, the 1791 visitation, the 1797 Prussian table,
+the Zagórów place page and Chodyła's mentions (no new relation); the 1728
+Konin decree and the 1713-onward manifestations (already on the about pages);
+Konin Gr.424/425 (no Lusnia act). Observations not offered as findings: the
+twelve named in 1771 and Martin Hunt in 1782; the register's "Olędry Lusnie"
+entry; the 1754 inspection and 1746 founding (already on record); the 1767
+embankment reports; the witnesses (same court personnel, no identification);
+the Kalisz entry of 9 November 1771; the rare name Frynderberk; the 1782
+recovery lag (already on the place page).
+
+Not read: the archive scans; the German era essay and about pages beyond
+grep; the full texts of other holdings beyond the named passages and greps;
+`reference/discrepancies.yml` beyond a grep; people_bios, genealogy and places
+beyond grep; the maps, photographs, full literature and newspapers beyond
+term searches.

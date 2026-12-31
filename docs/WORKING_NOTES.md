@@ -8003,4 +8003,8 @@ zagorow.pl English is a source translation shown beside its original.
   six findings f012-f017 (the prior Paweł Wybieralski identified as Zagórów's parish priest; the
   2,000 złoty Bienicki sum 1647/1661; the 1,000 złoty moved onto the Pyzdry synagogue in 1722;
   the Łukom tithe 1754-1791; Zagórów 679 Catholic souls 1791 against 544 inhabitants 1793; the
-  Trąbczyn board's 1740 church against the visitation). Next: `app53150kaliszgr414`.
+  Trąbczyn board's 1740 church against the visitation); and prusimski-boundary `app53150kaliszgr414`,
+  five findings f018-f022 (the 1775 award of 6,169 złoty carried into the 1782 Tribunal order; the
+  1761 condemnation against the Starost's uncle Antoni; Chełmski's 1783 citation still pleading
+  Hunt as his; the 1766 decree "pridie" against "postridie"; Wstowski named and the 1,000 grzywny
+  fine). Next: `app53150kaliszgr424`.
