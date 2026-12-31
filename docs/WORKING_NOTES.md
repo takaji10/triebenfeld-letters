@@ -8017,4 +8017,7 @@ zagorow.pl English is a source translation shown beside its original.
   adjournment; the 1776 Sejm/Tribunal witness); and prusimski-boundary `app53170koningr114`, four
   findings f033-f036 (the 1767 embankment reports against the 1775 sight of the dam and the 8,000
   złoty award; the April/August disagreement on the embankment's age; the messengers' rival placings
-  of the stawisko; the weaker Lipiński thread). Next: `app53170koningr115`.
+  of the stawisko; the weaker Lipiński thread); and prusimski-boundary `app53170koningr115`, seven
+  findings f037-f043 (the Lusnia tavern in opposite accounts; Podbiele/Zakrzewska 1773 vs 1775; the
+  1768 Bydgoszcz Tribunal term; Gałecki; the Ląd abbot Słowiecki; the weaker Makowiecki and Drzęzgi
+  mill notes). Next: `app53170koningr116`.

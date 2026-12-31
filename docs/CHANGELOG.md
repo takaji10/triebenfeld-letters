@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, eighth holding: app53170koningr115 (f037–f043)
+
+Konin Gr.115 (the Lusnia register, 1768–1773) was swept: the Lusnia tavern stands in two opposite accounts — Chełmski's messengers (1771–1773) lay the shooting and the stripping to Prusimski's men, while the 1775 commission found Chełmski himself rode on the inn, had shots fired through its window and had it set on fire, and sentenced him to the tower (f037); Podbiele's men on Trąbczyn's meadows in February 1773 identify the "Lady Zakrzewska" with Franciszka Zakrzewska and her son Jan Nepomucen of 1775 (f038); the Crown Tribunal's Bydgoszcz term of 1768 has its opening steps dated (2 January, 17 May, 25 May, 4 July) (f039); Ignacy Gałecki (f040), the Ląd abbot Słowiecki (f041), the weaker Makowiecki link (f042) and the Drzęzgi miller note (f043). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep, seventh holding: app53170koningr114 (f033–f036)
 
 Konin Gr.114 (the two embankment reports of 1767) was swept: the reports are the messenger's own sight of the flooding the 1775 commission later inspects on the ground and prices at 8,000 złoty, while the 1775 court's four sealed inquiries included none of the 1767 reports (f033); the April report's "lately raised ... in these times" disagrees with the August report's "raised some years ago ... and now repaired", and the 1775 account sides with the latter (f034); each side's messenger places the stawisko on his own patron's ground, "on Trąbczyn ground" in 1767 against "the stawisko lying in the Łukomia pine forest" in 1771 (f035); and, weaker, a Lipiński thread runs from 1767 to 1776 (f036). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.

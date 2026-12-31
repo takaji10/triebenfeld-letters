@@ -32,8 +32,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `app53150kaliszgr424` | 2026-12-31 | f023–f028 |
 | prusimski-boundary | `app53150kaliszgr425` | 2026-12-31 | f029–f032 |
 | prusimski-boundary | `app53170koningr114` | 2026-12-31 | f033–f036 |
-| prusimski-boundary | `app53170koningr115` | — | next |
-| prusimski-boundary | 22 more holdings | — | |
+| prusimski-boundary | `app53170koningr115` | 2026-12-31 | f037–f043 |
+| prusimski-boundary | `app53170koningr116` | — | next |
+| prusimski-boundary | 21 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -1537,6 +1538,366 @@ claimed. Lower priority than f033–f035.
 
 **Status.** Candidate.
 
+### From `app53170koningr115` (Konin Gr.115, the Lusnia register, 1768–1773)
+
+#### f037 — The Lusnia tavern in two opposite accounts: Chełmski's messengers (1771–1773) lay the shooting and the stripping to Prusimski's men, while the 1775 commission found that Chełmski himself rode on the inn, had shots fired through its window and had it set on fire, and sentenced him to the tower for it
+
+**Finding.** In the Konin register of 20 December 1771 Chełmski's court
+messenger lays the eight loopholes cut in the innkeeper's cottage and the
+three windows "cut down to a single pane and shot through" to Prusimski's
+"licentious subordinate men, by the mandate and command of" Prusimski, and in
+1772–1773 Chełmski's messenger twice reports the Lusnia inn stripped and
+wrecked by Prusimski's steward Lipiński and others; yet the boundary
+commission of 1775, sitting on the same tavern, found that Chełmski himself
+"having received the olędry and the inn through the delivery of possession",
+when "Prusimski ... had settled his own people in that inn", rode upon it in
+person "with several dozen men armed with firearms", "at once ordered shooting
+through the window into the inn" (a nobleman Krzeczkowski "had his heel shot
+off") "and moreover the inn was set on fire", and sentenced Chełmski to two
+weeks in the tower of the Konin municipal court and 300 grzywny for "the
+unlawful use of firearms". The same tavern — the "cottage erected for the
+dispensing of drinks, with a new stable, without a master" that the 1771
+delivery handed to Chełmski — thus stands in two opposing accounts, and the
+commission's tower sentence rests on the account opposite to that of
+Chełmski's own messengers.
+
+**Documents.** `app53170koningr115-006` (20 December 1771;
+units/app53170koningr115/corpus.txt line 29: "w Chałupie Kaczmarskiej w
+Ścianach na Okół budowia wyciętych Dziur Osm w blochach do przykładnego
+Strzelania Okna trzy do jednej Szyby wycięte y wystrzelane ... in Trajectione
+vero Gazae per Subordinatos Homines Licentiosos Mandato et jussu Magnifici
+Prusimski Capitanei Nieszczevensis Die eadem Facta et Illata esse asseruit";
+site/_data/translations/app53170koningr115-006.yml: "in the pine forest called
+Lusnia, among the olędry, in the innkeeper's cottage, in the walls all around
+— eight holes cut in the structural timber for aimed shooting; three windows
+cut down to a single pane and shot through"; "concerning the shooting through
+of the house, [carried out] by licentious subordinate men, by the mandate and
+command of the Right Honourable Prusimski"). `app53170koningr115-005` (same
+day; corpus.txt line 25; translation: "during the violent incursion of ...
+Prusimski ... and the besieging of the innkeeper's house by armed and lawless
+men, on the immediately preceding Monday — the same weapons having been seized
+by ... Chełmski"). `app53170koningr115-007` (1 December 1772; corpus.txt line
+34: "per Nobilem Lipinski Economum Trąmpczyniensem Radzewski Notatorem
+Proventualem Vladarium Custodem Borrarum et Wąchnicki Dictum Famulum Curialem
+profunda Nocte de Mandato Magnifici Antonii de Kolno Prusimski ... Violento
+modo una cum Mensa et Dolio Cerevisiae Intercepta extracta et ad Bona
+Trąmpczyn ... evecta"; translation: "three windows [and] four doors with iron
+hinges removed from that same building ... by the Honourable Lipiński, steward
+of Trąbczyn; Radzewski, revenue clerk; Władarz, keeper of the pine forests;
+and the one called Wąchnicki, manorial servant — deep in the night, by the
+mandate of ... Antoni Prusimski ... together with a table and a barrel of
+beer"). `app53170koningr115-010` (12 March 1773; corpus.txt line 50: "Karczmie
+na Lusniach Piec Okna trzy Drzwi Czworo Nowo przez Wielmożnego Jegomości Pana
+Chełmskiego Oporządzone Porąbane Wycięte Komin zrujnowany ... per Nobiles
+Lipinski Marzęcki et Alios Sera Nocte Die Vigessima Nona Mensis Januarij";
+translation: "At the tavern among the Lusnia [olędry]: the stove, three
+windows, four doors — newly repaired and fitted out by ... Lord Chełmski — now
+chopped and cut out; the chimney demolished ... by the Honourables Lipiński,
+Marzęcki, and others, late at night, on 29 January of the current year").
+`app53170koningr145-001` (units/app53170koningr145/corpus.txt line 401;
+site/_data/translations/app53170koningr145-001.yml: "the Honourable Chełmski —
+having received the olędry and the inn through the delivery of possession ...
+when the Honourable Prusimski ... had settled his own people in that inn, the
+Honourable Chełmski ... by force, in person, with several dozen men armed with
+firearms of various kinds, having ridden upon that inn — at once ordered
+shooting through the window into the inn; and a nobleman, the Honourable
+Krzeczkowski, was very nearly killed, and had his heel shot off; and moreover
+the inn was set on fire"; "shall take his seat in the tower of the Konin
+municipal court twelve weeks from the time of the present decree ... for the
+unlawful use of firearms three hundred grzywny — to the Honourable
+Prusimski"). `app53150kaliszgr414-001` (delivery of 4 November 1771;
+translation: "a cottage erected for the dispensing of drinks, with a new
+stable, without a master"); `app53170koningr145/corpus.txt` line 243: the inn
+with its stable built by the Trąbczyn heirs and belonging to Trąbczyn from of
+old.
+
+**Belongs to.** the `prusimski-boundary` era essay (it tells the December 1771
+report and the tower sentence without saying they concern the same tavern and
+are opposite accounts); `units/app53170koningr115/about.md` and `notes.md`;
+`units/app53170koningr145/about.md` (its tower paragraph gives the 300 grzywny
+without the 1771 reports); a connection `app53170koningr115-5`/`-6`/`-7`/`-10`
+↔ `app53170koningr145-1`; `reference/discrepancies.yml` or
+`docs/NEEDS_CONFIRMATION.md` if the editor wants the discrepancy flagged;
+`site/_places/lusnie-oledry.md`.
+
+**Identifications.** High on every quoted word. That the 1775 "inn on the
+highway" is the Lusnia tavern received with the olędry in the delivery of 4
+November 1771 is Claude's identification, resting on the 1775 record's "having
+received the olędry and the inn through the delivery of possession", the
+delivery's "cottage erected for the dispensing of drinks", and the 1775
+record's "karczmą z stajnią wjezdną ... do Trąpczyna z dawna ... należące"
+(corpus.txt line 243). That the 1775 raid is the same event as the clash of
+Monday 16 December 1771 (the 1771 report's "Feria Secunda Immediate
+praeterita") is also Claude's inference: the 1775 decree gives no date for the
+raid, and the 1771 delivery says the tavern had "no master" while the 1775
+finding says Prusimski "had settled his own people in that inn". The 1775 text
+is the court's finding on its own sworn inquiries, not a ruling on the 1771
+reports. Two separate later strippings are reported from Chełmski's side (28
+November 1772 and the night of 29 January 1773), after Chełmski had "newly
+repaired" the inn.
+
+**Status.** Candidate.
+
+#### f038 — Podbiele's men on Trąbczyn's meadows in February 1773, and the "Lady Zakrzewska" of Podbiele identified with Franciszka Zakrzewska, wife of the Kalisz land judge, and her son Jan Nepomucen of the 1775 decree
+
+**Finding.** On 25 February 1773 Szepczyński counted on Trąbczyn's meadows
+called Kąty "thirty-two alder trunks left [there], from a tree cut down",
+which he laid to "men of the Podbiele estate of the Right Honourable
+Zakrzewska" (the estate's lady); in the boundary commission of 1775 Prusimski
+cited "Franciszka Zakrzewska, wife of the Land Judge of Kalisz, as mother, and
+Jan Nepomucen Zakrzewski, her son, heirs of the estates of Podbiel and part of
+Szetlew", and his 16 August 1775 citation had been served on "the heirs and
+possessors of Łukom, Podbiele and Szetlew". Podbiele is therefore a third
+estate cutting on Trąbczyn's ground in the quarrel, two years before the 1775
+decree, and its holder is (on estate and title) Franciszka Zakrzewska — whom
+the Podbiel place page and gazetteer entry mention only under 1775.
+
+**Documents.** `app53170koningr115-008` (26 February 1773;
+units/app53170koningr115/corpus.txt line 41: "Item in Pratis ad haereditatem
+Trąmpczyn Spectantibus Kąty vocitatis Truncos Alneos ab arbore Succisso in
+Numero Triginta Duos relictos ... tum Homines de Bonis Podbiele Magnificae
+Zakrzewska ex Pratis Succissa et Intercepta asserendo se debite vidisse
+conspexisse et connumerasse officio praesen~ attestatus est";
+site/_data/translations/app53170koningr115-008.yml: "in the meadows pertaining
+to the estate of Trąbczyn, called Kąty, thirty-two alder trunks left [there],
+from a tree cut down ... [by] men of the Podbiele estate of the Right
+Honourable Zakrzewska, cut down and intercepted from the meadows").
+`app53170koningr145-001` (units/app53170koningr145/corpus.txt line 35;
+site/_data/translations/app53170koningr145-001.yml: "Franciszka Zakrzewska,
+wife of the Land Judge of Kalisz, as mother, and Jan Nepomucen Zakrzewski, her
+son, heirs of the estates of Podbiel and part of Szetlew"; the 16 August 1775
+citation). `app53170koningr116-002` (summary: the citations Prusimski served
+on the heirs and possessors of Łukom, Podbiele and Szetlew and on the abbot
+and convent of Ląd). `reference/gazetteer/podbiel.yml` and
+`site/_places/podbiel.md` (the editor's text: "In 1775, the boundary decree
+mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land
+judge of Kalisz, as holding Podbiel and part of the nearby village of
+Szetlew").
+
+**Belongs to.** `units/app53170koningr115/notes.md` (People); a note on
+`reference/gazetteer/podbiel.yml` / `site/_places/podbiel.md` beside the
+editor's text; the `prusimski-boundary` era essay only if the editor wants the
+neighbouring estates' part; optionally `reference/connections.yml`
+(`app53170koningr115-008` ↔ `app53170koningr145-001`; 115-8 appears in no
+connection today).
+
+**Identifications.** High on both texts. That the unnamed "Magnifica
+Zakrzewska" of Podbiele in 1773 is Franciszka Zakrzewska of 1775 is Claude's
+identification (same estate Podbiel, a lady holding it, two years apart; the
+1773 document gives no first name). Caution: not to be conflated with Kazimierz
+Zakrzewski, land judge of Brześć Kujawski, and his sons Nepomucen, Ignacy and
+Ludwik by the late Marianna Prusimska, who claimed a share of the Prusimski
+uncles' estate in 1781–82 — a different land judge's court and a different
+wife (Franciszka against Marianna); no source joins the two households.
+
+**Status.** Candidate.
+
+#### f039 — The Crown Tribunal's Bydgoszcz term of 1768: Chełmski's citation before the Kalisz land court (2 January 1768), the two sides' citations before the Crown Tribunal at Bydgoszcz (17 May 1768), Prusimski's term to quash a condemnation (25 May 1768), and the Tribunal's decree of 4 July 1768
+
+**Finding.** The Konin register opens the boundary cause in 1768 with three
+entries now dated: Chełmski's citation of Antoni Prusimski and the successors
+of the late Katarzyna Prusimska, born Rozdrażewska, for the Kalisz land court
+held at Konin, 2 January 1768; on 17 May 1768 (Tuesday after Exaudi) both
+sides cited each other, with the same third parties (the Ląd abbey and Ignacy
+Gałecki), before the Crown Tribunal at Bydgoszcz "for the fixing of the
+boundary"; on 25 May 1768 Prusimski brought an extract from the Bydgoszcz
+municipal court of "the approbation of the term for quashing the condemnation".
+The 1775 decree recites the Tribunal's next decree as "the Bydgoszcz Tribunal
+decree of Monday after the Feast of the Visitation of the Blessed Virgin Mary
+of 1768" (4 July 1768), which overturned the 1767 Poznań default judgment
+against Prusimski — so the 1768 Bydgoszcz term, which the era essay and
+timeline pass over (the timeline's 1768 entry is the Tracholz transfer of 7
+September 1768), has its opening step and its date.
+
+**Documents.** `app53170koningr115-001` (units/app53170koningr115/corpus.txt
+line 4; site/_data/translations/app53170koningr115-001.yml: "the report of the
+citation issued on the part of ... Stanisław Chełmski against ... Antoni
+Prusimski and the successors of the late ... Prusimska, born Rozdrażewska, for
+the Kalisz land courts to be held here"; units/app53170koningr115/rulings.yml:
+the sitting heading Saturday 2 January 1768). `app53170koningr115-002`
+(corpus.txt lines 7–11; translation: "the report of the citation issued on the
+part of ... Antoni Prusimski of Kolno, Starost of Niszczewice, against ...
+Chełmski, the Żychliński successors, Ignacy Gałecki, Starost of Bydgoszcz,
+[...] the Illustrious and Most Reverend Abbot and the venerable Convent of
+Ląd, for the courts of the Crown Tribunal at Bydgoszcz, for the fixing of the
+boundary"; "the citation on the part of ... Stanisław Chełmski against the Most
+Reverend Słowiecki, Abbot, and the Convent of Ląd, the Right Honourables
+Prusimski, Gałecki"). `app53170koningr115-003` (corpus.txt lines 14–15;
+translation: "an authentic extract drawn from the records of the municipal
+court of Bydgoszcz, containing the approbation of the term for quashing the
+condemnation, acknowledged by ... Antoni Prusimski ... before the municipal
+court records of Bydgoszcz"; rulings.yml: sitting 25 May 1768).
+`app53170koningr145-001` (translation: "the second default judgement —
+obtained in the Poznań Tribunal on Thursday after the Exaltation of the Holy
+Cross of 1767 ... — since that was overturned by the Bydgoszcz Tribunal decree
+of Monday after the Feast of the Visitation of the Blessed Virgin Mary of
+1768"; "the last Bydgoszcz Tribunal decree of 1768").
+`app53150kaliszgr414-001` (translation: "the Tribunal condescension decree ...
+on the Monday after the Feast of the Visitation of the Most Glorious Virgin
+Mary, in the year of the Lord 1768 ... issued at Bydgoszcz").
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1768 paragraph is the
+Tracholz transfer only; the 1775 paragraph says "had won before the Crown
+Tribunal" without the 1768 term); a timeline entry for 1768 if the editor
+wants one; `reference/connections.yml` (`app53170koningr115-002`/`-003` ↔
+`app53150kaliszgr414-001` ↔ `app53170koningr145-001`); `units/app53170koningr115/about.md`
+(gives the days without the years of the 1767–1768 Tribunal decrees).
+
+**Identifications.** High on the dates and words (weekdays checked: 2 January
+1768 Saturday; Exaudi Sunday 15 May 1768, Tuesday 17 May; 25 May 1768
+Wednesday; Visitation 2 July 1768 Saturday, Monday after 4 July 1768). That
+the "condemnation" of `app53170koningr115-003` is the 1767 Poznań Tribunal
+default judgment which the 1768 Bydgoszcz decree overturned is Claude's
+inference (the document names no court or date of the condemnation); the 1775
+decree's account is the only one in the edition that joins a 1768 Bydgoszcz
+decree to a 1767 default judgment. That the 1768 decree is the "second decree
+of the Tribunal of 1768" recited in the 1771 delivery is the delivery's own
+phrase.
+
+**Status.** Candidate.
+
+#### f040 (weaker) — Ignacy Gałecki, Starost of Bydgoszcz and heir of Biskupice and Bystrzyca, a party to the boundary cause from 1768 to 1781
+
+**Finding.** Ignacy Gałecki, Starost of Bydgoszcz, is one of the third parties
+both Chełmski and Prusimski cited before the Crown Tribunal at Bydgoszcz on 17
+May 1768 for the fixing of the boundary; the boundary commission of 1775 names
+him "heir of the estates of Biskupice and Bystrzyce deserted lands" and
+Prusimski's 1775 citations were served on him; and in 1781 "the former and the
+present owner of Biskupice" — Gałecki and Michał Drogosław Skórzewski —
+obtained a Tribunal citation at Piotrków against Prusimski. The thread of the
+Biskupice neighbour runs from the May 1768 citations through the 1775
+commission to the 1781 Tribunal; no `people.yml` entry exists for Gałecki.
+
+**Documents.** `app53170koningr115-002`
+(site/_data/translations/app53170koningr115-002.yml: "against the Right
+Honourables Chełmski, the Żychliński successors, Ignacy Gałecki, Starost of
+Bydgoszcz ... for the courts of the Crown Tribunal at Bydgoszcz, for the
+fixing of the boundary"; "against ... Prusimski, Gałecki …"; corpus.txt lines
+9, 11). `app53170koningr145-001`
+(site/_data/translations/app53170koningr145-001.yml: "Ignacy Gałecki, Starost
+of Bydgoszcz, heir of the estates of Biskupice and the deserted lands of
+Bystrzyce"; units/app53170koningr145/corpus.txt line 35: "urodzonemu
+Ignacemu Gałeckiemu staroście bydgoskiemu dóbr Biskupic i dezerty Bystrzyc").
+`app53170koningr118-006` (summary: "In 1781 Ignacy Gałecki, Starost of
+Bydgoszcz, and Michał Drogosław Skórzewski, sub-chamberlain of Poznań, the
+former and the present owner of Biskupice, an estate bordering Trąbczyn,
+obtained a citation before the Crown Tribunal at Piotrków against Antoni
+Prusimski").
+
+**Belongs to.** the `prusimski-boundary` era essay (a sentence on the
+neighbouring estates); a `reference/people.yml` entry or note for Ignacy
+Gałecki (none today); optionally `reference/connections.yml`
+(`app53170koningr115-002` ↔ `app53170koningr145-001` ↔ `app53170koningr118-006`).
+
+**Identifications.** High on the quoted words: same name, same office (Starost
+of Bydgoszcz), same estate (Biskupice). The 1768 citation calls him "Starost
+of Bydgoszcz", the 1775 record "heir of the estates of Biskupice", and the
+1781 summary "the former owner of Biskupice"; no document gives his death or
+the date he sold Biskupice. Lower priority than f037–f039.
+
+**Status.** Candidate.
+
+#### f041 (weaker) — The Ląd abbey cited by both sides in 1768, and its abbot Słowiecki
+
+**Finding.** In the citations of 17 May 1768 both Prusimski and Chełmski cited
+"the Abbot and Convent of Ląd" before the Crown Tribunal at Bydgoszcz —
+Prusimski "the Illustrious and Most Reverend Abbot and the venerable Convent
+of Ląd", Chełmski "the Most Reverend Słowiecki, Abbot, and the Convent of
+Ląd". The Ląd abbey was therefore a party to the boundary cause from 1768,
+thirteen years before the collusion charge over Drzewce (1781) and seven years
+before the 1775 commission named its abbot "Konstanty Jełowiecki"; the 1768
+abbot's name, Słowiecki, is otherwise absent from the edition's texts.
+
+**Documents.** `app53170koningr115-002` (units/app53170koningr115/corpus.txt
+lines 9 and 11; site/_data/translations/app53170koningr115-002.yml: "the
+Illustrious and Most Reverend Abbot and the venerable Convent of Ląd, for the
+courts of the Crown Tribunal at Bydgoszcz"; "the Most Reverend Słowiecki,
+Abbot, and the Convent of Ląd"). `app53170koningr145-001`
+(site/_data/translations/app53170koningr145-001.yml: "the Most Reverend
+Konstanty Jełowiecki, Abbot, and his entire Ląd Convent, heirs of the estates
+of Drzewce and of the town of Zagórów"). `app53170koningr118-008`, `-010`
+(the 1781 collusion charge and the convent's answer, already f009).
+
+**Belongs to.** a note in `units/app53170koningr115/notes.md`; the
+`prusimski-boundary` era essay or the Ląd place material if the editor wants
+the abbey's party status in 1768; not a connection on its own (the Ląd chain
+is f009's).
+
+**Confidence.** High on the name and the words: the citation calls him "the
+Most Reverend Słowiecki, Abbot" with "the Convent of Ląd". No other Słowiecki
+occurs in the edition. Lower priority.
+
+**Status.** Candidate.
+
+#### f042 (weaker; extends f036) — Piotr Makowiecki, Szepczyński's noble witness at the felled-tree inspection of 25 February 1773, is one of Prusimski's six oath-witnesses at the last Trąbczyn mound in 1775
+
+**Finding.** In `app53170koningr115-008` (26 February 1773) Szepczyński has
+with him "the Honourables Piotr Makowski [Makowiecki] and Świętosław
+Bogusławski"; "Piotr Makowiecki" is one of the six witnesses named at
+Prusimski's oath on the last mound in the 1775 decree (the list f036 quotes
+for Antoni Lipiński: "Józef Pawłowski, Antoni Lipiński, Stefan Waliszewski,
+Jan Zdanowski, Jan Bagiński, and Piotr Makowiecki"). The same court circle
+around Prusimski's inspections thus spans 1773 to 1775, as f036 showed for the
+Lipińskis.
+
+**Documents.** `app53170koningr115-008` (units/app53170koningr115/corpus.txt
+line 39: "Generosis Petro Makowiecki et Sventoslao Bogusławski";
+site/_data/translations/app53170koningr115-008.yml: "the Honourables Piotr
+Makowski and Świętosław Bogusławski"). `app53170koningr145-001`
+(units/app53170koningr145/corpus.txt line 334: "z sześcioma świadkami ...
+Józefem Pawłowskim, Antoniem Lipińskim, Stefanem Waliszewskim, Janem
+Zdanowskim, Janem Bagińskiem, Piotrem Makowieckiem"; the translation as quoted
+in f036).
+
+**Belongs to.** `units/app53170koningr114/notes.md` or a note under f036 and
+`units/app53170koningr115/notes.md` (People), not the era essay.
+
+**Confidence.** High on the quoted names (same full name, same party, within
+two years; the Latin writes "Makowiecki" in 1773 and the Polish "Makowieckiem"
+in 1775, the English of 1773 "Makowski" being one letter short). No source says
+anything further of him; Świętosław Bogusławski is not identified with the "Mr
+Bogusławski, heir of a part of Kurów" of `app53170koningr117-006` (1778).
+
+**Status.** Candidate.
+
+#### f043 (weak) — A working miller at Drzęzgi in March 1773, where the gazetteer's Drzęzgi is a water mill of 1630 and Reymann 1834, and the 1775 decree calls "Trąbczyn Wielki or the deserted [lands] Drzęzgi"
+
+**Finding.** Chełmski's protest of 12 March 1773 names among Prusimski's
+alleged raiders "Kazimierz, farm servant of the miller of Drzęzgi" ("Casimiro
+Famulo agresti Molendinatoris de Drzęzgi"), so the mill of Drzęzgi was still
+worked in 1773; the gazetteer's Drzęzgi entry (the editor's own text) says
+only "Water mill which existed south of Maryantów. First mentioned in a 1630
+marriage record ... Only one map noted this feature (Reymann 1834)", and the
+1775 commission calls the boundary between "Trąbczyn Wielki or the deserted
+[lands] Drzęzgi and Biskupice". The document dates the mill's use to 1773; the
+difference between a working miller (1773) and "the deserted Drzęzgi" (1775)
+is an observation only.
+
+**Documents.** `app53170koningr115-009` (units/app53170koningr115/corpus.txt
+line 45: "Cum adscitis eis Casimiro Famulo agresti Molendinatoris de Drzęzgi
+Filip Wąchnicki et aliis"; site/_data/translations/app53170koningr115-009.yml:
+"together with those recruited to them — Kazimierz, farm servant of the miller
+of Drzęzgi, Filip Wąchnicki, and others";
+`units/app53170koningr115/notes.md` on "Filip Wąchnicki" possibly "Filio
+Wąchnik"). `reference/gazetteer/drzezgi.yml` and `site/_places/drzezgi.md`
+(the entry quoted above). `app53170koningr145-001`
+(site/_data/translations/app53170koningr145-001.yml: "Trąbczyn Wielki or the
+deserted [lands] Drzęzgi"; units/app53170koningr145/corpus.txt line 184:
+"Trąpczynem wielkiem sive Drzęzgami dezertą").
+
+**Belongs to.** `reference/gazetteer/drzezgi.yml` / `site/_places/drzezgi.md`
+(a note for the editor; the gazetteer text stays as written) and
+`units/app53170koningr115/notes.md`.
+
+**Confidence.** Medium: the Latin "Molendinatoris de Drzęzgi" stands in the
+editor's transcription and was not flagged as doubtful, but the neighbouring
+phrase "Filip Wąchnicki" may be the scan's "Filio Wąchnik", and the case of
+"Casimiro Famulo agresti Molendinatoris" permits "the miller's farm servant" as
+well as "farm servant of the miller of Drzęzgi". The 1775 "deserta" may
+describe the village lands, not the mill.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -1730,3 +2091,28 @@ other holdings beyond the cited parts, summaries and greps;
 connections.yml, genealogy, people.yml, places.yml, NEEDS_CONFIRMATION,
 discrepancies and literature links by grep; the literature beyond
 CHODYLA_ADDITIONS and term greps; maps, photographs and newspapers not read.
+
+### prusimski-boundary — `app53170koningr115` (swept 2026-12-31)
+
+Konin Gr.115: ten documents on nine pages (1768–1773), the Konin register on
+the Lusnia quarrel (one summons, three register notes, five messengers'
+reports, one protest). The whole corpus, all ten translations and summaries,
+notes, unit.yml, rulings.yml and about page were read; cross-read Konin
+Gr.114, Gr.145, Gr.116, Gr.117, Gr.118, Gr.136, Gr.150, Gr.153, Kalisz
+Gr.414, Gr.142, app536045, the era essay, timeline, connection
+`lusnia-delivery-1771`, gazetteer and place pages. Findings f037–f043.
+
+Checked without a finding: Katarzyna Prusimska dead by 2 January 1768 (already
+in genealogy and people_bios); 115-004 (the 2 December 1771 note, already in
+`lusnia-delivery-1771`); 115-005 and -006 (the 16 December 1771 clash, already
+on the essay, about page and timeline; the stawisko placing is f035); 115-007
+(Lipiński f036; the other names occur nowhere else); 115-009 and -010
+(Chełmski's signature and the read "possession ... adjudged to him" already in
+changes.yml; the repairs part of f037); the neighbour lists of 1768 against
+1775 (only Gałecki f040 and Podbiele f038 offered); Żychliński successors;
+formulae and readings; Latin audit corrections and sitting headings.
+
+Not read: the archive scans and page images; German era essay and about pages
+beyond greps; the other Konin court books beyond summaries and cited passages;
+reference files by grep and cited entries; the literature, newspapers, maps and
+photographs beyond incidental greps.
