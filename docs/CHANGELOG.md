@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, sixth holding: app53150kaliszgr425 (f029–f032)
+
+Kalisz Gr.425 (the five commissioners' adjournment of 28 September 1776) was swept: Stefan Leszczyc Zielonacki, first of the five signers, is the Kalisz land court's deputy judge of 1777, its judge of 1780–82 and, on name and office, the "Chamberlain of Kalisz, Commissioner President" of the 1789 tenth-groschen commission in both visitations of 1790–91 (f029, correcting the earlier adwl85 sweep note that no other holding names the signers); four of the five 1776 commissioners sat at the 1775 opening and all five are named in the act of 1 June 1774 (f030, extending f028); the "decree of 13 September of the year before" that the five cite adjourns in the only 1775 decree of the edition to 21 May 1776, not to any September term (f031); and the act is the edition's one dated witness of the 1776 Sejm at Warsaw and Crown Tribunal at Piotrków (f032, weaker). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep, fifth holding: app53150kaliszgr424 (f023–f028)
 
 Kalisz Gr.424 (the Kalisz office's certificate of 23 November 1776) was swept: the 1777 land court's recital is the only place that says the search was made in Chełmski's name, and spells the searcher "Antoni Mierzejewski" against the certificate's "Antonius Leszczyc Mierzewski" (f023); the search covers only 17 October to 23 November 1776 while the 1777 court takes it as proof (f024); two of Chełmski's three searches survive, not one (f025, correcting `units/app536046/about.md`); the 1777 court puts the Brześć entry on 24 September where Gr.145 has 23 September (f026); the 1778 protest pleads the same point the searches were made to prove (f027); and, weaker, the commissioner Maciej Mierzewski of 1776 is among the 1775 sitting commissioners and bears the same arms as the searcher (f028). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.

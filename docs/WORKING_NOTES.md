@@ -8010,5 +8010,8 @@ zagorow.pl English is a source translation shown beside its original.
   fine); and prusimski-boundary `app53150kaliszgr424`, six findings f023-f028 (the 1777 recital
   naming Mierzejewski "in the name of Chełmski" and the Mierzewski spelling; the search window
   17 Oct-23 Nov 1776; two of the three searches surviving; the Brześć entry date 23 vs 24 Sep;
-  the 1778 protest pleading the same point; the weaker Maciej Mierzewski link). Next:
-  `app53150kaliszgr425`.
+  the 1778 protest pleading the same point; the weaker Maciej Mierzewski link); and prusimski-boundary
+  `app53150kaliszgr425`, four findings f029-f032 (Stefan Leszczyc Zielonacki from 1776 to the 1789
+  tenth-groschen commission; four of the five 1776 commissioners sat in 1775 and all five are named
+  in the 1774 act; the 13 September 1775 decree's 21 May 1776 term against the 28 September 1776
+  adjournment; the 1776 Sejm/Tribunal witness). Next: `app53170koningr114`.

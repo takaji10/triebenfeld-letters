@@ -30,8 +30,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `adwl85` | 2026-12-31 | f012–f017 |
 | prusimski-boundary | `app53150kaliszgr414` | 2026-12-31 | f018–f022 |
 | prusimski-boundary | `app53150kaliszgr424` | 2026-12-31 | f023–f028 |
-| prusimski-boundary | `app53150kaliszgr425` | — | next |
-| prusimski-boundary | 24 more holdings | — | |
+| prusimski-boundary | `app53150kaliszgr425` | 2026-12-31 | f029–f032 |
+| prusimski-boundary | `app53170koningr114` | — | next |
+| prusimski-boundary | 23 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -1109,6 +1110,222 @@ name and arms". Lower priority than f023–f027.
 
 **Status.** Candidate.
 
+### From `app53150kaliszgr425` (Kalisz Gr.425, the five commissioners' adjournment, 28 September 1776)
+
+#### f029 — Stefan Leszczyc Zielonacki, first of the five commissioners of 28 September 1776, is the Kalisz land court's deputy judge of 1777, its judge of 1780–82, and (on name and office) the "Chamberlain of Kalisz, Commissioner President" of the 1789 tenth-groschen commission in the 1790–91 visitation
+
+**Finding.** Stefan Leszczyc Zielonacki, deputy judge of the Kalisz land
+court, who signs first the adjournment of 28 September 1776, is the
+same-named Kalisz land-court officer through the next fifteen years: the
+deputy judge who with the judge Franciszek Wierusz Walknowski and the notary
+Franciszek Ksawery Mikorski held the Kalisz land court's sitting at Konin on
+20 October 1777 (already the project's own link, `app536046`); the "Stefan
+Zielonacki, Deputy Judge" of the Kalisz Land Court cited in Prusimski's royal
+citation before the Crown Tribunal at Piotrków (dated there on the Saturday
+after Reminiscere Sunday 1778, reported at Konin on 30 March 1778); the
+"Stefan Zielonacki, judge of the Kalisz land court" who in 1780 with Stanisław
+Chełmski obtained a Tribunal citation against the Prusimskis and Bogdańskis,
+and who in 1781 himself cited Antoni Prusimski before the Tribunal for 21,000
+złoty and the goods taken at Trąbczyn; and a "Stefan Leszczyc Zielonacki,
+Land Judge" addressed in a royal citation given at Piotrków on the Monday
+after St Bartholomew 1782 and entered at Konin on 21 September 1782. After the
+visitation's income tables given in 1789 (30 July Trąbczyn, 31 July Zagórów)
+stand the signatures "Stefan Zielonacki, Commissioner President" (Trąbczyn)
+and "Stefan Zielonacki, Chamberlain of Kalisz, Commissioner President, in his
+own hand" (Zagórów) — a name and Kalisz office that no other holding before
+this sweep had connected with the court's judge.
+
+**Documents.** `app53150kaliszgr425-1` (units/app53150kaliszgr425/corpus.txt
+line 6: "Stefan Leszczyc Zielonacki Podsędek Ziemski Kaliski Kommissarz manu
+propria"; translation line 26). `app536046-001` and notes (the 20 October 1777
+bench: "Franciszek Wierusz Walknowski, judge, Stefan Leszczyc Zielonacki,
+deputy judge, and Franciszek Ksawery Mikorski, notary, of the land of Kalisz";
+notes line 52; about line 21). `app53170koningr117-002`
+(units/app53170koningr117/corpus.txt line 10; translation: "Franciszek Wierusz
+Walknowski, Judge; Stefan Zielonacki, Deputy Judge; and Xawery Mikorski,
+Notary of the Kalisz Land Court"; summary, 30 March 1778).
+`app53170koningr118-001`, `-002`, `-009` (units/app53170koningr118/corpus.txt
+lines 3–4, 7–8; summaries: 1780–81, Stefan Zielonacki, judge of the Kalisz
+land court, with Chełmski and alone). `app53170koningr150-001`
+(units/app53170koningr150/corpus.txt lines 11–12; translation line 12: "at
+Piotrków on 9 April 1781, Stefan Zielonacki, judge of the land court at
+Kalisz, cites Antoni Prusimski ... 21,000 złoty"). `app53170koningr118-023`
+(units/app53170koningr118/corpus.txt line 128: "Magnificis Stephano Leszczyć
+Zielonacki Judici, Andreae Bogdański Subjudici, Xaverio Mikorski Notario nec
+non Ignatio Rapacki Camerario ... Terrestribus Calissien[sibus]"; the Konin
+entry of 21 September 1782 in intake/translation/doc23.yml; the citation's
+Piotrków date of Monday after St Bartholomew 1782 at its end). `adwl85-001`
+(units/adwl85/corpus.txt line 112: "Stefan Zielonacki, Kom. Prezyd:"; the
+Trąbczyn table given 30 July 1789; site/_data/translations/adwl85-001.yml:
+"Stefan Zielonacki, Commissioner President"). `adwl85-002`
+(units/adwl85/corpus.txt line 262: "Stefan Zielonacki Podkomorzy Kaliski Kom:
+Prez: mpp."; the Zagórów table of 31 July 1789;
+site/_data/translations/adwl85-002.yml: "Stefan Zielonacki, Chamberlain of
+Kalisz, Commissioner President, in his own hand").
+
+**Belongs to.** a new `reference/connections.yml` connection running from
+`app53150kaliszgr425-1` through `app536046-001`, `app53170koningr117-002`,
+`app53170koningr118-001`/`-002`/`-009`/`-023`, `app53170koningr150-001` to
+`adwl85-001`/`-002` (or an extension of the existing `zielonacki-grab-1781`
+connection, which names only Gr.150 and Gr.118); an entry in
+`reference/people.yml` for Stefan Leszczyc Zielonacki (none exists today); the
+`prusimski-boundary` era essay (which names no Zielonacki); notes in the about
+pages of Gr.117, Gr.118, Gr.150 and in `units/adwl85/notes.md`.
+
+**Identifications.** High for the 1776–1782 chain: identical name and Kalisz
+land court office, the offices rising in order (podsędek / deputy judge
+1776–78, judge 1780–82), "Leszczyc" in the 1776 signature and the 1782
+citation, and the same cause; the 20 October 1777 link is already the
+project's own. The 1789 appointment ("Chamberlain of Kalisz, Commissioner
+President") is Claude's inference from the name and the Kalisz office alone;
+no document joins 1781/82 to 1789. Caution: the 1775 record's sitting list
+names a "Zielonacki komornik ziemski kaliski" who is "a Land Court Surveyor
+and not a Boundary Surveyor of Kalisz, not being named in the commission
+instrument" (units/app53170koningr145, translation note), not Stefan; the
+boundary surveyor "Zielonacki" of the 1774 list is the editor's "[uncertain:
+Stefan] Zielonacki"; a "Fr Zielonacki" in Konin Gr.116 and the Zielonacki
+family of Helena Zielonacka, Chełmski's wife, are tied to Stefan by no source.
+
+**Status.** Candidate.
+
+#### f030 — Four of the five commissioners of 28 September 1776 sat at the 1775 opening, and all five are named in the act of parliament of 1 June 1774 recited in the 1775 decree
+
+**Finding.** Beyond the Maciej Mierzewski of f028, three more of the five who
+adjourned the cause on 28 September 1776 stand in the 1775 record among the
+commissioners sitting at the opening on 13 September 1775: Tomasz Radoński
+(boundary surveyor of Kalisz), Stanisław Jabkowski ("Starost's son of Zgierz")
+and Stanisław Trąbczyński (the genealogy's Stanisław Otto-Trąmpczyński); and
+all five — Stefan Zielonacki of Kalisz as Deputy Judge included, with
+Radoński of Kalisz as Boundary Surveyor — are named in the act of parliament
+of 1 June 1774 recited in the 1775 decree among the commissioners appointed.
+The 28 September 1776 adjournment was therefore made by men of the 1774/75
+commission, not by a new panel.
+
+**Documents.** `app53150kaliszgr425-1` (units/app53150kaliszgr425/corpus.txt
+lines 6–10: the five signatures). `app53170koningr145-1` (the sitting list of
+13 September 1775, units/app53170koningr145/corpus.txt line 13: "Tomaszem
+Radońskiem, Ludwikiem Chmielewskiem komornikami granicznemi kaliskiemi,
+Zielonackim komornikiem ziemskiem kaliskiem ... Stanisławem Jabkowskim
+starościcem Zgierskim, Maciejem Mierzewskim, Stanisławem Trąpczynskim,
+Xawerem Szczanieckiem z strony obojej ... wraz z zasiadającymi komisarzami";
+the act of parliament recited at line 19: "Stefana Zielonackiego kaliskiego
+Macieja Dąmbskiego ... podsędków ... Radońskiego kaliskiego, Zielonackiego
+kaliskiego ... komorników granicznych ... Stanisława Jabkowskiego starościca
+Zgierskiego, Xawerego Mikorskiego, Macieja Mierzejewskiego, Stanisława
+Trąbczyńskiego, Xawerego Szczanieckiego Pawła Skórzewskiego, naznaczamy";
+translation lines 112, 115, 121, 124–125, 192–202, 208;
+units/app53170koningr145/about.md: the act entered in the Warsaw court's books
+on 1 June 1774). `reference/genealogy.yml` ("a Stanisław Otto-Trąmpczyński
+sat on the boundary commission of 1775 and 1776") and
+`reference/people_bios.yml` (a Stanisław Otto-Trąmpczyński in 1776 among the
+commissioners). `units/app53150kaliszgr425/about.md` ("The five commissioners
+of this adjournment are not among those six. One of them, Tomasz Radoński, is
+the boundary surveyor whom the other group had made its clerk in 1775").
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775 paragraph (and its
+1776–77 narrative, which it lacks); `units/app53150kaliszgr425/about.md` and
+notes; a `reference/connections.yml` entry `app53150kaliszgr425-1` ↔
+`app53170koningr145-1` (neither uid appears in any connection today).
+
+**Identifications.** High on the names and titles as transcribed and
+translated. "Stanisław Trąbczyński" (1775) = "Stanisław Otto-Trąmpczyński"
+(1776) is the genealogy's own statement; "Maciej Mierzewski" = "Maciej
+Leszczyc Mierzewski" is f028's; "Stanisław Jabkowski, Starost's son of Zgierz"
+= "Stanisław Jabłkowski" rests on the same rare name and the same commission
+(Claude's identification, high); "Stefan Zielonacki of Kalisz, Deputy Judge"
+in the 1774 list matches the 1776 signer's own "Podsędek Ziemski Kaliski".
+Caution: the sitting list's "Zielonacki, komornik ziemski kaliski" is not
+Stefan (translation note, "not being named in the commission instrument");
+do not count him among the 1775 sitters on the surname alone.
+
+**Status.** Candidate.
+
+#### f031 — The "term now falling ... by the decree of 13 September of the year before": the only 1775 decree in the edition adjourns to 21 May 1776, not to any September 1776 term
+
+**Finding.** The five commissioners declare on 28 September 1776 that the
+cause stands at "the present term falling from the adjournment made, for the
+reasons expressed therein, by the Decree issued between those same Parties on
+the Thirteenth Day of the Month of September of the preceding year"; the only
+1775 decree the edition holds (Konin Gr.145, the Dąmbski bench's) instead
+adjourns "the resolution and conclusion of that boundary to the twenty-first
+day of May of the coming year 1776" (and leaves the costs to the same term), a
+date already past when the five sat; and the 1775 record's date is 13
+September 1775, the opening day of a sitting that went on to Friday 15
+September, with no separate date at the decree's signatures. Either the five
+refer to the other 1775 decree (the commissioners on Chełmski's side, known in
+the edition only by report, with no text), or an adjournment after 21 May 1776
+is missing from the edition.
+
+**Documents.** `app53150kaliszgr425-1` (units/app53150kaliszgr425/corpus.txt
+line 3: "na teraźnieyszym Terminie z Limity przypadaiącym, przez Dekret
+między temiz Stronami Dnia Trzynastego Miesiąca Września Roku przeszłego
+Zapadłym ..."; site/_data/translations/app53150kaliszgr425-001.yml: the
+quotation above; units/app53150kaliszgr425/about.md). `app53170koningr145-1`
+(units/app53170koningr145/corpus.txt line 391: "na dzień dwudziesty pierwszy
+maja w roku przyszłym tysiącznym siedemsetnym siedemdziesiątym szóstym
+przypadający sąd swój odkłada ..."; site/_data/translations/app53170koningr145-001.yml:
+"the resolution and conclusion of that boundary to the twenty-first day of
+May of the coming year 1776"; line 442: the costs left to the same term;
+units/app53170koningr145/about.md: "The rest of the boundary with Biskupice,
+and the question of costs, were adjourned to 21 May 1776"; corpus lines 13
+and 29: the sitting opened 13 September 1775 and was adjourned to Friday 15
+September). The other 1775 decree: units/app53170koningr117/about.md and
+site/_data/translations/app53170koningr117-004.yml ("the field decree that
+the commissioners brought in on his side gave in 1775");
+units/app53170koningr145/about.md ("the court went on sitting in two parts;
+the decree is the work of one of them"). No document records a sitting on 21
+May 1776 or in September 1776: the Konin entries of 1776 are 16 February
+(app53170koningr116-008), 1 July (`-009`) and 5 September (`-010`).
+
+**Belongs to.** `docs/NEEDS_CONFIRMATION.md` (a new entry in the Konin Gr.145
+/ Kalisz Gr.425 section); `units/app53150kaliszgr425/about.md`;
+`units/app53170koningr145/about.md` or notes; the `prusimski-boundary` era
+essay's 1775–77 narrative.
+
+**Confidence.** High on both quoted texts (weekdays: 13 September 1775 was a
+Wednesday, 21 May 1776 a Tuesday, 28 September 1776 a Saturday, 30 September
+1776 a Monday, 6 January 1777 a Monday; the text names no weekday for 13
+September or 21 May). That the missing term is the Chełmski-side decree's, or
+a lost further adjournment, is Claude's inference; the edition nowhere says
+which of the two 1775 decrees the five cite.
+
+**Status.** Candidate.
+
+#### f032 (weaker) — The one dated witness in the edition of the 1776 Sejm sitting at Warsaw and the Crown Tribunal sitting at Piotrków
+
+**Finding.** The 28 September 1776 adjournment is the one document of the
+edition that shows the Ordinary General Sejm in session at Warsaw and the
+Crown Tribunal in session at Piotrków in 1776 — "both on account of the
+currently sitting Ordinary General Sejm in Warsaw and likewise on account of
+the sitting Crown Tribunal in Piotrków, some of us having obligations in
+Warsaw and others finding themselves at the said Tribunal with obligations" —
+the reason the five could not give final judgment. The era essay names "a law
+of 1776" with no date or place, and the timeline has no entry between 13
+September 1775 and 30 March 1778 (a gap of two and a half years in this
+cause); the act's date (28 September 1776) gives the Sejm's sitting a date.
+
+**Documents.** `app53150kaliszgr425-1` (units/app53150kaliszgr425/corpus.txt
+line 3: "Ponieważ tak dla Agituiącego, się Aktualnie Seymu Ordynaryinego
+Walnego w Warszawie Jako też dla Sądzącego się Trybunału Koronnego Głównego,
+w Piotrkowie ..."; site/_data/translations/app53150kaliszgr425-001.yml: the
+quotation above); `site/eras/prusimski-boundary.md` ("A law of 1776 sent
+disputes left with two contradictory decrees to the Crown Tribunal");
+`site/_data/timeline.yml` (the entry of 13 September 1775, then the next of
+30 March 1778); `units/app53170koningr153/about.md` (the law of 1776).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775–77 paragraph beside
+"A law of 1776"; optionally a timeline entry for 1776 (the editor's to-do
+list); `units/app53150kaliszgr425/about.md` already says the commissioners
+were "kept away by the parliament at Warsaw and the Tribunal at Piotrków",
+but the essay and timeline do not.
+
+**Confidence.** High on the words of the act. That the era essay's "law of
+1776" was passed at this Sejm is Claude's ordinary-chronology note; neither
+the act nor any other edition document says so, nor gives the Sejm's opening
+date. Lower priority than f029–f031.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -1180,7 +1397,9 @@ mentions it — only the population observation of f016); the 1790 confirmation
 at Ciążeń (same event, wording and numbers of different parishes); the 1692
 consistory decree (already f006); the 1662 Scapular founders (dealt with in
 f017); the 1754 inspection and the Olęder villages (already on the record);
-the 1789 tax commission signatures (no other holding names the men); the
+the 1789 tax commission signatures (no other holding names the men, except that
+Stefan Zielonacki, Commissioner President of the Trąbczyn and Zagórów tables,
+is the Kalisz land-court judge of the boundary cause — see f029); the
 other persons of the visitation (no other holding names them); the 1521,
 1640, 1668, 1617/1619/1657 and 1730 documents (only the visitation names
 them); the local lexicon and 1790 register figures.
@@ -1246,3 +1465,30 @@ texts of Gr.118–121, Gr.153, Gr.142, Gr.115, Gr.414, Gr.45 and Gr.47 beyond
 their summaries and grep hits; `docs/NEEDS_CONFIRMATION.md`,
 `reference/connections.yml`, `reference/people.yml` and the gazetteer by grep
 only; the literature only incidentally.
+
+### prusimski-boundary — `app53150kaliszgr425` (swept 2026-12-31)
+
+Kalisz Gr.425: one document on three pages, the five commissioners' adjournment
+of 28 September 1776, entered at Kalisz on 30 September 1776. The whole corpus,
+translation, notes, unit.yml, rulings.yml and about pages were read; the
+cross-read covered Konin Gr.145 (sitting list, recited 1774 act, 21 May 1776
+adjournment), Gr.117, Gr.118, Gr.150, Gr.153, Gr.424, Gr.116, both visitations
+of adwl85, the genealogy, the era essay and the timeline. Findings f029–f032.
+
+Checked without a finding: the quorum of five (the 1774 act allows five; the
+act has exactly five signers, an observation only); Antoni Czyżewski (named
+nowhere else); "at our residences" (already the editor's ruling); two of the
+five bearing the Leszczyc arms name (already in the changes file and f028; no
+family relation claimed); the Latin entry record's order of parties against
+the Polish act (clerkly variation); the date of the next term (the first Monday
+after Epiphany 1777; no document records a sitting then); the same-surname
+Jabłkowski in Muszyńska 1947 (another man); Gr.424's 23 November 1776 search
+and 30 September entry (f024, f023); "Sprawa Uczynkowa" and "Termin Zawity"
+(language notes only); no connection or timeline entry names Gr.425 (an
+administrative gap). No shared-place-name-only match was taken as a finding.
+
+Not read: no scan or page image; the German about pages and era essay beyond
+grep; Konin Gr.145 and the other holdings by the cited parts, summaries and
+grep, not whole; `reference/connections.yml`, `docs/NEEDS_CONFIRMATION.md`,
+people.yml, genealogy, gazetteer and timeline by grep only; the literature
+and newspapers incidentally.
