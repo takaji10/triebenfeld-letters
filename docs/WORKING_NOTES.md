@@ -8007,4 +8007,8 @@ zagorow.pl English is a source translation shown beside its original.
   five findings f018-f022 (the 1775 award of 6,169 złoty carried into the 1782 Tribunal order; the
   1761 condemnation against the Starost's uncle Antoni; Chełmski's 1783 citation still pleading
   Hunt as his; the 1766 decree "pridie" against "postridie"; Wstowski named and the 1,000 grzywny
-  fine). Next: `app53150kaliszgr424`.
+  fine); and prusimski-boundary `app53150kaliszgr424`, six findings f023-f028 (the 1777 recital
+  naming Mierzejewski "in the name of Chełmski" and the Mierzewski spelling; the search window
+  17 Oct-23 Nov 1776; two of the three searches surviving; the Brześć entry date 23 vs 24 Sep;
+  the 1778 protest pleading the same point; the weaker Maciej Mierzewski link). Next:
+  `app53150kaliszgr425`.

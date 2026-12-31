@@ -29,8 +29,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | medieval | `app5314550221` | 2026-12-31 | f009–f011 |
 | prusimski-boundary | `adwl85` | 2026-12-31 | f012–f017 |
 | prusimski-boundary | `app53150kaliszgr414` | 2026-12-31 | f018–f022 |
-| prusimski-boundary | `app53150kaliszgr424` | — | next |
-| prusimski-boundary | 25 more holdings | — | |
+| prusimski-boundary | `app53150kaliszgr424` | 2026-12-31 | f023–f028 |
+| prusimski-boundary | `app53150kaliszgr425` | — | next |
+| prusimski-boundary | 24 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -864,6 +865,250 @@ standing for his official").
 
 **Status.** Candidate.
 
+### From `app53150kaliszgr424` (Kalisz Gr.424, the search of the Kalisz records, 23 November 1776)
+
+#### f023 — The 1777 land court's recital is the only place that says the Kalisz search was made in Chełmski's name, and it spells the searcher "Antoni Mierzejewski" where the certificate has "Antonius Leszczyc Mierzewski"
+
+**Finding.** The certificate of 23 November 1776 (`app53150kaliszgr424-1`)
+is the first of the three searches by which, at the land court's sitting that
+opened at Konin on 20 October 1777, Stanisław Chełmski proved that the
+commission's boundary act was not in the records of its own province; the
+1777 decree (`app536046-001`) recites it by the same feast-day date and adds
+what the certificate itself never says — that the searcher, there "Magnificum
+Antonium Mierzejewski", acted "nomine Magnifici Chełmski" — while the
+certificate's own text and signature have "Antonius Leszczyc Mierzewski" /
+"A. L. Mierzewski". The same pair of spellings runs in Konin Gr.145 itself,
+where the sitting list has "Maciejem Mierzewskim" and the recited commission
+of 1774 has "Macieja Mierzejewskiego".
+
+**Documents.** `app53150kaliszgr424-1` (units/app53150kaliszgr424/corpus.txt
+lines 3, 5, 6; site/_data/translations/app53150kaliszgr424-001.yml, the
+editor's English with the bracketed gloss "[on behalf of Chełmski]"; the
+Latin does not say for whom Mierzewski asked, units/app53150kaliszgr424/notes.md).
+`app536046-001` (units/app536046/corpus.txt line 3;
+site/_data/translations/app536046-001.yml: "the first made before the records
+of the Kalisz Municipal Court on the Saturday after the Feast of the
+Presentation of the Most Glorious Virgin Mary in the year 1776, through the
+Right Honourable Antoni Mierzejewski in the name of the Right Honourable
+Chełmski"). `app53170koningr145-1` (units/app53170koningr145/corpus.txt line
+13: "Maciejem Mierzewskim"; line 19: "Macieja Mierzejewskiego" in the recited
+commission of 1774). `units/app53150kaliszgr424/about.md` (Antoni Leszczyc
+Mierzewski bears the same name and arms as Maciej Leszczyc Mierzewski);
+`docs/archive/PRUSIMSKI_QUESTIONS.md` (the gloss kept; the land court's decree
+does say the search was made in Chełmski's name).
+
+**Belongs to.** notes in `units/app53150kaliszgr424/notes.md` and
+`units/app536046/notes.md`; the `prusimski-boundary` era essay (its 1775–1782
+stretch has no 1776–77 searches); optionally `reference/connections.yml`
+(`app53150kaliszgr424-1` ↔ `app536046-001`); `reference/discrepancies.yml` or
+`docs/NEEDS_CONFIRMATION.md` if the editor wants the spelling difference
+(Mierzewski / Mierzejewski) flagged.
+
+**Identifications.** That the 1777 recital's "Antoni Mierzejewski" is the
+"Antonius Leszczyc Mierzewski" of the certificate is Claude's identification,
+resting on the identical date formula (Saturday after the Presentation of the
+Virgin 1776 = 23 November 1776), the same court and the same object. The 1777
+entry is read from a microfilm and marked rough; the name is not among the
+words its notes list as doubtful. Another "Antoni Mierzejewski" signs as a
+commissioner in the 1790–91 visitation (units/adwl85/corpus.txt), not
+identified with this man.
+
+**Status.** Candidate.
+
+#### f024 — The Kalisz certificate covers only 17 October to 23 November 1776, while the 1777 court takes it as proof that the act was not in its own palatinate
+
+**Finding.** The Kalisz office searched its "Prothocolla Relationum" only
+"ab Actu Feriae Quintae post Festum Sanctae Hedvigis ... Diei Decimae
+Septimae Mensis Octobris Anni praesen[tis] ad Actum Diei hodiernae" — from
+the act of Thursday 17 October 1776 to 23 November 1776 — and yet the land
+court at Konin in October 1777 treated that search, with two others, as
+proving the commission's decree "not in the records of its proper
+palatinate". The same Kalisz court office had entries earlier that autumn
+(the adjournment in Kalisz Gr.425 was entered at Kalisz on 30 September
+1776), and the decree sought had been entered at Brześć Kujawski on 23
+September 1776, three weeks before the window the Kalisz office searched.
+
+**Documents.** `app53150kaliszgr424-1` (units/app53150kaliszgr424/corpus.txt
+line 5: the range quoted above; site/_data/translations/app53150kaliszgr424-001.yml:
+"from the act of Thursday next after the feast of Saint Hedwig the Widow,
+Elect, namely the seventeenth day of the month of October of the present
+year, to the act of this present day"; units/app53150kaliszgr424/about.md:
+"The office searched what had been brought in since 17 October 1776").
+`app53150kaliszgr425-1` (units/app53150kaliszgr425/corpus.txt line 12;
+site/_data/translations/app53150kaliszgr425-001.yml: "In the Kalisz Municipal
+Court, on the Monday after the Feast of Saint Michael the Archangel, namely
+on the 30th Day of the Month of September in the Year of the Lord 1776";
+both volumes are `Relationes [protocollon] 1776` in their unit.yml).
+`app53170koningr145-1` (units/app53170koningr145/corpus.txt line 7 and
+translation: "Done at the Brest Kuyavia Municipal Court on the Monday next
+after the Feast of Saint Matthew ... namely on 23 September 1776").
+`app536046-001` (translation: "proves that the said field act ... was not in
+the records of its proper palatinate"; the order to enter at Konin "within
+the space of four weeks").
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1776–77 searches
+belong between the 1775 split and the 1776 law sentence);
+`units/app53150kaliszgr424/about.md`; possibly `docs/NEEDS_CONFIRMATION.md`
+or `reference/discrepancies.yml`.
+
+**Identifications.** High on the quoted range and dates (weekdays checked: St
+Hedwig 15 October 1776 was a Tuesday, Thursday after = 17 October; 30 September
+1776 Monday; 23 September 1776 Monday). That the search could not catch an
+entry made before 17 October is Claude's inference from the wording; the
+edition nowhere says why the clerk began at 17 October. No claim is made that
+Gr.424 and Gr.425 are the same physical volume.
+
+**Status.** Candidate.
+
+#### f025 — Two of Chełmski's three searches named in the 1777 decree survive as documents, not one: Kalisz Gr.424 and the Konin search of 20 October 1777 (Konin Gr.116-012)
+
+**Finding.** The land court at Konin on 20 October 1777 recited three searches
+by Chełmski (Kalisz, Saturday after the Presentation of the Virgin 1776;
+Kościan, 2 January, through Antoni Smoliński; Konin, 20 October 1777, "by the
+Right Honourable Chełmski alone"); the Kalisz search survives as Kalisz Gr.424
+and the third is the entry Chełmski made in person at the Konin court office
+that same 20 October 1777 (Konin Gr.116-012, "M Chełmski Decretum Commissoriale
+Campestre Requisivit"). `units/app536046/about.md` says "One of his searches
+survives" — two do; only the Kościan search of 2 January 1777 is known only
+from the recital.
+
+**Documents.** `app536046-001` (units/app536046/corpus.txt line 3;
+site/_data/translations/app536046-001.yml: the three searches as quoted).
+`app53170koningr116-012` (units/app53170koningr116/corpus.txt lines 70–72;
+site/_data/translations/app53170koningr116-012.yml: Chełmski came in person
+before the Konin office and asked for the field commission decree; "since
+within the required period it is not found in the Records, it therefore
+cannot issue it"; units/app53170koningr116/notes.md on the date 20 October
+1777). `units/app536046/about.md` line 5 ("One of his searches survives") and
+line 13 (the three searches listed).
+
+**Belongs to.** `units/app536046/about.md` and `about_de.md` (correct "One of
+his searches survives" to two); the `prusimski-boundary` era essay; a
+connection `app53150kaliszgr424-1` ↔ `app53170koningr116-012` ↔
+`app536046-001`.
+
+**Identifications.** High on the texts. That 116-012 is the third search of
+the 1777 recital is Claude's identification (same day, same court, same
+description, Chełmski in person); it is already implied by
+units/app53170koningr116/notes.md.
+
+**Status.** Candidate.
+
+#### f026 — The 1777 land court puts the Brześć entry on "Tuesday after St Matthew" (24 September 1776) where the Konin copy of the decree has Monday 23 September 1776
+
+**Finding.** The land court's decree of 20 October 1777 recites that the
+commission's decree was entered at Brześć Kujawski "sub actu Feriae Tertiae
+post festum Sancti Matthaei Apostoli et Evangelistae anno praeterlapso 1776"
+— the Tuesday after St Matthew, which was 24 September 1776 — whereas the
+copy of the decree as entered at Konin (Konin Gr.145) is headed "Feria Secunda
+post Festum Sancti Mathei Apostoli et Evangelistae ... die Vigesima Tertia
+Mensis Septembris" — the Monday after, 23 September 1776 (St Matthew's day, 21
+September 1776, was a Saturday, so the Monday after is the 23rd and the
+Tuesday after the 24th).
+
+**Documents.** `app536046-001` (units/app536046/corpus.txt line 6;
+site/_data/translations/app536046-001.yml: "was entered as an oblata under the
+act of Tuesday after the Feast of Saint Matthew, Apostle and Evangelist, in
+the past year 1776, before the records of the Municipal Court of Brest in
+Kuyavia"; units/app536046/notes.md: this is "Not resolved", and the text is
+from a microfilm, marked rough, with a word before "erronee extraditam"
+unread). `app53170koningr145-1` (units/app53170koningr145/corpus.txt line 7;
+site/_data/translations/app53170koningr145-001.yml: 23 September 1776).
+`app53150kaliszgr424-1` (corpus line 5: the search opens 17 October 1776,
+after either date).
+
+**Belongs to.** `reference/discrepancies.yml` (the smaller date slips, or a
+new entry) or `docs/NEEDS_CONFIRMATION.md` under `app536046`;
+`units/app536046/about.md` (a sentence beside the Brześć entry date).
+
+**Confidence.** High on both readings as transcribed. The discrepancy may be
+the 1777 clerk's slip or a reading; which date is right is not settled.
+Recorded in `units/app536046/notes.md` as "Not resolved"; it was not in
+`reference/discrepancies.yml`.
+
+**Status.** Candidate.
+
+#### f027 — Chełmski's April 1778 protest pleads the very point the 1776–77 searches were made to prove
+
+**Finding.** In his April 1778 protest at Konin Stanisław Chełmski relies on
+his own rival decree of 1775 as "submitted for oblata to the records of the
+proper palatinate in due time" and calls Prusimski's decree one of which
+Prusimski "had neither caused it to be submitted to the records of his own
+palatinate, nor had observed the rigours prescribed by the same illegal act" —
+the same proof Chełmski's searches of Kalisz (23 November 1776), Kościan (2
+January 1777) and Konin (20 October 1777) were made for. The Kalisz land
+court's decree of 20 October 1777 then ordered Prusimski to enter the decree
+at Konin within four weeks; the copy that survives in the Konin book (Gr.145)
+is likely there under that order, which the edition already marks as an
+inference.
+
+**Documents.** `app53170koningr117-004`
+(site/_data/translations/app53170koningr117-004.yml: "submitted for oblata to
+the records of the proper palatinate in due time"; "had neither caused it to
+be submitted to the records of his own palatinate, nor had observed the
+rigours prescribed by the same illegal act"). `app536046-001`
+(site/_data/translations/app536046-001.yml: the order to enter at Konin
+"within the space of four weeks ... under penalty of outlawry";
+units/app536046/notes.md: "That the Konin entry of Gr.145 was made under
+this order is an inference"). `app53150kaliszgr424-1`;
+`app53170koningr145-1` (`units/app53170koningr145/about.md`: "The decree was
+registered at the court of Brześć Kujawski on 23 September 1776, and from
+there copied into the book of the court of Konin").
+
+**Belongs to.** the `prusimski-boundary` era essay at its 1777–78 part;
+`units/app53170koningr117/about.md` and `units/app536046/about.md`; a
+connection `app53150kaliszgr424-1` ↔ `app536046-001` ↔
+`app53170koningr117-004` ↔ `app53170koningr145-1`.
+
+**Identifications.** High on the quoted words. That the 1778 protest's plea
+rests on the 1776–77 searches (and Gr.424 in particular) is Claude's inference
+— the 1778 protest names no search. Whether Chełmski's own 1775 decree was
+really entered at Kalisz is shown by no document in the edition. The likely
+dependence of Gr.145's Konin copy on the 1777 order is the edition's existing
+inference.
+
+**Status.** Candidate.
+
+#### f028 (weaker) — Maciej Leszczyc Mierzewski, one of the five commissioners of 1776, is already among the sitting commissioners of the 1775 opening in Konin Gr.145, and bears the same name and arms as the searcher of 1776
+
+**Finding.** Maciej Leszczyc Mierzewski, one of the five commissioners who
+adjourned the cause on 28 September 1776 (Kalisz Gr.425) and none of whom
+signed the commission's decree, is already named among those sitting at the
+opening of the commission on 13 September 1775 in the Konin Gr.145 record as
+"Maciejem Mierzewskim ... z strony obojej" (with Stanisław Trąpczynski and
+Xawery Szczaniecki); the same name, with the arms-name Leszczyc, is borne by
+Antoni Leszczyc Mierzewski, who asked the Kalisz office for the search of 23
+November 1776.
+
+**Documents.** `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+line 13: "Stanisławem Jabkowskim starościcem Zgierskim, Maciejem Mierzewskim,
+Stanisławem Trąpczynskim, Xawerem Szczanieckiem z strony obojej ... wraz
+zasiadającymi komisarzami"; line 19: "Macieja Mierzejewskiego" in the recited
+commission of 1 June 1774). `app53150kaliszgr425-1`
+(units/app53150kaliszgr425/corpus.txt: the five commissioners and the
+signature "Maci Leszczyc Mierzewski Kommissarz manu propria";
+site/_data/translations/app53150kaliszgr425-001.yml: the five named, with
+"Maciej Leszczyc Mierzewski, Commissioner, by his own hand";
+units/app53150kaliszgr425/about.md: "The five commissioners of this
+adjournment are not among those six"). `app53150kaliszgr424-1`
+(units/app53150kaliszgr424/corpus.txt lines 5–6: "Antonius Leszczyc
+Mierzewski"; units/app53150kaliszgr424/about.md: the same name and arms as
+Maciej).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775–76 narrative;
+`units/app53150kaliszgr425/about.md`; optionally `reference/connections.yml`
+(`app53150kaliszgr425-1` ↔ `app53170koningr145-1` ↔ `app53150kaliszgr424-1`).
+No `reference/people.yml` entry exists for either Mierzewski.
+
+**Confidence.** High on the quoted texts. That the "Maciejem Mierzewskim" of
+the 13 September 1775 sitting list is the "Maciej Leszczyc Mierzewski" who
+signs Gr.425 is Claude's identification (same rare surname, same commission);
+no document joins the two records explicitly. The kinship between Antoni and
+Maciej is stated by no source; the Gr.424 about page says only "bears the same
+name and arms". Lower priority than f023–f027.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -974,3 +1219,30 @@ grep; the full texts of other holdings beyond the named passages and greps;
 `reference/discrepancies.yml` beyond a grep; people_bios, genealogy and places
 beyond grep; the maps, photographs, full literature and newspapers beyond
 term searches.
+
+### prusimski-boundary — `app53150kaliszgr424` (swept 2026-12-31)
+
+Kalisz Gr.424: one document on two pages, the Kalisz court office's
+certificate of 23 November 1776 that the commission's boundary decree was not
+in its records. The whole corpus, translation, notes, unit.yml, rulings.yml
+and about pages were read; the cross-read covered Kalisz Gr.425, Konin Gr.145,
+app536046, Konin Gr.116-012, Gr.117-004 and Gr.153, the era essay, the
+gazetteer and the archive's questions file. Findings f023–f028.
+
+Checked without a finding: the name-and-arms link between Antoni and Maciej
+Mierzewski (already on the Gr.424 about page; f028 only adds Maciej's place in
+the 1775 sitting list); the editor's bracketed gloss on Chełmski (already in
+notes and PRUSIMSKI_QUESTIONS; f023 folds in the 1777 decree's confirmation);
+the overlap of the 23 September 1776 Brześć entry with the 28 September 1776
+adjournment (already on Gr.425's about page); the Gr.424–Gr.145–Konin-copy
+chain (already in app536046 notes, f027 extends it to the 1778 protest); the
+three searches (already listed; f025 corrects "one survives"); the Kalisz
+court's earlier entry of the 1771 Lusnia delivery (a normal place of oblata);
+the law of 1776 (already on the era page and Gr.153 about). No
+shared-place-name-only match was taken as a finding.
+
+Not read: no scan; the German about pages and era essay beyond grep; the full
+texts of Gr.118–121, Gr.153, Gr.142, Gr.115, Gr.414, Gr.45 and Gr.47 beyond
+their summaries and grep hits; `docs/NEEDS_CONFIRMATION.md`,
+`reference/connections.yml`, `reference/people.yml` and the gazetteer by grep
+only; the literature only incidentally.
