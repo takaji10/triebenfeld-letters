@@ -8020,4 +8020,15 @@ zagorow.pl English is a source translation shown beside its original.
   of the stawisko; the weaker Lipiński thread); and prusimski-boundary `app53170koningr115`, seven
   findings f037-f043 (the Lusnia tavern in opposite accounts; Podbiele/Zakrzewska 1773 vs 1775; the
   1768 Bydgoszcz Tribunal term; Gałecki; the Ląd abbot Słowiecki; the weaker Makowiecki and Drzęzgi
-  mill notes). Next: `app53170koningr117`.
+  mill notes); then prusimski-boundary `app53170koningr116`, six findings f044-f049 (the 14 August 1775
+  constitution extract recited by the 1775 decree; Rajewicz's protest; the five signers' protest and
+  the date of the rival act; Gliszczyński of Tomice; the register's record of the decree's citations;
+  the two blank searches of 1776). Then the editor asked (2026-12-31) for the next ten items as one
+  batch: ten sub-agents ran in parallel, one per holding, and Claude verified each against the files
+  before entering: `app53170koningr117` f075-f078, `app53170koningr118` f070-f074,
+  `app53170koningr119` f087-f091, `app53170koningr120` f058-f060, `app53170koningr121` f065-f069,
+  `app53170koningr136` f054-f057, `app53170koningr142` f050-f053, `app53170koningr145` f061-f064,
+  `app53170koningr150` f084-f086, `app53170koningr153` f079-f083; 19 of 64 holdings swept, 91
+  findings f001-f091. Cross-holding duplicates were merged (the four Nowa Wieś labourers, Livoy/Siwy,
+  entered once as f071; the Kinos thread as f052; Woronowski as f061 and f080). Next:
+  `app5320pozgr1181`.

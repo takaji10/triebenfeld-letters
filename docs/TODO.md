@@ -133,7 +133,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Claude checks them against the files and commits, then the next; nothing is ever
       filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
       ANYTHING UP").
-      - Progress 2026-12-31: 9 of 64 holdings swept in era order, one holding at a time, 49 findings f001-f049 in docs/FINDINGS.md (medieval: kdw f001-f008, app5314550221 f009-f011; prusimski-boundary: adwl85 f012-f017, app53150kaliszgr414 f018-f022, app53150kaliszgr424 f023-f028, app53150kaliszgr425 f029-f032, app53170koningr114 f033-f036, app53170koningr115 f037-f043, app53170koningr116 f044-f049); next app53170koningr117
+      - Progress 2026-12-31: 19 of 64 holdings swept, 91 findings f001-f091 in docs/FINDINGS.md. Medieval: kdw f001-f008, app5314550221 f009-f011. Prusimski-boundary: adwl85 f012-f017, app53150kaliszgr414 f018-f022, app53150kaliszgr424 f023-f028, app53150kaliszgr425 f029-f032, app53170koningr114 f033-f036, app53170koningr115 f037-f043, app53170koningr116 f044-f049, app53170koningr117 f075-f078, app53170koningr118 f070-f074, app53170koningr119 f087-f091, app53170koningr120 f058-f060, app53170koningr121 f065-f069, app53170koningr136 f054-f057, app53170koningr142 f050-f053, app53170koningr145 f061-f064, app53170koningr150 f084-f086, app53170koningr153 f079-f083. Next app5320pozgr1181
 
 - [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
       the Places page's map as a layer of their own, but they are not yet marked on the

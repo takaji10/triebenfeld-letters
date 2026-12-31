@@ -34,8 +34,18 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `app53170koningr114` | 2026-12-31 | f033–f036 |
 | prusimski-boundary | `app53170koningr115` | 2026-12-31 | f037–f043 |
 | prusimski-boundary | `app53170koningr116` | 2026-12-31 | f044–f049 |
-| prusimski-boundary | `app53170koningr117` | — | next |
-| prusimski-boundary | 20 more holdings | — | |
+| prusimski-boundary | `app53170koningr117` | 2026-12-31 | f075–f078 |
+| prusimski-boundary | `app53170koningr118` | 2026-12-31 | f070–f074 |
+| prusimski-boundary | `app53170koningr119` | 2026-12-31 | f087–f091 |
+| prusimski-boundary | `app53170koningr120` | 2026-12-31 | f058–f060 |
+| prusimski-boundary | `app53170koningr121` | 2026-12-31 | f065–f069 |
+| prusimski-boundary | `app53170koningr136` | 2026-12-31 | f054–f057 |
+| prusimski-boundary | `app53170koningr142` | 2026-12-31 | f050–f053 |
+| prusimski-boundary | `app53170koningr145` | 2026-12-31 | f061–f064 |
+| prusimski-boundary | `app53170koningr150` | 2026-12-31 | f084–f086 |
+| prusimski-boundary | `app53170koningr153` | 2026-12-31 | f079–f083 |
+| prusimski-boundary | `app5320pozgr1181` | — | next |
+| prusimski-boundary | 10 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -2203,6 +2213,1780 @@ Stefan Zielonacki) and is not repeated as a finding here.
 
 **Status.** Candidate.
 
+### From `app53170koningr142` (Konin Gr.142, the two Konin copies of the Lusnia delivery, 1771)
+
+#### f050 — The court summoner who proclaimed the 1771 delivery is Chełmski's messenger of 1772–73, and the same man serves Chełmski's citations in 1783
+
+**Finding.** The delivery of 4 November 1771 was proclaimed by "the Honest
+Joannes Bykierski of the village of Węgierce", General Sworn Royal Court
+Summoner; the same messenger "Joannes Bikierski of Węgierce" (of Węgierki in
+1773) filed for Chełmski the reports of the stripped tavern (1 December 1772)
+and the wrecked Lusnia settlement (March 1773), and in March 1783 a "Jan
+Bekierski of the village of Węgierce", General Royal Court Summoner, served
+Chełmski's citations of 10 March 1783. One messenger of the village Węgierce
+carried Chełmski's Lusnia acts from the delivery of 1771 to the 1783
+citations, a thread from 1771 to 1783 the edition records nowhere.
+
+**Documents.** `app53170koningr142-1`/`-2` (units/app53170koningr142/corpus.txt
+lines 14–16, 113–116: "Ministerialis Regni G[e]n[er]alis providi Joannis
+Bykierski de Villa Węgierce Authentici et jurati Actum præsentem acclamantis";
+translations: "the Honest Joannes Bykierski of the village of Węgierce,
+proclaiming the present act"); `app53150kaliszgr414-1` (units/app53150kaliszgr414/corpus.txt
+line 3, same). `app53170koningr115-007` (1 December 1772;
+units/app53170koningr115/corpus.txt line 34: "personaliter veniens Providus
+Joannes Bikierski de Węgierce Ministerialis Regni Generalis Sanus existens
+Recognovit"). `app53170koningr115-010` (March 1773; corpus.txt line 50:
+"veniens Providus Joannes Bikierski de Węgierki Ministerialis Regni
+Generalis"). `app53170koningr119-002` (Konin, March 1783;
+units/app53170koningr119/corpus.txt line 10: "personaliter veniens Providus
+Joannem Bekierski de Villa Węgierce Ministerialis Regni Generalis Sanus
+Recognovit"; intake/translation/doc2.yml: "the Honest Jan Bekierski of the
+village of Węgierce, General Royal Court Summoner"; summary: the citation of
+10 March 1783). `reference/sources/poznan_cross_reference_map.md` joins only
+1771–1773 ("Joannes Bikierski"); units/app53170koningr115/about.md calls
+Bikierski "another messenger"; the names are listed as "Not indexed" in the
+notes of Gr.115 and Gr.119.
+
+**Belongs to.** `units/app53170koningr142/notes.md`, `units/app53170koningr115/notes.md`
+(People), `units/app53170koningr119/notes.md`; a `reference/people.yml` entry or
+note for the court summoner (none exists); the connection
+`lusnia-delivery-1771` extended (or a new connection naming
+`app53170koningr115-7`, `-10`, `app53170koningr119-2`); the
+`prusimski-boundary` essay only if the editor wants the messenger thread.
+
+**Identifications.** High on 1771–1773 (same name, village Węgierce, office
+Ministerialis Regni Generalis, Chełmski's acts; the source map itself joins
+them). The joining of the 1783 "Jan Bekierski" to the 1772–73 Bikierski is
+Claude's identification (same name and village, same office, same party); no
+document names the 1771 summoner's forename, and the 1783 form "Jan" is the
+only forename.
+
+**Status.** Candidate.
+
+#### f051 — The Fulwarski father and son at three of Chełmski's acts (4 November 1771, 16 December 1771, 28 November 1772), and the supplied map's reversed heading
+
+**Finding.** Antoni Fulwarski, "father", and Konstanty Fulwarski, "son", stood
+as noble witnesses at the delivery of the Lusnia wood (4 November 1771);
+Konstanty Folwarski was the noble witness taken by Chełmski's messenger
+Krzepczyński to the demolished embankment and the loopholed tavern (16
+December 1771); and Antoni Fulwarski was the noble witness taken by messenger
+Bikierski to the violated tavern (28 November 1772). The same father-and-son
+family of noble witnesses stands at three of Chełmski's Lusnia acts within
+thirteen months. The editor's supplied cross-reference map reverses them in
+its heading ("Konstanty Fulwarski / Folwarski (father) and Antoni Fulwarski
+(son)") while the act's three copies have "Antonii Parentis et Constantini
+Filii" (Antoni father, Konstanty son); the map's own table and note agree with
+the documents.
+
+**Documents.** `app53170koningr142-1` (units/app53170koningr142/corpus.txt
+lines 11–12: "Caietani Grabski Antonii Parentis et Constan¬tini Filii
+Fulwarskie"; translation); `app53170koningr142-2` (lines 111–112: "Antonii
+Parentis et Constantini Filii Fulwierskie"); `app53150kaliszgr414-1` (same at
+corpus.txt line 3). `app53170koningr115-006` (20 December 1771, Monday before =
+16 December; corpus.txt line 29: "habitis Secum duobus Nobilibus Videlicet
+Generosis Antonio Wolski et Constantino Folwarski"). `app53170koningr115-007`
+(1 December 1772, Saturday before = 28 November; corpus.txt line 34: "habitis
+Secum duobus Nobilibus Videlicet Generosi Antonio Fulwarski et Jacobo
+Krasnieski"). Supplied map:
+`reference/sources/poznan_cross_reference_map.md` line 212 (heading), line 218
+(table: "Antoni Fulwarski (father) and Konstanty Fulwarski (son)"), line 220
+(note). Caution: the "late Honourable Piotr Fulwarski" whose widow Urszula née
+Sławińska held part of Szetlew in 1775 is another Fulwarski; no source joins
+the two households.
+
+**Belongs to.** `units/app53170koningr115/notes.md` (People),
+`units/app53170koningr142/notes.md`; a note on
+`reference/sources/poznan_cross_reference_map.md` (the heading for the
+editor); a connection `app53170koningr142-1`/`-2` ↔ `app53150kaliszgr414-1` ↔
+`app53170koningr115-6`/`-7` (or the Lusnia chain); the era essay only if the
+court circle is wanted.
+
+**Identifications.** High on the names and dates. The identification of the
+1771 "Constantino Folwarski" with the Konstanty son of the delivery is the
+supplied map's own ("most likely the same son"); that the 1772 "Antonio
+Fulwarski" is the Antoni father of the delivery is Claude's (same name, same
+party, same settlement, within a year). The reversed heading is a plain
+discrepancy of the supplied source against all three copies of the act.
+
+**Status.** Candidate.
+
+#### f052 (weaker) — The Olęder cottages of Kinos, Meller and Betka on the 1775 line, and two of the 1771 twelve; a Kinos of Trąbczyn in 1785
+
+**Finding.** Walking Prusimski's boundary line in September 1775 the
+commission's record places a marked mound "between the olędry cottages — to the
+right that of the Diligent Kinos and to the left that of the Diligent Meller",
+and further on "the cottage of the Diligent Betka, the settler"; Kinos and
+Betka/Bedka are two of the twelve Olęders delivered with the Lusnia wood in
+1771 (Michał Kinos, Henryk Bedka). The 1775 record is therefore a later
+witness of the Olęder settlement's names, with a third cotter (Meller) the
+delivery does not name; and on 14 March 1785 "Andrzej Kinos, a subject from
+the village of Trąbczyn" (Laboriosus Andreas Kinos de Bonis Villae Trąmpczyn)
+appears at Konin with a complaint of assault. Betka is still a Trąbczyn Olęder
+name in the 1860 summons.
+
+**Documents.** `app53170koningr145-001` (units/app53170koningr145/corpus.txt
+line 171: "między chałupami olenderskiemi wprawą pracowitego Kinosa a wlewo
+pracowitego Mellera leżący ... przyszedł do chałupy pracowitego Betki
+olędra"; site/_data/translations/app53170koningr145-001.yml: "the olędry
+cottages — to the right that of the Diligent Kinos and to the left that of the
+Diligent Meller ... the cottage of the Diligent Betka, the settler").
+`app53170koningr142-1`/`-2` (corpus.txt: "Michał Kinos, Chenryk Bedka" /
+"Michał Kines Chenryk Bedka"; notes.md: Kinos and Kines are one man, Betka
+sometimes written Bedka); `app53150kaliszgr414-1` (same). `app53170koningr120-001`
+(14 March 1785; units/app53170koningr120/corpus.txt lines 4–5: "Laboriosus
+Andraeas Kinos de Trąmpczyn Obduxit ... Laboriosus Andreas Kinos de Bonis
+Villae Trąmpczyn"; summary: the 14 March 1785 complaint of wounds).
+`literature/chodyla2015/english.md` line 1420 ("the names given in the
+commission decree, Kinos and Meller"). The 1860 summons (Betka).
+
+**Belongs to.** `units/app53170koningr145/notes.md`,
+`units/app53170koningr120/notes.md`; a note in
+`reference/gazetteer/lusnie-oledry.yml` / the place page (the gazetteer text
+stays the editor's); optionally `literature/chodyla2015/notes.md`; not the era
+essay.
+
+**Identifications.** Medium. The 1775 "Diligent Kinos" and "Diligent Betka"
+bear no forename and are not said by anything to be the 1771 Michał Kinos and
+Henryk Bedka; the identification rests on surname, the same Olęder settlement
+and two years (Claude's). The 1785 Andrzej Kinos is expressly a subject of the
+village of Trąbczyn, a different status from the twelve handed to Chełmski in
+1771; family relation to the 1771 Kinos is not stated. The 1860 Betka is a like
+surname only and is not claimed. Also reported by the Gr.120 sweep (candidate
+4), merged here.
+
+**Status.** Candidate.
+
+#### f053 (weaker) — The second Konin copy is subscribed by a second officer of the delivery, a sworn subdelegate of the Kalisz municipal court not named by the 1775 decree
+
+**Finding.** The first Konin copy is signed by Wawrzyniec Wstowski,
+"Commissioner of the Voivodeships of Poznań and Kalisz, General Sworn" (as is
+the Kalisz original), but the second by "Martinus Starza S[?]arnawski
+Commissarius et Subdelegatus Juratus Castrensis Calisiensis" — a commissioner
+and sworn subdelegate of the Kalisz municipal court, named nowhere else in the
+edition. The 1775 decree recites the delivery as made by Wstowski alone and
+fines Chełmski "for himself and for his official" (f022). The second copy adds
+a second subscribing officer whom the 1775 record never names.
+
+**Documents.** `app53170koningr142-2` (units/app53170koningr142/corpus.txt
+lines 170–171: "Martinus Starza S[?]arnawski Commissarius et Subdelegatus
+Juratus Castren[sis] Calisien[sis] m[anu] p[ropria]"; translation: "Marcin
+Starza S[?]arnawski, Commissioner and Sworn Subdelegate of the Kalisz
+Municipal Court, by his own hand"); `app53170koningr142-1` (corpus.txt lines
+86–88: "Laurentius Wstowski Commissarius Palatinatuum Posnanien[sis] et
+Calisien[sis] G[e]n[er]alis Juratus manu p[ropria]"). `app53170koningr145-001`
+(translation: the delivery "by the Honourable Wawrzyniec Wstowski, Commissioner
+of the Poznań and Kalisz voivodeships"; the fine "for himself and for his
+official"). `docs/NEEDS_CONFIRMATION.md` (the surname is the editor's
+uncertain reading: "S[?]arnawski").
+
+**Belongs to.** `units/app53170koningr142/notes.md` (the about page already
+says "each signed by a different commissioner"); the `prusimski-boundary`
+essay's 1771 sentence only if the officer is wanted; NOT a connection (already
+in `lusnia-delivery-1771`).
+
+**Confidence.** High on the signature and title; the surname is uncertain by
+the editor's own mark. That the "official" of the 1775 fine is Wstowski is the
+decree's own association (f022). No other person of that name occurs in the
+edition.
+
+**Status.** Candidate.
+
+### From `app53170koningr136` (Konin Gr.136, the inspection of Trąbczyn, 1754)
+
+#### f054 — Józef Puchalski, the noble witness of the 1754 forest statement, stands as co-plaintiff with the widow in the 1763 potash suit
+
+**Finding.** At the inspection of 1754 the nobleman Józef Puchalski, with
+Kazimierz Świerczewski, signed the statement that the best pines and oaks of
+the Trąbczyn woods had been felled; in 1763 the land court at Konin names "the
+Honourable Joseph Puchalski, plaintiff" together with the widow Katarzyna
+Prusimska against Stanisław Ścibor Chełmski in the potash suit. The same rare
+surname and the same patroness nine years apart suggest one man — a neighbour
+of the estate who first attested the state of the same woods and then stood
+beside the widow in the suit over potash made from the woods. The 1784 decree's
+"Puchalski" (Franciszek) is another man of the same name: a 10,000-florin debt
+charged on Paweł's share in 1740 and Podbiele given him by Paweł in 1742; no
+source joins the two Puchalskis.
+
+**Documents.** `app53170koningr136-1` (units/app53170koningr136/corpus.txt
+lines 96–97: "Kazimirz Swierczewski manu propria / Józef Puchalski manu
+propria"; line 99: "Nobilibus Generosis Casimiro Swierczewski et Josepho
+Puchalski ... ad instantiam ... Magnificae Catharinae de Rozdrazewskie
+Prusimska"). `app536045-001` (units/app536045/corpus.txt line 3: "Inter
+Magnificam Catharinam de Rozdrazewska Prusimska relicta viduam actricem et
+citatam tum Generosum Josephum Puchalski actorem per Generosum Albertum
+Zurawski"; translation). `app5320pozgr1181-1` (the other Puchalski: "third ten
+thousand florins Polish to the Generous Franciszek Puchalski"; "the donation of
+the estates Podbiele, by the Magnificent Paweł Prusimski ... in the year 1742").
+
+**Belongs to.** `units/app536045/notes.md` (Authorities: "the lesser parties"
+are today not indexed) and about.md; a `reference/connections.yml` link
+`app53170koningr136-1` ↔ `app536045-1`; optionally a `reference/people.yml`
+note for the Puchalskis (no entry exists today). Not the era essay.
+
+**Confidence.** High on the quoted names. That the 1754 witness and the 1763
+plaintiff are one man is Claude's identification (same rare full name, same
+widow, same court, nine years); that Franciszek Puchalski of 1740/1742 is kin
+is stated by nothing and is not claimed.
+
+**Status.** Candidate.
+
+#### f055 — What the 1754 inspection covers and what it omits against Paweł Prusimski's share of 1740
+
+**Finding.** The 1784 decree recites the second scheda of the brothers'
+division of 1740 — Paweł's — as Trąbczyn, Drzęczew (written "Drzezgow"), the
+mill, Osiny, Łazy, Nowawieś, Huta, Oporowo with Oporówka and Kałowo, Podbiele
+and Prusinowo; the inspection of 9 July 1754, though made "in all his goods"
+for the widow's dower and life interest ("in Bonis eius omnibus"), goes only
+over Trąbczyn, Osiny, Łazy, Nowa Wieś, the Olędry, the Huta and the woods, and
+names neither the mill, Drzęczew, nor Oporowo, Oporówka, Kałowo, Podbiele and
+Prusinowo. For Podbiele the edition has an explanation: the 1784 decree
+records that Paweł donated it to Franciszek Puchalski in 1742, so it had left
+his hands before 1754 (and in 1773 it was held by the Zakrzewska of f038). The
+other omissions the edition does not explain.
+
+**Documents.** `app53170koningr136-1` (corpus.txt line 3: "w Nowej Wsi,
+Osinach, Łazach, i Olędrach"; line 99: "in Bonis eius omnibus Dominae
+Reformatoriae et advitalitialis ... villas Osiny, Lazy, Nowa Wieś, Olędry i
+Chuta"). `app5320pozgr1181-1` (corpus.txt line 59: "secundam [sch?]edam
+Bonorum Trąmpczyna Drzezgow Molendini Osiny Łazy Nowawieś Huta Oporowa
+sortis Oporowka Kałowa, Podbiele et Prusinowa"; translation: the second scheda
+with those estates and the 1742 donation of Podbiele to Franciszek Puchalski);
+reference/estate_tree.yml (Paweł's second share).
+
+**Belongs to.** `units/app53170koningr136/notes.md`; the Podbiel gazetteer
+entry or its notes (beside the 1775 holder); not a connection on its own.
+
+**Confidence.** High on all quoted words. That the 1742 donation accounts for
+Podbiele's absence from the 1754 circuit is Claude's inference; whether the
+other places were Paweł's in 1754 is not stated.
+
+**Status.** Candidate.
+
+#### f056 — The 1754 forest statement is an early dated witness of the felling the 1775 commission lays to Chełmski and his father — and it names no party
+
+**Finding.** On 9 July 1754 Świerczewski and Puchalski testified that the
+larger half of the better pines had been felled as far as Łomów, the finer
+pines picked out to the Biskupice boundary, only leavings left above
+Szetlewek toward Łazy and round the Huta "where the finest timber was", and the
+oaks likewise except on the Olęder plots; in 1775 the boundary commission found
+that Chełmski "and likewise his father" had for several dozen years had timber
+felled in the Trąbczyn pine forests "partly to the glassworks, partly for other
+building needs" (the Lusnia, Miąsykąt and the pine beside them). The 1754
+statement records the depletion twenty-one years before the 1775 finding, and —
+unlike the 1767 reports and the 1775 decree — lays it to no one, excepting only
+the Olęder plots allotted "long since".
+
+**Documents.** `app53170koningr136-1` (units/app53170koningr136/corpus.txt
+line 95: "połowa większa wycięta jest aż ku Łomowu ... poprzebierane są co
+piękniejsze sosny aż ku granicom Biskupskim ... nad Szetlejowkiem ku Łazom
+same tylko wybirki stoją ... między Hutą gdzie najpiękniejsze drzewo było i tam
+powycinane same też wybirki stoją ... gdyż Olędry pozabierali hubami ...
+wydzielonymi z dawna każdemu z nich"). `app53170koningr145-001`
+(units/app53170koningr145/corpus.txt line 397: "przez lat kilkanaście to do
+Huty to na inne potrzeby budynkowe nawycinali"; translation: "for several dozen
+years had not a little timber felled — partly to the glassworks, partly for
+other building needs"). `reference/gazetteer/huta-trabczynska.yml` (quoting
+the 1754 finding).
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1767 sentence and 1775
+paragraph give the flooding but not the felling "to the glassworks");
+`units/app53170koningr136/notes.md`; optionally `reference/connections.yml`
+(`app53170koningr136-1` ↔ `app53170koningr145-1`).
+
+**Confidence.** High on the quoted words. That the 1754 statement refers to
+the same cutting the 1775 court lays to Chełmski is Claude's inference; the
+1754 witness is the widow's, names no culprit, and the 1775 finding is the
+court's own.
+
+**Status.** Candidate.
+
+#### f057 (weaker) — The 1754 report of the parish church "too small" and the 1791 visitation's enlargement "when, it cannot be known"
+
+**Finding.** The Kuryer Polski's report of Paweł Prusimski's funeral at
+Trąbczyn on 5 December 1754 says the exequies were held on the same day at
+Pyzdry, Konin and Kaźmierz "for lack of room in the parish church of
+Trąbczyn"; the 1791 visitation of Trąbczyn says the church was "later enlarged
+by the noble Lady Prusimska, née Rozdrażewska, the Chamberlain's wife, heiress
+(when, it cannot be known)". The 1791 visitors could not date the enlargement
+the newspaper of 1754 shows to have been needed. The 1754 inspection itself
+shows the church standing then (a cottage "leaning on one side toward the
+church", a priest's little house with "Mr Modlibowski" beside it).
+
+**Documents.** newspapers/kuryerpolski1754075/original.md ("dla szczupłości
+mieyca w Kościele Parafialnym Trąbczyńskim"); english.md ("for lack of room in
+the parish church of Trąbczyn"); `adwl85-001` (translation: "later enlarged by
+the noble Lady Prusimska, née Rozdrażewska ... (when, it cannot be known)";
+corpus.txt line 40: "(kiedy? wiedzieć nie mozno) rozprzestrzeniony").
+`app53170koningr136-1` (corpus.txt lines 44–45: "nahilona jedną stroną ku
+kościołowi"; "Hałupa wedle Xiężego Domku w ktorej mieszka JP. Modlibowski").
+
+**Belongs to.** `units/adwl85/notes.md` or the `prusimski-boundary` essay's
+Parish section; the Kuryer Polski item's notes already name the visitation
+beside the inspection, so only the "lack of room" line is added.
+
+**Confidence.** High on the words. That the enlargement followed this occasion
+is Claude's inference only; the visitation's "when, it cannot be known"
+stands. Partly on record (Kuryer notes; f017), so listed as weaker.
+
+**Status.** Candidate.
+
+### From `app53170koningr120` (Konin Gr.120, 1785–1786)
+
+#### f058 — "Penes Te remansi": Chełmski's 1786 Tribunal citation says the Tracholz contract stayed with Prusimski, against Prusimski's 1778 plea that the papers lay with his uncle's widow's heirs
+
+**Finding.** In the citation served in October 1786 Chełmski has the Crown
+Tribunal require Antoni Prusimski, under oath, to produce "the contract for the
+sale of oak woodland, entered into and concluded with the Honourable Joannes
+Tracholz", said to have "remaining with you" (Penes Te remansi); in his March
+1778 protest Prusimski had said he stood "without the documents — adhering in
+the hands of the successors of the late widow of his uncle, vindicated through
+a process by the manifestant but not yet recovered", and the 1781/82 Tribunal
+citation summoned him with those Rozdrażewski heirs (Teresa Bogdańska, heiress
+of Katarzyna Prusimska, of Grab) to the sitting on the ground at Grab for 3
+June 1782 to decide the Tracholz sum. The 1786 citation is also the only dated
+witness of the Tracholz suit after 1783, and the true source of the words "the
+suit was still before the courts in 1786" in the era essay and the timeline
+(both cite only the 1777 decree, `app536046-2`).
+
+**Documents.** `app53170koningr120-002` (citation dated Piotrków 2 October
+1786, served at Trąbczyn, reported 5 October 1786;
+units/app53170koningr120/corpus.txt line 10: "ad Comportationem Specifici
+Documenti Scilicet Contractus Intuitu Divenditionis Sylvae quercineae cum
+Spectabili Joanne Trachultz Initi et Confecti"; line 12: "Penes Te remansi,
+praevio Juramento Stringi"; site/_data/translations/app53170koningr120-002.yml:
+"the contract for the sale of oak woodland, entered into and concluded with
+the Honourable Joannes Tracholz, remaining with you, the oath having been
+administered beforehand, to be bound"). `app53170koningr117-003` (March 1778;
+units/app53170koningr117/corpus.txt line 18: "inermis et absque Documentis in
+Manibus Succon~m olim Relictae Patrui Sui haerentibus, processuque per
+Ma[nifest]antem vindicatis et Eo usque non receptis";
+site/_data/translations/app53170koningr117-003.yml: "without the documents —
+adhering in the hands of the successors of the late widow of his uncle,
+vindicated through a process by the manifestant but not yet recovered").
+`app53170koningr117-008` (15 April 1778; translation: "cannot be decided in
+any way without the documents to be recovered from the Rozdrażewski
+successors"). `app53170koningr118-014` (citation of 26 November 1781;
+translation: the Grab sitting of 3 June 1782, the Tracholz sum).
+`app536046-002` (the 1777 decree). Era essay lines 46–52; timeline lines 226,
+277; connection `tracholz-transfer-and-chelmski-suit` (lines 888–907).
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1786 sentence, and a
+source-line for that sentence); the existing connection
+`tracholz-transfer-and-chelmski-suit` (add a sentence on where the contract was
+said to be); the person pages `tracholz`, `chelmski`, `prusimski`; timeline
+notes of 1768/1778.
+
+**Identifications.** High on every quoted word. The 1786 sentence is
+Chełmski's own pleading, not a court finding; that it contradicts Prusimski's
+1778 plea is Claude's juxtaposition (no document says who held the contract in
+1786). "Penes Te remansi" is read as "remaining with you" by the edition's
+English.
+
+**Status.** Candidate.
+
+#### f059 — The condescension decrees still "to be carried out" in 1786: the 1777 Trąbczyn order and the 1781/82 Grab order remain unexecuted, and the cause is evoked to the Supreme Instance
+
+**Finding.** The 1786 citation recites that the cause, "not yet decided in the
+lesser bench", was carried by two remissions from the Condescensorial Court to
+the Plenary Court and from there to the Crown Tribunal on evocation, and it
+asks that the Kalisz land court's decrees "designating a condescension to be
+carried out" be executed — in October 1786: nine years after the 1777 land
+court had fixed a sitting on the ground of Trąbczyn for the Monday after
+Laetare Sunday 1778 and four years after the Tribunal's order set the Grab
+sitting for 3 June 1782. Issued at Piotrków on 2 October 1786, it is also the
+edition's latest dated witness of the Crown Tribunal sitting at Piotrków.
+
+**Documents.** `app53170koningr120-002` (units/app53170koningr120/corpus.txt
+line 12: "a Judiciis Condescensoriali ad Judicium plenum, quam deinde a Judicio
+Pleno Nostrum ad Judicium Tribunalitium exprocuratae Remissionis ... Causae
+nondum in Minori Subsellio decisae ad Judicium Supremae Instantiae Evocationis
+... Decreta Terrestria Calissien[sia] in Cadentia Districtus Coninensis lata
+... Condescensionem designantia effectuanda disponi ... Datum Petricoviae Die
+Secunda Mensis Octobris Anno Domini ... 1786";
+site/_data/translations/app53170koningr120-002.yml: the quotation above and
+"Given at Piotrków on 2 October in the Year of the Lord 1786").
+`app536046-002` (the 1777 order: "Feria 2da post Dominicam Laetare
+Quadragesimalem in anno futuro venturam"). `app53170koningr118-014` (the Grab
+sitting, 3 June 1782).
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1782–86 narrative and
+the 1786 sentence); possibly a timeline entry for 1786 (none exists).
+
+**Identifications.** High on the quoted words. That the "Decreta Terrestria
+Calissien[sia] ... Condescensionem designantia" are the 1777 Trąbczyn order
+and the 1781/82 Grab order is Claude's identification: the citation names no
+decree or date; the 1784 decree recites the Grab sitting of 3 June 1782 as held
+("agitatae") on Katarzyna's 40,000 złoty with the Bogdańskis, not on
+Zielonacki's 21,000, and no document shows a sitting under the 1777 Trąbczyn
+order (see f084). It
+overlaps f058 (same citation) but adds the unexecuted orders and the latest
+Piotrków dating.
+
+**Status.** Candidate.
+
+#### f060 (weaker) — The 1786 citation is reported as served at Trąbczyn on the day it was given at Piotrków (2 October 1786), three days before its sitting
+
+**Finding.** Sebastian Biegański's report of the sitting of Thursday 5 October
+1786 says the citation "Given at Piotrków on 2 October in the Year of the Lord
+1786" was placed "in the manor court of the goods of the village of Trąbczyn,
+on the table of the heated room ... on the 2nd day of the month and year
+expressed in the act above" — the same day as its issue at Piotrków, three days
+before the entry; the other Crown Tribunal citations in the edition were
+served days or weeks after the date given in them (Gr.119-1: given at Kalisz 10
+March 1783, left "on this present day", the sitting of 17 March 1783;
+Gr.118-14: given at Piotrków 26 November 1781, left 7 December 1781). The day
+of the Piotrków date is blotted on the scan, and `units/app53170koningr120/notes.md`
+still reasons from the abandoned date ("the entry is of November or December
+1786"), now contradicted by the sitting's heading of 5 October 1786.
+
+**Documents.** `app53170koningr120-002` (corpus.txt line 12: "Datum
+Petricoviae Die Secunda Mensis Octobris Anno Domini Millesimo
+Septingentesimo Octuagesimo Sexto In Curia Bonorum Villae Trąpczyn Super Mensa
+hippercausti praesente Conte Citati Die Secunda Mensis et Anni Actu expressorum
+posuisse et Notificato reliquisse"; translation: the passages above);
+`units/app53170koningr120/rulings.yml` (sitting 5 October 1786) and
+`units/app53170koningr120/sitting_headings.yml`; `units/app53170koningr120/notes.md`
+(lines on the blotted day and the stale "November or December 1786" reasoning).
+`app53170koningr119-001` (given 10 March 1783, left the same day, sitting 17
+March 1783). `app53170koningr118-014` (given 26 November 1781, left 7 December
+1781). `app53170koningr117-008` (given Piotrków 1778, left 15 April 1778).
+
+**Belongs to.** `units/app53170koningr120/notes.md` (reconcile the stale line
+with the heading date), or `docs/NEEDS_CONFIRMATION.md` if the editor wants
+the same-day serving flagged.
+
+**Confidence.** Medium: "Die Secunda" at the Piotrków date is the editor's
+reading of a blotted day, and the serving formula may simply repeat the
+citation's date rather than state the day of leaving. The comparison of lags
+is from the quoted documents (Claude's observation).
+
+**Status.** Candidate.
+
+### From `app53170koningr145` (Konin Gr.145, the boundary decree of 1775)
+
+#### f061 — Benedykt Woronowski: the same sworn surveyor of Prusimski's maps in 1775 and 1782
+
+**Finding.** In 1775 Prusimski brought into the commission a sworn surveyor,
+"the Reverend Father Benedykt Woronowski, Doctor of Theology and Philosophy
+and actual Professor of Philosophy at the Poznań Academy", who was ordered to
+draw the map of both lines, and whose map, signed by the president, the court
+gave to Prusimski; in the Crown Tribunal's execution of 1782 (Konin Gr.153)
+the court proceeded "to the geometer engaged by the Most Honourable
+Prusimski, namely the Most Illustrious and Most Reverend Benedykt Woronowski,
+Canon of Łęczyca, by whom the above-mentioned map was drawn" (the 1782 record
+also calls him "Canonico Lanciciensi Praeposito Svarządzensi Geomethra Jurato
+et Privilegiato"). The same surveyor, engaged by Prusimski in the boundary
+cause, made the commission's map of 1775 and the map the Tribunal confirmed in
+1782.
+
+**Documents.** `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+lines 159, 160, 391; site/_data/translations/app53170koningr145-001.yml: "the
+Reverend Father Benedykt Woronowski, Doctor of Theology and Philosophy and
+actual Professor of Philosophy at the Poznań Academy"; "the said Most Reverend
+Father Woronowski, surveyor"; "the map delineated by the Most Illustrious
+Father Surveyor during the present commission ... signed by the Most Honourable
+President ... it issues [the map] to the Honourable Prusimski").
+`app53170koningr153-1` (units/app53170koningr153/corpus.txt lines 4 and 81:
+"Benedicto Woronowski Canonico Lanciciensi Praeposito Svarządzensi Geomethra
+Jurato et Privilegiato"; "Benedicto Woronowski Canonico Lanciciensi [Łęczyca]
+per quem suprascripta mappa comparata est"; site/_data/translations/app53170koningr153-001.yml:
+"Benedykt Woronowski, Canon of Łęczyca, Provost of Swarzędz, sworn and
+privileged geometer"; "the geometer engaged by the Most Honourable Prusimski
+... by whom the above-mentioned map was drawn"; units/app53170koningr153/about.md:
+"The sworn surveyor, Benedykt Woronowski, a canon of Łęczyca, who had made the
+map").
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr145-1` ↔
+`app53170koningr153-1`); `units/app53170koningr153/notes.md` (Woronowski listed
+as not indexed); optionally a `reference/people.yml` entry or note (none
+today); the `prusimski-boundary` era essay.
+
+**Identifications.** High on every quoted word. That the 1775 "Reverend Father
+Benedykt Woronowski" and the 1782 "Benedykt Woronowski, Canon of Łęczyca" are
+one man is Claude's identification: the rare full name, the same office (sworn
+surveyor), the same party (engaged by Prusimski), the same cause; the 1782
+record expressly says the map was his. The titles differ (Poznań Academy
+professor in 1775; canon of Łęczyca and provost of Swarzędz in 1782): recorded,
+not treated as a discrepancy.
+
+**Status.** Candidate.
+
+#### f062 — The 1644 default judgments that survive (Konin Gr.36) are not the 1644 decrees the 1775 commission recites
+
+**Finding.** The two 1644 entries of Konin Gr.36 were obtained by Jerzy
+Chełmski against the four Trąmpczyński brothers and their mother Anna of
+Słończyce at the Konin land court sitting of Monday after the octave of Corpus
+Christi 1644 (6 June), for about eighty notches cut in Chełmski's own wood at
+Łukom and for about a hundred building trees and three hundred cartloads of
+firewood felled there; the 1775 decree, reciting its evidence, gives two
+default decrees of the same court and the same day as obtained on behalf of
+the Trąpczyński brothers and Anna of Słończyce against Jerzy Chełmski — for
+hunting and killing game in the Trąbczyn wood, and for cutting wood for
+net-stakes (150 pieces) and other use (100) — and two more same-day decrees
+over the Łukomia boundary against Chełmski and others and against the Ląd
+convent. The parties are reversed and the subject differs, so the two entries
+preserved in Gr.36 are not the decrees the 1775 record cites; the 6 June 1644
+sitting evidently produced default decrees in both directions. This answers
+the open question in `units/app536036/notes.md` ("whether these two entries
+are among the ones it cites has not been worked out").
+
+**Documents.** `app536036-1`, `app536036-2`
+(units/app536036/corpus.txt lines 3–4, 9: "Generosus Georgius Chełmsky Actor
+Generosos Martinum Albertum Vladislaum et Andream fratres germanos Ottow
+Trąmpczyńskich olim Stanislai filiis nec non Annam de Słończyce ... in
+arboribus incisiones ad instar signorum granicialium Octuaginta ..."; "in
+eisdem sylvis et borris ... arbores varii generis pro aedificiis valentes
+praecipue pinaticas Circiter Centum pro foco vero Trecentos Currus ...";
+translations; units/app536036/notes.md: the sitting opened 6 June 1644, and the
+open question whether these two entries are among those the 1775 decree
+cites). `app53170koningr145-1` (units/app53170koningr145/corpus.txt line 57:
+"dwa dekreta kontumacjalne ... z strony ... urodzonych Trąpczyńskich i Anny z
+Słonczyć Trąpczyńskiej ... na ... Jerzym Chełmskim ... w roku tysiąc sześćset
+czterdziestym czwartym w poniedziałek po Oktawie Bożego Ciała"; line 62: the
+same-day pair over the Łukomia boundary and against the Ląd convent;
+site/_data/translations/app53170koningr145-001.yml: "two default decrees: the
+first concerning the hunting and killing of game in the Trąbczyn woodland;
+the second concerning the cutting of timber for stakes for nets to the number
+of one hundred and fifty pieces, and likewise for other purposes to the number
+of one hundred pieces ... obtained on behalf of the above-named Honourables
+Trąbczyński and Anna née Słończyc ... against the late Honourable Jerzy
+Chełmski ... in 1644 on Monday after the Octave of Corpus Christi"; the
+Ląd-convent pair).
+
+**Belongs to.** `units/app536036/notes.md` (the open question answered) and
+`about.md`; `units/app53170koningr145/notes.md`;
+`reference/connections.yml` (`app536036-1` and `-2` ↔ `app53170koningr145-1`);
+optionally the `prusimski-boundary` era essay's account of the 1644 documents.
+
+**Identifications.** High on the quoted texts. That the Gr.36 entries and the
+1775-recited decrees come from one sitting rests on the same court, the same
+day (6 June 1644), the same families and the same subject of notches/timber;
+that they are NOT the same decrees rests on the reversed parties and the
+different acts (notches and building timber vs hunting and net-stake wood).
+Whether the 1775 clerk reversed the parties in reciting is not asserted.
+
+**Status.** Candidate.
+
+#### f063 — The Poznań sub-chamberlain Michał Skorzewski at the 1775 opening is the Michał Drogosław Skórzewski who by 1781 was the present heir of Biskupice
+
+**Finding.** Among those sitting at the commission's opening on 13 September
+1775 is "Michał Skorzewski, Sub-chamberlain of the Poznań Voivodeship" (also
+named among the commissioners appointed by the 1774 act as "Michał Skorzewski
+of Poznań"), and the editor's own translator's note identifies the
+"Sub-chamberlain of Poznań" who in the scribal-pen dispute took Chełmski's
+side as Michał Skorzewski; in 1781 "Michał Drogosław Skórzewski,
+Sub-chamberlain of Poznań, the present heir of the estate of Biskupice"
+obtained with Ignacy Gałecki, the former heir, a Crown Tribunal citation at
+Piotrków against Antoni Prusimski (`app53170koningr118-006`). The commissioner
+who aligned himself with Chełmski in 1775 was, six years later, the owner of
+Biskupice — the neighbouring estate whose boundary with Trąbczyn the 1775
+decree left unfinished (adjourned to 21 May 1776) and against whose heir,
+Ignacy Gałecki, Prusimski's Biskupice line was drawn in 1775.
+
+**Documents.** `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+lines 13, 17, 29: "Michałem Skorzewskiem podkomorzem wojewodę poznańskiego";
+"Michała Skorzewskiego Poznańskiego ... podkomorzych"; the pen-dispute
+passage; site/_data/translations/app53170koningr145-001.yml: "Michał
+Skorzewski, Sub-chamberlain of the Poznań Voivodeship, Knight of the Russian
+Order of Saint Anna"; units/app53170koningr145/intake/translation/doc1.yml:
+the translator's note, "The Sub-chamberlain (Michał Skorzewski, Poznań
+Sub-chamberlain) had been sitting on Chełmski's side throughout the
+proceedings, having aligned himself with that faction in the scribal pen
+dispute on the Friday"). `app53170koningr118-006` (units/app53170koningr118/corpus.txt
+line 27: "Illustris Magnifici Michaelis Drogosław Skorzewski Succamerariuu
+Posnaniensis Praesentanei Bonorum Biskupice Haearedum contra Illustrem
+Magnificum Antonium Prusimski"; summary: 1781, with Ignacy Gałecki, the former
+and present owner of Biskupice).
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr145-1` ↔
+`app53170koningr118-006`); the `prusimski-boundary` era essay's 1775 and 1781
+paragraphs; `units/app53170koningr145/notes.md`; `reference/people.yml` (no
+entry for Skórzewski today).
+
+**Identifications.** High on the words of both texts. That the 1775 "Michał
+Skorzewski, Sub-chamberlain of the Poznań Voivodeship" is the 1781 "Michał
+Drogosław Skórzewski, Sub-chamberlain of Poznań" is Claude's identification:
+the same rare forename, the same office, six years apart; the 1775 record
+gives no arms-name. The editor's translator's note already names Skorzewski as
+the pen-dispute sub-chamberlain. No kinship is asserted with Paweł Skórzewski,
+named in the 1774 act and among Józef Wężyk's successors to Królików.
+
+**Status.** Candidate.
+
+#### f064 (weaker) — The Olędry school: seen by the 1775 commission as "a Lutheran school" with its cemetery, recorded by the 1791 visitation, and still contracted for in 1820
+
+**Finding.** Walking Chełmski's line, the commission of 1775 "came to a sandy
+hill on which a Lutheran school stands. Leaving that school on the hill to
+the left and taking part of the cemetery beside it on the right ... he showed
+his court the boundary line"; the 1791 visitation of Trąbczyn records that
+"the dissidents in the estate of the Most Illustrious patron of this church
+have a small school in the old and the new Olędry"; and in 1820 the village
+board of Tropiczyner Holland (the Trąbczyńskie Stare Olędry, Łazińsk)
+contracted with Samuel Adolph as teacher of the colony's school. The school
+among the Olęders runs as a witness from 1775 to 1791 to 1820.
+
+**Documents.** `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+line 171: "do góry piaszczytej na której stoi szkoła luterska ... a zaś
+cmentarza przy niej kawał z prawej strony zabierając";
+site/_data/translations/app53170koningr145-001.yml: "he came to a sandy hill
+on which a Lutheran school stands ..."). `adwl85-001` (units/adwl85/corpus.txt
+line 48: "Dyssydenci w Dobrach JWo Kollatora Kościoła tego na olędrach starych
+i nowych maią szkołkę"; site/_data/translations/adwl85-001.yml: "The
+dissidents in the estate of the Most Illustrious patron of this church have a
+small school in the old and the new Olędry"). `app539680782-1`
+(units/app539680782/about.md: "Tropiczyner Holland is the Olęder colony later
+called Łazińsk, the Trąbczyńskie Stare Olędry. On 14 March 1820 its village
+board ... took on Samuel Adolph ... who had offered to take over their
+school"). Chodyła 2015 (cites the 1775 record's Lutheran school and cemetery).
+
+**Belongs to.** the `prusimski-boundary` era essay's Olęder/Trąbczyn section;
+a connection `adwl85-1` ↔ `app53170koningr145-1` ↔ `app539680782-1`; the
+Łazińsk / Trąbczyńskie Stare Olędry place page and
+`units/app539680782/notes.md`. Not a discrepancy.
+
+**Confidence.** High on the quoted words. That the school of 1775 on the
+Olędry hill and the "small school in the old and the new Olędry" of 1791 are
+the same institution is Claude's inference from the place and the dissenting
+character only; the 1791 visitation names no building. The 1820 contract is
+for Tropiczyner Holland, identified as the Trąbczyńskie Stare Olędry by the
+1820 holding's own page.
+
+**Status.** Candidate.
+
+### From `app53170koningr121` (Konin Gr.121, the seizure in the Trąbczyn wood, 1788)
+
+#### f065 — The 1788 pine wood "never in any dispute" against Chełmski's 1783 citation that the line left "that same pine forest" to Łukom
+
+**Finding.** The 9 June 1788 presentation describes the Trąbczyn pine wood as
+"in nulla unquam disputatione haereditatis existentem" ("not subject to any
+dispute regarding the hereditary estate at any time"), while Chełmski's
+citation of 10 March 1783 pleads "the pine forest line, assigned by the
+post-commissorial decree ... as marked on the map, together with the
+Hollandry, hereditarily reserved and left as belonging to the estates of Łukom
+as the plaintiff's property, and held in the plaintiff's continuous peaceful
+possession", from which his men's "oxen, wagons and axes" were taken. The wood
+both claim was the disputed ground itself (221 building pines counted on the
+left of the 1782 line), so the 1788 clause is Prusimski's side's own formula,
+not a fact the record bears out.
+
+**Documents.** `app53170koningr121-001` (units/app53170koningr121/corpus.txt
+line 7: "Borram ad Bona Trąmpczyna ... haereditaria spectantem et pertinentem
+et in nulla unquam disputatione haereditatis existentem";
+site/_data/translations/app53170koningr121-001.yml: "not subject to any
+dispute regarding the hereditary estate at any time"; summary: "was never in
+dispute"). `app53170koningr119-001` (units/app53170koningr119/corpus.txt line
+4; translation: "the pine forest line ... together with the Hollandry,
+hereditarily reserved and left as belonging to the estates of Łukom as the
+plaintiff's property, and held in the plaintiff's continuous peaceful
+possession"; the "oxen, wagons and axes" passage).
+`app53170koningr118-027`/`-028` (summaries: the 221 felled building pines on
+the left of the line, cut by people from Łukomia and Łomów; "the pine wood on
+the left of the line, which belongs to Trąbczyn"). `site/eras/prusimski-boundary.md`
+(the June 1788 sentence).
+
+**Belongs to.** the `prusimski-boundary` era essay (June 1788 sentence); a
+note in `units/app53170koningr121/about.md`; optionally
+`reference/connections.yml` (`app53170koningr121-1` ↔ `app53170koningr119-1` ↔
+`app53170koningr118-27`/`-28`); `reference/discrepancies.yml` or
+`docs/NEEDS_CONFIRMATION.md` only if the editor wants the pleadings flagged.
+
+**Confidence.** High on the quoted words. That the pine forest "left ... to
+the estates of Łukom" (1783) and the "pine wood ... of Trąbczyn" (1788) are
+the same wood on the boundary is Claude's identification (both are "the pine
+forest" of the 1782 line); both statements are the parties' own pleadings, not
+court findings.
+
+**Status.** Candidate.
+
+#### f066 — Trąbczyn forest keepers: named in Chełmski's 1783 citation, Władarz the pine-forest keeper of 1772, and the unnamed keeper who stops Gryndel in 1788
+
+**Finding.** Chełmski's citation of 10 March 1783 names the men charged with
+seizing his people's "oxen, wagons and axes" in that pine wood as "the working
+men Thomas Fryzyer, Stanisław Lokaj, Jan Wochnicki — keepers of the Trąbczyn
+forest — Simon Jachowski — likewise keeper of the Nowa Wieś forest" (arrested
+at Prusimski's); the 1788 entry, with no name, has the "Guardian of the
+Forests of Trąbczyn" ("Custodem Sylvarum Trąmpczynensium") making the same
+kind of interception, of a Łomowo peasant's cart and team. The office runs
+from the "keeper of the pine forests" Władarz of 1772 (one of the Trąbczyn men
+Chełmski's messenger named as stripping the Lusnia tavern) through the three
+keepers named in 1783 to the unnamed keeper of 1788, always against Chełmski's
+side.
+
+**Documents.** `app53170koningr119-001` (units/app53170koningr119/corpus.txt
+line 4; site/_data/translations/app53170koningr119-001.yml: "the working men
+Thomas Fryzyer, Stanisław Lokaj, Jan Wochnicki — keepers of the Trąbczyn
+forest — Simon Jachowski — likewise keeper of the Nowa Wieś forest ... who by
+the present citation are arrested in your keeping").
+`app53170koningr121-001` (corpus.txt line 7: "per Custodem Sylvarum
+Trąmpczynensium interceptos"; translation: "intercepted in this very pine
+forest by the Guardian of the Forests of Trąbczyn").
+`app53170koningr115-007` (corpus.txt line 34: "Vladarium Custodem Borrarum";
+translation: "Władarz, keeper of the pine forests").
+
+**Belongs to.** a new `reference/connections.yml` connection
+`app53170koningr119-1` ↔ `app53170koningr121-1`; a note in
+`units/app53170koningr121/notes.md` (People) and `units/app53170koningr119/notes.md`;
+the era essay's 1783/1788 sentences (it names no forest keeper).
+
+**Confidence.** High on the names and offices as transcribed/translated. That
+the unnamed 1788 keeper is one of the three named in 1783 (or their successor
+in the same office) is the plain reading of the identical office, but no
+document joins them by name; "Vladarius" in 1772 may be a title ("włodarz") as
+well as the English's "Władarz".
+
+**Status.** Candidate.
+
+#### f067 — Łomowo and Łomów men's building timber from the Trąbczyn pine wood: 221 pines (1782), "only the necessary extraction" (1783), one building tree (1788)
+
+**Finding.** On 7 December 1782 Prusimski's messenger and steward report 221
+building pines felled on the left of the new line by "people from Łukomia,
+Łomów and other estates of Chełmski's", and in March 1783 Chełmski's citation
+says his men entered the pine forest "only for the necessary extraction of
+timber"; on 9 June 1788 the Trąbczyn forest keeper catches a peasant of
+Łomowo (Chełmski's estate belonging to Łukom) "carting home a felled tree fit
+for building". The thread of Łomowo/Łomów men taking building timber out of
+the Trąbczyn pine wood runs from the mass felling of 1782 to a single cartload
+in 1788.
+
+**Documents.** `app53170koningr118-027`/`-028` (summaries: the 221 felled
+building pines, cut on 28 November 1782 by people from Łukomia and Łomów; the
+protest against the people sent from Łomów into "the pine wood on the left of
+the line, which belongs to Trąbczyn"). `app53170koningr119-001` (translation:
+"the oxen, wagons and axes of the plaintiff's men entering that same pine
+forest only for the necessary extraction of timber"). `app53170koningr121-001`
+(translation: "already transporting from it a cut tree — suitable and fit for
+buildings — to the aforementioned estate of Łomowo, to his own home").
+`adwl85-002` (the 1791 visitation: "Łukom, Łomów, Myszaków ... the hereditary
+property of the noble Lord Stanisław Chełmski").
+
+**Belongs to.** the `prusimski-boundary` era essay (extend the 1788 sentence
+to name Łomów's people of 1782); `reference/connections.yml`
+(`app53170koningr118-27`/`-28` ↔ `app53170koningr119-1` ↔
+`app53170koningr121-1`); a note on `reference/gazetteer/lomow.yml`.
+
+**Confidence.** High on the quotes. That the 1788 tree belongs to the same
+dispute and wood as the 1782/1783 timber is Claude's identification (same pine
+wood, same estate Łomowo/Łukom, same seizer's office); the 1782 and 1783
+statements are each side's own report.
+
+**Status.** Candidate.
+
+#### f068 — The boundary quarrel beyond "through 1783": a Crown Tribunal citation still served at Trąbczyn in September 1784, then the 1788 entry
+
+**Finding.** The era essay says "suits and counter-suits followed through
+1783" and jumps to June 1788; but on 15 September 1784 the Trąbczyn
+commissioner Leon Maszewski asked the Konin office about "the report of a
+citation before the Crown Tribunal at Piotrków, obtained by Stanisław Ścibor
+Chełmski ... and taken to Trąbczyn on the Thursday after the Nativity of the
+Virgin of that year" (`app53170koningr119-008`). The 1784 citation and the
+1788 seizure are the last two acts of the quarrel the record holds before the
+1791 visitation; the essay's "through 1783" stops a year early.
+
+**Documents.** `app53170koningr119-008` (summary: the 15 September 1784
+inquiry and the citation of 1784; units/app53170koningr119/about.md: its 1784
+paragraph). `app53170koningr121-001` (units/app53170koningr121/corpus.txt line
+3: "Actum in Conin Die Nona Mensis Junii Anno Domini Millesimo
+Septingentesimo Octuagesimo Octavo"). `site/eras/prusimski-boundary.md` (the
+"through 1783" sentence and the June 1788 one); the 1788 timeline entry.
+
+**Belongs to.** the `prusimski-boundary` era essay (1782–1788 paragraph);
+possibly a timeline note for 1784 (the last prusimski-boundary entry before
+1788 is 29 March 1784); `units/app53170koningr121/about.md` ("Related
+holdings").
+
+**Confidence.** High on the 1784 words and date. That "through 1783" is meant
+to exclude 1784 is an ordinary reading; no document says the quarrel paused or
+ended in 1783.
+
+**Status.** Candidate.
+
+#### f069 (weaker) — The 1788 entry's "principal estate of Łukom" as an independent witness for the phrase restored in Gr.119-2
+
+**Finding.** The 1788 entry calls Łomowo "ad Bona Principaliora Łukom ...
+spectantibus" ("which belongs to his principal estate of Łukom"); the same
+formula stands in Chełmski's citation of 10 March 1783 (`app53170koningr119-002`,
+where the first transcription passed it over and it was restored: "ad
+Principaliora Bona Łukom Sui Act[oris] haereditt~ spectan~"), and the 1791
+visitation of Zagórów lists "Łukom, Łomów, Myszaków" among Chełmski's
+hereditary villages. The 1788 clerk's entry is a second witness for the
+restored words.
+
+**Documents.** `app53170koningr121-001` (corpus.txt line 5: "ad Bona
+Principaliora Łukom"; summary: "which belongs to his principal estate of
+Łukom"). `app53170koningr119-002` (corpus.txt line 12: "ad Principaliora Bona
+Łukom Sui Act[oris] haereditt~ spectan~"; units/app53170koningr119/intake/changes.yml:
+the restored words). `adwl85-002` (the 1791 visitation: "Łukom, Łomów,
+Myszaków ... the hereditary property of the noble Lord Stanisław Chełmski").
+
+**Belongs to.** `units/app53170koningr119/notes.md` and
+`units/app53170koningr121/notes.md`; no era-essay or connection entry beyond
+f066.
+
+**Confidence.** High; textual corroboration only.
+
+**Status.** Candidate.
+
+### From `app53170koningr118` (Konin Gr.118, the register of 1780–1782)
+
+#### f070 — The terse "inspection of the location at the mound" (`118-019`, entered 10 June 1782) is the judicial inspection of 23 February 1782 of the burnt Olęder's ground that the Crown Tribunal's decree recites
+
+**Finding.** On 10 June 1782 the Konin register entered, for Antoni
+Prusimski, "Enrollment of a judicial site inspection of the location at the
+mound belonging to the hereditary estates of Trąbczyn ... conducted by two
+Nobles and a Process Server" (`118-019`), with no date of its own; the Crown
+Tribunal's decree of 17 October 1782 (`app53170koningr153-1`) recites "a
+judicial inspection made at his request on 23 February at the estate of
+Trąbczyn by the Court Summoner and two noblemen and recorded in the Konin
+court records on 10 June of the present year" showing "the existence of this
+olęder, or his ground by the burning of the same", and names the olęder whose
+place was "burned four years previously" as "the olęder Jan". The 1782
+decree's recital therefore dates the register's inspection and supplies its
+subject (the burnt holding), which the register does not state.
+
+**Documents.** `app53170koningr118-019` (units/app53170koningr118/corpus.txt
+lines 94–95: "Pro Parte JM Prusimski Capitanei Nieszczevicen[sis] Loci Visionis
+Oblata ... Oblata Visionis Loci busto ad Bona Trąpczyn J Magnifici Antonii
+Prusimski ... per Duos Nobiles et Ministerialem ...";
+site/_data/translations/app53170koningr118-019.yml; the sitting of Monday 10
+June 1782 in rulings.yml). `app53170koningr153-1`
+(site/_data/translations/app53170koningr153-001.yml: "by a judicial inspection
+made at his request on 23 February at the estate of Trąbczyn by the Court
+Summoner and two noblemen and recorded in the Konin court records on 10 June
+of the present year, that the existence of this olęder, or his ground by the
+burning of the same, is on the side of the Right Honourable Chełmski"; "that
+the judicial inspection of the burned farmsteads of the olęder, presented as
+evidence, proves nothing"; "the place where the olęder Jan had been at the
+time of the 1775 commission and the making of that map — burned four years
+previously").
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr118-019` ↔
+`app53170koningr153-1`); `units/app53170koningr118/about.md` and notes (the
+inspection now dated and explained); the `prusimski-boundary` era essay; a
+note in `units/app53170koningr153/notes.md`.
+
+**Identifications.** High on both texts. That the inspection "recorded in the
+Konin court records on 10 June" is `118-019` is Claude's identification:
+118-019 is the only inspection enrolled on 10 June 1782 (its own sitting), and
+"two Nobles and a Process Server" matches "the Court Summoner and two
+noblemen". Caution from `units/app53170koningr153/notes.md`: the burnt olęder
+is "Hollandus Joannes" (Jan) on leaf 1395 verso; whether Jan's burnt holding
+and Martin Hunt's are one place the decree does not say.
+
+**Status.** Candidate.
+
+#### f071 — The four Nowa Wieś labourers under arrest in Chełmski's citation of 1778 (`app53170koningr117-001`) are the same four, "as before ... detained in your keeping", in his citation of 26 November 1781 to the Grab sitting (`118-014`)
+
+**Finding.** Chełmski's royal citation of March 1778 ordered Antoni Prusimski
+to produce at the Trąbczyn sitting on the ground "the laboring subjects of
+your estates, who by the present citation are placed under arrest in your
+keeping, namely: Albert Livoy, Andrzej Rataj, Kazimierz the Keeper, and Albert
+the Shepherd of Nowawieś" (`app53170koningr117-001`); his royal citation
+dated at Piotrków on 26 November 1781 to the sitting on the ground at Grab
+orders the producing of "the labourers Albert Siwy, Andreas Rataj, Casimir
+the Keeper, Albert the Shepherd, of Nowa Wieś, and the subjects of you, the
+Illustrious Magnificent Prusimski, who, as before, so also by this Citation
+are detained at your place, to be decreed to give testimony" (`118-014`).
+Three of the four names are identical and the phrase "sicut ante ... apud Te
+Arestantur" refers back to the earlier arrest: the same four Nowa Wieś
+subjects were held under Chełmski's citation from 1778 to 1782, first to be
+produced at Trąbczyn and then to testify at Grab; the fourth name differs
+between the two citations ("Livoy" in 1778, "Siwy" in 1781), neither marked
+doubtful.
+
+**Documents.** `app53170koningr117-001` (units/app53170koningr117/corpus.txt
+line 5: "Laboriosos Albertum Livoy Andream Ratay Casimirum Custodem Albertum
+pastorem de Nowawieś de bonis Tuis Subditos qui praesenti Cit[ati]one apud Te
+Arestantur Statuas"; site/_data/translations/app53170koningr117-001.yml: the
+quotation above). `app53170koningr118-014` (units/app53170koningr118/corpus.txt
+line 70: "Statuitionem Laboriosorum Alberti Siwy Andrea Ratay Casimiri
+Custodis Alberti Pastoris de Nowawieś Tuorum ... Subditt~ qui sicut ante ita
+et praesenti Citatione apud Te Arestantur pro deponendo Testimonio decerni";
+site/_data/translations/app53170koningr118-014.yml: the quotation above; the
+citation dated at Piotrków 26 November 1781).
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr117-001` ↔
+`app53170koningr118-014`; or a sentence added to
+`tracholz-transfer-and-chelmski-suit`); `units/app53170koningr117/notes.md`
+and `units/app53170koningr118/notes.md`; `docs/NEEDS_CONFIRMATION.md` if the
+editor wants the "Livoy" / "Siwy" difference flagged.
+
+**Confidence.** High on both readings. That the "sicut ante" arrest is the
+1778 citation is Claude's identification, resting on the words "sicut ante
+ita et praesenti Citatione ... Arestantur", the identical village, three
+identical names and the same party; 117-1's own text has "praesenti
+Cit[ati]one apud Te Arestantur" in the same formula.
+
+**Status.** Candidate.
+
+#### f072 — The 1738 and 1760 Tribunal decrees Prusimski's 1782 citation relies on (`118-024`) are the two the 1784 condescensio recites; the 1784 record adds that the 1760 decree awarded each sister 9,000 złoty
+
+**Finding.** Prusimski's royal citation of 21 September 1782 relies on "the
+Tribunal Decree of the Year 1738, at Piotrków, on Tuesday after the Feast of
+All Saints, issued between the late Illustrious Jan and Konstancja of the
+Prusimski family, Kowalski spouses ... and the Illustrious Antoni, Paweł, and
+Stefan Prusimski ... adjudicating against the late Kowalskis in the claimed
+succession after the late Illustrious Jan and Bogumił Prusimski who died
+without issue" and on "the subsidiary Decree of the Year 1760, likewise at
+Piotrków, on Thursday, the eve of the Feast of the Presentation of the Most
+Glorious Virgin Mary ... confirming, after the sterile death of the third
+brother namely Paweł, the said Decree of 1738 together with other Transactions
+and the paternal disposition, and approving it" (`118-024`); the decree of
+1784 (`app5320pozgr1181-1`) recites the same two decrees by the same feast-day
+dates and adds that the 1760 decree was "still bettered ... by the adjudication
+to each female caput of the sum of nine thousand florins Polish". The two agree
+on the dates (1 November 1738 was a Saturday, so Tuesday after All Saints = 4
+November; the eve of the Presentation 1760 = Thursday 20 November) and differ
+only in the brother's name (Bogumił in 1782, Teofil in 1784).
+
+**Documents.** `app53170koningr118-024` (units/app53170koningr118/corpus.txt
+line 128: the 1738 decree "Petricovien~ Feria Tertia post Festum Omnium
+Sanctorum" against the late Kowalskis "a Successione post ... Joannem et
+Bogumillum Prusimskie steriliter demortuos"; the 1760 decree "Feria Quinta
+Pridie Festi Praesentationis"; site/_data/translations/app53170koningr118-024.yml).
+`app5320pozgr1181-1` (site/_data/translations/app5320pozgr1181-001.yml: the
+1738 decree "on the 3rd day after the feast of All Saints in the year 1738"
+and the "Jan and Teofil Prusimski, brothers"; "still bettered by the tribunal's
+decree of the year 1760, by the adjudication to each female caput of the sum
+of nine thousand florins Polish"; the 1760 decree "on the 5th day on the eve
+of the feast of the Presentation ... in the year 1760"). `site/eras/prusimski-boundary.md`
+(the Succession section names neither decree).
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr118-024` ↔
+`app5320pozgr1181-1`); the `prusimski-boundary` era essay's "Succession"
+section; notes in both holdings; possibly `reference/people.yml` Tomicki /
+Zakrzewski entries (which mention the 1738 decree from the 1784 decree only).
+
+**Identifications.** High on the quoted texts. That the 1738 and 1760 decrees
+of the 1782 citation are the two the 1784 condescensio recites is Claude's
+identification, resting on the identical court (Piotrków), the identical
+feast-day dates, and the same parties. One difference of title: 118-024 has
+Ignacy Zakrzewski as "Ignatius Camerario Terrestri", the 1784 decree as
+"Ignatio Ensifer~ Predec[ensi]"; the edition's people entry keeps "ensifer
+[miecznik] of Przedecz" — observation only. 118-024's "paternal disposition of
+the late Krzysztof Prusimski" is the "testamentary parental disposition in the
+year 1729" of the 1784 recital.
+
+**Status.** Candidate.
+
+#### f073 — The Ląd convent's collusion case ends on 17 October 1782: the convent and Prusimski cite each other in September 1782 (`118-023`, `-025`), and the Tribunal frees the convent, its Poznań manifest of 26 June 1782 withdrawn on 16 October (extends f009)
+
+**Finding.** In September 1782 the Konin register noted Prusimski's citation
+of Stanisław Chełmski, Jan Alojzy Orłowski and "Abbot Benedykt Lubstowski and
+the whole convent of Ląd" (`118-023`) and the Ląd Convent's citation of
+Prusimski (`118-025`); the Crown Tribunal's decree of 17 October 1782
+(`app53170koningr153-1`) recites those very cross-citations and then frees the
+Ląd Convent from the penalty Prusimski claimed for its "manifest of
+accusation", finding that the manifest "made before the records of the Poznań
+Municipal Court on Wednesday after the Feast of the Nativity of Saint John the
+Baptist, namely 26 June of the present year, by the Reverend Brother
+Thesselinus Małachowski attests only a certain diligence and does not accuse
+the same Tribunal decree" and that its withdrawal "on the 16th of the present
+month by the Honourable Ignacy Gzowski in the name of the same convent" was
+set forth; so the collusion charge of November 1781 (`118-008`) and the
+convent's January 1782 citation (`118-010`) are closed in the convent's
+favour. "Thesselinus Małachowski" is the Father Tesselin Malechowski,
+administrator of Ląd, of `118-008`.
+
+**Documents.** `site/_data/translations/app53170koningr118-023.yml` and
+`-025.yml` (the September 1782 citations).
+`site/_data/translations/app53170koningr153-001.yml`: the citations of
+Prusimski against Chełmski, Orławski and "Benedykt Lubstowski, Abbot of the
+Ląd Convent ... and the entire [convent]"; the penalties "against the Reverend
+Ląd Convent, on account of the manifest lodged against the said decree in the
+Poznań municipal court records on Wednesday after the Feast of the Nativity of
+Saint John the Baptist in the present year"; and "that same manifest ... on
+the 16th of the present month by the Honourable Ignacy Gzowski in the name of
+the same convent, is set forth — therefore it declares the same Reverend Ląd
+Convent free from the claimed penalty". `app53170koningr118-008`/-010` (f009).
+
+**Belongs to.** `reference/connections.yml` (extend the Ląd chain of f009:
+`app5314550221-006` ↔ `app53170koningr145-1` ↔ `118-008`/`-010`/`-023`/`-025`
+↔ `app53170koningr153-1`); the `prusimski-boundary` era essay; notes in
+`units/app53170koningr118/notes.md` and `units/app53170koningr153/notes.md`.
+
+**Identifications.** High on the quoted words. That the manifest named in
+153-1 is the convent's (and its maker Fr Tesselin Małachowski the Malechowski
+of 118-008) is Claude's identification of name and office, supported by the
+decree naming the convent and the withdrawal by Gzowski "in the name of the
+same convent". Nativity of St John 24 June 1782 was a Monday; Wednesday after
+= 26 June.
+
+**Status.** Candidate.
+
+#### f074 (weaker; already in the 153 notes, not in connections or the era essay) — `118-011` (18 March 1782) is the enrolment of the 6 March 1782 recovery of the Olęder settlement that the 17 October 1782 decree recites
+
+**Finding.** The Konin register's entry of 18 March 1782, "Enrollment of a
+Condescensorial Decree concerning the Olęder [settlement] belonging to the
+estate of Trąbczyn, issued between ... Prusimski ... and ... Chełmski"
+(`118-011`), is in all probability the act of the "recovery of possession" of
+the olędry carried out on 6 March 1782 (Wednesday after Oculi Sunday) and
+"registered in the Konin Municipal Court on the 18th of the same month and
+year" which the Crown Tribunal's decree of 17 October 1782 recites
+(`app53170koningr153-1`). It gives the register's bare entry its subject (the
+first recovery of the Olęder settlers, all but Martin Hunt) and its date (6
+March 1782).
+
+**Documents.** `app53170koningr118-011` (units/app53170koningr118/corpus.txt
+line 54; site/_data/translations/app53170koningr118-011.yml; sitting 18 March
+1782 in rulings.yml). `app53170koningr153-1`
+(site/_data/translations/app53170koningr153-001.yml: "the recovery of
+possession [gap in source] having followed on the 6th of March at the estate
+of the olęder"; "the act done at the olęder estate on Wednesday after the
+Sunday Oculi of Lent, namely the 6th of March of the present year, registered
+in the Konin Municipal Court on the 18th of the same month and year").
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr118-011` ↔
+`app53170koningr153-1`); the `prusimski-boundary` era essay's 1782 paragraph;
+`units/app53170koningr118/about.md` (says only that a decree on the Olęder
+settlement was registered in March 1782).
+
+**Confidence.** High on the texts; the joining of the two is already the
+project's own in `units/app53170koningr153/notes.md` ("the first recovery of
+the settlers (6 March, entered 18 March 1782): document 11 there"), so it is
+offered only as an extension beyond the notes.
+
+**Status.** Candidate.
+
+### From `app53170koningr117` (Konin Gr.117, the register of 1778–1779)
+
+#### f075 — Katarzyna Prusimska, born Rozdrażewska, was dead by the 1766 condescension term (27 January 1766), narrowing the edition's "between 1763 and January 1768"
+
+**Finding.** Prusimski's protest of 15 April 1778 says the cause with
+Tracholz had been remitted, "by reason of the connected nature of the matter,
+as recently as in the year 1766; the same Honest Tracholz having summoned and
+cited the successors of Katarzyna of Rozdrażewo Prusimska, the widowed survivor
+of the manifestant uncle, after her death, on that same pretension of his, at
+his own term"; his protest of 27 March 1778 says the remission was "designated
+with the successors of the widow of his uncle". The land court's decree of 20
+October 1777 dates that remitted term to "Monday after Septuagesima Sunday in
+the year 1766" (27 January 1766). The sources therefore put her death before
+that term, where `reference/genealogy.yml` has only "between 1763 and January
+1768" and her bio "dead by 1768".
+
+**Documents.** `app53170koningr117-007` (units/app53170koningr117/corpus.txt
+line 41: "adhuc in Anno 1766to remissa fuerat ... Honoratus Tracholz Successores
+Catharinae de Rozdrażewskie Prusimska Relictae Viduae Patrui Sui post fata
+Ipsius"; site/_data/translations/app53170koningr117-007.yml: the quotation
+above). `app53170koningr117-003` (corpus.txt line 18; translation: "remitted by
+decree of the Kalisz Land Court to the term of those same condescensions,
+designated with the successors of the widow of his uncle").
+`app536046-002` (units/app536046/corpus.txt line 9 and translation: "on Monday
+after Septuagesima Sunday in the year 1766, a decree of remission of the cause
+to a condescension term had intervened between the Honest Jan Tracholz and the
+Right Honourable Antoni Prusimski"). `reference/genealogy.yml` (`prusimska-katarzyna`:
+`died: "between 1763 and January 1768"`); `reference/people_bios.yml` ("She was
+dead by 1768").
+
+**Belongs to.** `reference/genealogy.yml` (`prusimska-katarzyna`: died,
+died_source, biography), `reference/people_bios.yml`, the person page
+`/people/prusimska-katarzyna/`; `units/app53170koningr117/notes.md` (People).
+
+**Identifications.** High on the words as transcribed. That the 1766 term was
+the one appointed "with the successors", and her death before 27 January 1766,
+is Claude's reading of 117-007 with 117-003; the 1777 decree's recital names
+only Tracholz and Antoni Prusimski; 117-003 gives the successors' designation
+without a year.
+
+**Status.** Candidate.
+
+#### f076 — The Kalisz boundary surveyor of the 1775 mounds is "Wojciech Czarnecki" in the 1775 decree and "Albert Czarnecki" in Chełmski's April 1778 protest
+
+**Finding.** The boundary decree of 1775 recites and carries the signature of
+"Wojciech Czarnecki, boundary surveyor of the Kalisz palatinate" ("Wojciecha
+Czarneckiego komornika granicznego województwa kaliskiego"), whom Prusimski
+brought in and who heaped the mounds; Chełmski's second protest of April 1778
+names the same officer, in the same act of mound-raising and oath-taking, as
+"Albert Czarnecki, Boundary Surveyor of Kalisz" ("Alberto Czarnecki Camerario
+Graniciali Calissiensi"), engaged by Prusimski and given by Prusimski's
+commissioners the inspection of the line, the raising of the mounds and the
+taking of the oath. The two witnesses differ on his forename.
+
+**Documents.** `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+line 267: "Wojciecha Czarneckiego komornika granicznego województwa kaliskiego";
+line 452: "Wojciech Czarnecki komornik graniczny kaliski ... kopce sypiący
+manu propria"; site/_data/translations/app53170koningr145-001.yml: "Wojciech
+Czarnecki, Kalisz Boundary Surveyor"; units/app53170koningr145/about.md).
+`app53170koningr117-005` (units/app53170koningr117/corpus.txt line 28:
+"Magnifico Alberto Czarnecki Camerario Graniciali Calissiensi ... lustrationem
+ductus sipationem scopulorum permiserunt";
+site/_data/translations/app53170koningr117-005.yml: "entrusted to the
+Honourable Albert Czarnecki, Boundary Surveyor of Kalisz — engaged by the
+Honourable Prusimski"; units/app53170koningr117/about.md: "Albert Czarnecki,
+boundary surveyor of Kalisz"; notes.md: Czarnecki not indexed).
+
+**Belongs to.** `units/app53170koningr117/notes.md` (beside the other readings
+left as the editor has them) and `about.md`; `reference/discrepancies.yml` or
+`docs/NEEDS_CONFIRMATION.md` if wanted; a note for a Czarnecki person entry
+(none exists).
+
+**Confidence.** High on both readings as transcribed. Same man: same office,
+same 1775 act, Prusimski the engaging party in both. No document says whether
+"Albert" is a slip or a second name.
+
+**Status.** Candidate.
+
+#### f077 — The "three crosses" pine cut at the Trąbczyn–Biskupie boundary in February 1778 stood on the mound the 1775 decree calls Tomal
+
+**Finding.** On 21 February 1778 the Trąbczyn messenger Szepczyński, at the
+boundary for Prusimski (report entered in April), deposed that "a pine tree —
+grown over several decades on the boundary mound called [uncertain: T]urnata,
+dividing Trąbczyn from Biskupice — marked with three crosses or boundary
+marks" had been "cut down and taken away in the night-time" by Bogusławski,
+heir of part of Kurów. The 1775 boundary decree's survey of Prusimski's line
+describes the large corner mound (of three estates: Łazy, Trąbczyn Wielki or
+Drzęzgi, Biskupice or Bystrzyce) "called Tomal", with "three crosses newly cut
+on three pines, and two old ones — and beside the old mound stands a pine with
+a cross, felled". The mound of the 1778 report is very probably the Tomal mound
+of 1775; the doubtful name "[T?]urnata" is not the 1775 decree's name.
+
+**Documents.** `app53170koningr117-006` (units/app53170koningr117/corpus.txt
+line 33: "na Kopcu [T?]urnata zwanym Granicznym Trąmpczyn od Biskupia
+Dzielącym[?] wyrostą trzema Krzyzami czyli znakami Granicznemi oznaczoną ...
+przez Im~ Pa~ zas Bogusławskiego z Dobr Czesci Kurowa Dziedzica w nocnym
+Czasie sciętą y zabraną"; site/_data/translations/app53170koningr117-006.yml:
+the quotation above; notes.md: the doubtful name).
+`app53170koningr145-1` (units/app53170koningr145/corpus.txt line 382: "jest
+podobny stary kopiec Tomala zwany i intacte zostawiony, przy tym kopcu nowo
+usypanym są trzy krzyże na sosnach nowo wycięte, a dwa stare, gdzie też jest
+podle starego kopca sośnia z krzyżem ścięta";
+site/_data/translations/app53170koningr145-001.yml: the quotation above).
+
+**Belongs to.** `units/app53170koningr117/notes.md` (the "[T?]urnata" reading);
+a `reference/connections.yml` entry `app53170koningr117-006` ↔
+`app53170koningr145-001`; optionally the era essay's 1778 sentence and the
+Drzęzgi / Trąbczyn place material.
+
+**Confidence.** Medium: Claude's identification, on the same boundary
+(Trąbczyn–Biskupie), the same kind of mark (three crosses on pines), and the
+1775 commission's own record of a felled cross-marked pine there. The names
+differ; no document joins them.
+
+**Status.** Candidate.
+
+#### f078 — The sitting on the ground the 1777 land court ordered at Trąbczyn was held, with Stefan Zielonacki as judge, and by 15 April 1778 had sent the cause back to the full Kalisz land court (entered 4 May 1778)
+
+**Finding.** The Kalisz land court's decree of 20 October 1777 ordered a
+condescension "to the ground of the estates of Trąbczyn ... for the Monday
+after Laetare Sunday ... 1778". The Konin register shows what came of it:
+Prusimski's protest of 15 April 1778 is against "Stefan Zielonacki, Deputy
+Land Judge of Kalisz, judge of the cause ... both in the full Kalisz Land
+Court and at the condescension term on the ground of the estates of Trąbczyn",
+and says the sub-judge "improperly made that remission back to himself and the
+whole court" at Chełmski's motion; Chełmski's citation served 25 April 1778
+cites Prusimski "to the prepared decree of the remission made to the full
+court by the Condescension Court at the condescension term at Trąbczyn"; and
+the note of 4 May 1778 records that decree brought in for entry. The sitting
+was therefore held, its judge being the sub-judge already cited before the
+Tribunal, and its act was a remission back to the full court that Prusimski
+calls null.
+
+**Documents.** `app53170koningr117-007`
+(site/_data/translations/app53170koningr117-007.yml: the quotation and
+"improperly made that remission back to himself and the whole court";
+units/app53170koningr117/corpus.txt lines 36–41). `app53170koningr117-008`
+(translation: "Stefan Zielonacki, Deputy Judge and also judge at the
+condescension term of the cause described below"). `app53170koningr117-009`
+(translation: "the prepared decree of the remission made to the full court by
+the Condescension Court at the condescension term at Trąbczyn").
+`app53170koningr117-010` (translation: "Oblata of the remission of the
+Condescension Court decree in the estates of Trąbczyn"; units/app53170koningr117/rulings.yml:
+sitting 4 May 1778). `app536046-002` (translation: the order of the 1777 land
+court; units/app536046/about.md).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1778 paragraph;
+`units/app536046/about.md` (add what came of the ordered sitting);
+`units/app53170koningr117/about.md` ("After the sitting"); a timeline entry if
+wanted.
+
+**Confidence.** High on the four Gr.117 entries; the day of the sitting itself
+is given by no document (after 7 March 1778, on or before 15 April 1778). The
+Laetare / Invocavit difference between the decree and the citation is already
+recorded and is not offered as a finding.
+
+**Status.** Candidate.
+
+### From `app53170koningr153` (Konin Gr.153, the boundary decree's execution, 1782)
+
+#### f079 — The condemnation of 11 September 1780 at Grab outlives the boundary: the Crown Tribunal fines on it in October 1782, and the Kalisz land court at Konin raises it again in October 1783
+
+**Finding.** The Crown Tribunal's decree of 17 October 1782, copied into the
+field court's record of 28 November 1782, recites "the condemnation objected
+... obtained on 11 September 1780 at the field inspection held at the estate
+of Grab ... on the part of ... Chełmski ... against ... Prusimski ... for the
+contravention of the Tribunal decree and the production of documents", holds
+Prusimski bound to show his standing, and, since he does not, orders him to pay
+"fourfold fourteen Polish marks — half to the objecting party and half to the
+court — immediately" and admits him to plead. At the Kalisz land court's
+sitting at Konin in October 1783 Chełmski raised the same condemnation ("at
+the estate of the village of Grab, on Monday after the Feast of the Nativity
+of the Blessed Virgin Mary in the year 1780"), and that court again found
+Prusimski did not show his right of standing, fined him again (half of the
+Starost's court bail to the objecting party, two [marks] to the court),
+admitted him, and ordered the sworn examinations on the assault at Smoleniec.
+The 1780 condemnation thus lived on after the boundary was marked and drew a
+second fine nearly a year later.
+
+**Documents.** `app53170koningr153-1` (units/app53170koningr153/corpus.txt
+line 8: "condemnationem die undecima mensis 7bris anno 1780 in condescensionis
+in fundo bonorum Grab ... ex parte ... Chełmski ... super ... Prusimski ... in
+lucro contraventionem decreto tribunalis comportationisque documentorum
+obtentam"; site/_data/translations/app53170koningr153-001.yml: the quotation
+above and "shall pay fourfold fourteen Polish marks ... immediately ... and
+sentences the same Most Honourable Prusimski to have right of standing, and
+orders the parties to proceed to pleading"). `app536047-001`
+(units/app536047/corpus.txt line 3: "ad objectam Condemnationem in fundo
+Bonorum villae Grab Feria 2da post Festum Nativitatis Beatae Virginis Mariae
+anno 1780 ... in lucro contraven~ Decreto Tribunalitio obtentam et publicatam";
+site/_data/translations/app536047-001.yml: "regarding the objected
+condemnation at the estate of the village of Grab, on Monday after the Feast
+of the Nativity of the Blessed Virgin Mary in the year 1780 ... half of the
+Starost's Court bail; but to the Court, two [marks], by half, forthwith ...
+finds the same ... Starost of Niszczewice to have the right of standing, and
+commits the matter to trial"; units/app536047/notes.md: the same condemnation
+at Grab named; changes.yml: "11 September").
+
+**Belongs to.** the `prusimski-boundary` era essay's 1782–83 paragraph; a
+connection `app53170koningr153-1` ↔ `app536047-001`;
+`units/app536047/about.md` (the 1780 judgment by default lacks the day);
+`units/app536047/notes.md`.
+
+**Identifications.** High on every quoted word and the date arithmetic
+(Nativity 8 September 1780 was a Friday, so the Monday after is 11 September
+1780). That the two are one condemnation is already the project's own record
+in app536047's notes and changes, resting on the identical "in lucro contraven~
+Decreto Tribunalitio obtentam et publicatam" and the same Monday-after-Nativity
+formula. Not stated: whether the 1783 fine repeats or replaces the Tribunal's,
+or what the 1780 condemnation was for beyond "contravention of the Tribunal
+decree"; the Grab estate was Katarzyna Prusimska's, and a Grab sitting of 3
+June 1782 was held in the Tracholz suit (Claude's note, not a ruling).
+
+**Status.** Candidate.
+
+#### f080 — The 1775 commission's map by Benedykt Woronowski was still before the courts in 1782, while the Lusnie Olędry entry says it "has not survived"
+
+**Finding.** The Crown Tribunal's decree of 17 October 1782 (copied into
+Gr.153-1) orders the map "drawn up at the act of the 1775 commission" to be
+reposited; on 29 November 1782 Prusimski reposited it with the Tribunal's
+straight line drawn on it, signed by the President Sebastian Sierakowski and
+the Marshal Ksawery Nałęcz Kęszycki, and "Benedykt Woronowski, Canon of
+Łęczyca, by whom the above-mentioned map was drawn" set the line out on the
+ground. That Woronowski is the 1775 commission's geometer, "the Reverend
+Father Benedykt Woronowski, Doctor of Theology and Philosophy and actual
+Professor of Philosophy at the Poznań Academy" (Gr.145), but the editor's
+Lusnie Olędry gazetteer entry says the map drawn for the 1775 border
+commission by that Woronowski "has not survived".
+
+**Documents.** `app53170koningr153-1` (units/app53170koningr153/corpus.txt
+lines 4, 79, 81: "ad repositionem mappae circa actum commissionis in anno
+1775to expeditae ..."; "Benedicto Woronowski Canonico Lanciciensi ... per quem
+suprascripta mappa comparata est";
+site/_data/translations/app53170koningr153-001.yml: "the immediate repositing
+of the map drawn up at the act of the 1775 commission ... signed by ... the
+President ... and ... the Marshal"; "Benedykt Woronowski, Canon of Łęczyca, by
+whom the above-mentioned map was drawn"; units/app53170koningr153/about.md).
+`app53170koningr145-1` (units/app53170koningr145/corpus.txt lines 159–160;
+translation: "the Reverend Father Benedykt Woronowski, Doctor of Theology and
+Philosophy and actual Professor of Philosophy at the Poznań Academy";
+"delineate as precisely as possible the boundary line of both parties ... and
+form a map — and present it to his court").
+`reference/gazetteer/lusnie-oledry.yml` (and `site/_places/lusnie-oledry.md`:
+"No known map names Lusnie Olędry, and a map drawn for the 1775 border
+commission by 'Reverend Benedict Woronowski, ...' has not survived").
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1775 map and the 1782
+line); the Lusnie Olędry and Trąbczyn gazetteer entries / place pages (a note
+beside "has not survived"; the editor's text stays as written); a connection
+`app53170koningr145-1` ↔ `app53170koningr153-1` (no connection names any Gr.153
+uid today); `units/app53170koningr153/notes.md`.
+
+**Identifications.** High on the words. That the 1775 professor Woronowski is
+the 1782 canon of Łęczyca is Claude's identification (same rare name, same
+office of sworn geometer, and the 1782 decree's "by whom the above-mentioned
+map was drawn"; f061); the gazetteer makes the same attribution of the 1775
+map to Woronowski. "Has not survived" may still be true today (no copy is in
+the edition); the point is the map's court use in 1782 and the description of
+it there.
+
+**Status.** Candidate.
+
+#### f081 — The 1775 corner mounds were raised on 3 October 1775: the 1782 decree's date and the bare heading of that day (Konin Gr.116-006)
+
+**Finding.** The 1782 field court's opening recites the corner mounds where
+Trąbczyn, Łukom and Drzewce meet as "established and raised from the ground
+... by commission decree ... issued in 1775 on the 3rd of October" (Gr.153-1);
+the same day is the heading of an entry of the Konin register, "Ex Parte H
+Trąmpczyn Ductus Granitialis Visio", an inspection of the boundary line
+entered for Prusimski whose body was never written (Gr.116-006). The 1775
+decree (Gr.145) is dated only to the commission's September sitting and names
+Wojciech Czarnecki, boundary chamberlain of Kalisz, as the one who raised the
+mounds; the date the mounds were raised is thus supplied only by the later
+record.
+
+**Documents.** `app53170koningr153-1` (units/app53170koningr153/corpus.txt
+line 3: "per decretum commissionis vi sanciti à Statibus Regni emanatum anno
+1775to die tertia mensis 8bris constitutos et de terra erectos";
+site/_data/translations/app53170koningr153-001.yml: "corner mounds established
+and raised from the ground ... by commission decree ... issued in 1775 on the
+3rd of October"). `app53170koningr116-006` (units/app53170koningr116/corpus.txt
+lines 36–37: "Actum in Conin Feria Tertia Ante Festum Sancti Francisci
+Confessoris proxima Videlicet Die Tertio Mensis Octobris Anno Domini 1775." /
+"Ex Parte H Trąmpczyn Ductus Granitialis Visio"; summary). `app53170koningr145-1`
+(units/app53170koningr145/about.md: "Wojciech Czarnecki, the boundary surveyor
+of Kalisz who raised the mounds"; corpus.txt line 452: "kopce sypiący").
+
+**Belongs to.** `units/app53170koningr116/notes.md` (116-006 was earlier
+"checked without a finding: bare heading ... no document joins it"); a
+connection `app53170koningr116-006` ↔ `app53170koningr153-1`; the
+`prusimski-boundary` essay's 1775 paragraph; `units/app53170koningr145/about.md`.
+
+**Confidence.** High on both texts and the date's agreement. That the 3
+October 1775 heading is the entry of the day the corner mounds were raised is
+Claude's inference from the shared day and from its being entered for
+Prusimski's side. The 1782 Latin can also be read as dating the commission
+decree itself to 3 October 1775 (the editor's English so renders it); the 1775
+decree in Gr.145 is dated 13–15 September 1775.
+
+**Status.** Candidate.
+
+#### f082 — The 17 October 1782 Tribunal recital is the edition's only account of Górski's 8 June 1782 decree
+
+**Finding.** The Konin register's oblate of the Inowrocław chamberlain's field
+decree (Gr.118-018, sitting of 8 June 1782) says only that the original is
+among the documents produced; the Crown Tribunal's decree of 17 October 1782,
+copied into Gr.153-1, gives its tenor: the Inowrocław office declared the
+geometer's line to conform with the map but "had premeditated beyond the
+prescription of the Tribunal decree" and "had instructed the geometer to make
+this improvement so that the place where the olęder Jan had been at the time
+of the 1775 commission and the making of that map — burned four years
+previously — should be left on the right side on behalf of the Right Honourable
+Chełmski; but the Right Honourable Chełmski had refused this improvement of
+the line." The same recital dates Prusimski's judicial inspection of the burnt
+holding to 23 February 1782, recorded at Konin on 10 June 1782 (f070).
+
+**Documents.** `app53170koningr153-1` (units/app53170koningr153/corpus.txt
+lines 33–35; site/_data/translations/app53170koningr153-001.yml: the quotation
+above). `app53170koningr118-018` (units/app53170koningr118/corpus.txt lines
+90–91: "Oblata Decreti Condescensionalis Campestris Granicialis ... per Officium
+Camerariale Graniciale Junivladislav~ expeditt~"; summary: the entry does not
+copy the decree; rulings.yml: sitting 8 June 1782; notes.md: the decree is
+Górski's office's of the attempt of May and June 1782).
+
+**Belongs to.** `units/app53170koningr118/notes.md` (the tenor of 118-018; its
+note that there is no cross-holding connection to Gr.153); a connection
+`app53170koningr118-018` ↔ `app53170koningr118-019` ↔ `app53170koningr153-1`;
+`units/app53170koningr153/about.md` (which tells the May–June attempt and the
+burnt holding without the register's entries).
+
+**Identifications.** High on the words. That Gr.118-018 is the Inowrocław act
+described is Claude's identification (its oblate names the Inowrocław office,
+same sitting 8 June 1782, Prusimski's part; the notes already make the decree
+Górski's office's of June 1782). The burnt-holding inspection is f070.
+
+**Status.** Candidate.
+
+#### f083 (weaker) — The steward who entered the 1782 boundary decree at Konin and stood at both field acts is the man Chełmski's March 1783 citation charged
+
+**Finding.** Leon Maszewski, "in the name of the party whose interest it
+concerns", presented the field court's decree at the Konin office on 7 December
+1782, and was among those present at the court's opening on 28 November 1782
+and at the delivery of Martin Hunt at Hunt's house; on 7 December 1782 the
+register also has him protesting, "in his lord's name", against the felling in
+the Trąbczyn pine wood (Gr.118-028), and Chełmski's citation of 10 March 1783
+names "Prusimski's steward Leon Maszewski" as the invader of the pine wood the
+line left to Łukom (Gr.119-001; f020 already quotes it). The same steward is
+"commissioner of the Trąbczyn estates" in 1784 (Gr.119-008).
+
+**Documents.** `app53170koningr153-1` (site/_data/translations/app53170koningr153-001.yml:
+Leon Maszewski present at the opening; "The Honourable Leon Maszewski,
+appearing in person at the office and present records of the Konin Municipal
+Court in the name of the party whose interest it concerns, presented ... the
+condescensorial boundary decree"; corpus.txt lines 107–109).
+`app53170koningr153-2` (translation: "Present: the Honourable Michał
+Brzeżański, Leon Maszewski, and others"). `app53170koningr118-028`,
+`app53170koningr119-001`, `app53170koningr119-008` (summaries).
+
+**Belongs to.** `units/app53170koningr119/notes.md` and
+`units/app53170koningr153/notes.md` (both list Maszewski as not indexed); no
+`reference/people.yml` entry exists for Maszewski; not the era essay.
+
+**Confidence.** High on the same name and office (steward, then commissioner,
+of Trąbczyn); no document states that the Maszewski of the 1782 acts is the
+one cited in 1783 beyond that name and office — Claude's identification. Weaker
+because f020 already names him in the citation.
+
+**Status.** Candidate.
+
+### From `app53170koningr150` (Konin Gr.150, Zielonacki's citation, 1781)
+
+#### f084 — The sitting on the ground at Grab ran from 11 September 1780 into 1783, and Gr.150 fixes its Pentecost 1781 term
+
+**Finding.** Gr.150 fixes the next term of the Tribunal-ordered condescension
+at the estate of Grab — the sitting on the ground at which the claims left by
+Katarzyna Prusimska, born Rozdrażewska, were prosecuted — for the Monday
+after Pentecost 1781 (4 June 1781), yet the sitting the 1784 decree recites was
+held on 3 June 1782, more than a year later; before both, a sitting at Grab on
+11 September 1780 had given Chełmski a condemnation against Prusimski for
+contravention of a Tribunal decree, and that condemnation was still objected to
+in the Crown Tribunal's decree of 17 October 1782 and still at issue before the
+Kalisz land court at Konin in October 1783. Gr.150 is the only dated witness of
+the 1781 term of the Grab condescension.
+
+**Documents.** `app53170koningr150-1` (units/app53170koningr150/corpus.txt
+lines 9–12: "in Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa
+Solennia Sacri Pentecosten agitandæ ... Ad Instantiam M[agnifi]ci Stephani
+Zielonacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]";
+site/_data/translations/app53170koningr150-001.yml: "at the term of the field
+inspection to be held on the Monday after the solemn feast of holy Pentecost,
+at the instance of the Right Honourable Stefan Zielonacki, Judge of the Kalisz
+Land Court, the Plaintiff"; notes.md: the day is 4 June 1781). `app53170koningr118-014`
+(units/app53170koningr118/corpus.txt line 70: "Die Tertia Junii in Anno
+praesen[ti] 1782 vi ultimariae Limitationis ventura";
+site/_data/translations/app53170koningr118-014.yml: "on the 3rd day of June in
+the present year 1782, by virtue of the last Limitation"; given at Piotrków 26
+November 1781). `app53170koningr118-009` (the report of 7 December 1781 on
+Zielonacki's and Chełmski's part for the Grab term).
+`app53170koningr153-1` (units/app53170koningr153/corpus.txt line 8; translation:
+"the condemnation objected from that side, obtained on 11 September 1780 at the
+field inspection held at the estate of Grab pursuant to the Tribunal decree").
+`app536047-001` (translation: "the objected condemnation at the estate of the
+village of Grab, on Monday after the Feast of the Nativity of the Blessed Virgin
+Mary in the year 1780 ... for contravention of the Tribunal's Decree").
+`app5320pozgr1181-1` (units/app5320pozgr1181/corpus.txt line 80: "in Termino
+Condessen[dem?] in Fundo Bonorum Grab ... die scilicet 3tia mensis Junii anno
+1782 potestate Tribunalia agitatae cum Magnificis Ludovico Bogdanski ... et
+Theresia de Rozdrazewskie"; translation: the sitting on the ground at Grab of
+3 June 1782).
+
+**Belongs to.** the `prusimski-boundary` era essay's Succession section
+(which stops at the 1784 decree and names no Grab sitting or Zielonacki);
+`reference/connections.yml` `zielonacki-grab-1781` extended with Gr.118-9,
+Gr.153-1 and Gr.47; `units/app53170koningr150/about.md` and
+`units/app53170koningr118/about.md`.
+
+**Identifications.** High on the quoted words and the dates (Nativity of the
+Blessed Virgin 8 September 1780 was a Friday, Monday after = 11 September 1780;
+Pentecost 3 June 1781 was a Sunday, Monday after = 4 June 1781; 3 June 1782 a
+Monday). That the Pentecost 1781 term fixed by Gr.150 was not kept is Claude's
+inference: no document says it was adjourned, and the later citation to 3 June
+1782 rests on "vi ultimariae Limitationis". That Gr.47's "in the year 1780"
+condemnation is the 11 September 1780 one of Gr.153-1 is Claude's identification
+from the same parties, court, cause and year. Against f059: the 1784 decree
+recites the Grab sitting of 3 June 1782 as held ("agitatae"), though on
+Katarzyna's 40,000 złoty and the Bogdańskis, not on Zielonacki's 21,000; f059
+is corrected there.
+
+**Status.** Candidate.
+
+#### f085 — The 21,000 złoty loan paid the Zakrzewska claim, and the same Zakrzewskis were claiming the Prusimski estate
+
+**Finding.** Gr.150 is the only document that says how the claim of Antoni
+Prusimski's aunt "Zakrzewska, born Prusimska, wife of the Judge of the Land
+Court of Brześć in Kujawy" was discharged: Katarzyna Prusimska "borrowed from
+himself, the Plaintiff" 21,000 złoty "to discharge the burden due to the late
+... Zakrzewska ... your aunt, and paid to your said aunt by means of a decree
+of the Tribunal"; yet in 1781–1784 Zakrzewska's husband Kazimierz Zakrzewski,
+land judge of Brześć Kujawski, and their sons were among the heirs claiming a
+share of Antoni Prusimski's uncles' estate. The same Zakrzewski family thus
+stood on both sides of the Prusimski inheritance: paid by Katarzyna with a loan
+from Zielonacki, and suing for a share of it a few years later.
+
+**Documents.** `app53170koningr150-1` (units/app53170koningr150/corpus.txt
+lines 16–21: "Summamq[ue] 21000 f[lorenorum] p[olonicalium] in deportationem
+Oneris ol[im] M[agnifi]cæ de Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris
+Bresten[sis] Cujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam
+Catharinam de Rozrazewskie ultimo voto Prusimska Patruam tuam Contractæ et
+eid[em] Amittæ tuæ mediante Decr[et]o Trib[una]litio exolutæ una cum
+p[ro]visio[ni]b[us] retentis sibi Actori solvas";
+site/_data/translations/app53170koningr150-001.yml: "the sum of 21,000 Polish
+złoty, contracted from himself, the Plaintiff, by the late Right Honourable
+Katarzyna, born Rozdrażewska, by her last marriage Prusimska, your uncle's wife,
+to discharge the burden due to the late Right Honourable Zakrzewska, born
+Prusimska, wife of the Judge of the Land Court of Brześć in Kujawy, your aunt,
+and paid to your said aunt by means of a decree of the Tribunal";
+units/app53170koningr150/about.md; notes.md: Zakrzewska very probably Marianna,
+Paweł's sister, second married to Kazimierz Zakrzewski — Claude's
+identification). `app53170koningr118-004` (Oct 1781 citation by Antoni Prusimski
+before the Crown Tribunal "against Kazimierz Zakrzewski and his sons Nepomucen,
+Ignacy and Ludwik, who claimed a share of the estate of Prusimski's uncles").
+`app53170koningr118-024` (units/app53170koningr118/corpus.txt line 128: "Magnifici
+Casimiri Zakrzewski Judicis Terrestris Bresten[sis] Cujaviae Consorte"; summary).
+`app5320pozgr1181-1` (the heirs "Zakrzewskie Tomickie Taczanowskie Kołaczkowskie
+ac Tworowicz"; the decree records no Zielonacki sum). `reference/genealogy.yml`
+(the 1781 claim, sourced to app53170koningr150-1).
+
+**Belongs to.** the `prusimski-boundary` era essay's Succession section; a
+note in `reference/connections.yml` `zielonacki-grab-1781`;
+`units/app53170koningr118/notes.md`; possibly a `reference/people.yml` note
+(no entry for the Zakrzewskis today).
+
+**Identifications.** High on the quoted words. That the unnamed "Zakrzewska,
+born Prusimska" is Marianna, Paweł's sister and second wife of Kazimierz
+Zakrzewski, is Claude's identification already in notes and
+`docs/NEEDS_CONFIRMATION.md`. That the Tribunal decree paying her was before
+Katarzyna's death (before January 1768) is inferred from the "olim" (the late)
+on both women; no document dates the loan.
+
+**Status.** Candidate.
+
+#### f086 (weaker) — "ultimo voto Prusimska": the Poniński marriage and the gap in Katarzyna's biography
+
+**Finding.** Both 1781 citations to the Grab sitting call Katarzyna "ultimo voto
+Prusimska" ("Prusimska by her last marriage" in the edition's English), which
+agrees with the 1784 decree that she was the widow of Aleksander Poniński,
+hunter of Wschowa, before her marriage to Paweł Prusimski; yet the edition's
+biography of Katarzyna (`reference/genealogy.yml`) names only her marriage to
+Paweł, while the estate tree's own note (`site/genealogy/trabczyn/estate.ged`,
+from the 1784 decree) and Żychliński (1885) record the Poniński marriage.
+
+**Documents.** `app53170koningr150-1` (units/app53170koningr150/corpus.txt
+lines 18–20: "Catharinam de Rozrazewskie ultimo voto Prusimska"; translation:
+"by her last marriage Prusimska"). `app53170koningr118-014` (corpus.txt line
+70: "olim Magnificae Catharinae itidem de Rozdrazewskiae ultimo voto Prusimska
+Bonorum Grab Haeredissae"). `app5320pozgr1181-1`
+(units/app5320pozgr1181/intake/translation/doc1.yml: "the late Magnificent
+Katarzyna de Rozdrażewska ... and of the late Magnificent Aleksander Poniński,
+... the spouse; the relict widow of the late Magnificent Paweł Prusimski").
+`literature/zychlinski1885/english.md` (widow of Aleksander Poniński of Ponin,
+master of the hunt of Wschowa). `site/genealogy/trabczyn/estate.ged`: "widow
+of Aleksander Poniński, łowczy of Wschowa (the decree of 1784)";
+`reference/genealogy.yml` and `reference/people.yml` (no Poniński).
+
+**Belongs to.** `reference/genealogy.yml` (Katarzyna's biography, hence her
+person page `/people/prusimska-katarzyna/`); optionally a note in
+`docs/NEEDS_CONFIRMATION.md`.
+
+**Confidence.** High on the words; "ultimo voto" = "by her last marriage" is
+the edition's own English. Gr.118-14 has the same phrase, so the corroboration
+is not Gr.150 alone.
+
+**Status.** Candidate.
+
+### From `app53170koningr119` (Konin Gr.119, the register of 1783–1784)
+
+#### f087 — Chełmski's citation of 10 March 1783 asks the Kalisz court to annul Prusimski's "manifesto and site inspection" as illegally procured
+
+**Finding.** In the same citation in which he accuses Leon Maszewski of the
+pine-wood invasion, Chełmski asks the court to hold for nothing, "notwithstanding
+your manifesto and site inspection illegally procured by you", Prusimski's own
+evidence, and that "the production of the men be ordered and an inquiry be
+conducted". If that "manifesto" and "site inspection" are the two entries
+Prusimski's side made at Konin on 7 December 1782 — the messenger's "vision" of
+221 felled building pines and Maszewski's protest — then the very report the
+era essay cites for the 221 pines was attacked as illegally obtained in
+Chełmski's first Kalisz suit.
+
+**Documents.** `app53170koningr119-001` (units/app53170koningr119/corpus.txt
+line 6: "non obstanteque Vestri Manifestatione ac Visione per Vos illegaliter
+procuratis Imo his Cassatis et pro nihilo reputatis in Actoratu Vestri
+Incompetentem Vobis Actionem decerni ... Statuitionem hominum demandari
+Scrutinium educendum"; site/_data/translations/app53170koningr119-001.yml:
+"notwithstanding your manifesto and site inspection illegally procured by you —
+these being on the contrary annulled and held for nothing — ... the stationing
+of men by you, pretended as null, to be removed ... the production of the men
+to be ordered and an inquiry to be conducted"). `app53170koningr118-027`
+(units/app53170koningr118/corpus.txt lines 144–146: "Pro parte JM Prusimski
+Visionis Borram Excissa~ Relatio"; summary: the 221 felled building pines).
+`app53170koningr118-028` (corpus.txt lines 149–155: "Generosus Maszewski Nomine
+JM Prusimski contra M Chełmski Manifestatur"; summary).
+`site/eras/prusimski-boundary.md` (the 221-pine sentence).
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1782 paragraph's
+221-pine sentence, or the 1783 sentence); a `reference/connections.yml` link
+`app53170koningr119-1` ↔ `app53170koningr118-27`/`-28`; notes in
+`units/app53170koningr118/notes.md` and `units/app53170koningr119/notes.md`.
+
+**Identifications.** High on the quoted words. That the "manifestation" is
+Gr.118-28 and the "vision" Gr.118-27 is Claude's identification: Gr.118-19
+("Oblata Visionis Loci" of June 1782) is a second "vision" the clause could
+name. Both are Prusimski's own entries, as the phrasing ("per Vos ...
+procuratis") requires.
+
+**Status.** Candidate.
+
+#### f088 — The register search of 18 March 1783 dates Konin Gr.118-26 to Friday 29 November 1782, says it was issued without a return date, and leaves one of Prusimski's two citations undeclared
+
+**Finding.** Chełmski's messenger asked the Konin office whether the reports of
+two citations Prusimski had obtained against him for the Kalisz court and sent
+to Łukomia had been declared; the office looked through the protocol from 26
+November 1782 and found only one — "under the act of Friday 29 November 1782",
+by the messenger Mateusz Matuszkiewicz, "exported to the estates of Łukomia,
+and delivered bare without a return date". That entry is Konin Gr.118-26
+(Prusimski's citation of Chełmski for the penalties of acts of violence with
+the arrest of men), which the Gr.118 rulings leave dated to the year 1782 only;
+the search fixes its day and shows that a second citation Prusimski obtained
+in the same days was never declared at Konin. In Gr.119 the same messenger is
+"of the village of Podbiele", where Gr.117 and Gr.118 call him "de villa
+Szetlewko" / "of Szetlewek".
+
+**Documents.** `app53170koningr119-003` (units/app53170koningr119/corpus.txt
+line 17: "Reviso Protocollo Relationum ab Actu Feriae Tertiae post Festum
+Sanctae Catharinae ... Vigesima Sexta Mensis Novembris ... usque ad Actum Diei
+hodiernae ... nisi Unam Relationem Sub Actu Feriae Sextae post Festum Sanctae
+Catharinae ... Vigessima Nona Mensis et Anni Eisdem per Providum Mathieum
+Matuszkiewicz de Villa Podbiele ... ad Bonaque Łukomia exportatt~, et nude sine
+Termino per Officium praesens extraditt~";
+site/_data/translations/app53170koningr119-003.yml: "from the act of Tuesday
+after the Feast of Saint Catherine ... 26 November 1782, up to the act of the
+present day, found within it only one relatio: under the act of Friday after
+the Feast of Saint Catherine ... 29 November of the same month and year, by the
+Honest Mateusz Matuszkiewicz of the village of Podbiele ... exported to the
+estates of Łukomia, and delivered bare without a return date").
+`app53170koningr118-026` (corpus.txt line 141: "Mathias Matuszkiewicz de Villa
+Szetlewko ... pro paenis r[atio]ne attentatarum Violentiarum cum aresto
+hominum ..."; summary; units/app53170koningr118/rulings.yml: doc 26 dated to
+the year 1782 only). `app53170koningr117-002` ("Mathaus Matuszkiewicz de villa
+Szetlewek").
+
+**Belongs to.** `units/app53170koningr118/rulings.yml` (the date note for doc
+26, now anchored by Gr.119-3) and a note in `units/app53170koningr119/notes.md`;
+a `reference/connections.yml` link `app53170koningr119-3` ↔
+`app53170koningr118-26`; the essay only if the two sides' register searches are
+wanted.
+
+**Identifications.** High on the quoted words. That Gr.118-26 is the single
+relatio of 29 November 1782 is Claude's identification: same messenger's name
+and office, same court, within the searched interval, same description, and doc
+26 stands at the foot of leaf 671 verso before the 2 December heading. The
+village difference ("Podbiele" against "Szetlewek") is in the texts; whether a
+slip of the clerk or a second residence is not settled.
+
+**Status.** Candidate.
+
+#### f089 — The fourteen Polish marks of the Crown Tribunal's decree (17 October 1782) reappear in the Kalisz court in May 1783, and two readings disagree on who paid them
+
+**Finding.** The Crown Tribunal's decree of 17 October 1782 ordered Chełmski to
+pay Prusimski, by 20 January 1783, "the discharged penalty of fourteen Polish
+marks" (as well as Prusimski to pay "fourfold fourteen Polish marks" for the
+Grab condemnation, half to Chełmski and half to the court, "from the register
+of penalties"); on 15 May 1783 Prusimski cites Chełmski before the Kalisz
+municipal court to lift from him "the penalty of fourteen Polish marks, paid
+for the plaintiff to the exchequer of the Instigator of the Court of the Crown
+Tribunal of Piotrków", and to quash "the process obtained against the plaintiff
+on that account from the Register of Penalties". The same fourteen marks and the
+same register appear on both sides four months after the Tribunal's term, and
+the witnesses disagree on the payment: the edition's English reads "paid for
+the plaintiff", the editor's chronological register reads "paid by Chełmski to
+the Tribunal Instigator's exchequer" and links it to the decree's fourfold
+fourteen marks, and the claims ledger records "who paid it is unclear".
+
+**Documents.** `app53170koningr153-1`
+(site/_data/translations/app53170koningr153-001.yml: "shall pay ... the sum of
+six thousand one hundred and sixty-nine Polish florins and fourteen grosze; and
+also the discharged penalty of fourteen Polish marks ... on and for the 20th of
+January of the coming year 1783"; "shall pay fourfold fourteen Polish marks —
+half to the objecting party and half to the court — immediately, under the
+customary penalty to be extended from the register of penalties").
+`app53170koningr119-005` (units/app53170koningr119/corpus.txt line 27:
+"Quatenus Tu Penam Quatuordecem Marcarum Polonicalium per Te Citt~ pro se Actt~
+ad Aerarium Instigatorii Judicii Tribunalis Regni Petricovien[sis] exolutt~ a se
+Actt~ Leves processumque super se Actt~ Eo nomine ex Regestro Penalium
+obtentum Cassari et se Actt~ liberum [prae/pro]nuntiari";
+site/_data/translations/app53170koningr119-005.yml: "that you lift from the
+plaintiff the penalty of fourteen Polish marks, paid for the plaintiff to the
+exchequer of the Instigator of the Court of the Crown Tribunal of Piotrków, and
+that the process obtained against the plaintiff on that account from the
+Register of Penalties be quashed"). `reference/sources/poznan_chronological_document_register.md`
+("the fourteen-Polish-mark penalty paid by Chełmski to the Tribunal Instigator's
+exchequer"); `reference/discrepancies/claims/s3-07.jsonl` (app53170koningr119-5,
+"who paid it is unclear").
+
+**Belongs to.** a `reference/connections.yml` link `app53170koningr153-1` ↔
+`app53170koningr119-5`; the `prusimski-boundary` essay's 1782–83 paragraph;
+notes in `units/app53170koningr119/notes.md` and
+`units/app53170koningr153/notes.md`; `docs/NEEDS_CONFIRMATION.md` or
+`reference/discrepancies.yml` only if the editor wants the payer flagged.
+
+**Identifications.** High on each quoted text and its translation. That the
+May 1783 fourteen marks are one of the decree's two fourteen-mark penalties
+(and which one) is Claude's identification: the citation says the penalty was
+paid to the exchequer of the Instigator of the Crown Tribunal and entered in
+the Register of Penalties, and the decree's rubric and its award to Prusimski
+both say "fourteen Polish marks" and "from the register of penalties"; the
+decree's penalty to Prusimski is "the discharged" (luitam) one and the other is
+"fourfold". The correct payer is not settled here; the edition's English and
+the register's summary differ.
+
+**Status.** Candidate.
+
+#### f090 — Prusimski's protest names Gregory and Thomas as the men he can produce, the Konin land court's decree that cites it names Józef the coachman and Walenty the under-coachman
+
+**Finding.** In his signed protest of October 1783 Prusimski declares that he
+can produce only two of the men named by Chełmski's citation, "Gregory and
+Thomas", the others not having been reached by the arrest; the Konin land
+court's decree of 20 October 1783, which recites that same protest, finds "only
+Józef the coachman and Walenty the under-coachman are accused" and puts
+Prusimski to the oath that "the arrest on the part of Chełmski did not reach"
+those two. The two documents name two different pairs, and the March 1783 Kalisz
+citation names a "Grzegorz" coachman and a Thomas Fryzyer among the men arrested
+but no Walenty at all.
+
+**Documents.** `app53170koningr119-007` (units/app53170koningr119/corpus.txt
+line 35: "tantum modo Duos Homines Terminis Magnifici Chełmski Complexos
+videlicet Gregorium et Thomam statuere valet Alios vero arestum non praevenit";
+site/_data/translations/app53170koningr119-007.yml: "he is only able to station
+two men seized at the Right Honourable Chełmski's court sessions, namely
+Gregorius and Thomas; while the others the arrest did not reach").
+`app536047-001` (units/app536047/corpus.txt line 10: "quoniam tantummodo
+laboriosi Josephus Auriga et Valentinus Subauriga de actu violento per
+Inquisitiones incusantur ..."; site/_data/translations/app536047-001.yml:
+"since only the Laboriosi Józef the Coachman and Walenty the Under-coachman are
+accused, by the Inquisitions, of the violent act ... that the arrest on the
+part of the Right Honourable Chełmski did not reach ... Józef the Coachman and
+Walenty the Under-coachman"; units/app536047/about.md: "only the coachman Józef
+and the under-coachman Walenty are accused"). `app53170koningr119-001`
+(corpus.txt line 4: "cum Laboriosis Thoma Fryzyer ... Stanislao Josepho et
+Gregorio Aurigis Joanni Mathiae Ministerialibus qui praesente Cittone~ apud Vos
+Arestantur"). `units/app53170koningr119/notes.md` (the link already noted).
+
+**Belongs to.** `units/app536047/about.md` and notes (the names the decree gives
+against the names the protest gives); a `reference/connections.yml` link
+`app53170koningr119-7` ↔ `app536047-1`; the `prusimski-boundary` essay only if
+the Smoleniec cause is told there.
+
+**Confidence.** High on the words of all three documents. Already partly on
+record in units/app53170koningr119/notes.md; newly placed against
+app536047-1, whose page names neither Gregory nor Thomas. That the citation
+behind the October 1783 protest is the same as the 10 March 1783 Kalisz
+citation is not stated by any document (the protest's citation is to the Konin
+land court, the March one to the Kalisz municipal court) and is therefore not
+claimed.
+
+**Status.** Candidate.
+
+#### f091 (weaker) — Prusimski's right to be heard, barred by the 1780 condemnation at Grab, is raised against him in the Kalisz citation of March 1783 as in the Tribunal's and land court's decrees
+
+**Finding.** Chełmski's citation of 10 March 1783 asks the Kalisz court that
+"in your action in the plaintiff's role" it be adjudged "incompetent against
+you" — the same exception the Crown Tribunal dealt with on 17 October 1782
+(Prusimski "bound to demonstrate his right of standing ... since he does not
+demonstrate it but rather submits himself to the moderation of the court" and
+then admitted, paying fourfold fourteen marks) and the Konin land court again
+on 20 October 1783 (Chełmski "held the judgment of 1780 against Prusimski.
+Prusimski could not show his right to be heard and left it to the court, which
+fined him ... and then let him answer"). The standing objection from the 1780
+Grab condemnation is thus a continuous thread across three courts and two
+years.
+
+**Documents.** `app53170koningr119-001`
+(site/_data/translations/app53170koningr119-001.yml: "for your action in the
+plaintiff's role to be adjudged incompetent against you"; corpus.txt line 6).
+`app53170koningr153-1` (translation: the standing sentence and the fourfold
+penalty; the Grab condemnation). `app536047-001` (units/app536047/about.md:
+"At the land court's sitting at Konin in October 1783 Chełmski held the
+judgment of 1780 against Prusimski. Prusimski could not show his right to be
+heard and left it to the court, which fined him ... and then let him answer").
+
+**Belongs to.** the `prusimski-boundary` essay (its 1782 paragraph or a short
+note on the standing exception); `units/app536047/about.md`; notes in
+`units/app53170koningr119/notes.md`.
+
+**Confidence.** The words are high. That r119-1's "action in the plaintiff's
+role ... incompetent" is the same locus standi exception raised by the Grab
+condemnation is Claude's inference: the citation does not name the condemnation,
+and the phrase could be a general plea of incompetence.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -2432,7 +4216,8 @@ Gr.117, Gr.118, Gr.145, Gr.153, Kalisz Gr.414/424/425, app536046 and the era
 essay. Findings f044–f049.
 
 Checked without a finding: 116-006 (bare heading of a boundary inspection,
-3 October 1775: no document joins it to Czarnecki's mounds or Gr.117-005);
+3 October 1775: now joined by f081 to the 3 October 1775 date of the corner
+mounds, from Gr.153-1);
 116-007 (used for f046; otherwise the counter-protest on the holding's page);
 116-008 (already f036/f042; "Vi Constitutionis Novellae" noted, no new
 identification); 116-009's "Fr. Zielonacki" (f029's caution); 116-011 (the
@@ -2448,3 +4233,144 @@ Not read: the archive scans and page images; the German about pages and era
 essay; other holdings beyond the cited passages, summaries and greps; the
 reference files by grep and selected entries; the gazetteer and place pages by
 grep; the literature, newspapers, maps and photographs not read.
+
+### prusimski-boundary — the ten holdings swept in the batch of 2026-12-31
+
+#### `app53170koningr117` (swept 2026-12-31)
+
+Konin Gr.117: thirteen documents on eighteen pages (1778–1779). Read whole
+(notes, unit.yml, rulings.yml, about.md, corpus, all translations and
+summaries), cross-read against Gr.118, Gr.145, Gr.153, app536046 and the
+connections. Findings f075–f078 (A2–A5); candidate A1 (the four Nowa Wieś
+labourers, Livoy/Siwy) is f071 from the Gr.118 sweep, where it was entered
+once for both holdings. Checked without a finding: the 1766 remission's date
+and the tribunal decrees; Chełmski's claim of the 1766/1768 decrees; the Konin
+chancery in private houses; the opposite accounts of 23 January 1779; the
+"thirty years" formula; readings and changes. Not read: scans; German era
+essay/about pages beyond grep; other holdings beyond cited passages and greps;
+reference files by grep; literature, newspapers, maps, photographs not read.
+
+#### `app53170koningr118` (swept 2026-12-31)
+
+Konin Gr.118: twenty-nine documents on the register of 1780–1782. Read whole
+(notes, unit.yml, rulings.yml, about.md, corpus, all translations and
+summaries), cross-read against Gr.153, app5320pozgr1181, Gr.117, Gr.145 and the
+era essay. Findings f070–f074. Checked without a finding: 118-001's possible
+1780 condemnation link (inference only); 118-002 in the Grab connection; 118-004,
+-012, -013, -016 consistent with the 1782/1784 records; 118-006 f040; 118-008/
+-010 f009; 118-017 the 1782 decree and Górski; 118-020 Martin Hunt; 118-022/023
+recited in 153-1; 118-026 (not joined to the 1783 Kalisz decree); 118-027/028
+already on the era essay; 118-029/030 f020; name forms; chancery houses. Not
+read: scans; German era essay/about pages; Gr.117/153 whole; app5320pozgr1181
+whole; reference files beyond greps; literature, maps, photographs, newspapers
+not read.
+
+#### `app53170koningr119` (swept 2026-12-31)
+
+Konin Gr.119: eight documents (1783–1784). Read whole (notes, unit.yml,
+rulings.yml, about.md, corpus, all translations and summaries), cross-read
+against Gr.118, Gr.117, Gr.153, Gr.120, app536047 and the era essay. Findings
+f087–f091; the ledger's mid-sweep entries f050, f065–f068 had already used this
+holding and are not repeated. Checked without a finding: Bekierski f050; forest
+keepers f066; Łomowo timber f067; "principal estate" f069; pine wood f065; 1784
+citation f068; Raczyński not named elsewhere; arrested men's names; name
+variants; service places; "gaza"; Maszewski's titles; the second citation
+unnamed; Łomów place page hits. Not read: scans; German era essay/about pages
+beyond grep; other holdings beyond cited passages and greps; reference files
+beyond grep; maps, photographs, newspapers; literature beyond term greps.
+
+#### `app53170koningr120` (swept 2026-12-31)
+
+Konin Gr.120: two documents (1785–1786). Read whole; cross-read Gr.117, Gr.118,
+Gr.119, app536046, app5321pyzdrygr75, Gr.414, Gr.142, Gr.145, Chodyła and
+NEEDS_CONFIRMATION. Findings f058–f060. Checked without a finding: pine/oak in
+the 1744 contract (already NEEDS_CONFIRMATION; the 1777 "Borrae" and 1786
+"quercineae" witnesses noted); "Trachultz" = Tracholz ruling; Kinos/Sarzyński/
+Obory/Pleszew (shared names only); 1789 register no Kinos hit; doc 1 heading's
+raised sign. The Kinos candidate (4) is f052 from the Gr.142 sweep. Not read:
+scans; German era essay/about_de beyond grep; Gr.117–119 beyond summaries and
+greps; reference files beyond greps; literature beyond Chodyła's sentence;
+newspapers, maps, photographs.
+
+#### `app53170koningr121` (swept 2026-12-31)
+
+Konin Gr.121: one entry on two pages, 9 June 1788. Read whole; cross-read
+Gr.119, Gr.118-27/-28, Gr.145, Gr.153, the era essay, timeline and gazetteer.
+Findings f065–f069. Checked without a finding: cart's wheel detail and eight
+readings; Ludwik Żurawski and Marcin Gryndel named elsewhere only as surname or
+not at all; the same-day Quietatio contrast with Gr.117-011; 1782 "one Oléder"
+f020; tower/tavern f037; stawisko f033–f035; the 1783 Łomowo inroad; date and
+place; connections and timeline naming; gazetteer Łomów. Not read: scans;
+Skanoteka photographs; German about pages/era essay beyond grep;
+reference files beyond grep; other holdings beyond summaries and cited
+passages; literature, newspapers, maps, photographs beyond greps.
+
+#### `app53170koningr136` (swept 2026-12-31)
+
+Konin Gr.136: one document, the inspection of Trąbczyn of 9 July 1754 (entered
+12 July). Read whole; cross-read Gr.114–117, app536045, app5320pozgr1181,
+Gr.145, adwl85, Kuryer Polski 1754, Chodyła and the gazetteer. Findings
+f054–f057. Checked without a finding: Paweł's office and the funeral date;
+Szeptycki/Szepczyński 1754–1782; the 15 Olęders and the empty sixteenth huba;
+"Hatew"/print "Huta"; Mr Modlibowski beside the 1589 Modlibowski (surname only);
+the 1791 parish villages absent in 1754; the 1789/1797 counts; Łazy; the 1754
+place names already on place pages. Not read: scans; German era essay/about
+pages; other holdings beyond cited parts and greps; Chodyła beyond notes and
+cited lines; reference files beyond grep; newspapers other than the Kuryer;
+maps, photographs.
+
+#### `app53170koningr142` (swept 2026-12-31)
+
+Konin Gr.142: two copies of the Lusnia delivery of 4 November 1771. Read whole;
+cross-read Kalisz Gr.414, Gr.115-006/-007/-010, Gr.119-002, Gr.120-001,
+Gr.145, the connections and the source map. Findings f050–f053. Checked without
+a finding: the three-copy relation, 1770/1771 year, 1766 "pridie"/"postridie"
+(f021); the 1761 condemnation without a party (f019); the 1775 fine (f022);
+the sums (f018); stawisko/tavern (f033–f035, f037); Bogusław Celmer/Zelmer and
+the slips; Józef Jaroszewski; Grabski, Wolski, Kraśniewski, Borkowski; Serlatkowski;
+Chodyła's 1 December 1771; the 1768 decree and search chain. Not read: scans;
+German era essay/about pages beyond notes; other holdings beyond cited parts
+and greps; reference files beyond greps; literature, newspapers, maps,
+photographs.
+
+#### `app53170koningr145` (swept 2026-12-31)
+
+Konin Gr.145: the boundary decree of 1775, 122 pages. Read notes, unit.yml,
+rulings.yml, about.md and the whole corpus, the translation in the cited
+passages; cross-read Gr.153, Gr.118, app5320pozgr1181, Gr.116, Gr.117, Gr.120,
+Gr.121, adwl85, app539680782 and the era essay. Findings f061–f064; the many
+points already f009–f049 are not repeated. Checked without a finding: the 1746
+rights; the 1698 sale and 90,000 złoty penalty; Czarnecki (a naming matter);
+the 1592/1589/1728/1761/1771/1766 materials; the 1443 compromise; the named
+witnesses; Grzegorzewski, Drewnowski and the dead parties; shared place names.
+Not read: scans; German about pages/era essay; the translation file whole
+(cited passages only); reference files and timeline by grep; other holdings
+beyond cited parts; literature beyond Chodyła's lines; maps, photographs,
+newspapers.
+
+#### `app53170koningr150` (swept 2026-12-31)
+
+Konin Gr.150: one document, Zielonacki's citation of 9 April 1781. Read whole;
+cross-read Gr.118, Gr.153, Gr.120, app536047, app5320pozgr1181, the era essay
+and connections. Findings f084–f086 (f029's Zielonacki identification not
+repeated). Checked without a finding: the copy Gr.118-2 names very probably
+Gr.150 (already the connection/NEEDS_CONFIRMATION); the hearing day; "amitta/
+patrua"; the 1740 Zielonacki creditor; Katarzyna's jewels; the 40,000 złoty
+and Grab sitting; readings and formulae. Not read: scans; German about
+pages/era essay beyond greps; other holdings beyond cited passages and greps;
+reference files beyond cited entries; literature beyond greps; maps,
+photographs, newspapers.
+
+#### `app53170koningr153` (swept 2026-12-31)
+
+Konin Gr.153: two documents (the decree and the delivery, 1782). Read whole;
+cross-read Gr.118, Gr.119, Gr.116, Gr.117, Gr.120, Gr.145, app536047 and the
+era essay. Findings f079–f083; f012, f018, f020, f032, f035 already drew on
+this holding and are not repeated. Checked without a finding: the burnt olęder
+Jan against Martin Hunt (kept apart); Orłowski/Orławski name forms; Górski's
+tower sentence (no later record); Sierakowski/Kęszycki continuity; the 7
+December entry and the 221 pines; the September citations; the 6 March 1782
+recovery and related items; the date arithmetic; the "Trąbczyn Minus" name.
+Not read: scans; German about pages/era essay beyond greps; other holdings
+beyond cited parts and greps; reference files by grep; literature beyond term
+greps; newspapers, maps, photographs.
