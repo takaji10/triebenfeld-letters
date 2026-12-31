@@ -31,8 +31,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `app53150kaliszgr414` | 2026-12-31 | f018–f022 |
 | prusimski-boundary | `app53150kaliszgr424` | 2026-12-31 | f023–f028 |
 | prusimski-boundary | `app53150kaliszgr425` | 2026-12-31 | f029–f032 |
-| prusimski-boundary | `app53170koningr114` | — | next |
-| prusimski-boundary | 23 more holdings | — | |
+| prusimski-boundary | `app53170koningr114` | 2026-12-31 | f033–f036 |
+| prusimski-boundary | `app53170koningr115` | — | next |
+| prusimski-boundary | 22 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -1326,6 +1327,216 @@ date. Lower priority than f029–f031.
 
 **Status.** Candidate.
 
+### From `app53170koningr114` (Konin Gr.114, the embankment reports of 1767)
+
+#### f033 — The 1767 embankment reports are the messenger's own sight of the flooding the 1775 commission later inspects on the ground and prices at 8,000 złoty
+
+**Finding.** On 22 April and 6 August 1767 the Trąbczyn court messenger Bartłomiej
+Szepczyński reported for Antoni Prusimski an embankment at the stawisko that
+flooded the Olędry of the Trąbczyn woods ("the meadows of the four ... cannot
+be mowed"); in September 1775 the boundary commission, walking Prusimski's
+line, came in person "to a dam, not very long, about one hundred łokci, not
+very high, and likewise to the stawisko ... upon which is a sluice in the
+manner of a small weir" (the stawisko "now dry"), laid the flooding to
+Chełmski's "new pond and so great a dam" below the stawisko and to a dam built
+on the stawisko (by Chełmski's father or grandfather, "on another's ground",
+repeatedly broken by Trąbczyn's predecessors), found the stawisko Trąbczyn's,
+and awarded Prusimski "eight thousand Polish złoty" for the flooding damages.
+Yet the 1775 court's four sealed inquiries were those of 1728 (stawisko), 1760
+(corner), the whole line, and its own of 1775: the 1767 reports were not among
+them. (The 1589 suit and the 1728 decree show earlier flooding; the 1767
+reports are the messenger's own sight of it.)
+
+**Documents.** `app53170koningr114-001` (units/app53170koningr114/corpus.txt
+line 7: "Groblą niedawno w końcu Stawiska Usypaną przez której usypanie Woda
+z Stawiska tego płynąca przez Dziedziny Trąmpczyńskie Wstecz Się cofnęła y
+Olendrów w Lesiech Trąmpczyńskich Osiadłych z Rolmi Ku Uprawienim
+Wymierzwionemi y Łąkamy zalała"; translation: "an embankment recently raised
+at the end of the stawisko ... had flooded the olędry settled in the Trąbczyn
+woodlands, together with their fields manured for cultivation and their
+meadows"). `app53170koningr114-002` (6 August 1767; corpus
+line 12: "Groblą w lesie na Stawisku zwanym pod Granicę Dziedzin Łukomskich na
+Gruncie Trąmpczyńskim Usypaną ... Iz Łąki Czterach Olęndrów Wspomnionych
+Zatopione Kosić Się niedadzą"; translation: "an embankment [grobla] raised in
+the woodland at the stawisko known near the boundary of the Łukomia estates,
+on Trąbczyn ground ... the meadows of the four aforementioned Olędry, being
+flooded, cannot be mowed"). `app53170koningr145-001` (13 September 1775;
+units/app53170koningr145/corpus.txt line 92 and translation: "he came to a
+dam, not very long, about one hundred łokci, not very high ... upon which is a
+sluice in the manner of a small weir ... now dry"; corpus line 93, the "new
+pond" and its dam; line 94 and translation: the flooding of "the said stawisko
+belonging to Trąbczyn"; line 231 and translation: "the father or grandfather
+of the Honourable Chełmski ... first built a dam of clay and then of timber in
+the manner of a small weir or sluice in the very middle of the dam ... But the
+heirs of Trąbczyn ... resisted and disputed this"; line 397 and translation:
+"ordered a weir or rather a dam — on another's ground, in the manner of a
+small weir — to be made on that stawisko, several times when it was broken by
+Trąbczyn"; corpus lines 406–407 and translation: "the court, fixing no larger
+sum than eight thousand Polish złoty for the Honourable Prusimski"; corpus
+lines 442–444 and translation: "the court, having sealed four sworn inquiries:
+one of 1728 concerning the stawisko, a second of 1760 concerning the corner
+mound, a third concerning the entire boundary line ... and a fourth concerning
+the transgressions and claims, all conducted in the present year by its
+court"; units/app53170koningr145/about.md: "8,000 Polish złoty for timber
+felled and ground flooded").
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1767 sentence and its
+1775 paragraph, which stop at "the tower" without the stawisko, the dam or the
+8,000 złoty); `units/app53170koningr114/about.md` (gives neither the ground
+sight of the dam nor the sum); `units/app53170koningr145/about.md` (the 8,000
+without the 1767 reports); a `reference/connections.yml` entry
+`app53170koningr114-1`/`-2` ↔ `app53170koningr145-1` (no connection names
+Gr.114 today); optionally the 1775 timeline entry. Distinct from f018's 6,169
+złoty (rent and inn) and f022's 1,000 grzywny (fine for the 1771 delivery).
+
+**Identifications.** High on all quoted words. That the 1775 dam seen "about
+one hundred łokci" long with a "sluice in the manner of a small weir" is the
+same embankment the 1767 reports describe is Claude's identification, resting
+on the same stawisko, the same parties and the 1775 court's own description;
+the 1775 record nowhere cites the 1767 reports, and the 1767 "heir of Łukom"
+is unnamed (the 1775 decree speaks of Chełmski's "father or grandfather").
+
+**Status.** Candidate.
+
+#### f034 — The same messenger's two 1767 reports disagree on the embankment's age and builders: "lately raised ... in these times" (April) against "raised some years ago ... and now repaired" (August)
+
+**Finding.** Both reports were made by Bartłomiej Szepczyński on Antoni
+Prusimski's requisition; in April he stated that an embankment "recently
+raised at the end of the stawisko" had been made "in these times by the people
+of the neighbouring hereditary estate of the village of Łukom, on the mandate
+of the heir of those estates", while in August he and his two noblemen
+"received that the said embankment, raised some years ago by the heirs of
+Łukomia and now repaired", was at the stawisko on Trąbczyn ground. The 1775
+decree sides with the August account's long history — the dam was first built
+"of clay and then of timber in the manner of a small weir or sluice in the
+very middle of the dam" by Chełmski's father or grandfather and was several
+times broken by Trąbczyn's predecessors (the 1728 decree among the acts cited)
+— so the April report's "lately raised ... in these times" is the one left
+unsupported.
+
+**Documents.** `app53170koningr114-001` (units/app53170koningr114/corpus.txt
+line 7: "Groblą niedawno w końcu Stawiska Usypaną ... per Homines Vicinae
+Haereditatis Villae Łukom ex Mandato Eorum Bonorum Haeredis his temporibus
+facta esse Asseruit"; translation: "an embankment recently raised at the end
+of the stawisko"; "done in these times by the people of the neighbouring
+hereditary estate of the village of Łukom, on the mandate of the heir of
+those estates"). `app53170koningr114-002` (corpus line 14: "aggeremque
+praefatum ab annis aliquot per Haeredes Łukomia Sippatum nunc vero reparatum
+esse Recepit[?] relationis praesentis virtute"; translation: "received that
+the said embankment, raised some years ago by the heirs of Łukomia and now
+repaired, by virtue of the present report"). `app53170koningr145-001`
+(corpus line 231 and translation: "the father or grandfather of the Honourable
+Chełmski ... first built a dam of clay and then of timber in the manner of a
+small weir or sluice in the very middle of the dam ... But the heirs of
+Trąbczyn ... resisted and disputed this"; corpus line 397 and translation:
+"several times when it was broken by Trąbczyn"; units/app536040/notes.md: the
+1728 decree cited by the 1775 decree "concerning that same stawisko").
+
+**Belongs to.** `units/app53170koningr114/notes.md` and `about.md` (the about
+page sets both versions side by side without a note); the
+`prusimski-boundary` era essay's 1767 sentence (which now follows the April
+report alone; the timeline's April entry too); `reference/discrepancies.yml`
+or `docs/NEEDS_CONFIRMATION.md` if the editor wants it flagged.
+
+**Confidence.** High on the quoted words. Whether "lately raised" (April) is a
+slip, a second raising, or the messenger's first information before the August
+inspection is not settled by any document; the 1775 account is the court's own
+finding, not a ruling on the 1767 reports.
+
+**Status.** Candidate.
+
+#### f035 — Each side's messenger places the stawisko on his own patron's ground: "on Trąbczyn ground" (1767) against "the stawisko lying in the Łukomia pine forest" (1771)
+
+**Finding.** In August 1767 Prusimski's messenger reported the embankment "in
+the woodland at the stawisko ... by the boundary of the Łukomia estates, on
+Trąbczyn ground"; in December 1771 Chełmski's messenger Nicolaus Krzepczyński
+reported arriving "at the fishpond [stawisko] lying in the Łukomia pine
+forest" after going "to the estate of Łukomia and the Lusnia pine forest", and
+found the embankment dug through with "fourteen [elements] cut with axes —
+enclosure elements, posts, sluice gates, and channels — demolished completely,
+and the water let out with the fish". The 1775 commission found the stawisko
+Trąbczyn's, rejected Chełmski's line "straight through the centre of the
+stawisko", and called the dam built "on another's ground"; the 1782 boundary
+line was then driven across "the marsh called Stawisko" with thirty-one
+stakes.
+
+**Documents.** `app53170koningr114-002` (units/app53170koningr114/corpus.txt
+line 12: "na Gruncie Trąmpczyńskim Usypaną"; translation: "on Trąbczyn
+ground"). `app53170koningr115-006` (20 December 1771;
+units/app53170koningr115/corpus.txt line 29: "Feria Secunda Immediate
+praeterita Fundum Bonorum Łukomia et Borrae Lusnie ... Przybywszy do Stawiska
+w Boru Łukomskim Leżącego Widzieli Groblą rozkopaną i w niej Szarpali
+Czternaście Siekierami przyciętych Pogrodki z Słupami Stawidłami i rynami, do
+Szczętu Zniesione i Wodę z rybą wypuszczoną";
+site/_data/translations/app53170koningr115-006.yml: "Having arrived at the
+fishpond [stawisko] lying in the Łukomia pine forest, they saw an embankment
+dug up, and in it, fourteen [elements] cut with axes — enclosure elements,
+posts, sluice gates, and channels — demolished completely, and the water let
+out with the fish"; summary: "At the pond-ground in the Łukom wood").
+`app53170koningr145-001` (corpus line 397 and translation: "on another's
+ground"; corpus line 264 and translation: "straight through the centre of the
+stawisko ... rejects and sets it aside entirely"; translation: "the said
+stawisko belonging to Trąbczyn"). `units/app53170koningr153/about.md`: the
+1782 line "drove thirty-one stakes of alder and oak where the line crosses the
+marsh called Stawisko".
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1771 sentence says
+"the dam of a pond on the disputed ground"; the 1767 sentence says only "an
+embankment raised by the people of Łukom"); `units/app53170koningr115/about.md`
+and notes (the 1771 report's own placing of the stawisko in the Łukom wood is
+not flagged); `units/app53170koningr114/about.md` or notes; a connection
+`app53170koningr114-2` ↔ `app53170koningr115-6` ↔ `app53170koningr145-1`.
+
+**Confidence.** High on the quoted words (each is the messenger's own
+statement, made at one party's request). No document says which messenger's
+placing is right; the 1775 commission's finding and the 1782 line are the
+edition's evidence for Trąbczyn, and the discrepancy itself stands recorded.
+
+**Status.** Candidate.
+
+#### f036 (weaker) — A Lipiński in Prusimski's service from 1767 to 1776: witness at the 1767 inspection, the Trąbczyn steward of 1772–73, and Antoni Lipiński among Prusimski's six oath-witnesses of 1775 and his man at Konin in 1776
+
+**Finding.** Stanisław Lipiński is one of the two noble witnesses whom
+Szepczyński took with him to the embankment on 18 April 1767; a "noble
+Lipiński, steward of Trąbczyn" is named by Chełmski in 1772–73 as the man who
+stripped and wrecked the Lusnia inn at Prusimski's order; Antoni Lipiński is
+one of Prusimski's six witnesses at the oath on the last Trąbczyn mound in the
+1775 decree and, on 16 February 1776, appears before the Konin office with
+Mikołaj Ostrowski and the messenger Szepczyński to ask for a copy of a decree
+against Prusimski. No document joins these names; the steward's first name is
+not given, and that Antoni Lipiński of 1775 is the Antoni Lipiński of 1776 is
+Claude's identification (same full name, same party, ten months apart).
+
+**Documents.** `app53170koningr114-001` (units/app53170koningr114/corpus.txt
+line 5: "Generosis Stanislao Lipiński et Josepho Rudkowski"; translation
+line 13). `app53170koningr115-007` (units/app53170koningr115/corpus.txt line
+34: "per Nobilem Lipinski Economum Trąmpczyniensem ... de Mandato Magnifici
+Antonii de Kolno Prusimski"; site/_data/translations/app53170koningr115-007.yml:
+"by the Honourable Lipiński, steward of Trąbczyn ... by the mandate of the
+Right Honourable Antoni Prusimski of Kolno"). `app53170koningr145-001`
+(units/app53170koningr145/corpus.txt line 334: "tę przysięgę z sześcioma
+świadkami ... Józefem Pawłowskim, Antoniem Lipińskim, Stefanem Waliszewskim,
+Janem Zdanowskim, Janem Bagińskiem, Piotrem Makowieckiem"; translation:
+"Józef Pawłowski, Antoni Lipiński, Stefan Waliszewski, Jan Zdanowski, Jan
+Bagiński, and Piotr Makowiecki"). `app53170koningr116-008` (16 February 1776;
+units/app53170koningr116/corpus.txt line 47: "Generosi Antonius Lipiński et
+Nicolaus Ostrowski habito penes se Provido Bartholomaeo Szepczyński";
+translation: "the Right Honourables Antonius Lipiński and Nicolaus Ostrowski,
+having with them the Honest Bartholomaeus Szepczyński").
+
+**Belongs to.** `units/app53170koningr114/notes.md` (People) and/or a
+`reference/people.yml` note or entry for the Lipińskis (none exists today);
+the `prusimski-boundary` era essay only if the editor wants the retainer
+thread.
+
+**Confidence.** High on the quoted names; the identification of Antoni
+Lipiński across 1775–1776 is Claude's (same name, same party, same court
+circle); that the unnamed Trąbczyn steward of 1772–73 is the same man as
+either is nowhere stated, and a family relation among the three is not
+claimed. Lower priority than f033–f035.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -1492,3 +1703,30 @@ grep; Konin Gr.145 and the other holdings by the cited parts, summaries and
 grep, not whole; `reference/connections.yml`, `docs/NEEDS_CONFIRMATION.md`,
 people.yml, genealogy, gazetteer and timeline by grep only; the literature
 and newspapers incidentally.
+
+### prusimski-boundary — `app53170koningr114` (swept 2026-12-31)
+
+Konin Gr.114: two documents on four pages, the Trąbczyn court messenger's
+embankment reports of 22 April and 6 August 1767. The whole corpus, both
+translations, notes, unit.yml, rulings.yml and about page were read; the
+cross-read covered Konin Gr.115, Gr.145, Gr.116, Gr.153, Gr.424/425, Gr.136,
+app536040 and app536017, the era essay, timeline and gazetteer. Findings
+f033–f036.
+
+Checked without a finding: Bartłomiej Szepczyński's career 1754–1783 (already
+in people.yml, people_bios and the holding's notes); the 1754 inspection and
+the 1767 flooding (different lands, sums and acts); the flooded Olęders of
+1767 against the Lusnia twelve (the 1767 reports do not name Lusnia; equating
+them is inference, not offered); the 1589 suit, the 1728 decree, the 1771 dam
+breaking and the 1782 line across the stawisko (already on record; f033 and
+f035 add only joins and details); the 1728 decree's wording against the 1775
+"concerning that same stawisko" (already in app536040 notes); weekdays and
+dates; transcription decisions; "Recepit[?]", "Sippatum" and the Polish of
+leaf 334 verso; "Ministerialis Regalis" against "... Generalis" (formula
+variation); unused scans and duplicate pair; the unnamed 1767 heir of Łukom.
+
+Not read: the scans; the German about pages and era essay beyond summaries;
+other holdings beyond the cited parts, summaries and greps;
+connections.yml, genealogy, people.yml, places.yml, NEEDS_CONFIRMATION,
+discrepancies and literature links by grep; the literature beyond
+CHODYLA_ADDITIONS and term greps; maps, photographs and newspapers not read.

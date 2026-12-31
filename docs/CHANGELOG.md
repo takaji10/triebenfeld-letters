@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, seventh holding: app53170koningr114 (f033–f036)
+
+Konin Gr.114 (the two embankment reports of 1767) was swept: the reports are the messenger's own sight of the flooding the 1775 commission later inspects on the ground and prices at 8,000 złoty, while the 1775 court's four sealed inquiries included none of the 1767 reports (f033); the April report's "lately raised ... in these times" disagrees with the August report's "raised some years ago ... and now repaired", and the 1775 account sides with the latter (f034); each side's messenger places the stawisko on his own patron's ground, "on Trąbczyn ground" in 1767 against "the stawisko lying in the Łukomia pine forest" in 1771 (f035); and, weaker, a Lipiński thread runs from 1767 to 1776 (f036). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep, sixth holding: app53150kaliszgr425 (f029–f032)
 
 Kalisz Gr.425 (the five commissioners' adjournment of 28 September 1776) was swept: Stefan Leszczyc Zielonacki, first of the five signers, is the Kalisz land court's deputy judge of 1777, its judge of 1780–82 and, on name and office, the "Chamberlain of Kalisz, Commissioner President" of the 1789 tenth-groschen commission in both visitations of 1790–91 (f029, correcting the earlier adwl85 sweep note that no other holding names the signers); four of the five 1776 commissioners sat at the 1775 opening and all five are named in the act of 1 June 1774 (f030, extending f028); the "decree of 13 September of the year before" that the five cite adjourns in the only 1775 decree of the edition to 21 May 1776, not to any September term (f031); and the act is the edition's one dated witness of the 1776 Sejm at Warsaw and Crown Tribunal at Piotrków (f032, weaker). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.

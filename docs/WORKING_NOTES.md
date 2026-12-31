@@ -8014,4 +8014,7 @@ zagorow.pl English is a source translation shown beside its original.
   `app53150kaliszgr425`, four findings f029-f032 (Stefan Leszczyc Zielonacki from 1776 to the 1789
   tenth-groschen commission; four of the five 1776 commissioners sat in 1775 and all five are named
   in the 1774 act; the 13 September 1775 decree's 21 May 1776 term against the 28 September 1776
-  adjournment; the 1776 Sejm/Tribunal witness). Next: `app53170koningr114`.
+  adjournment; the 1776 Sejm/Tribunal witness); and prusimski-boundary `app53170koningr114`, four
+  findings f033-f036 (the 1767 embankment reports against the 1775 sight of the dam and the 8,000
+  złoty award; the April/August disagreement on the embankment's age; the messengers' rival placings
+  of the stawisko; the weaker Lipiński thread). Next: `app53170koningr115`.
