@@ -18,6 +18,7 @@ were true when they were written.
 | [EDITORS_VOICE.md](EDITORS_VOICE.md) | The editor's own voice, from four samples of their writing (the fourth, index entries, with a brief of its own): an analysis and a two-paragraph brief, for a later reading of the site's prose. Where it differs from HOUSE_STYLE, the house style stands until the editor rules. |
 | [DEPLOY.md](DEPLOY.md) | How the site is hosted and what blocks a deploy. |
 | [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md) | Open questions, still live. |
+| [FINDINGS.md](FINDINGS.md) | The working ledger of cross-corpus findings for the era essays (to-do t948), worked one holding at a time. |
 | [TODO.md](TODO.md) | The next steps, in order, and which of them wait on the editor. |
 | [WORKING_NOTES.md](WORKING_NOTES.md) | How the editor works, the mistakes already made once, and the traps in the tools. The shared copy of what a desktop session keeps in memory, so a cloud session has it too. |
 | [RULESET.md](RULESET.md) | The short content ruleset: the automated checks a content change must pass and the seven manual checks, with `pipeline/check_rules.py` as the one command. |

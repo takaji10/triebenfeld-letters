@@ -279,6 +279,9 @@ items:
     batch: one sub-agent reads one holding''s files and writes its findings, Claude checks them against
     the files and commits, then the next; nothing is ever filled in from context after a usage limit or
     a resume (CLAUDE.md, "NEVER MAKE ANYTHING UP").'
+  points:
+  - 'Begun 2026-12-31 in era order, one holding at a time: medieval kdw swept, findings f001-f008;
+    next app5314550221'
   options: []
   links: []
   nc: ''

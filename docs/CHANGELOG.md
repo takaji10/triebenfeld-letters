@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep begun (t948): first holding, medieval kdw
+
+The working ledger `docs/FINDINGS.md` was created and the sweep begun at the head of the era order, worked one holding at a time (the editor, 2026-12-03): a sub-agent read the medieval Kodeks Dyplomatyczny Wielkopolski holding (`kdw`, 31 documents) and searched the whole corpus; Claude opened every quoted passage and entered eight candidate findings (f001–f008): the Pyzdry mill and Wrąbczynek given 1324, exchanged 1362, declared Ląd's "from of old" 1377; the 1362 Czirnetz forest and Drzewce / Nowe Zagórowo; the Zagórów church's incorporation by Gregory XII's letters (1414) against Pius II's bull (1463); Fulko's tithe grant 1240 against the 1791 visitation's 1242; Wrąbczynek and Adamierz as crown villages 1440–1791; the Trąbczyn tithe thread 1399–1791; the town's own presentation's "Bernard" and 1445 against the charters; and the church's 1720 against 1740–60. Progress is in the ledger and in t948's points; `docs/README.md` lists the ledger and WORKING_NOTES records the method.
+
 ## 2026-12-30: R04 added: forbidden renders are a content gate
 
 `pipeline/check_rules.py` R04 scans published English (translations, English summaries, English reader-facing prose and English fields of source records) against the unconditional `forbidden_renders` in `reference/translation_glossary.yml`. Conditional rules stay with `check_translations.py`; German pages are not scanned. It passes now and runs in every check mode. `docs/RULESET.md` A08 records it. Lessons in `docs/WORKING_NOTES.md`.

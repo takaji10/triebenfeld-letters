@@ -7976,3 +7976,24 @@ zagorow.pl English is a source translation shown beside its original.
   Prince Friedrich Ludwig of Hohenlohe-Ingelfingen".
 - Run the transform on the body only, not YAML front matter or titles (the era page title
   "The Hohenlohe-Ingelfingen years" is not a person mention).
+
+## The cross-corpus findings sweep begun (2026-12-31, t948)
+
+- The ledger is `docs/FINDINGS.md`: one id per finding (f001, f002, ...), grouped by era, giving the
+  finding, the exact documents, where it belongs and any identification that is Claude's own; a
+  Progress table at the head lists the holdings swept in era order. The sweep is worked one holding
+  at a time (the editor, 2026-12-03): a sub-agent reads the holding and searches the whole corpus,
+  writing candidates to the gitignored `scratch/findings/<slug>.md`; Claude opens the quoted passages
+  and verifies every entry before it is written to the ledger and committed. The scratch files are
+  not committed; the ledger is the record, and the next holding is the one named in Progress.
+- This is not a second discrepancy register: a disagreement already in `reference/discrepancies.yml`
+  is not repeated here for its own sake. Findings here are for the editor to select for the era
+  essays, person pages or `reference/connections.yml`. A place source is not a document uid, so a
+  contradiction of the town's own history (zagorow.pl) belongs in the place source's `notes.md`, not
+  in `connections.yml`.
+- First holding: medieval `kdw`, eight findings f001-f008 (the Pyzdry mill and Wrąbczynek
+  1324-1362-1377; the 1362 Czirnetz forest and Drzewce / Nowe Zagórowo; the incorporation of
+  Zagórów's church by Gregory XII's letters in 1414 against Pius II's bull of 1463; Fulko's tithe
+  1240 against 1242; Wrąbczynek and Adamierz as crown villages 1440-1791; the Trąbczyn tithe from
+  1399 to 1791; the town's own presentation's "Bernard" and 1445; the church's 1720 against
+  1740-60). Next: `app5314550221`.

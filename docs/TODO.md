@@ -133,6 +133,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Claude checks them against the files and commits, then the next; nothing is ever
       filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
       ANYTHING UP").
+      - Begun 2026-12-31 in era order, one holding at a time: medieval kdw swept, findings f001-f008; next app5314550221
 
 - [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
       the Places page's map as a layer of their own, but they are not yet marked on the
