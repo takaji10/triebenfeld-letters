@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, second holding: app5314550221 (f009–f011)
+
+The Ląd copy-book holding `app5314550221` was swept the same way: the 1761 compromissory decree copied at `app5314550221-006` is the same Łukomia–Ląd compromise that the 1775 boundary commission in Konin Gr.145 (document 1) repeatedly cites, made without Prusimski's appearance and the root of the 1781 collusion charge the convent answered at `app53170koningr118-008` (f009); the 1461 sale of three mansi at Łukom with the forest Grądzyń is recalled by name in the 1775 record and the land is still the abbey's "clearing of Grądzyń" in the 1791 visitation of Zagórów (f010); and the Grądzeń place page's "German Bochneth family ... 400 Cologne marks" differs from the 1461 copy it cites (the Wochneth brothers and Bochneth nephews, "brothers german", 400 marks of broad groschen, 48 to the mark) (f011). Entered in `docs/FINDINGS.md`, progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep begun (t948): first holding, medieval kdw
 
 The working ledger `docs/FINDINGS.md` was created and the sweep begun at the head of the era order, worked one holding at a time (the editor, 2026-12-03): a sub-agent read the medieval Kodeks Dyplomatyczny Wielkopolski holding (`kdw`, 31 documents) and searched the whole corpus; Claude opened every quoted passage and entered eight candidate findings (f001–f008): the Pyzdry mill and Wrąbczynek given 1324, exchanged 1362, declared Ląd's "from of old" 1377; the 1362 Czirnetz forest and Drzewce / Nowe Zagórowo; the Zagórów church's incorporation by Gregory XII's letters (1414) against Pius II's bull (1463); Fulko's tithe grant 1240 against the 1791 visitation's 1242; Wrąbczynek and Adamierz as crown villages 1440–1791; the Trąbczyn tithe thread 1399–1791; the town's own presentation's "Bernard" and 1445 against the charters; and the church's 1720 against 1740–60. Progress is in the ledger and in t948's points; `docs/README.md` lists the ledger and WORKING_NOTES records the method.

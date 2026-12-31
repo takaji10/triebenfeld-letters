@@ -26,8 +26,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | Era | Holding | Swept | Findings |
 |---|---|---|---|
 | medieval | `kdw` | 2026-12-31 | f001–f008 |
-| medieval | `app5314550221` | — | next |
-| prusimski-boundary | 28 holdings | — | |
+| medieval | `app5314550221` | 2026-12-31 | f009–f011 |
+| prusimski-boundary | `adwl85` | — | next |
+| prusimski-boundary | 27 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -276,6 +277,138 @@ visitation section or the Zagórów place page.
 
 **Status.** Candidate.
 
+### From `app5314550221` (the Ląd copy-book; document 6 is assigned to the `prusimski-boundary` era)
+
+#### f009 — The 1761 compromise between Łukomia and the Ląd convent: the copy-book's decree and the 1775 commission's citation are one act, and the root of the 1781 collusion charge
+
+**Finding.** The compromissory decree whose p. 66 is document 6 of the
+Ląd copy-book is the same 1761 compromise between Stanisław Chełmski of
+Łukomia and the Ląd convent that the royal boundary commission of 1775
+(`app53170koningr145-1`) repeatedly cites: both put its filing at Kalisz on
+the Monday after Cantate 1761 and its ground by Drzewce, and the 1775 record
+adds that the compromise gave the convent "three łany of land" of pine forest
+by Drzewce, was made "without his [Prusimski's] court appearance", and had
+the convent "voluntarily ceded" boundary ground to Chełmski. That is the
+background to Prusimski's charge that the Ląd convent had colluded with
+Chełmski over its estate of Drzewce, which the convent's administrator
+answered in November 1781 (`app53170koningr118-008`) and its citation of
+January 1782 repeats (`app53170koningr118-010`).
+
+**Documents.** `app5314550221-006` (translation
+site/_data/translations/app5314550221-006.yml: the court "on the next day,
+namely the Friday next after the same Sunday Misericordia" renewed the mounds
+"between the estate of Łukom on the one part, the town of Zagórów on the
+other, and Drzewce on the third"; rulings.yml dates the page 10 April 1761,
+the heading of no. 46 on p. 63, not included, gives 1761 and entry at Kalisz
+castle on the Monday after Cantate 1761, units/app5314550221/notes.md lines
+44–48). `app53170koningr145-1` (dataset/text/app53170koningr145-1.txt:
+line 600 "the compromise decree between the present Honourable Chełmski,
+heir of Łukomia ... and the Ląd Convent, of 1761, on Thursday after the
+Sunday called Misericordiae ... filed in the Kalisz municipal court on the
+Monday after the Sunday Cantate"; line 696 "made without his court appearance
+and that of other corner neighbours" and the convent "voluntarily ceded that
+boundary and that ground ... through that compromise"; line 886 and line 904
+"to the Ląd Convent for three łany of land by the compromise decree of
+1761"). `app53170koningr118-008` (22 November 1781, Father Tesselin
+Malechowski denies the charge of collusion over Drzewce);
+`app53170koningr118-010` (January 1782, the convent's citation before the
+Crown Tribunal).
+
+**Belongs to.** `reference/connections.yml` (`app5314550221-6` ↔
+`app53170koningr145-1`, optionally with `app53170koningr118-8` and `-10`);
+the `prusimski-boundary` era essay (its 1775 paragraph does not mention the
+1761 compromise or the convent); the Huta Łukomska gazetteer entry, which
+already cites the 1761 decree.
+
+**Identifications.** That the 1775 record's 1761 "compromise decree" is the
+same act as `app5314550221-006` is Claude's identification, resting on the
+identical parties, the identical Kalisz filing date and the same ground by
+Drzewce. Reading the 1775 record's Thursday (the decree) and the copy's
+Friday (the next day's mound renewal) as one proceeding is Claude's
+inference. Not to be confused with the "condemnation of 1761" in
+`app53150kaliszgr414-001`.
+
+**Status.** Candidate.
+
+#### f010 — Grądzyń: sold to Ląd in 1461, recalled in 1775 as "sold off and separated to the Ląd Convent by Bochneta", and still the abbey's in 1791
+
+**Finding.** The 1461 sale in the copy-book (`app5314550221-002`, confirmed
+in `app5314550221-003` of 1447) of three mansi in Łukom with the forest
+Grądzyń to Abbot Cornelius for 400 marks is remembered by name in the 1775
+boundary record, which says "Grądzyń is a portion of the Łukomia or Łomowo
+ground ... sold off and separated to the Ląd Convent by Bochneta, heir of
+Łukomia and Łomowo"; in 1791 the visitation of Zagórów still lists "Drzewce
+and the clearing of Grądzyń, belonging to the cloistral abbacy and the
+monastery of Ląd", while Łukom, Łomów and Myszaków are the hereditary
+property of Stanisław Chełmski. The thread runs from 1447 and 1461 through
+the abbey's Grądzyń boundary disputes (a manifest of 1733 in the Konin court)
+to 1775 and 1791.
+
+**Documents.** `app5314550221-002` (21 September 1461, Pyzdry;
+dataset/text/app5314550221-2.txt and
+site/_data/translations/app5314550221-002.yml: the Wochneth brothers and
+their nephews Marcin, Jan and Maciej Bochneth resign "three whole mansi with
+gardens in the village and heritage of Łukom ... the forest Grądzyń"; "for
+four hundred marks of good broad middle groschen of the coin and count
+customary in Poland, reckoning forty-eight groschen to each mark");
+`app5314550221-003` (the 1447 confirmation); `app53170koningr145-1` (line
+696, the quotation above; line 560, the 1733 manifest "concerning the damage
+to one mound and the private removal of another in the Grądzyń boundary with
+the Ląd Convent"; line 886); `adwl85-002`
+(site/_data/translations/adwl85-002.yml lines 52–58: "Drzewce and the
+clearing of Grądzyń, belonging to the cloistral abbacy and the monastery of
+Ląd" against Łukom, Łomów and Myszaków, "the hereditary property of the noble
+Lord Stanisław Chełmski, Treasurer of Wschowa").
+
+**Belongs to.** `reference/connections.yml` (`app5314550221-2` and `-3` ↔
+`app53170koningr145-1` ↔ `adwl85-2`); the `prusimski-boundary` era essay;
+the Grądzeń place page; possibly the `medieval` essay's account of the
+abbey's purchases.
+
+**Identifications.** That the 1775 record's "Bochneta, heir of Łukomia and
+Łomowo" is the Bochneth family of 1461 is Claude's identification of the
+name; the 1775 record itself states the older transaction. The 1461 copy
+spells the uncles "Wochneth" and the nephews "Bochneth", and 1775 has the
+single seller "Bochneta".
+
+**Status.** Candidate.
+
+#### f011 — The Grądzeń place page against the 1461 document it cites: "the German Bochneth family" and "400 Cologne marks"
+
+**Finding.** The Grądzeń place page and its gazetteer source (the editor's
+own "Place Names" text) describe Grądzyń as *Pustkowie Grądziem* "sold by the
+German Bochneth family to the monastery for the sum of 400 Cologne marks",
+with the 1461 copy-book document as its footnote; but that document says the
+sellers were the Wochneth brothers (Jan, parish priest at Koscielec, Mikołaj
+of Bartodzieje, and the third of Osiecza) with their nephews Marcin, Jan and
+Maciej Bochneth, calls each group "brothers german" (full brothers, not
+"German"), calls the land "the forest Grądzyń" (*Gradziem Sylvam*) with three
+whole mansi, and gives the price as "four hundred marks of good broad middle
+groschen of the coin and count customary in Poland, reckoning forty-eight
+groschen to each mark", with no Cologne marks. Under the "documents first"
+rule the place page text stays as the editor's; the difference is flagged
+for the editor.
+
+**Documents.** `site/_places/gradzyn.md` line 27 and
+`reference/gazetteer/gradzyn.yml` line 15 (from
+`reference/gazetteer/source/place_names_2026-10-23.md` line 57);
+`app5314550221-002` (dataset/text/app5314550221-2.txt, the Latin "tres
+germani" and "quadringentis marcis bonorum latorum mediorum grossorum ...
+quadraginta octo grossos marcam quamlibet computando"; translation
+site/_data/translations/app5314550221-002.yml lines 12–33; summary in
+site/_data/summaries.yml).
+
+**Belongs to.** The Grądzeń place page and reference/gazetteer/gradzyn.yml (a
+note for the editor, since the text is the editor's own and kept as written);
+docs/NEEDS_CONFIRMATION.md (the gazetteer section); units/app5314550221/notes.md
+under "Against the documents".
+
+**Confidence.** High on the readings of both texts. "German" from *germani*
+(full brothers) and the absence of any "Cologne" are Claude's reading; no
+source for "Cologne marks" was found in the copy or its files.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -302,3 +435,29 @@ Not read: the German medieval era essay; the transcriptions beyond those named
 (the English summaries were read for all 31); other holdings beyond the search
 of all English summaries for the kdw place and person names; the literature
 works beyond their summary-term hits; scan images (the Kodeks has none).
+
+### medieval — `app5314550221` (swept 2026-12-31)
+
+Six documents on six pages of the Ląd copy-book of privileges (1362–1761;
+document 6 is assigned to the `prusimski-boundary` era). The whole notes.md,
+unit.yml, rulings.yml and about.md were read, all six summaries and all six
+translations, the Latin of all six documents; checked against `kdw`,
+`app53170koningr145` (the 1775 boundary decree), `app53170koningr118`, the
+1791 visitation, the gazetteer and Grądzeń's place page. Findings f009–f011.
+
+Checked without a finding: document 1 (1399, Makownica: the only witness in
+the corpus, and no shared person, land or act with kdw-013's same-day judgment
+— a shared year and place alone is not a finding); documents 4 and 5 (the
+1362 exchange and the twenty years' freedom, already f001/f002 and linked in
+rulings.yml); document 3 (the 1447 confirmation: the year settled at the
+editor's word; the stale NEEDS_CONFIRMATION entry is administrative); the
+1443 Trąbczyn–Ląd compromise cited in the 1775 record (no document of this
+holding refers to it); the 1592 judicial inspection (a separate older
+process); Drzewce's later history to 1797 and 1806 (already on the hohenlohe
+essay and literature links); no timeline entry cites the holding (an
+administrative note, not a finding).
+
+Not read: the scan photographs (no image was opened; the Latin audit of
+2026-11-27 is recorded in notes.md); the German era essays; the full texts of
+other holdings beyond the summaries and the named passages; the map images
+and literature works beyond term searches.

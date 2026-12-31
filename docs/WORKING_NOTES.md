@@ -7991,9 +7991,12 @@ zagorow.pl English is a source translation shown beside its original.
   essays, person pages or `reference/connections.yml`. A place source is not a document uid, so a
   contradiction of the town's own history (zagorow.pl) belongs in the place source's `notes.md`, not
   in `connections.yml`.
-- First holding: medieval `kdw`, eight findings f001-f008 (the Pyzdry mill and Wrąbczynek
+- First holdings: medieval `kdw`, eight findings f001-f008 (the Pyzdry mill and Wrąbczynek
   1324-1362-1377; the 1362 Czirnetz forest and Drzewce / Nowe Zagórowo; the incorporation of
   Zagórów's church by Gregory XII's letters in 1414 against Pius II's bull of 1463; Fulko's tithe
   1240 against 1242; Wrąbczynek and Adamierz as crown villages 1440-1791; the Trąbczyn tithe from
   1399 to 1791; the town's own presentation's "Bernard" and 1445; the church's 1720 against
-  1740-60). Next: `app5314550221`.
+  1740-60); and medieval `app5314550221`, three findings f009-f011 (the 1761 Łukomia-Ląd
+  compromise as the 1775 commission's cited decree and the root of the 1781 collusion charge;
+  Grądzyń sold to Ląd in 1461 and still the abbey's in 1791; the Grądzeń place page's "German
+  Bochneth family" and "400 Cologne marks" against the 1461 copy). Next: `adwl85`.
