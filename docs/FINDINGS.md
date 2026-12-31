@@ -33,8 +33,9 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `app53150kaliszgr425` | 2026-12-31 | f029–f032 |
 | prusimski-boundary | `app53170koningr114` | 2026-12-31 | f033–f036 |
 | prusimski-boundary | `app53170koningr115` | 2026-12-31 | f037–f043 |
-| prusimski-boundary | `app53170koningr116` | — | next |
-| prusimski-boundary | 21 more holdings | — | |
+| prusimski-boundary | `app53170koningr116` | 2026-12-31 | f044–f049 |
+| prusimski-boundary | `app53170koningr117` | — | next |
+| prusimski-boundary | 20 more holdings | — | |
 | insurgency | 2 holdings | — | |
 | hohenlohe | 17 holdings | — | |
 | restitution | 8 holdings | — | |
@@ -1898,6 +1899,310 @@ describe the village lands, not the mill.
 
 **Status.** Candidate.
 
+### From `app53170koningr116` (Konin Gr.116, the boundary commission register, 1775–1777)
+
+#### f044 — The extract of the constitution entered at Konin on 14 August 1775 (116-001) is the very filing the 1775 decree recites, which confirms the editor's supplied date for the document
+
+**Finding.** Document 1 of the Konin register, the extract of the constitution
+for the commission on Trąbczyn and Łukom "drawn from the Acts of the
+Commission and of the Royal Court of Warsaw", entered under the sitting of
+Monday 14 August 1775 (p. 77 heading, supplied by the editor on 2026-11-28), is
+the same paper the 1775 boundary decree recites in its account of the
+proceedings: "Authentically extracted from the Warsaw municipal court records
+by extract, and thereafter filed in the Konin municipal court records on
+Monday, on the eve of the Feast of the Assumption of the Blessed Virgin Mary in
+the present year" (i.e. 14 August 1775). The decree's recital therefore
+corroborates the reading of the heading from which the document was dated, and
+joins the register's first entry to the decree's own narrative.
+
+**Documents.** `app53170koningr116-001` (units/app53170koningr116/corpus.txt
+lines 3–4; site/_data/translations/app53170koningr116-001.yml: "Let there be
+seen here the Extract of the enacted Constitution, ordered in respect of the
+estate of the goods of Trąbczyn for the purpose of the re-delimitation of the
+same goods with the goods of Łukom by the Estates of the Republic — drawn from
+the Acts of the Commission and of the Royal Court of Warsaw — enrolled among
+the Produced Documents"). Date: units/app53170koningr116/sitting_headings.yml
+("Done at Konin on the Monday, on the eve of the feast of the Assumption of the
+Most Glorious Virgin Mary into Heaven, namely 14 August 1775");
+units/app53170koningr116/notes.md (document 1's heading supplied 2026-11-28).
+`app53170koningr145-001` (units/app53170koningr145/corpus.txt line 26;
+site/_data/translations/app53170koningr145-001.yml: "Authentically extracted
+from the Warsaw municipal court records by extract, and thereafter filed in
+the Konin municipal court records on Monday, on the eve of the Feast of the
+Assumption of the Blessed Virgin Mary in the present year"; "Read by
+Grzegorzewski"; "Done in the Royal Court of Warsaw on Wednesday, the day
+before the Feast of the Most Sacred Body of Christ the Lord, namely on 1 June
+1774").
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr116-001` ↔
+`app53170koningr145-001`; no connection names any uid of this holding today);
+a note in `units/app53170koningr116/notes.md` under the dating of document 1;
+optionally the `prusimski-boundary` era essay's 1775 paragraph.
+
+**Identifications.** High on the quotation. That the filing recited in the
+decree is `app53170koningr116-001` is Claude's identification, resting on the
+identical description (extract from the Warsaw court acts of the constitution),
+the same court of entry (Konin) and the same day (Monday, the eve of the
+Assumption = 14 August 1775; the Assumption fell on a Tuesday that year).
+"Read by Grzegorzewski" is the editor's rendering of the decree's "Lectum pro
+Grzegorzewski".
+
+**Status.** Candidate.
+
+#### f045 — Piotr Rajewicz, named in the 1775 decree as present at the act and as "advocate for the cause" of Prusimski, protested at Konin on 22 September 1775 that he "in no way had involved himself in the Boundary Act"
+
+**Finding.** On 22 September 1775 Piotr Rajewicz (doc 5) protested at Konin,
+declaring "that he in no way had involved himself in the Boundary Act being
+conducted between the goods of Łukom and Trąbczyn — yet things were done with
+his consent [?]"; yet the 1775 decree's own record names "Piotr Raiewicz"
+among those "present at this same act" on 13 September 1775, and says the
+president sent "the Honourable Piotr Rajewicz, advocate for the cause of the
+Honourable Starost of Niszczewice, with two commissioners" to the disputed
+ground on Saturday 16 September 1775. The same man thus stands as the court's
+advocate for Prusimski in the decree and as the maker of a protest denying any
+part in the act six days later; he is otherwise unknown to the edition.
+
+**Documents.** `app53170koningr116-005` (units/app53170koningr116/corpus.txt
+lines 31–33: "N Rajewicz in Vim Diligentiae Manifestatur"; "Videatur hoc Loco
+Manifestatio Certa ex re et personali Comparitione N Petri Rajewicz prout se
+de nullo modo in Actum Granitialem Inter Bona i Łukom et Trąmpczyn Agitatum
+Involverat Cumque Ejus Assensum res Sunt gestae [de?] Diligenter Facta in
+Productis"; "Petrus Rajewicz mp";
+site/_data/translations/app53170koningr116-005.yml: the quotation above; date:
+sitting_headings.yml, "Done at Konin on the Friday, the day after the feast of
+Saint Matthew the Apostle and Evangelist, namely 22 September 1775").
+`app53170koningr145-001` (units/app53170koningr145/corpus.txt line 15: "Piotra
+Raiewicza, Jozefa Pawłowskiego i innych wielu temuż aktowi przytomnych";
+site/_data/translations/app53170koningr145-001.yml: "Jan Zdanowski, Piotr
+Raiewicz, Józef Pawłowski, and many others present at this same act"; corpus
+line 29: "do odwołania tej jurysdykcji urodzonego Piotra Rajewicza defensora
+sprawy urodzonego starosty nieszczewickiego z dwiema komisarzami na miejsce
+kontrowersji już po południu posłał"; translation: "to adjourn this
+jurisdiction he sent the Honourable Piotr Rajewicz, advocate for the cause of
+the Honourable Starost of Niszczewice, with two commissioners to the place of
+the dispute that afternoon"). units/app53170koningr116/notes.md (the "Cumque"
+reading; the editor's reading with its mark of doubt, the check having read
+"Citraque Ejus Assensum", without his consent).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775 paragraph (its "Each
+side protested against the other's decree" has no names or dates); a new
+`reference/connections.yml` connection `app53170koningr116-005` ↔
+`app53170koningr145-001`; `units/app53170koningr116/notes.md` (People), where
+Rajewicz is recorded as not indexed; a `reference/people.yml` entry if the
+editor wants one (none exists today).
+
+**Identifications.** High on each quoted reading (the spelling varies in the
+same decree: "Piotra Raiewicza" in the list of those present and "Piotra
+Rajewicza" in the Saturday account, corpus.txt lines 15 and 29). That the
+"Piotr Raiewicz"/"Piotr Rajewicz" of the 1775 decree and the "Petrus Rajewicz"
+of 116-005 are one man is Claude's identification (same rare name, same
+boundary cause, 13–22 September 1775, same court at Konin). The last clause of
+the protest is the editor's English with a mark of doubt ("yet things were done
+with his consent [?]"), so the extent of his disclaimer is not a settled
+reading.
+
+**Status.** Candidate.
+
+#### f046 — The five commissioners who protested at Konin on 22 September 1775 are five of the six signers of the 1775 decree (all but Kazimierz Gurczyński), and their protest dates the rival Chełmski-side act on the ground to on or before 22 September 1775
+
+**Finding.** The protest entered at Konin on 22 September 1775
+(`app53170koningr116-003`) is made by Dąmbski "Palatine of Brest-Kuyavia",
+Brzeziński "Starost of [Inowrocław]", Dąmbski "Standard-Bearer of
+Brest-Kuyavia", Kwilecki and Umiński against Chełmski and "the Most
+Illustrious Commissioners engaged on his behalf" "by reason of the Act
+performed unilaterally by them on the contested estate of the goods of Łukom
+and Trąbczyn"; these are five of the six commissioners who signed the 1775
+decree (Ludwik Dąmbski, Brzeziński, Stanisław Dąmbski, Jan Kwilecki, Kajetan
+Umiński; the sixth, Kazimierz Gurczyński, does not join). The protest gives a
+date on or before 22 September 1775 for the rival Chełmski-side act: the 1775
+decree says only that the court sat in two parts, and Chełmski's 1778 protest
+dates his own side's decree only to "1775". Chełmski's counter-protest
+follows on 9 October 1775 (`app53170koningr116-007`).
+
+**Documents.** `app53170koningr116-003` (units/app53170koningr116/corpus.txt
+lines 18–23: "Dąmbski Palatini Bresto Cujavia Brzezinski Capitanei
+Junivladislaviensi[?] Dąmbski Vexilliferi Bresto Cujaviae Kwilecki Dapiferi
+Vschoven[sis] Umiński Dapiferi Kovale[nsis] contra M Chełmski tum Illustres ex
+Parte Ejus Conductos Commissarios Idque ratione Actus Unilateraliter per Eos
+in Fundo Controverso Bonorum Łukom et Trąmpczyn Confecti";
+site/_data/translations/app53170koningr116-003.yml: the quotation above and
+the signatures; sitting_headings.yml: 22 September 1775).
+`app53170koningr145-001` (signatures: units/app53170koningr145/corpus.txt
+lines 446–451; site/_data/translations/app53170koningr145-001.yml: "Ludwik
+Dąmbski, Voivode of Brest Kuyavia, President of the commission ...";
+"Brzeziński, Starost of Inowłocław, commissioner ..."; "Stanisław Dąmbski,
+Standard-bearer of Brest Kuyavia, commissioner holding the scribal pen ...";
+"Jan Kwilecki of Kwilcz, Cup-bearer of Wschów, commissioner ..."; "Kajetan
+Umiński, Cup-bearer of Kowal, Deputy Voivode of Brest Kuyavia, commissioner
+..."; "Kazimierz Gurczyński, commissioner ..."; about.md: "Six commissioners
+signed the decree"). `app53170koningr116-007` (units/app53170koningr116/corpus.txt
+lines 40–42; site/_data/translations/app53170koningr116-007.yml: "the Boundary
+Commission Act issued between Trąbczyn and Łukom"; sitting_headings.yml: 9
+October 1775).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1775 paragraph (add the
+dates 22 September and 9 October 1775 and the names), and/or
+`units/app53170koningr145/about.md` (the "divided court" account);
+`reference/connections.yml` (`app53170koningr116-003` ↔
+`app53170koningr145-001`, optionally with `app53170koningr116-007`);
+`units/app53170koningr116/notes.md`.
+
+**Identifications.** High on the names, offices and signatures (identical
+forenames and offices in the protest's signatures and the decree's signatory
+block). That the five protesters are the decree's own signers is Claude's
+identification by name; that the "Act performed unilaterally" of 116-003 is the
+rival Chełmski-side decision is the holding's own reading. Note the heading of
+116-003 itself names no president, while Ludwik Dąmbski signs "as commissioner
+and president". The five are NOT the five commissioners of Kalisz Gr.425
+(Zielonacki, Radoński, Jabkowski, Trąbczyński, Mierzewski — f030); a caution
+against conflation.
+
+**Status.** Candidate.
+
+#### f047 — Prusimski's protest of 22 September 1775 against "the Gliszczyński, possessors of Tomice" names a neighbour party the 1775 decree names: Ignacy Gliszczyński, Starost of Pasierby, heir of Tomice, and his son
+
+**Finding.** Prusimski's protest at Konin of 22 September 1775 is against "the
+Right Honourables Gliszczyński, [possessors] of the goods of Tomic, and
+Stanisław Chełmski, heir of the goods of Łukomia" "by reason of the boundary
+field act, its entanglement, and other circumstances"; the 1775 decree names
+the Tomice holder for the same cause — "Ignacy Gliszczyński, Starost of
+Pasierby, heir of the estates of Tomice with appurtenances", served with the
+citations issued at Żerków on 12 August 1775 — and the citation "against the
+aforementioned Honourable Gliszczyński, father and son, heirs of the estates of
+Tomice", followed by one against "the surviving [heir] and successors of the
+late Honourable Ignacy Gliszczyński". The Tomice/Gliszczyński neighbour thus
+runs from Chełmski's citation of 17 May 1768 (against "the heirs and
+possessors of Tomice, Drzewce, Trąbczyn, Nowa Wieś") through the 1775
+commission, beside the Biskupice/Gałecki thread of f040; no people entry exists
+for the Gliszczyńskis.
+
+**Documents.** `app53170koningr116-004` (units/app53170koningr116/corpus.txt
+lines 26–28: "M Prusimski contra P P Tomic et Alios Manifestatur"; "... In et
+Contra Magnificos Gliszczyński Bonorum Tomic Possessores[?] Stanislaus
+Chełmski Bonorum Łukomia Haeredes &c. Idque ratione Actus Campestris
+Granitialis Involutionis Aliarumque Circumstantiarum Facta et in Originali
+Porrecta in Productis"; "Antoni na Kolnie Prusimski Sta: Nieszczew: mp";
+site/_data/translations/app53170koningr116-004.yml; sitting_headings.yml: 22
+September 1775). `app53170koningr145-001`
+(units/app53170koningr145/corpus.txt line 26: "Ignacemu Gliszczyńskiemu
+staroście pasierbowskiemu dóbr Tomic z przyległościami dziedzicom";
+site/_data/translations/app53170koningr145-001.yml: "on Ignacy Gliszczyński,
+Starost of Pasierby, heir of the estates of Tomice with appurtenances";
+"the third, against the aforementioned Honourable Gliszczyński, father and
+son, heirs of the estates of Tomice — issued in the Pyzdry municipal court on
+the Wednesday following the same feast, that is likewise on 16 August of the
+present year ..."; "the fourth, against the surviving [heir] and successors of
+the late Honourable Ignacy Gliszczyński, Starost of Pasierby, reviving a lapsed
+cause after his death ..."). `app53170koningr115-002`
+(units/app53170koningr115/corpus.txt lines 8 and 10;
+site/_data/translations/app53170koningr115-002.yml: "On the part of the Right
+Honourable Prusimski against the heirs and possessors of Łukom, Drzewce,
+Biskupice, Tomice"; "On the part of the Right Honourable Chełmski against the
+heirs and possessors of Tomice, Drzewce, Trąbczyn, Nowa Wieś"; 17 May 1768).
+
+**Belongs to.** `units/app53170koningr116/notes.md` (People: the Gliszczyńskis
+recorded as not indexed); a `reference/connections.yml` connection
+`app53170koningr116-004` ↔ `app53170koningr145-001` ↔ `app53170koningr115-002`;
+possibly a `reference/people.yml` note for Ignacy Gliszczyński (none exists);
+the `prusimski-boundary` essay only if the editor wants the neighbouring
+parties listed.
+
+**Identifications.** High on the quoted words. 116-004 gives no forename
+("Gliszczyński Bonorum Tomic Possessores"); identifying him with the decree's
+Ignacy Gliszczyński, Starost of Pasierby, heir of Tomice, is Claude's
+identification, resting on the surname, the estate (Tomice) and the cause; the
+decree's plural "Gliszczyński, father and son" matches the plural of 116-004.
+Whether the fourth citation's "late Honourable Ignacy Gliszczyński ... reviving
+a lapsed cause after his death" implies Ignacy had died between the 12 August
+citation and the later filing is not stated and is not pressed here.
+
+**Status.** Candidate.
+
+#### f048 — 116-002 (16 August 1775) is the register-side record of the same citations the 1775 decree recites in full (five of Prusimski and one of Chełmski, filed at Konin "under one act, that is on 16 August")
+
+**Finding.** On 16 August 1775 the Konin register noted (doc 2) Prusimski's
+citations "in and against the [Heirs] and Possessors of the goods of Łukom,
+Podbiele, Szetlew, and also the Most Illustrious Most Reverend Abbot and
+Convent of Ląd" and Chełmski's citations "against the [Heirs] of Trąbczyn,
+Drzewce, Biskupice, for the term of the Boundary Commission"; the 1775 decree
+recites the same papers at length: "by the Honourable Prusimski, Starost of
+Niszczewice, five [citations]" (the Chełmski brothers; the Ląd convent,
+Gałecki, Wężyk, Stadniccy, Skorzewscy, the Zakrzewskis of Podbiel and part of
+Szetlew, Jaroszewski, Fulwarski; the Gliszczyńskis of Tomice; the late Ignacy
+Gliszczyński's successors; Kurowo and Kurówek) and one "on the side of the
+Honourable Stanisław Chełmski ... against the Honourable Antoni Prusimski ...
+and ... the Most Reverend Konstanty Jełowiecki, Abbot, and his Ląd Convent
+... [and] Ignacy Gałecki", "likewise issued in the Konin municipal court on
+Wednesday after the Feast of the Assumption ... that is on 16 August of the
+same year". The decree's recital thus confirms the register's short entry and
+supplies the full list of the corner neighbours behind it.
+
+**Documents.** `app53170koningr116-002` (units/app53170koningr116/corpus.txt
+lines 7–14; site/_data/translations/app53170koningr116-002.yml: the headings
+and the quotations above; the Actum line of 16 August 1775).
+`app53170koningr145-001`
+(units/app53170koningr145/corpus.txt line 26; site/_data/translations/app53170koningr145-001.yml:
+"indeed [served] by the Honourable Prusimski, Starost of Niszczewice, five
+[citations]:"; the second citation's parties (the Ląd convent, Gałecki, Wężyk,
+the Stadniccy, the Skorzewscy, Franciszka Zakrzewska and Jan Nepomucen
+Zakrzewski of Podbiel and part of Szetlew, Jaroszewski, the Fulwarski heirs);
+"issued in the Konin municipal court on Wednesday after the Feast of the
+Assumption of the Blessed Virgin Mary, under one act, that is on 16 August,
+extracted authentically from the records"; the third, fourth and fifth
+citations; the Chełmski citation against Prusimski, the Ląd convent and
+Gałecki, "likewise issued in the Konin municipal court on Wednesday after the
+Feast of the Assumption ... that is on 16 August of the same year").
+
+**Belongs to.** `reference/connections.yml` (`app53170koningr116-002` ↔
+`app53170koningr145-001`); `units/app53170koningr116/notes.md`. It extends
+rather than repeats f038, which quotes 116-002's summary for the
+Podbiele/Zakrzewska point only.
+
+**Identifications.** High on the quotations and the shared date (16 August
+1775). That the register entry of 16 August 1775 records the citations the
+1775 decree recites is Claude's identification, resting on the same day, same
+court, same parties and the decree's own phrase "under one act, that is on 16
+August". Note the decree's recital lists five Prusimski citations and one
+Chełmski citation, while 116-002's headings give one combined Prusimski
+heading (cited as three groups) and one Chełmski heading; the count difference
+is a summary-form difference, not a contradiction.
+
+**Status.** Candidate.
+
+#### f049 (weaker) — Chełmski had a search for the commission's decree entered at Konin twice in 1776 (1 July and 5 September), left "Vacuum" both times, before the three searches the 1777 decree recites
+
+**Finding.** The Konin register has two headings of Chełmski's searches in
+1776: on 1 July 1776, "On behalf of the Right Honourable Chełmski —
+Requisition of the issued Commissorial Decree between Trąbczyn and Łukom",
+left "Vacuum" and signed "Fr. Zielonacki"; and on 5 September 1776, "On
+behalf of the Right Honourable Chełmski — Requisition of the Mandate and Field
+Decree issued between the goods of Łukom and Trąbczyn", left "Vacuum" and
+signed by Chełmski. The 1777 land court recites three searches by Chełmski
+(Kalisz 23 November 1776, Kościan 2 January 1777, Konin 20 October 1777 —
+f024/f025); the register shows that two earlier Konin searches had been
+announced in 1776 and not carried out, so the search of 20 October 1777 was
+the third attempt at that office.
+
+**Documents.** `app53170koningr116-009` (units/app53170koningr116/corpus.txt
+lines 53–55: "Pro Parte M Chełmski Decreti Commissorialis in Trąmpczyn et
+Łukom Lati Requisitio"; "Vacuum"; "Fr Zielonacki";
+site/_data/translations/app53170koningr116-009.yml; sitting_headings.yml:
+1 July 1776). `app53170koningr116-010` (corpus.txt lines 58–62; translation
+lines 4–13; sitting_headings.yml: 5 September 1776). f024/f025 for the three
+searches of the 1777 recital; f031 already notes the three 1776 Konin
+entries' dates.
+
+**Belongs to.** `units/app53170koningr116/about.md` (which already says
+Chełmski announced searches of his own that were never carried out); a note
+with f025's search chain. Not an era-essay matter.
+
+**Confidence.** High on the quoted headings and dates; that these two blank
+headings stand in the search sequence of f024–f025 is Claude's observation.
+The "Fr. Zielonacki" signature is already f029's caution (not identified with
+Stefan Zielonacki) and is not repeated as a finding here.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -2116,3 +2421,30 @@ Not read: the archive scans and page images; German era essay and about pages
 beyond greps; the other Konin court books beyond summaries and cited passages;
 reference files by grep and cited entries; the literature, newspapers, maps and
 photographs beyond incidental greps.
+
+### prusimski-boundary — `app53170koningr116` (swept 2026-12-31)
+
+Konin Gr.116: twelve documents on thirteen pages (1775–1777) of the Konin
+register on the boundary commission (notes, protests, headings, searches). The
+whole corpus, translations, summaries, notes, unit.yml, rulings.yml,
+sitting_headings.yml and about page were read; cross-read Konin Gr.114, Gr.115,
+Gr.117, Gr.118, Gr.145, Gr.153, Kalisz Gr.414/424/425, app536046 and the era
+essay. Findings f044–f049.
+
+Checked without a finding: 116-006 (bare heading of a boundary inspection,
+3 October 1775: no document joins it to Czarnecki's mounds or Gr.117-005);
+116-007 (used for f046; otherwise the counter-protest on the holding's page);
+116-008 (already f036/f042; "Vi Constitutionis Novellae" noted, no new
+identification); 116-009's "Fr. Zielonacki" (f029's caution); 116-011 (the
+reading stands, already in notes and questions); 116-012 (already f025;
+places and date confirm the recited constitution; the "Constitution of the
+Year 1775" wording against the 1 June 1774 act is an observation only); the
+"Cumque" reading (quoted in f045 with its mark of doubt); no connection or
+timeline entry names any uid of this holding; the neighbour names (treated in
+f038/f040/f041 or on place pages); the clerk's Latin and unread signatures (in
+notes and changes files).
+
+Not read: the archive scans and page images; the German about pages and era
+essay; other holdings beyond the cited passages, summaries and greps; the
+reference files by grep and selected entries; the gazetteer and place pages by
+grep; the literature, newspapers, maps and photographs not read.

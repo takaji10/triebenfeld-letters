@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-31: Cross-corpus findings sweep, ninth holding: app53170koningr116 (f044–f049)
+
+Konin Gr.116 (the boundary commission register, 1775–1777) was swept: the extract of the constitution entered at Konin on 14 August 1775 is the very filing the 1775 decree recites, confirming its supplied date (f044); Piotr Rajewicz, named in the decree as present and Prusimski's advocate on 16 September, protested on 22 September that he "in no way had involved himself in the Boundary Act" (f045); five of the six signers of the 1775 decree protested on 22 September against the rival Chełmski-side act, giving a date on or before that day (f046); the Gliszczyńskis of Tomice run from 1768 to 1775 (f047); the register's 16 August 1775 entry is the record of the decree's recited citations (f048); and the two earlier blank Konin searches of 1 July and 5 September 1776 (f049, weaker). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.
+
 ## 2026-12-31: Cross-corpus findings sweep, eighth holding: app53170koningr115 (f037–f043)
 
 Konin Gr.115 (the Lusnia register, 1768–1773) was swept: the Lusnia tavern stands in two opposite accounts — Chełmski's messengers (1771–1773) lay the shooting and the stripping to Prusimski's men, while the 1775 commission found Chełmski himself rode on the inn, had shots fired through its window and had it set on fire, and sentenced him to the tower (f037); Podbiele's men on Trąbczyn's meadows in February 1773 identify the "Lady Zakrzewska" with Franciszka Zakrzewska and her son Jan Nepomucen of 1775 (f038); the Crown Tribunal's Bydgoszcz term of 1768 has its opening steps dated (2 January, 17 May, 25 May, 4 July) (f039); Ignacy Gałecki (f040), the Ląd abbot Słowiecki (f041), the weaker Makowiecki link (f042) and the Drzęzgi miller note (f043). Entered in `docs/FINDINGS.md`, the progress table and t948's points updated; `check_rules.py --fast` passes.
