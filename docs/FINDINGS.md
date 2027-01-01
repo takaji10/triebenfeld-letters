@@ -67,7 +67,8 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | hohenlohe | `ihagrrep7cnr3570` | 2027-01-01 | f164–f168 |
 | hohenlohe | `ihagrrep7cnr3705` | 2027-01-01 | f169–f175 |
 | hohenlohe | `ihagrrep7cnr3709` | 2027-01-01 | f176–f181 |
-| hohenlohe | 7 more holdings | — | next |
+| hohenlohe | `ihagrrep7cnr421` | 2027-01-01 | f182–f186 |
+| hohenlohe | 6 more holdings | — | next |
 | restitution | 8 holdings | — | |
 | wlodzimierz | 4 holdings | — | |
 | twentieth-century | 3 holdings | — | |
@@ -7805,6 +7806,251 @@ lines 541–542) agrees with the March 1798 filing (f152).
 
 **Status.** Candidate.
 
+### From `ihagrrep7cnr421` (I. HA GR, Rep. 7 C, Nr. 421, Chełmski's complaint, 1799)
+
+#### f182 — The Chełmski pledge of 36,000 ducats is in the Prince's own letter to Stein (12 April 1815) as well as in Triebenfeld's Pro Memoria, and the Prince describes the 55,000 as freeing both lands from both debts
+
+**Finding.** The edition has two 1815 statements of the Prince's side that put the
+Trąbczyn pledge to Chełmski at 36,000 ducats: Triebenfeld's Pro Memoria of 31 March 1815
+(`oe1bu9454-286`) and Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's own letter to
+Minister von Stein of 12 April 1815 (`iiihamdaiiinr12765-004`). The Prince's French
+letter says Prusimski had, before his flight, engaged "ces terres" (Kamionna and
+Trąbczyn, both) "pour une somme de 80,000 écus et 36000 ducats", and that he was
+obliged, "après un procès de 8 ans et 6000 écus de fraix", "de payer une somme de
+55000 écus pour les libérer" — one payment freeing the lands from both sums;
+Triebenfeld's Pro Memoria says the 55,000 Rthl was a composition with Broniewski (whose
+80,000 was on the Kamionna estates) and gives 6,000 costs, saying nothing of any
+settlement with Chełmski. The open question of the 12,000 (Chełmski's own petition and
+bond of 1799: `ihagrrep7cnr421-1`, `-6`) against the 36,000 is thus also the Prince's
+own figure put before Stein, not only his agent's.
+
+**Documents.** `iiihamdaiiinr12765-004` (the Prince to Stein, Sławięcice, 12 April
+1815): units/iiihamdaiiinr12765/corpus.txt lines 165–166 ("Monsieur de Prussimsky ayant
+avant sa fuite engagé ces terres pour une somme de 80,000 écus et 36000 ducats, je fus
+obligé, aprés un procès de 8 ans et 6000 écus de fraix, de payer une somme de 55000
+écus pour les libérer. Les intérêts de ces deux sommes ensemble 61,000 écus, depuis
+1807 à 1815, montent à la somme de 24400 écus ..."), signature and date lines 174–176
+("Frederic Louis Pr. de Hohenlohe. / Slawenziz le 12. Avril / 1815."); English
+site/_data/translations/iiihamdaiiinr12765-004.yml lines 94–98, 154 ("Sławięcice, the
+12th of April 1815"). `oe1bu9454-286` (Pro Memoria, Vienna, 31 March 1815):
+units/oe1bu9454/corpus.txt lines 20355–20356 ("Der Prusimski hatte aber die Kaemener
+Güter an einen gewißen v. Broniewski für 80000 rt. und die Trabczyner an den v.
+Chelmski für 36000 Ducaten verpfändet"), lines 20359–20362 ("Der desfällige Prozeß war
+1804 noch nicht beendiget, der Fürst sahe sich genöthiget, um einmahl die Güter sein
+nennen zu können, mit dem Broniewski einen Vergleich abzuschließen und ihn 55000 rt.
+Abstand zu bezahlen. Die Prozeß Kosten betrugen 6000 rt. Dies beträgt — 61000 rt.");
+English site/_data/translations/oe1bu9454-286.yml lines 159–167. `ihagrrep7cnr421-1`
+(Chełmski's petition, Kalisz, 8 October 1799): units/ihagrrep7cnr421/corpus.txt lines
+34–40 ("Ich habe dem Starosten von Prusimski im Jahre 1794. ein Darlehn von 12000 #. in
+Golde gegen einen Revers gegeben, welches er zu Johanni 1795. zu bezalen versprach");
+English site/_data/translations/ihagrrep7cnr421-001.yml lines 27–30. `ihagrrep7cnr421-6`
+(the bond, Łukom, 16 June 1794): corpus lines 666–668, 684–690; English `-006.yml`
+lines 63–64, 73–74. The open question on the figure is t128 (reference/todo.yml lines
+1744–1749).
+
+**Belongs to.** the existing connection `chelmski-suit-against-hohenlohe`
+(reference/connections.yml lines 763–784, where the 36,000 is attributed to
+Triebenfeld's memorandum alone: add `iiihamdaiiinr12765-4` and the sentence on the
+55,000); the `hohenlohe` era essay, its paragraph at site/eras/hohenlohe.md lines
+133–137; the Chełmski bio and genealogy (reference/people_bios.yml line 512;
+reference/genealogy.yml lines 294–303); t128 in reference/todo.yml; not a
+`discrepancies.yml` entry unless the editor wants one (the `kamien-claimed-after-sale`
+entry at reference/discrepancies.yml lines 96–106 already cites 12765-4 for the 55,000
+paid "to free them", but not for the 36,000).
+
+**Identifications.** High on all quotations (French original; edition's English; German
+Pro Memoria), checked against the files. That the Prince's letter is not an independent
+witness is a caution, not a denial: the letter repeats Triebenfeld's other figures
+exactly (61,000; 24,400; 85,400; 316,000; 76,000; 240,000; 325,400), and Triebenfeld's
+letter of the same period says he had submitted "the accompanying Pro Memoria", so the
+Prince was putting Triebenfeld's own memorandum before Stein. What is new is that the
+36,000 ducats was thus the Prince's own stated claim at Vienna in the same fortnight,
+and that the Prince (unlike the memorandum) ties the 55,000 payment to freeing the
+lands from both the 80,000 and the 36,000. Whether either sum reached Chełmski, or the
+55,000 settled Chełmski's claim as well as Broniewski's, is Claude's open reading: no
+document says so, and the edition's English renders the French "écus" as
+"Reichsthaler". No document in the edition states a ducat-to-thaler rate; the
+arithmetic coincidence 12,000 × 3 = 36,000 is noted only as a question for the editor,
+not as a reading of any file.
+
+**Status.** Candidate.
+
+#### f183 — Three dates for the confiscation judgment: 27 June 1796 (the 1803 Kolno mortgage certificate), 31 March 1796 (the 1817 report), and before St John's Day 1795 (Chełmski's petition of 1799)
+
+**Finding.** The Kolno mortgage certificate given by the Government at Poznań on 29
+August 1803 (`oe1bu14525-012`) says the whole property of Anton von Prusimski was
+confiscated "durch das rechtskräftige Confiscations Erkenntniß vom 27ten Juny 1796",
+i.e. six weeks before the deed of grant of 9 August 1796 it recites. The 1817 Justice
+Minister's report (`iharep74nr4680-005`) calls the confiscation judgment "das schon
+rechtskräftig gewordene Erkenntniß vom 31. März 1796" (f094, where it is noted that the
+date "occurs nowhere else searched"). Chełmski's petition of 8 October 1799 (document 1
+of the file read here) puts the confiscation judgment and the Fiscus's seizure of the
+property before the payment day of the loan, St John's Day 1795: "Ehe jedoch der
+Zalungs Termin eintrat, werde der von Prusimski flüchtig und durch das gegen ihn
+ergangene Confiscations Urthel sein Vermögen vom fisco in Beschlagen genommen." Three
+witnesses, three times: the 1803 mortgage certificate's date is a fourth date to put
+beside f094's 31 March 1796, and the 1799 petition of an adversary is the earliest.
+
+**Documents.** `oe1bu14525-012`: units/oe1bu14525/corpus.txt lines 1274–1285 ("nachdem
+das gesammte Vermögen des vorigen Eigenthümers Anton von Prusimski, wegen dessen
+Theilnahme an der im Jahre 1794. in Süd-Preußen ausgebrochenen Insurrection, durch das
+rechtskräftige Confiscations Erkenntniß vom 27ten Juny 1796. confiscirt worden, und
+dadurch dieses Gut dem Fisco anheim gefallen, besage Verleihungs-Urkunde Königs
+Friedrich Wilhelm des zweiten Majestät vom 9. August 1796"), date lines 1382–1384 ("den
+29ten August 1803. Bormann / Fest. John."); English
+site/_data/translations/oe1bu14525-012.yml lines 4–12, 177–179. `iharep74nr4680-005`:
+units/iharep74nr4680/corpus.txt lines 250–254 ("das schon rechtskräftig gewordene
+Erkenntniß vom 31. März 1796. nachsuchen wollen, daß aber auch die Vorladungen selbst
+dem von Prusimski vor den so geräumig angesetzt gewesenen Terminen vom 9. November
+1795. und 25. Februar 1796., zeitig genug bekannt geworden"); f094 in docs/FINDINGS.md.
+`ihagrrep7cnr421-1`: corpus lines 41–49 ("Ehe jedoch der Zalungs Termin eintrat, werde
+der von Prusimski flüchtig und durch das gegen ihn ergangene Confiscations Urthel sein
+Vermögen vom fisco in Beschlagen genommen."); English
+site/_data/translations/ihagrrep7cnr421-001.yml lines 28–30.
+
+**Belongs to.** f094 (extend: the 27 June 1796 date and the 1799 petition's placing);
+the `hohenlohe` era essay and the timeline (the date of the confiscation judgment: 31
+March 1796 or 27 June 1796); `docs/NEEDS_CONFIRMATION.md` or
+`reference/discrepancies.yml` (a discrepancy between three witnesses);
+units/oe1bu14525/notes.md and units/iharep74nr4680/notes.md.
+
+**Identifications.** High on all quotations (checked in the corpus and the edition's
+English; the 1803 certificate's "27ten Juny 1796" is the edition's own reading). That
+the three statements are of one judgment is Claude's identification from the
+circumstances (the confiscation of the whole property of the same Anton Prusimski for
+the 1794 rising, the same grant of 9 August 1796 in both); the edition's own f094
+already identifies the 1817 report's "Erkenntniß vom 31. März 1796" with the
+confiscation judgment (a Claude identification there too). "27 June" and "31 March"
+cannot both be the judgment's day; whether one is the first judgment and the other a
+final confirmation is not said by any document. Chełmski's sentence is a partisan
+summary, read as it stands; "ehe der Zahlungs-Termin eintrat" (St John's Day 1795 was
+the payment day, by his own loan's terms lines 39–40) is the ordinary reading of the
+words, and it also agrees with his own suit (document 6) where the Fiscus's eviction
+suit follows on 7 December 1795 (corpus lines 604–607).
+
+**Status.** Candidate.
+
+#### f184 — The twin pledge on Prusimski's other estate: Broniewski's 80,000 is an antichretic pledge contract of 1768 (Prusimski to Joseph von Bienkowski), entered at 79,795 Rthl on Kolno; Chełmski's 1794 pledge is of the same legal form, witnessed by a Bieńkowski
+
+**Finding.** The 1803 Kolno mortgage certificate describes the claim of the "certain von
+Broniewski" of Triebenfeld's Pro Memoria (80,000 Rthl) as originally "aus einem
+antichretischen Pfande Contracte zwischen dem vorigen Eigenthümer Anton von Prusimski
+und dem Joseph von Bienkowski vom Montage vor Mariae Geburt 1768", notified on 20
+December 1796 at 79,795 Rthl 18 Groschen 8 4/5 Pfennig (= 478,774 Polish gulden, with
+improvements provisionally 21,666 Rthl 16 gg), and entered on 11 May 1801 only as a
+protest, the proprietor objecting and the pledge possession disputed. Chełmski's own
+claim on the other estate (Trąbczyn) rested on the same legal form — his suit describes
+the agreed conversion of the 1794 note into "einen Contractum antichreticum" — and the
+bond's witness is "Jacob von Bienkowski auf Mierzewo bei Gnesen". So both Prusimski
+creditors whose pledges blocked the Prince's possession were holder and assignee of
+antichretic pledge contracts (one from 1768, one from 1794), and the earlier's holder
+bears the surname of the later's witness; no identification of Joseph and Jakub
+Bieńkowski is possible from the edition (name recurrence only).
+
+**Documents.** `oe1bu14525-012`: units/oe1bu14525/corpus.txt lines 1346–1371 ("1.) Eine
+Protestation, welche für den Anton von Broniewski, wegen verschiedener ursprünglich aus
+einem antichretischen Pfande Contracte zwischen dem vorigen Eigenthümer Anton von
+Prusimski und dem Joseph von Bienkowski vom Montage vor Mariae Geburt 1768. herrührenden,
+am 20ten December 1796. auf eine Summe von 79,795 rt. 18 g. 8 4/5 pf. oder viermal
+Hundert und Acht und Siebenzig Tausend, Sieben Hundert und Vier und Siebenzig Gulden,
+zwanzig und einen halben Groschen polnisch ... bei dem widerspruche des Herrn
+Eigenthümers, ex decreto vom 11ten May 1801. ... eingetragen worden ..."), and lines
+1303–1312 (the protest under "Onera perpetua" of the "antichretischen Pfandbesitzes
+dieses Guts", notified 19 December 1796); English
+site/_data/translations/oe1bu14525-012.yml lines 64–66, 122–151, 154.
+`ihagrrep7cnr421-6`: corpus lines 567–580 ("daß, wofern die Rükzalung dieser 12000. #.
+nicht in Termino solutionis praefixo erfolgen sollte, ich das in Rede stehende Blanquet
+als einen Contractum an antichreticum ausfallen, und von den aufgeführten Gütern Pfand
+Basiz nehmen könnte"), lines 562–566 (the witnesses: "Jacob von Bienkowski auf Mierzewo
+bei Gnesen und des Antonius von Przeradzki"); English `-006.yml` lines 13–17, 19–21.
+`oe1bu9454-286`: corpus lines 20355–20356 (the 80,000 Rthl pledge on the Kamionna
+estates to Broniewski).
+
+**Belongs to.** a new `reference/connections.yml` connection (or a sentence in
+`chelmski-suit-against-hohenlohe`) joining `ihagrrep7cnr421-6` with `oe1bu14525-012`;
+the `hohenlohe` era essay's creditors paragraph (site/eras/hohenlohe.md lines 120–137);
+the Kamionna and Kolno place pages; units/oe1bu14525/notes.md; the Chełmski bio.
+
+**Identifications.** High on the quotations (both documents' German and the edition's
+English). That the "80,000 rt" of Triebenfeld's memorandum is this claim of 79,795 rt
+18 g 8 4/5 pf is Claude's identification (same creditor, same estate Kolno/Kamionna,
+same sum in round numbers); that the "Montag vor Mariae Geburt 1768" is 5 September
+1768 is Claude's calendar arithmetic. That Joseph von Bienkowski and Jakub Bieńkowski
+are kinsmen is not claimed; the recurrence is recorded only.
+
+**Status.** Candidate.
+
+#### f185 (weaker) — If document 6's dates are read as 1796, the settlement closing the Fiscus's eviction suit (27 February 1796) falls two days after the confiscation cause's own term (25 February 1796) and a month before the judgment of 31 March 1796
+
+**Finding.** The suit of `ihagrrep7cnr421-6` names the Fiscus's eviction suit of 7
+December 1795 and a hearing on "den 27ten Februar c." at which Chełmski and the Fiscus
+settled (sequestration, 7 per cent interest, account, his claims still at law). The
+1817 report names the confiscation cause's summons terms as "9. November 1795. und 25.
+Februar 1796" and the judgment as 31 March 1796 (f094). Read as 1796, the two causes ran
+in parallel: the Fiscus's eviction hearing on 27 February 1796, two days after the
+confiscation term on 25 February 1796 and five weeks before the confiscation judgment,
+so the settlement that left Chełmski sequestrating the estate was made while the
+confiscation judgment that would give the estate to Hohenlohe was still to come. This
+is the phrase of the open question on the suit's date (docs/NEEDS_CONFIRMATION.md item
+2): the alignment supports the 1796 reading, but no document joins the two causes.
+
+**Documents.** `ihagrrep7cnr421-6`: units/ihagrrep7cnr421/corpus.txt lines 588–609 ("so
+hat deßen Vermögen im Monat May vorigen Jahres vom fisco in Beschlag genommen werden
+sollen, und dem ich blos durch meine Besiz Ergreifung gedachter Güter im Monat Juny
+zuvor gekommen war. Zwar hat hierauf der fiscus bei Eurer Königlichen Majestät unterm
+7. Xbris 1795. die Exmissions Klage angestrengt, und es hat auch dieserhalb ein Termin
+auf den 27ten ... Februar c. auf Höchst dero Regierung angestanden ..."); English
+`-006.yml` lines 25–33. `iharep74nr4680-005`: corpus lines 250–254 (quoted in f183);
+f094. docs/NEEDS_CONFIRMATION.md lines 2418–2426 (the suit's date open, the editor's q9
+reading 9).
+
+**Belongs to.** `docs/NEEDS_CONFIRMATION.md` item 2 for Nr. 421 (add the parallel-term
+observation); f094; units/ihagrrep7cnr421/notes.md; not a connection.
+
+**Identifications.** High on the quoted words and dates. The identification of the 25
+February 1796 term as the confiscation cause's own term is the 1817 report's wording
+("die Vorladungen selbst dem von Prusimski vor den ... Terminen"); that Chełmski's "27.
+Februar c." is the same month of that year is Claude's juxtaposition, depending on the
+very reading the editor kept open. Weaker than the three candidates above.
+
+**Status.** Candidate.
+
+#### f186 (weaker; the books as witnesses) — No book in `literature/` mentions the 1799 claim; Muszyńska's list of the sequestered estates omits Prusimski; the "12,000" of the black register is thalers, not ducats
+
+**Finding.** Searched as witnesses, the books give nothing directly against the file
+and omit its story: no work in `literature/` names Chełmski, his 1799 suit, the
+12,000/36,000 ducats or the pledge of Trąbczyn. Muszyńska (1947) lists by name the
+Greater Poles whose estates the Prussian Government sequestered in South Prussia and
+Antoni Prusimski is not among them; her next paragraph says "Nor can we say which of
+the numerous estates that the Prussian government generously distributed to Germans
+over the next few years came from confiscation, or had been taken from starostas as
+punishment for their part in the uprising, or who their previous owners had been" —
+the very question the edition's documents answer for one starosta and one estate. Held
+(1801), the edition's hostile witness against Hoym and Triebenfeld, names neither
+Prusimski nor Trąbczyn nor Chełmski; his charge is the Krotoszyn lease. Łukasiewicz
+(1997) and the black register give the Hohenlohe rows (Posen 77,250; Konin 12,000 Thlr.
+— already f165); the register's 12,000 is a valuation in thalers, not Chełmski's 12,000
+ducats, and must not be joined to it.
+
+**Documents.** literature/muszynska1947/english.md lines 1091–1097 (the list and the
+"Nor can we say which ..." paragraph); literature/held1801/notes.md lines 24–27 (the
+book is "an accusation, written to bring the ministers down");
+literature/lukasiewicz1997/english.md lines 548, 707–709 (the Hohenlohe rows — f165);
+literature/materialien1861/original.md lines 2196–2205 ("8/30. ... Trombczyn ... 12000
+Thlr." — f165); greps over the works of the list for Chełmski, Łukom, Prusimski,
+Mondro, 12,000, 36,000, Fiscus: the hits are Boniecki's Chełmski pedigree, Chodyła,
+Rusiński's Olęder charters, Chodyła's Łukomskie Olędry, Minakowska's Zielonacka family;
+none concerns 421.
+
+**Belongs to.** the notes of `literature/muszynska1947` (an omission observation, if the
+editor wants it); not a connection; nothing to load in `discrepancies.yml`.
+
+**Identifications.** High on the greps and on the quotations. The remark that
+Muszyńska's omission of Prusimski is an omission (and not a statement that his estates
+were not sequestered) is Claude's reading: her list is expressly incomplete.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -8545,3 +8791,28 @@ holdings beyond cited passages and greps (`oe1bu9454` not whole;
 `oe1bu14525` only 032–035; `12765` only document 2); Held pp. 20–240 by
 search only; the other books by term search; reference files beyond cited
 entries; maps, photographs, newspapers, gazetteer entries.
+
+#### `ihagrrep7cnr421` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 421 (GStA PK): seven documents (the cover as front
+matter; the October–December 1799 ministry file on Stanisław Chełmski's
+complaint over the 12,000-ducat loan of June 1794 pledged on Trąbczyn). Read
+notes, unit.yml, rulings, about, office notes, corpus, all seven translations,
+the seven summaries; cross-read `oe1bu9454` (letters 75, 102, 103, 286),
+`iiihamdaiiinr12765` (004, the Prince to Stein, 12 April 1815), `oe1bu14525`
+(012, the 1803 Kolno mortgage certificate), `iharep74nr4680` (the 1817
+report), the hohenlohe holdings by grep, and the books as witnesses (Held,
+Muszyńska, Łukasiewicz, the black-register lists, Boniecki, Chodyła,
+Rusiński, Minakowska; no work mentions the claim). Findings f182–f186.
+Checked without a finding: the 12,000 vs 36,000 question (t128 and the
+connection, now extended by f182), the cabinet order's day (14 vs 16
+September 1796), the suit's date (q9), Triebenfeld's letters on the suit,
+Mondro's identity, Stanisław Chełmski of 1775, Zarobna, the bond's ironworks
+exception (no witness), the 1803 Trąbczyn certificate's 160,000 rt and the
+1815 316,000 (comparison only), the 1803 prior entries (no Chełmski), the
+bond's pledge list, the witnesses, Chełmski's titles, Massow and the bundle's
+other names, the "Insurgenten" file words. Not read: scans; German era essays
+and about pages; other holdings beyond cited passages and greps (`oe1bu9454`
+four letters; `oe1bu14525` document 12; `12765` document 4; `iharep74nr4680`
+cited lines); the books by grep and cited lines; maps, photographs,
+newspapers; gazetteer beyond named entries.

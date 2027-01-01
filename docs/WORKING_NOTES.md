@@ -8084,3 +8084,12 @@ zagorow.pl English is a source translation shown beside its original.
   known"; weaker: the Posen title registration of the Cuyavian estate in Feb 1802; the
   "LebtagsRecht"/Nießbrauch thread 1796 vs 1800; the "presentation at Poznan" question).
   42 of 64 holdings swept, 181 findings f001-f181. Next `ihagrrep7cnr421`.
+- Single holding (2027-01-01): hohenlohe `ihagrrep7cnr421` (Stanisław Chełmski's
+  complaint over the 12,000-ducat loan of June 1794 pledged on Trąbczyn, 1799), five
+  findings f182-f186 (the Prince's own letter to Stein of 12 April 1815 putting the
+  Chełmski pledge at 36,000 ducats beside Triebenfeld's Pro Memoria and tying the
+  55,000 to freeing both lands from both debts; three dates for the confiscation
+  judgment — 27 June 1796, 31 March 1796, before St John's Day 1795; the 1768
+  antichretic pledge contract behind Broniewski's 80,000 beside Chełmski's 1794
+  pledge; weaker: the parallel February 1796 terms, and the books — none mentions the
+  claim). 43 of 64 holdings swept, 186 findings f001-f186. Next `iharep162nr295`.
