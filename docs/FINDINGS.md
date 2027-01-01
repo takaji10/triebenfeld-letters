@@ -66,7 +66,8 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | hohenlohe | `ihagrrep7cnr3132` | 2027-01-01 | f092–f095 |
 | hohenlohe | `ihagrrep7cnr3570` | 2027-01-01 | f164–f168 |
 | hohenlohe | `ihagrrep7cnr3705` | 2027-01-01 | f169–f175 |
-| hohenlohe | 8 more holdings | — | next |
+| hohenlohe | `ihagrrep7cnr3709` | 2027-01-01 | f176–f181 |
+| hohenlohe | 7 more holdings | — | next |
 | restitution | 8 holdings | — | |
 | wlodzimierz | 4 holdings | — | |
 | twentieth-century | 3 holdings | — | |
@@ -7507,6 +7508,303 @@ compression in Breyer and Wasicki is measured against the edition's 1797 charter
 
 **Status.** Candidate.
 
+### From `ihagrrep7cnr3709` (I. HA GR, Rep. 7 C, Nr. 3709, Michalina Prusimska's complaint against Hohenlohe-Ingelfingen over Brzyce, 1800–1802)
+
+#### f176 — The Brzyce suit before June 1800: the Poznań government's attempt to seize Brzyce for the Prusimski daughter, the six-week term, and the "Contumacial Decret" of May 1799
+
+**Finding.** The Brzyce litigation had a documented 1799 stage between the filing of
+March 1798 and the first document of Nr. 3709 (the cabinet order of 14 June 1800). On
+6 March 1799 Triebenfeld wrote from Breslau that "Only on account of Brzyce have I had
+much uproar in Poznan; they wanted to seize it at once for the Prusimski daughter, and
+with every imaginable exertion I have been able to obtain a term of 6 weeks", advising
+that the Grand Chancellor be written to for a five-month extension. On 25 May 1799,
+from Berlin, he wrote that "Pursuant to a contumacial decree issued by the Poznan
+Government, they absolutely mean to take the Brzyce estates back from Your Most Serene
+Highness". Nr. 3709 contains no 1799 document, and the era essay goes straight from the
+March 1798 report of the court of wards to the June 1800 cabinet orders.
+
+**Documents.** `oe1bu9454-102` (Triebenfeld to Hohenlohe-Ingelfingen, Breslau, 6 March
+1799): units/oe1bu9454/corpus.txt lines 8029–8036 ("Nur wegen Brzyze habe ich viel Lerm
+in Posen gehabt, dies wolte man gleich vor der Prusimskischen Tochter einziehen, mit
+aller nur denckliche Mühe habe ich einen Termin von 6 Wochen erhalten können — Mein
+unterthäniger Rath ist daß nun am Groß Kanzler geschrieben, und eine Termins
+Verlängerung von 5 Monathen nachgesucht wird"), date line 8080 ("Breslau d 6ten Marz
+1799."); English site/_data/translations/oe1bu9454-102.yml lines 54–58. `oe1bu9454-106`
+(Triebenfeld to Hohenlohe-Ingelfingen, Berlin, 25 May 1799): units/oe1bu9454/corpus.txt
+lines 8336–8340 ("Übrigens sieht es fatal aus Nach einen von der Posenschen Regierung
+erlaßenen Contumacial Decret will man Ewr Hochfürstliche Durchlaucht absolut die
+Brzyzer Güter wieder nehmen"), date lines 8376–8377 ("Berlin den 25ten May / 1799.");
+English site/_data/translations/oe1bu9454-106.yml lines 42–44. `ihagrrep7cnr3709-001`
+(Poznań government to the King, 18 June 1800, with the copy of the cabinet order of
+Charlottenburg, 14 June 1800): units/ihagrrep7cnr3709/corpus.txt lines 48–56 ("Sr
+Königlichen Majestaet von Preußen werden durch die beykommende Beschwerde der von
+Prusimska veranlaßt, die in Sachen Ihrer wider des Fürsten von Hohenlohe Ingelfingen
+Liebden, wegen des mütterlichen Vermögens der Supplikantin bey der Regierung zu Posen
+verhandelten Acten wie sie liegen, einzufordern"); the file's cover gives its span as
+"den 18ten Juny 1800" to "den 29. Januar 1802" (lines 2–3). The suit's start, March
+1798: `ihagrrep7cnr1413-012` (units/ihagrrep7cnr1413/corpus.txt line 771: "Vindication
+der Güter Brzezie, Dobielewo und Jaranowen"; lines 780–785: "Bei der anzustellenden
+Vindications Klage wird es von Seiten der Vormundschaft keiner Adcitation des Fisci
+bedürfen"). Her own later count: "voici quatre ans, que ce procés commencé à Posen,
+n'est encore jugé que dans la premiere instance" (3709 corpus lines 541–542).
+
+**Belongs to.** the `hohenlohe` era essay, its paragraph at site/eras/hohenlohe.md
+lines 139–152 (between the March 1798 report and the June 1800 cabinet orders); the
+timeline (no 1799 entry; the 1800-06-18 entry at site/_data/timeline.yml lines
+614–627); optionally a `reference/connections.yml` connection joining `oe1bu9454-102`
+and `-106` with `ihagrrep7cnr1413-012` and `ihagrrep7cnr3709`; units/oe1bu9454/notes.md.
+
+**Identifications.** High on the three quotations (checked against the corpus and the
+edition's own translations). That the "Contumacial Decret von der Posenschen Regierung"
+and the March 1799 "dies wolte man gleich vor der Prusimskischen Tochter einziehen"
+belong to Michalina's Brzyce suit is Claude's identification: the letters do not name
+the suit, but Brzyce was the one estate of the suit brought by her guardian from March
+1798 (1413-012; f152), and the only claimant was "die Prusimskische Tochter". Whether
+the May 1799 default decree was later set aside, or is an earlier step of the same
+first instance that produced the judgment of 9 December 1800, the letters do not say;
+Nr. 3709 contains no 1799 document and treats the case as pending in 1800. f151
+already uses `oe1bu9454-102` for the Fiscus's 1799 application and Hoym's shelving
+(the letter's next lines, corpus 8037–8046); the six-week term, the five-month
+extension request and the default decree are not in f151 or f152.
+
+**Status.** Candidate.
+
+#### f177 — The other half of the Brzyce thread: the file's last word is the appeal judgment remitted (29 January 1802); outside the file the letters show the Prince lost Brzyce by 1804–05 and held everything "außer Brzyze" in 1815
+
+**Finding.** Nr. 3709 never says how the Brzyce suit ended. Its last office note,
+Minister von der Reck's of 29 January 1802, only says that the appeal judgment had
+already been returned ("von dem Ober Appellations Senat bereits remittirt") and awaited
+publication (document 10). Three later witnesses in the edition show the Prince lost
+Brzyce: on 26 May 1804 Beyme had Amelang told that the King wished to remit the
+Prince's debts "als ein Dedomagement für die verlohrenen Brzyzer Güter" (oe1bu9454-134);
+on 4 March 1805 Triebenfeld wrote "da wir Brzyze nicht haben" (oe1bu9454-164); and on 2
+March 1815 he stated that "Der Fürst besaß diese Güter, außer Brzyze, welches die
+Tochter des Prusimski, jezt verehelichte von Miączyńska als mütterliches Erbteil
+vindizirte, über 11 Jahr im ruhigsten Besizz" (iiihamdaiiinr12765-002). The era
+essay's "how it decided is not known" is true of Nr. 3709 only, not of the edition. The
+books omit the suit; Żychliński (1891) lists Brzezie among Stanisław Miączyński's
+estates and among his son Witold's (a book statement agreeing that Brzezie stayed with
+Michalina's family after 1807).
+
+**Documents.** `ihagrrep7cnr3709-010` (Prusimska to the King, Dresden, 22 January
+1802): units/ihagrrep7cnr3709/corpus.txt lines 541–544 ("Cependant, Sire, voici quatre
+ans, que ce procés commencé à Posen, n'est encore jugé que dans la premiere instance,
+et au moment où j'attendais un second decret, mon Tuteur me mande que la décision vient
+d'en etre remise à la Cour de Justice à Berlin"); office note lines 550–556
+("Notificatur der Suppl. daß das Appellations Erkenntniß / wie aus eingezo genen
+Erkundigung erhellet / von dem Ober Appellations Senat bereits remittirt seyn, und sie
+also die publication zu erwarten habe. / Berlin den 29 ten Januar 1802 / Reck"); English
+site/_data/translations/ihagrrep7cnr3709-010.yml lines 27–28, 31. `oe1bu9454-134`
+(Triebenfeld to Hohenlohe-Ingelfingen, Berlin, 26 May 1804): units/oe1bu9454/corpus.txt
+lines 9641–9646 ("Da Sr Majestät zweifelten je einen Groschen von den geliehenen Summen
+und vorschuß weise bezahlten Intressen was wieder zu erhalten, so wolten S[eine].
+M[ajestät]. aus besonderen Gnaden Ewr Durchlaucht diese Summen so wie auch die bisher an
+den Curländern bezahlten Intressen als ein Dedomagement für die verlohrenen Brzyzer
+Güter schencken"), date line 9752 ("Berl[in] d. 26ten May 1804"); English
+site/_data/translations/oe1bu9454-134.yml lines 103–110. `oe1bu9454-164` (Kalisz, 4
+March 1805): corpus lines 11697–11700 ("wan die Recesse und würkliche Resignationen von
+Brzyze auch aus den Archiven gestohlen wären, so dürfte jene doch nichts mehr fordern,
+sondern müßten noch, da wir Brzyze nicht haben, herauszahlen"), date line 11710.
+`iiihamdaiiinr12765-002` (Triebenfeld to Hardenberg, Vienna, 2 March 1815):
+units/iiihamdaiiinr12765/corpus.txt lines 73–74 ("Der Fürst besaß diese Güter, außer
+Brzyze, welches die Tochter des Prusimski, jezt verehelichte von Miączyńska als
+mütterliches Erbteil vindizirte, über 11 Jahr im ruhigsten Besizz"), date lines
+108–109; English site/_data/translations/iiihamdaiiinr12765-002.yml lines 18–19. Still
+hoped for later: `oe1bu9454-215` (July 1811), corpus lines 15380–15387 ("Ja ich
+verbinde mit Vindezirung der Trąbczyner Güter sofort die Kaemener ... so wie auch
+hinter her die Rettung der Brzyzer Güter, die als ein Equivalent des von der Dąbska dem
+Fürsten zugefügten Schadens am Ende angesehen werden müßen"); `oe1bu9454-21` (Kontop,
+18 February 1810), corpus lines 1307–1308 ("Nach dem Urtheil jedes Pohlen erhalten Sie
+die Trąbczyner Kaemener und Brzyzer Güter zurück"). Books: literature/zychlinski1891/original.md
+line 3 ("dziedzic Trąbczyna, Wieńca, Brzezia ..." of Stanisław Miączyński), line 95
+(Witold, "dziedzic dóbr Brzezia"), line 105 (Józef, "dziedzic dóbr Brzezia");
+literature/pachonski1982/english.md line 15 ("Despite his efforts he did not recover
+the confiscated property") — no book mentions the 1800–02 suit.
+
+**Belongs to.** the `hohenlohe` era essay after site/eras/hohenlohe.md lines 149–152
+(add that the appeal judgment was returned by 29 January 1802, and that Triebenfeld's
+letters of 1804–05 and his 1815 memorandum show Brzyce lost); the `prusimska` and
+`prusimski` bios (`reference/people_bios.yml`); units/ihagrrep7cnr3709/notes.md (where
+the doubt "who won" stands, with the 12765 reference cited as "document 4" — it is
+document 2 in the current corpus); a `reference/connections.yml` connection joining
+`ihagrrep7cnr3709-10`, `oe1bu9454-134`, `-164`, `-21`, `-215` and
+`iiihamdaiiinr12765-2`; a timeline entry/note if the editor wants one.
+
+**Identifications.** High on every quotation and date, checked against the files. That
+Brzyce was "lost" to the Prince by May 1804 rests on the words "verlohrenen Brzyzer
+Güter" (134) and "da wir Brzyze nicht haben" (164), read with 12765-002's "außer Brzyze
+... vindizirte". That this is the outcome of the 1798–1802 vindication suit is Claude's
+identification: no document states the judgment or names the deciding court. The
+edition's English of 12765-002 renders "vindizirte" as "claimed as her maternal
+inheritance", not "recovered". The King's grace of 1804 as Beyme reports it is a
+reported proposal ("Es wäre dies Sr M[ajestät]. eigener Einfall", corpus 9648–9649), not
+a decree.
+
+**Status.** Candidate.
+
+#### f178 — The timeline says judgment was "given against her" at Poznań in December 1800; the file, the holding's about page and both era essays say the outcome is not known
+
+**Finding.** The timeline's entry for 18 June 1800 says "judgment is given against her at
+Poznań in December" (site/_data/timeline.yml line 619; German line 627: "im Dezember
+wird in Poznań gegen sie geurteilt"). The file's own draft of 31 December 1800 to the
+Prince says the Government had not reported how the first instance decided
+(`ihagrrep7cnr3709-009`), the holding's about.md says "How the court decided is not
+known", and both era essays say the same. Nr. 3709's only statement about the judgment
+is that it was given on 9 December 1800 (`ihagrrep7cnr3709-007`). Her January 1802
+petition's words "la décision vient d'en etre remise à la Cour de Justice à Berlin"
+speak of the record sent up, not of its tenor.
+
+**Documents.** Timeline: site/_data/timeline.yml lines 614–619 ("the King orders the
+case hurried, judgment is given against her at Poznań in December, and by 1802 she is
+petitioning the King to hasten the appeal"), German line 627. `ihagrrep7cnr3709-009`
+(Goldbeck's draft to the Prince, Berlin, 31 December 1800): units/ihagrrep7cnr3709/corpus.txt
+lines 497–506 ("Wie die Entscheidung erster Instanz ausgefallen sey, hat die Regierung
+nicht angezeigt, Ew. Durchlaucht werden aber durch hoch[?] Herrn Mandatarium deren
+bereits benachrichtiget seyn, oder unverzüglich benachrichtiget werden"); the same
+draft keeps the appeal open to either side (lines 507–510: "In Ansehung der von der
+einen oder andern Seite zu ergreifenden Appellation"). `ihagrrep7cnr3709-007` (Poznań
+government to the King, 18 December 1800): corpus lines 391–393 ("daß in dieser Sache
+bereits, unterm 9ten dieses Monaths in erster Instanz erkannt worden") — no tenor.
+units/ihagrrep7cnr3709/about.md line 17 ("How the court decided is not known");
+site/eras/hohenlohe.md lines 149–150 ("Poznań had given judgment on 9 December 1800
+([7]); how it decided is not known"); site/de/epochen/hohenlohe.md lines 175–178.
+
+**Belongs to.** site/_data/timeline.yml line 619 (and 627) — correct the note to say
+judgment was given on 9 December 1800 and how it decided is not known from Nr. 3709, or
+to mark "against her" as inference; or a `reference/discrepancies.yml` entry (a
+discrepancy between the edition's own timeline and its documents);
+units/ihagrrep7cnr3709/notes.md.
+
+**Identifications.** High that the two statements contradict each other, and high on
+the quoted document words. The timeline's "against her" may rest on the inference that
+she was the appellant in January 1802; the file itself leaves the appellant open ("von
+der einen oder andern Seite"). This is not a ruling on what the first-instance court in
+fact decided (the file does not say).
+
+**Status.** Candidate.
+
+#### f179 (weaker) — While the appeal judgment over Brzyce was being returned (29 January 1802), the same Poznań government was still waiting for the Treasury's resignation of "the estates in Cujavia" (Brzyce alone of the 1796 grant), on 22 February 1802 "noch gar nicht nachgesucht"
+
+**Finding.** In the same weeks as Minister von der Reck's note that the appeal judgment
+in Prusimska's suit had already come back from the Ober-Appellations-Senat (29 January
+1802), the files on Hohenlohe-Ingelfingen's title to the Cujavian estate were moving in
+the opposite direction. On 10 February 1802 Glenck's letter asked for the Treasury's
+speedy resignation over "die gesammte Fürstl. Güter in Cujavien und Betschen"; on 20
+February the chamber said the chamber fiscal Beyer already had the orders for the
+resignation of "sämtlicher Betscher und in Cujavien belegenen Güther"; yet on 22
+February 1802 the Posen government (signed "Götz") told Glenck that of "den in Cujaviens
+belegenen, dem regierenden Herrn Fürsten zu Hohenlohe Ingelfingen verliehenen Güter"
+the Treasury's resignation "ist ... noch gar nicht nachgesucht worden". The only
+Cujavian estate of the 1796 grant is "das Dorf Brzyce nebst Zubehör in Cujavien".
+
+**Documents.** `ihagrrep7cnr3709-010` office note (29 January 1802): units/ihagrrep7cnr3709/corpus.txt
+lines 550–556. `oe1bu14525-033` (Glenck to the chamber at Poznań, Breslau, 10 February
+1802): units/oe1bu14525/corpus.txt lines 3656–3658 ("Euer Majestät inständigst um die
+schleunge Resignation des Fisci über die gesammte Fürstl. Güter in Cujavien und
+Betschen zu bitten. Breslau den 10ten Febr. 1802."). `oe1bu14525-035` (South Prussian
+War and Domains Chamber, Poznań, 20 February 1802): corpus lines 3698–3704 ("Wir
+eröffnen Euch hiermit auf Euren Antrag wegen Resignationsleistung sämtlicher Betscher
+und in Cujawien belegenen Güther des Fürsten von Hohenlohe Ingelfingen ... daß der
+Cammerfiskal Beyer bereits die erforderlichen Aufträge zu dieser Resignationsleistung
+Fisci erhalten hat."). `oe1bu14525-034` (Royal South Prussian Government, Poznań, 22
+February 1802, signed "Götz"): corpus lines 3680–3686 ("Von den in Cujaviens belegenen,
+dem regierenden Herrn Fürsten zu Hohenlohe Ingelfingen verliehenen Güter ist die
+Resignation des Fisci noch gar nicht nachgesucht worden, und es wird erwartet, daß die
+Berichtigung des Tituli possess. dieser Güter durch einen recipirten Justiz Commissar
+ohne fernern Anstand bewürkt werde."). The 1796 grant's Cuyavian list: `ihagrrep7cnr3570-1`
+(f165; "3. in Cujawien das Dorf Brzyce nebst Zubehör").
+
+**Belongs to.** units/ihagrrep7cnr3709/notes.md and units/oe1bu14525/notes.md; the
+`hohenlohe` era essay at its lines 139–152 (if the suit is told); optionally a
+connection joining `ihagrrep7cnr3709-10` with `oe1bu14525-033`, `-034`, `-035`; load in
+reference/discrepancies.yml only if the editor wants a "lag" listed (it is not a
+disagreement).
+
+**Identifications.** High on the words and dates. That the "in Cujavien belegenen
+Güter" are Brzyce is Claude's identification: the 1796 grant's only Cuyavian item is
+"das Dorf Brzyce nebst Zubehör in Cujavien". That the "Götz" who signs the letter of 22
+February 1802 is the von Götz who heads the signatures of the Posen report of 18
+December 1800 (`ihagrrep7cnr3709-007`, corpus line 407) is Claude's identification by
+name and office; reference/people.yml matches "von Götz" with "Götze" in oe1bu14525
+document 28. Weaker than f176–f178 because it is a lag rather than a contradiction;
+f167 and f168 already treat the mortgage-system and copy side of the same file.
+
+**Status.** Candidate.
+
+#### f180 (weaker; partly on record in the bio) — The father's "LebtagsRecht" in his late wife's property: Goldbeck's 10 November 1796 order awaited the Fiscus's claim to the ownership and "Nießbrauch ... so lange der Prudzynski am Leben ist"; the Prince's letter of 30 November 1800 asserts the Fiscus acquired it
+
+**Finding.** The Prince's defence in Nr. 3709 has a dated prehistory in the guardianship
+file. On 10 November 1796 Goldbeck (in the King's name) ordered that the Treasury be told
+of the mother's estates and "sodann abgewartet werden: ob dieser auf das Eigenthum u.
+den Nießbrauch der Güter, so lange der Prudzynski am Leben ist, rechtliche Ansprüche
+formiren werde" (1413-001). On 30 November 1800 the Prince's covering letter to the
+Grand Chancellor asserts the same right in answer to the court's deputy: "Das
+LebtagsRecht, welches der noch lebende Vater der Klägerinn an dem Vermögen seiner
+verstorbenen Ehegattin auszuüben hatte, ist doch offenbar ein Theil des ihm confiscirten
+Vermögens, und Fiscus hat doch durch die Confiscation des ganzen gegenwärtigen und
+zukünftigen Vermögens des v. Prusimski, das LebtagsRecht offenbar unterworben"
+(3709-003); the deputy doubted it "daß es darum dem Fisco nicht zustehen würde, weil die
+verstorbene Mutter der Klägerinn mit Fisco über das LebtagsRecht nicht contrahirt
+hätte" (ib.). The 1796 question (whether the Fiscus has a claim to the usufruct while
+the father lives) is in 1800 asserted as acquired and as carried to the donee with the
+confiscated property.
+
+**Documents.** `ihagrrep7cnr1413-001` (Goldbeck, Berlin, 10 November 1796):
+units/ihagrrep7cnr1413/corpus.txt lines 34–38 ("Dem Fisco aber muß davon Nachricht
+gegeben, und sodann abgewartet werden: ob dieser auf das Eigenthum u. den Nießbrauch der
+Güter, so lange der Prudzynski am Leben ist, rechtliche Ansprüche formiren werde"), date
+line 12 ("Berlin d. 10t Novbr. 1796"). `ihagrrep7cnr3709-003` (Hohenlohe-Ingelfingen to
+Goldbeck, Breslau, 30 November 1800): units/ihagrrep7cnr3709/corpus.txt lines 175–187
+(quoted above). Summary: site/_data/summaries.yml line 255. The bio's one sentence:
+reference/people_bios.yml line 132 ("in 1800 it was argued that his lifetime right in
+his wife's property had passed to the crown with the rest").
+
+**Belongs to.** the `hohenlohe` era essay at site/eras/hohenlohe.md lines 139–152; a
+`reference/connections.yml` connection `ihagrrep7cnr1413-1` ↔ `ihagrrep7cnr3709-3`;
+reference/people_bios.yml `prusimski` (add the 1796 order's wording to the sentence);
+units/ihagrrep7cnr1413/about.md.
+
+**Identifications.** High on the quotations. That the 1796 "Nießbrauch der Güter, so
+lange der Prudzynski am Leben ist" and the 1800 "LebtagsRecht, welches der noch lebende
+Vater ... auszuüben hatte" are the same right is Claude's identification (same estate,
+same father, same life condition; the words differ). "LebtagsRecht" occurs nowhere else
+in the edition's corpora. Weaker because the 1800 half is already stated in the
+prusimski bio and f107 cites the same 1413-001 for another point ("pro civiliter
+mortuo"), not for the usufruct.
+
+**Status.** Candidate.
+
+#### f181 (weak; a question) — The "presentation at Poznań 18 months before January 1802" (about July 1800) against the cabinet's Charlottenburg orders of 14 June and 1 July 1800
+
+**Finding.** Prusimska's French petition of 22 January 1802 says "Il y a dix-huit mois
+qu'ayant eu le bonheur d'etre présentée à Posen à Sa Majesté, je lui remis un Mémoire
+où je la suplais de me faire rendre la fortune qui après le décès de ma Mere, me revenait
+de juste droit" — a personal presentation and memorial at Poznań about July 1800. Yet
+the same file's cabinet orders are dated Charlottenburg 14 June and 1 July 1800 and are
+issued on "die beykommende Beschwerde der von Prusimska" already in hand; the Grand
+Chancellor marked the Poznań report at Berlin on 1 August 1800. No document in the
+edition records the King at Poznań in 1800. The "eighteen months" may be loose counting
+or a second, personal petition after the written one; the edition has no other dated
+witness.
+
+**Documents.** `ihagrrep7cnr3709-010`: units/ihagrrep7cnr3709/corpus.txt lines 537–540
+(quoted above); English site/_data/translations/ihagrrep7cnr3709-010.yml lines 7–9. The
+cabinet orders: corpus lines 48–56 (14 June 1800) and 101–127 ("Charlottenburg 1ten July
+1800", "An die Regierung zu Posen"); the office mark lines 96–97 ("Berlin d. 1 Aug:
+1800 / G[oldbeck]").
+
+**Belongs to.** units/ihagrrep7cnr3709/notes.md (a note) and
+`docs/NEEDS_CONFIRMATION.md` (a question for the editor: was the Poznań presentation of
+about July 1800 a second, oral petition, and where was the court in July 1800?).
+
+**Identifications.** Low: no contradiction is proved — the King could have travelled
+from Charlottenburg to Poznań after 1 July 1800; it is Claude's observation from the
+petition's own words and the file's datelines, and the edition contains no witness of
+such a journey. The petition's "four years" since the suit "commencé à Posen" (corpus
+lines 541–542) agrees with the March 1798 filing (f152).
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -8223,3 +8521,27 @@ other holdings beyond cited passages and greps; `oe1bu9454` only in cited
 letters and translations; `materialien1861` rescripts not checked against
 the printed pages; Held pp. 20–240 by grep only; maps, photographs,
 newspapers.
+
+#### `ihagrrep7cnr3709` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 3709 (GStA PK): ten documents on 19 pages plus the cover
+(Michalina Prusimska's complaints against Hohenlohe-Ingelfingen over Brzyce,
+1800–1802). Read notes, unit.yml, rulings, about, office notes, correspondents,
+corpus, all ten translations and summaries; cross-read `oe1bu9454` (letters 102,
+106, 134, 164, 21, 215 and the 1800–02 letters), `ihagrrep7cnr1413` (the
+guardianship file), `oe1bu14525` (033–035), `iiihamdaiiinr12765` (002), the
+other hohenlohe holdings by grep, and the books as witnesses (Held, Pachoński,
+Żychliński, Łukasiewicz, the black-register lists). Findings f176–f181.
+Checked without a finding: f096's Dresden thread (3709-10 already there),
+f149 the Dąbski division, f151/f152 (the 1799 Fiscus application and the 1803
+list), f107, f164–f168, the "Prusimska" signature discrepancy, "orpheline
+délaissée", the "11ten hujus" heading slip, Danckelmann's title against the
+handbook, the Poznań councillors' names, the grant's relation to Brzyce, the
+suit's duration, the 1807 restitution. The books omit the 1800–02 suit; no
+book contradicts the file; Żychliński lists Brzezie among the next
+generation's estates and Held's only apt witness is Goldbeck's Grand
+Chancellorship. Not read: scans; the German about pages except by grep; other
+holdings beyond cited passages and greps (`oe1bu9454` not whole;
+`oe1bu14525` only 032–035; `12765` only document 2); Held pp. 20–240 by
+search only; the other books by term search; reference files beyond cited
+entries; maps, photographs, newspapers, gazetteer entries.

@@ -8075,3 +8075,12 @@ zagorow.pl English is a source translation shown beside its original.
   and the 48,000 rt "Olesnicer Verlust"; the surveyor's attestation against "nichts rechtes an
   Charten oder Vermeßungs Register"; the books' rescripts and Breyer's/Wasicki's 1796 compression).
   41 of 64 holdings swept, 175 findings f001-f175. Next `ihagrrep7cnr3709`.
+- Single holding (2027-01-01): hohenlohe `ihagrrep7cnr3709` (Michalina Prusimska's
+  complaint against Hohenlohe-Ingelfingen over Brzyce, 1800–1802), six findings f176-f181
+  (the documented 1799 stage of the Brzyce suit — the six-week term and the "Contumacial
+  Decret" of May 1799; the appeal judgment remitted 29 January 1802 and the later letters
+  showing Brzyce lost by 1804–05 and held "außer Brzyze" in 1815; the timeline's
+  "judgment given against her" against the file's and essays' "how it decided is not
+  known"; weaker: the Posen title registration of the Cuyavian estate in Feb 1802; the
+  "LebtagsRecht"/Nießbrauch thread 1796 vs 1800; the "presentation at Poznan" question).
+  42 of 64 holdings swept, 181 findings f001-f181. Next `ihagrrep7cnr421`.
