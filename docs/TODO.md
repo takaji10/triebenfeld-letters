@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 5 decision, 3 task, 16 claude, 8 waiting.
+31 open: 5 decision, 2 task, 16 claude, 8 waiting.
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -117,23 +117,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       been looked at.
       Options: The page is good as it is / Good, but look for the judges in the land court scans first / Changes wanted (say which in the note)
       Concerns: [Konin Gr.120, the entry the page reads in full](/documents/app53170koningr120/1/)
-
-- [ ] **Run a cross-corpus findings sweep across all eras for the era essays** (`t948-cross-corpus-findings-sweep`, task). Run a project-wide synthesis pass (one sub-agent per era, no paid API run) over the
-      edition's summaries, timeline, connections and holding notes to surface historical
-      findings that only appear when distant sources are read together: (1) lags and
-      overlaps across regime or ownership transitions (e.g. Hohenlohe's commissary
-      Honrichs and the patrimonial court still acting in 1808 after the July 1807
-      restitution), (2) long-running threads of people, debts and claims across archives
-      and decades, (3) meaningful discrepancies between witnesses, and (4) micro-level
-      local witnesses of macro events. Output a working ledger (docs/FINDINGS.md) giving
-      each finding in 1-2 sentences, the exact documents that prove it, and where it
-      belongs (era essay, person page, or connections.yml) for the editor to select for
-      the era essays. Worked one holding at a time (the editor, 2026-12-03), never as a
-      large batch: one sub-agent reads one holding's files and writes its findings,
-      Claude checks them against the files and commits, then the next; nothing is ever
-      filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
-      ANYTHING UP").
-      - Progress 2027-01-01: 43 of 64 holdings swept, 186 findings f001-f186 in docs/FINDINGS.md. Medieval: kdw f001-f008, app5314550221 f009-f011. Prusimski-boundary: adwl85 f012-f017, app53150kaliszgr414 f018-f022, app53150kaliszgr424 f023-f028, app53150kaliszgr425 f029-f032, app53170koningr114 f033-f036, app53170koningr115 f037-f043, app53170koningr116 f044-f049, app53170koningr117 f075-f078, app53170koningr118 f070-f074, app53170koningr119 f087-f091, app53170koningr120 f058-f060, app53170koningr121 f065-f069, app53170koningr136 f054-f057, app53170koningr142 f050-f053, app53170koningr145 f061-f064, app53170koningr150 f084-f086, app53170koningr153 f079-f083, app5320pozgr1181 f114-f117, app5321pyzdrygr115 f132-f135, app5321pyzdrygr75 f110-f113, app534062 f102-f105, app536017 f098-f101, app536036 f126-f128, app536040 f129-f131, app536045 f122-f125, app536046 f147-f148, app536047 f136-f139, app53640kalisztab21 f157-f159. Insurgency: agad13870t06p09 f096-f097, ossol2289 f143-f146. Hohenlohe: agad1169011745 f160-f163, app5371057 f153-f156, app539680801 f118-f121, ihagrrep7cnr1413 f149-f152, ihagrrep7cnr1414 f106-f109, ihagrrep7cnr3067 f140-f142, ihagrrep7cnr3132 f092-f095, ihagrrep7cnr3570 f164-f168, ihagrrep7cnr3705 f169-f175, ihagrrep7cnr3709 f176-f181, ihagrrep7cnr421 f182-f186. Next iharep162nr295
 
 - [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
       the Places page's map as a layer of their own, but they are not yet marked on the
@@ -309,6 +292,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       not give, and include these items in the t948 sweep. No answer is needed from you.
       - Place pages: Bukowe and Huta Trąbczyńska (Mucha and Olczak), and Trąbczyn, Szetlewek, Osiny, Mariantów, Nowawieś and Michalinów Olędry (the 1839, 1840, 1842 and 1820 items) — check the "In the literature" and "In the newspapers" boxes and the page prose.
       - Person pages: Włodzimierz Miączyński (the 1858 return to civil rights and the 1868 Szatumek payment), Michalina Miączyńska (the 1829 and 1833 arrival lists; the 1851 obituary), the Zelmer family (the 1839 and 1840 colonist lists).
-      - t948: add the 1839 and 1840 sale notices, the 1842 Wykaz, the 1820 mortgage notice, the 1858 resolution, the 1863 report, the 1868 liquidation entry and the 1851 obituary to the findings sweep for the restitution and wlodzimierz eras.
+      - t948 sweep: done 2027-01-01 (the sweep is complete, f001-f283): the 1839 and 1840 sale notices and the colony figures (f263), the 1820 mortgage notice and "Lary"/Łazy (f247), the 1858 resolution and the 1868 liquidation entry (f270), the 1863 report read and dropped, the 1842 Wykaz seen; the place and person page points above remain open.
       - The open readings from this batch are in docs/NEEDS_CONFIRMATION.md, "The newspaper items of 2027-01-01 (the Trąbczyn Research batch)".
       Concerns: [Dziennik Urzędowy Gubernii Kaliskiej 1839 nr 45](/newspapers/dziennikurzgubkaliskiej1839n45/), [Dziennik Urzędowy Gubernii Kaliskiej 1840 nr 5](/newspapers/dziennikurzgubkaliskiej1840n5/), [Dziennik Urzędowy Gubernii Kaliskiej 1842 Dodatek 26](/newspapers/dziennikurzgubkaliskiej1842d26/), [Dziennik Urzędowy Województwa Augustowskiego 1820 nr 38](/newspapers/dziennikurzwojwagustowskiego1820n38/), [Dziennik Warszawski 1868 nr 63](/newspapers/dziennikwarszawski1868n63/), [Przewodnik Polski 1829 nr 104](/newspapers/przewodnikpolski1829n104/), [Gazeta Warszawska 1833 nr 283](/newspapers/gazetawarszawska1833n283/), [Kurjer Warszawski 1851 nr 37](/newspapers/kurjerwarszawski1851n37/), [Kurjer Warszawski 1858 nr 265](/newspapers/kurjerwarszawski1858n265/), [Kurjer Warszawski 1863 nr 282](/newspapers/kurjerwarszawski1863n282/), [Mucha and Olczak (1976), Bukowe](/literature/muchaolczak1976/), [Bukowe](/places/bukowe/), [Huta Trąbczyńska](/places/huta-trabczynska/), [Trąbczyn](/places/trabczyn/), [Szetlewek](/places/szetlewek/), [Michalinów Olędry](/places/michalinow-oledry/)

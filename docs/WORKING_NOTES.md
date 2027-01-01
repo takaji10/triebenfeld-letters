@@ -8124,3 +8124,26 @@ zagorow.pl English is a source translation shown beside its original.
 - **Mucha and Olczak (1976), "Bukowe"** went to the Literature at the editor's word
   (2027-01-01), not the newspapers; the index's existing rules take its places (Bukowe,
   Zagórów, Trąbczyńska Huta, Łukom). The AMU repository record gives CC BY-SA.
+
+
+## The cross-corpus findings sweep completed (2027-01-01, t948, batch of the last 21 holdings)
+
+- At the editor's request for all the remaining holdings as one batch, 21 sub-agents ran in
+  parallel, one per holding (hohenlohe: iharep162nr295, iiihamdaiiinr12765, oe1bu14525,
+  oe1bu14526, oe1bu9454, oe1u199; restitution: agad1174016, agad11740273, agad118501169,
+  app539680782, iharep74nr4680, iiihamdaiiinr12366, iiihamdaiiinr12367, iiihamdaiiinr12368;
+  wlodzimierz: agad14320139, apl399801333, apl399806603, app539680783; twentieth-century:
+  app539680545, app539680669, app539680716). Each wrote scratch/findings/<slug>.md with the
+  candidates and <slug>.quotes.tsv with every quotation for a script check; Claude ran the
+  check and read every candidate against the files before entering 97 findings f187-f283 in
+  docs/FINDINGS.md (f001-f283 in all; 64 of 64 holdings). Cross-holding duplicates were
+  entered once (f189, f195, f222, f231, f232, f234, f261-f263, f270). t948 was closed (moved
+  to done); t1032's sweep point was updated, its place and person page points left open.
+- **A quote in these texts may break a word with a printed hyphen as well as with the
+  notsign**: the corpus of app539680545 and the printed 1860 summons use "-" at line ends,
+  others use "¬", and a [PAGE ...] mark can stand inside a sentence or inside a quotation;
+  a ¬ can even stand inside a line before the next word ("Cabinets¬Order" in iharep74nr4680).
+  The script check joins "¬\n" and "-\n" and tolerates page marks; without that a valid
+  quote is reported missing (seen 2027-01-01).
+- The ledger's entries for the batch now carry the merged wording of the original candidate
+  files in scratch/findings/, which are not committed; the ledger is the record.

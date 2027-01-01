@@ -68,10 +68,35 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | hohenlohe | `ihagrrep7cnr3705` | 2027-01-01 | f169–f175 |
 | hohenlohe | `ihagrrep7cnr3709` | 2027-01-01 | f176–f181 |
 | hohenlohe | `ihagrrep7cnr421` | 2027-01-01 | f182–f186 |
-| hohenlohe | 6 more holdings | — | next |
-| restitution | 8 holdings | — | |
-| wlodzimierz | 4 holdings | — | |
-| twentieth-century | 3 holdings | — | |
+| hohenlohe | `iharep162nr295` | 2027-01-01 | f187–f191 |
+| hohenlohe | `iiihamdaiiinr12765` | 2027-01-01 | f192–f197 |
+| hohenlohe | `oe1bu14525` | 2027-01-01 | f198–f202 |
+| hohenlohe | `oe1bu14526` | 2027-01-01 | f203–f208 |
+| hohenlohe | `oe1bu9454` | 2027-01-01 | f209–f213 |
+| hohenlohe | `oe1u199` | 2027-01-01 | f214–f219 |
+| restitution | `agad1174016` | 2027-01-01 | f220–f223 |
+| restitution | `agad11740273` | 2027-01-01 | f224–f227 |
+| restitution | `agad118501169` | 2027-01-01 | f228–f233 |
+| restitution | `app539680782` | 2027-01-01 | f234–f237 |
+| restitution | `iharep74nr4680` | 2027-01-01 | f238–f241 |
+| restitution | `iiihamdaiiinr12366` | 2027-01-01 | f242–f244 |
+| restitution | `iiihamdaiiinr12367` | 2027-01-01 | f245–f249 |
+| restitution | `iiihamdaiiinr12368` | 2027-01-01 | f250–f254 |
+| wlodzimierz | `agad14320139` | 2027-01-01 | f255–f260 |
+| wlodzimierz | `apl399801333` | 2027-01-01 | f261–f266 |
+| wlodzimierz | `apl399806603` | 2027-01-01 | f267–f268 |
+| wlodzimierz | `app539680783` | 2027-01-01 | f269–f270 |
+| twentieth-century | `app539680545` | 2027-01-01 | f271–f274 |
+| twentieth-century | `app539680669` | 2027-01-01 | f275–f280 |
+| twentieth-century | `app539680716` | 2027-01-01 | f281–f283 |
+
+Sweep complete 2027-01-01: 64 of 64 holdings swept, 283 findings f001–f283.
+The cross-holding findings shared between two or more holdings are entered once: f189
+(iharep162nr295, oe1bu14525), f195 (iiihamdaiiinr12765, iharep74nr4680), f222
+(agad1174016, iiihamdaiiinr12366), f231 (agad118501169, iiihamdaiiinr12366,
+iiihamdaiiinr12368), f232 (agad118501169, iiihamdaiiinr12366, iharep74nr4680),
+f234 (app539680782, apl399806603, app539680716), f261–f263 and f270
+(app539680783, apl399801333, apl399806603, app539680716).
 
 ## medieval
 
@@ -8051,6 +8076,1214 @@ were not sequestered) is Claude's reading: her list is expressly incomplete.
 
 **Status.** Candidate.
 
+### From `iharep162nr295` (I. HA Rep. 162, Nr. 295, Triebenfeld's 50,000-Rthl bond to the Invalids' Fund, 1805)
+
+#### f187 — The Invalids' Fund lent 50,000 of a promised 150,000, and the bond of 28 January 1805 was signed before the money was paid (1 February; the Seehandlung bonds given out 2 February)
+
+**Finding.** By the bond of 28 January 1805 Triebenfeld acknowledged receipt ("mir dato") of 50,000 rt in Seehandlung obligations from the General Invalids' Fund; his own letters show the money was not there that day: on 31 January he wrote the Fund's money "eigentlich in Seehandlungs Obligationen" consists, and on 2 February that the Casse gives the obligations out "erst heute". The Fund's arrest application of 30 July 1811 puts the receipt on 1 February 1805; the Fund had promised 150,000 rt on 26 January (50,000 at once, the other 100,000 only after the chamber revised the valuations), yet the 25 April 1806 "Sämtliche Passiva", the debt list of 3 April 1808 and the 1811 claim know only the 50,000. The instrument therefore dates and sizes the loan differently from the promise: the money was handed over days later and only a third of the sum promised ever came.
+
+**Documents.** `iharep162nr295-1` (bond, Berlin, 28 January 1805): units/iharep162nr295/corpus.txt lines 19–25 ("Nachdem des Königl. Ober-Krieges-Collegii drittes Departement ... ein Darlehn von 50000. rt ... bewilliget und dieser Betrag mir dato in Seehandlungs-Obligationen, ausgezahlt hat"), line 73 ("So geschehen zu Berlin den 28. Januar 1805."); English site/_data/translations/iharep162nr295-001.yml lines 10–13. `oe1bu9454-158` (26 January 1805): units/oe1bu9454/corpus.txt lines 11233–11241 ("daß das Invaliden Departement nun erklärt hat 150000 rt herzugeben ... 50000 rt als den muß die Kammer die Taxen noch revidiren, und nach diesen zahlt das Departement die 100000 rt."); `oe1bu9454-159` (31 January 1805): lines 11328–11329 ("die Gelder von der Invaliden Casse, die eigentlich in Seehandlungs Obligationen bestehen"); `oe1bu9454-160` (2 February 1805): lines 11352–11357 ("erst heute giebt die Invaliden Casse die Seehandlungs Obligationen ... heraus"); `oe1bu9454-74a` (30 July 1811): lines 6116–6121 ("empfing auf sein Ansehen am 1sten Febr. 1805 ... ein Darlehn von 50000 rt. Cour nach dem Münzfuße de 1764"), 6165–6166 (the 50,000 with 5 pct arrears); English -074a.yml lines 13–19; `oe1bu9454-179a` lines 12933, 12947 ("14. Für die Invaliden Casse auf samt Zagorower Güter 50000 rt."), 12957; `oe1bu9454-32` lines 2232–2233, 2242–2249.
+
+**Belongs to.** the `hohenlohe` era essay §III lines 226–235; the timeline entry `1805-the-invalids-fund-lends-on-the-estates` (site/_data/timeline.yml lines 656–669, now dated 28 January 1805 and sourcing only letter 158; the notes say the entry gained documents 1 and 3, a stale note or rebuild question for the editor); a new connection joining `iharep162nr295-1` with `oe1bu9454-158`, `-159`, `-160`, `-74a`, `-179a`, `-32`; possibly a discrepancies note for the day of payment; units/iharep162nr295/notes.md.
+
+**Identifications.** High on all quotations. The bond's "mir dato" is its own word for "this day"; that the receipt it acknowledges preceded delivery by four days is the plain sense of letters 159–160 and the edition's English of 074a. The Fund's 1 February and Triebenfeld's "erst heute" (2 February) differ by a day and are not reconciled. That the remaining 100,000 was never advanced is Claude's negative inference; no document says it was refused.
+
+**Status.** Candidate.
+
+#### f188 — The crown's own Treasury protestation on Zagórów (January 1803): building timber and firewood from the estate's forests on the ground of the confiscated church estates; dated 25 January 1803 in the 1805 certificate and 26 January 1803 in the 1811 extract
+
+**Finding.** The mortgage certificate for Zagórów of 13 March 1805 records a protestation of the Fiscus of the Chamber ("pro fisco camerae") claiming, on the ground of the completed confiscation of the ecclesiastical estates, the right to building timber and firewood in the estate's forests and the surplus cash forest allowance; Dierschlag's certified extract of the Kalisz departmental mortgage book of 18 September 1811 repeats the entry word for word but dates its decree 26 January 1803, not 25. The 1797 grant had given Hohenlohe-Ingelfingen the sixteen former church villages against a fixed canon and the clergy's "Competenz"; the 1803 protestation is a different claimant of wood in the same forests — the crown's own treasury.
+
+**Documents.** `iharep162nr295-3` (certificate, 13 March 1805): units/iharep162nr295/corpus.txt lines 212–221 ("Eine Protestation pro fisco camerae wegen der ihm zustehenden Befugniß, auf den Grund der erfolgten Einziehung der geistlichen Güter, die Gerechtigkeit des Bau- und Brennholzes auf die zu diesem Gut gehörige Forsten und die Bezahlung der überschießenden baaren Forstcompetenz zu fordern, ist auf den Antrag des Mandatarii fisci vermöge Decreti 25. Januar 1803. eingetragen worden."); English -003.yml lines 63–67. `oe1bu14525-21` (Dierschlag's extract, Kalisz, 18 September 1811): units/oe1bu14525/corpus.txt lines 2463–2475 (same entry, "vermöge Decrets 26ten Januar 1803 eingetragen worden"); English oe1bu14525-021.yml lines 65–69 (text says 26 January; its `numbers` list carries 25, lines 96–97 — a data observation for the editor). The 1797 grant: `oe1bu14525-5` lines 492–495; the 1804 monks: `oe1bu9454-136` lines 9947–9950 ("den diese verlangen frei Bau und Brenn holz ... Fiscus hat wieder verlohren."); the 1806 consent's condition: `app539680801-2` line 44.
+
+**Belongs to.** the `hohenlohe` era essay §III lines 226–235 and lines 186–190; extends f120's connection `oe1bu9454-136` ↔ `app539680801-002` with `iharep162nr295-3`; a discrepancies note for the 25 vs 26 January 1803 date (no doubt marks on either transcription; the page images were not opened); units/iharep162nr295/notes.md, units/oe1bu14525/notes.md.
+
+**Identifications.** High on both register witnesses and the edition's English; apart from the date the texts differ only in orthography. That the two dates are of one decree is plain from the identical entry; which is wrong is not said. No document says which ecclesiastical corporation's right the Fiscus claimed or whether the protestation was later struck out.
+
+**Status.** Candidate.
+
+#### f189 — The 250,000-Rthl bond of 1 June 1804 was ceded away in pieces (50,000 Invalids' Fund; 52,100, 90,000 and 32,300 to Oppenheim and Wolff) within six months of the Fund's entry, and the Duchy's 1811 extract still carries the Prussian register unchanged
+
+**Finding.** The 1805 mortgage certificate for Zagórów shows the Invalids' Fund's 50,000 rt sub-entered under Triebenfeld's 250,000 rt on Zagórów, Drzewce and Kopojno with "die Priorität prae residuo". Dierschlag's certified extract for Zagórów of 18 September 1811 shows what happened to the same 250,000 afterwards: 50,000 to the Invalids' Fund (pledged 28 January 1805, entered 5 March 1805); 52,100 rt ceded to the bankers Mendel Oppenheim and Wolff in Berlin (14 June 1805, entered 9 July 1805); three sums of 30,000 rt (15 June 1805, entered 9 July 1805), "beisammen 90,000 Rth.", with priority over the residue of 57,900 rt ceded in the same instrument; and 32,300 rt to Mendel Oppenheim and Wolff (notarial instrument of 8 September 1805, entered 10 September 1805, 25,600 rt of it with priority). The assignments sum to the whole 250,000 (50,000 + 52,100 + 90,000 + 57,900). The Polish certification reads that the extract agrees with the mortgage book "po zeszłym Rządzie pozostałą" and that the Zagórów register "do dnia dzisieyszego w niczym nie odmienił" — four years after the estates were returned to Michalina in 1807.
+
+**Documents.** `iharep162nr295-3`: units/iharep162nr295/corpus.txt lines 265–282 ("ad Nº 2., 50,000. rt ... von obstehend sub No 2. eingetragener Summe der 250000. rt hat deren Inhaber ... der Königl General-Invaliden-Casse verpfändet ... gemäß der darüber sub dato Berlin, den 28. Januar 1805. ausgestellten Urkunde, welches vermöge Decrets vom 5. Mart. 1805. eingetragen worden ... die Priorität prae residuo"); English -003.yml lines 163–170. `iharep162nr295-2` lines 171–181. `oe1bu14525-21`: units/oe1bu14525/corpus.txt lines 2500–2518 (the 1 June 1804 bond on the eight estates), 2519–2542 (50,000 to the Invalids' Fund), 2543–2555 (52,100 to Mendel Oppenheim and Wolff in Berlin, ceded 14 June 1805, entered 9 July 1805), 2569–2599 ("Dreyßig tausend Rthlr ... Wolff Oppenheim in Koenigsberg in Preußen ... 15 Juny 1805 ... dreimal 30,000 Rthl beisammen 90,000 Rth. ... prioritaet prae residuo ... 57,900 Rtl. cedirt"), 2600–2613 (32,300, 8 September 1805, 25,600 with priority), 2633–2641 (Polish certification, "do dnia dzisieyszego w niczym nie odmienił", Dierschlag); English oe1bu14525-021.yml lines 114–138, 141–146, 196–202, 233–245, 288–295, 335–342. `oe1bu9454-179a` line 12948 ("15. Für Oppenheimer des g. 110000 rt."); `oe1bu9454-32` lines 2242–2249 and 2294–2295 ("da aber der Jude weder die 50000 rt an der Invaliden Casse noch weniger die Zinsen bezalt hat").
+
+**Belongs to.** the `hohenlohe` era essay §III lines 224–239 and §V/§VII (the 1811 extract); the `restitution` essay lines 22–30; the Oppenheimer bio (`reference/people_bios.yml` lines 177–179); `reference/discrepancies.yml` `triebenfeld-250000-bond` (extend with the assignments); a new connection `oe1bu14525-21` ↔ `iharep162nr295-2`/`-3` ↔ `oe1bu9454-32`/`-179a`; units/iharep162nr295/notes.md, units/oe1bu14525/notes.md. (The oe1bu14525 sweep's candidate 5 and the iharep162nr295 sweep's candidate 3 are entered once, here.)
+
+**Identifications.** High on each entry and the arithmetic (50,000 + 52,100 + 90,000 + 57,900 = 250,000; the stated cessions 50,000 + 52,100 + 90,000 + 32,300 = 224,400, and 224,400 + 25,600 = 250,000). "Oppenheim and Wolff" of the register and the essay's "Oppenheimer and Wolff" of letter 48 (1809) are not identified one with the other. The 100,000 rt entered on Kolno and Kamionna the same day (f206) is a separate entry (the 1811 extract here enters the whole 250,000 on the eight Zagórów estates only). Letter 32's "32,300 so an Oppenheimer übertragen" is Lichnowski's claim (f190) and is not joined to this 32,300 for want of a witness. Whether the 1811 extract was occasioned by Michalina's 1811 petition is not stated.
+
+**Status.** Candidate.
+
+#### f190 — The Lichnowski claim on Trąbczyn seen from Zagórów: 32,300 rt in the 1805 certificate (registered 24 January 1804) against 42,000 rt in the 1806 list, the 1803 Trąbczyn certificate as Weigel cited it in 1830, and the 1827 judgment; "ist gelöscht" in the 1811 extract, 36,000 rt in June 1806, "an Oppenheimer übertragen" in April 1808
+
+**Finding.** The 1805 mortgage certificate for Zagórów records a protestation "pro salvando jure et loco" for the Landesältester von Lichnowski at Brieg over a claim of 32,300 rt already registered upon Trąbczyn (decree of 24 January 1804), ahead of Triebenfeld's 250,000. Other witnesses give the Lichnowski debt at other figures and states: 42,000 rt on Trąbczyn in the 25 April 1806 "Sämtliche Passiva" and the September 1806 "Schulden des Fürsten" list; Weigel's reply of 14 October 1830 cites the Trąbczyn certificate of 14 August 1803 as listing "v. Lichnowski" at 42,000 ahead of his claim; the Kalisz tribunal's judgment of 30 July 1827 struck from the Trąbczyn and Szetlewek register the 42,000 talers of the Lichnowski brothers. Between these dates the letters show the debt moving: a 23 November 1804 demand of 5,572 rt 12 gg arrears; June 1806 "dem Lichnowski 36000 rt" promised by Oppenheimer, who paid Lichnowski only 32,000; April 1808 "Lichnowsky so an Oppenheimer übertragen sind 32300 rt". In Dierschlag's 1811 extract the Lichnowski protestation is struck out ("ist gelöscht") and "Ad No. 2. 32,300 Rthl" stands as a cession from the 250,000 to Oppenheim and Wolff of 8 September 1805.
+
+**Documents.** `iharep162nr295-3`: units/iharep162nr295/corpus.txt lines 241–249 ("Eine Protestation pro salvando jure et loco für den Landesältesten v. Lichnowski zu Brieg, wegen einer ihm an den Besitzer Fürsten zu Hohenlohe zustehenden und bereits auf Trąbczyn eingetragenen Forderung von 32,300. rt ... ex decreto vom 24. Januar 1804 eingetragen worden."); English -003.yml lines 117–120. `oe1bu14525-21` line 2499 ("1., ist gelöscht."); 2600–2613 (the 32,300 cession). `oe1bu9454-179a` line 12942 ("9. An Lichnowski steht auf Trąbczyn. 42000 rt."); `oe1bu9454-150` lines 10849–10852 (the 5,572 rt 12 gg demand); `oe1bu9454-24` lines 1669–1684 ("An Lignowski 42000"); `oe1bu9454-32` line 2229 ("1.) Lichnowsky so an Oppenheimer übertragen sind 32300 rt"); `oe1bu9454-187` lines 13335–13339 ("dem Lichnowski 36000 rt ... nur 32000 rt an Lichnowchen bezahlt"); `iiihamdaiiinr12367-7` lines 70–81 (Weigel's list, "1. den Hypotheken Schein vom 14 August 1803." and v. Lichnowski "42000. -"); `iiihamdaiiinr12366-5` line 202; English -005.yml lines 373–374.
+
+**Belongs to.** `reference/people_bios.yml` `lichnowski` (lines 200–202: add the 32,300 rt entry on Zagórów, the 1808 transfer and the 1811 deletion); the connection `lichnowski-suit-1827-1835` (extend with `iharep162nr295-3`, `oe1bu9454-150`, `-32`, `-187`, `iiihamdaiiinr12367-7`); the `hohenlohe` era essay §VIII lines 459–471; possibly a discrepancies note for the figures (32,300 / 36,000 / 42,000; the 70,000 of the 1815 Pro Memoria belongs to f210); units/iharep162nr295/notes.md.
+
+**Identifications.** High that the "Landesältester v. Lichnowski zu Brieg" is the Lichnowski creditor of Trąbczyn (the bio's "Senior Land Councillor"; letter 150). Caution: no document reconciles 32,300 with 42,000, 36,000 or the 32,000 paid; whether 32,300 is part of 42,000 or a separate entry is not stated. The 1830 letter is Weigel's side's account, not a register entry. Extends f210 (the oe1bu9454 sweep's candidate 2) with the register side.
+
+**Status.** Candidate.
+
+#### f191 — The books as witnesses: Triebenfeld's own memoir (Dorow 1843; Materialien 1861) on the lending of institute funds on inflated valuations; Seidel (2018) alone prints the 1811 Kammergericht application, with "1704" for "1764", and calls the Sacken legacy a rumour
+
+**Finding.** Triebenfeld's memoir "Pohlen unter Friedrich II. und Friedrich Wilhelm II." (Dorow 1843, pp. 13–24; reprinted Materialien 1861, pp. 213–216) describes the scheme out of which the Invalids' Fund loan came: the Bank, widows', Invalids', Seehandlung and pupillary funds held cash and paper at 2–4 per cent, and the minister's proposal to place those monies in South Prussia at higher interest was approved; valuations were produced that exceeded the estates' worth ("4 bis 4 Mal[sic]"). No other work found names the 1805 loan, the bond or the certificate; Seidel (2018) alone prints the Fund's 1811 application (Anhang 7), quoting "am 1. Febr. 1805 von der Gen. Invalidencasse hierselbst ein Darlehen von 50000 [...] auf dem Münzfüße de 1704" — "1704" where the edition's corpus and the bond have "1764" — and calls the Sacken legacy a rumour ("Das Legat (Vermächtnis) von 80000 fl war lediglich ein Gerücht!") whereas the Fund's application proceeded on the information that the Prince would receive it.
+
+**Documents.** literature/dorow1843/original.md line 71 ("In der Bank, in den Wittwen-, Invaliden-, Seehandlungs- und Pupillenkassen lagen einige Gelder ... in Südpreußen vortheilhafter ... unterbringen köne"); literature/materialien1861/original.md line 3033 ("4 bis 4 Mal[sic]"); literature/seidel2018/original.md lines 1674, 1676 ("Das Legat (Vermächtnis) von 80000 fl war lediglich ein Gerücht!"), 2532 ("am 1. Febr. 1805 von der Gen. Invalidencasse hierselbst ein Darlehen von 50000 [...] auf dem Münzfüße de 1704"); english.md line 2532; work.yml lines 129, 137, 139. The same 1811 application is in the edition as `oe1bu9454-74a`.
+
+**Belongs to.** literature/dorow1843/notes.md and literature/materialien1861/notes.md (the lending passage as the memoir's context of the 1805 loan); literature/seidel2018/notes.md (Anhang 7 and the "1704" slip); the `hohenlohe` era essay §III only if the lending scheme is told.
+
+**Identifications.** Weaker, books as witnesses. The Dorow passage is Triebenfeld's partisan memoir, written in 1813 of 1793–96; it does not name the 1805 loan, and no claim is made that the 50,000 came from that scheme beyond the Fund's identity and the same coinage standard. "1704" against "1764" is a book slip, not a finding on the documents. Seidel (2018) is kept off the site (`visible: false`); the quotations are from the repository files.
+
+**Status.** Candidate.
+
+### From `iiihamdaiiinr12765` (III. HA MdA, III. Nr. 12765, the 1814–1820 compensation file)
+
+#### f192 — Zerboni's "certain Schenk", who put the 318,500 rt claim before him, is the assessor Schenck of Triebenfeld's letters; Triebenfeld doubted that Zerboni's report existed at all
+
+**Finding.** Zerboni di Sposetti's report of 2 November 1815 (`iiihamdaiiinr12765-010`) says that after Triebenfeld's empty letters "ist endlich ein gewisser Schenk als sein Mandatarius aufgetreten" and from "einen Band-Rechnungen" deduced that the Prince was due 318,500 rt for Trąbczyn, best met by the Amt Sokolnik at 15,000 rt a year; Zerboni calls the calculations "voll Unsinn". Triebenfeld's letter of 17 November 1815 (`oe1bu9454-295`) names the man and doubts the report's existence ("Inzwischen zweifle ich an der Existenz eines solchen Berichts"); on 19 December he writes Zerboni "schien etwas unzufrieden mit Schencks Vortrag — Er sagte mir, H. Schenck spricht viel und sagt mit dem allen nichts." The same Schenck is the justiciary of the Prince's patrimonial court who signed the Drzewce hereditary lease of 1806 ("Schenk, Justitiarius"). So the valuation Zerboni dismissed was put before him by the Prince's own lawyer from Nowa Sól (Neusalz).
+
+**Documents.** `iiihamdaiiinr12765-010`: units/iiihamdaiiinr12765/corpus.txt lines 431–441 ("endlich ein gewisser Schenk als sein Mandatarius aufgetreten, und hat mir durch einen Band-Rechnungen deducirt daß den Fürsten für den Verlust der Güter Trąbczyn eine Entschädigung von 318,500. rt. gebühre ... Domainen Amt Sokolnik ... jährlich 15,000 rt. Pacht zahle."), 450–451, 456–457 ("Die mir vorgelegten Berechnungen sind, voll Unsinn und ekelhaft zu lesen."); English -010.yml lines 114–120, 127–130. `oe1bu9454-295`: units/oe1bu9454/corpus.txt lines 20975–20981 ("Was übrigens d. O[ber]. P[räsident]. v. Zerb[oni]. di Sposeti für eine saubere Antwort am Ass[essor] Schenck gegeben ... Inzwischen zweifle ich an der Existenz eines solchen Berichts, den wie hätte man den an Schenck die ſämtlichen Acten remittiren können"); `oe1bu9454-297` lines 21158–21160 ("H. Schenck ſpricht viel und ſagt mit dem allen nichts."); `app539680801-003` lines 26–29, 157, 162 ("Schenk, Justitiarius"). Person entry `schenck`: reference/people.yml lines 1055–1060; bio reference/people_bios.yml line 59; units/oe1bu9454/notes.md line 957 ("Schenck is from Neusalz").
+
+**Belongs to.** a new connection joining `oe1bu9454-295`, `-297` and `iiihamdaiiinr12765-010`; the `hohenlohe` era essay after the Zerboni paragraph (site/eras/hohenlohe.md lines 403–412); the `schenck` bio (reference/people_bios.yml line 59); units/iiihamdaiiinr12765/notes.md.
+
+**Identifications.** The edition keeps one person "Schenck" with variant "Schenk" (tier "Context-inferred"). Claude's inference: that 12765-10's "gewisser Schenk" is that Schenck and that Triebenfeld's "Gutachtl. Bericht" is Zerboni's report of 2 November 1815. Caution: letter 295 doubts the report's existence; the report in the ministry file proves it existed (office mark Paris, 18 Nov. 1815).
+
+**Status.** Candidate.
+
+#### f193 — The 1815 claim speaks with several voices: the nine years' revenues 36,500 rt in the March petition against 12,100 rt a year (108,900) in Triebenfeld's own Pro Memoria four weeks later; the loss 325,400, "over 261,000" and 318,500; Sokolnik 8–10,000 or 15,000 rt, near Bolesławiec or near Wieruszów
+
+**Finding.** Triebenfeld's petition of 2 March 1815 asks the Trąbczyn estates be restored "mit denjenigen der v Miączyńska, durch 9 Jahr bezogenen Revenüen, welche nach den Pacht Contracten 36500 rttlr betragen". The Pro Memoria of 31 March 1815 submitted in his letter of that day (`oe1bu9454-286`) reckons the same nine years differently: "Der Fürst nuzte diese Güter jährl[ich] zu 12100 rt. dies thut von 1806 bis 1815 — 108900 rt.", minus 34,200 interest, "die dem Fürſten, entzogenen 9 Jährigen Revenuen 74700 rt.", "Summa 390100 rt." The Prince's letters give his loss as 325,400 (to Stein, 12 April 1815) and as "über 261000 Rt." (to Hardenberg, 12 May 1815); the same letter asks for the Amt Sokolnik "ohnweit Boleslawice ... welches an 8 bis 10000 Rt Pacht gibt", while Triebenfeld (8 May 1815) demands "die Starostey Sokolnik ohnweit Wieruszow, diese giebt 15/m rt. Pacht"; Schenck's November figure is 318,500 rt with Sokolnik at 15,000. The noted entry `hohenlohe-loss` stops at 325,400 against 261,000; the revenues, the third sum and Sokolnik's rent and whereabouts differ as much.
+
+**Documents.** `iiihamdaiiinr12765-002` lines 99–101 ("welche nach den Pacht Contracten 36500 rttlr betragen"); English -002.yml lines 44–46. `oe1bu9454-286` lines 20390–20393 ("Der Fürst nuzte diese Güter jährl[ich] zu 12100 rt. dies thut von 1806 bis 1815 — 108900 rt. Hiervon ab die Intressen von 76000 rt. mit 34200 rt. ſo betragen, die dem Fürſten, entzogenen 9 Jährigen Revenuen 74700 rt. Summa 390100 rt."); English oe1bu9454-286.yml lines 204–206. `iiihamdaiiinr12765-004` lines 166–168 ("leur valeur fut estimée à 316000 écus sur la quelle j'avais contracté 76000 écus de dettes ... a ce qui porterait ma perte à la somme de 325400 écus."); `iiihamdaiiinr12765-006` lines 218–222 ("Mein Verlust beträgt über 261000 Rt. ... ohnweit Boleslawice belegene Kleine Amt Sokolnik welches an 8 bis 10000 Rt Pacht gibt"); `oe1bu9454-6` lines 413–414 ("die Starostey Sokolnik ohnweit Wieruszow ... giebt 15/m rt. Pacht"); `oe1bu9454-288` line 20577 ("das Amt Sokolnik und Klunowo hinter Wieruszów").
+
+**Belongs to.** extend the noted `reference/discrepancies.yml` entry `hohenlohe-loss` (lines 142–146) with the three further statements and the Sokolnik rent and place; the `hohenlohe` era essay lines 385–390; units/iiihamdaiiinr12765/about.md line 13.
+
+**Identifications.** High on the figures and words; "36,500" as nine years' revenue is the edition's own reading. Caution: the petition's 36,500 and the Pro Memoria's 12,100 a year are not shown to measure the same thing. The Pro Memoria's line reads "Summa 390100 rt." though its stated parts (240,000 + 85,400 + 74,700) add to 400,100; the figure is quoted as written (the page was not checked in this sweep).
+
+**Status.** Candidate.
+
+#### f194 — The widow von Brehmer's 5,000 rt: a creditor's claim from a 1803 bond and the Prince's 1806 debt schedules through a 1806 Kalisz judgment and the 1816 petitions to entry 66 of the creditors' liquidation protocol
+
+**Finding.** Major Johann Friedrich von Seehausen lent the Prince 5,000 rt courant on a bond of 26 March 1803 (Szetlewek pledged). The claim stands in the Prince's list of debts of 25 September 1806 ("Seehausen. 5000") and in the Kalisz valuation commission's liabilities schedule of 28 March 1806 ("11. Für Seehausen des gleichen 5000 rt."); on 6 August 1806 Triebenfeld proposed that "dem Zerboni, Eysenhardt und Seehausen solte der alten Sr. Radzinski mit 24000 rt." be paid from the Szetlewek lessee's arrears. On 25 July 1816 the widow von Brehmer, Seehausen's sister and universal heir, laid before the ministry a "rechtskräftiges Erkenntniß der ehemaligen süd-Preußen Regierung zu Kalisch etc. publ den 24ten May 1806" condemning the Prince to pay the 5,000 rt with interest; the ministry answered on 10 August 1816 that it could do no more and returned her enclosures. In the undated "Auszug aus den Fürstlich Hohenloheschen Liquidations Protocollen" the debt still stands at no. 66, "Der verwitt. Fr. Oberst. Brehmer.", 5,000 in the courant column.
+
+**Documents.** `iiihamdaiiinr12765-015` lines 641–644 ("laut Obligation vom 26ten Mart. 1803. ein Capital von 5000 rt Cour:, der Herr Debitor verpfändete ihm sein Guth Szettlebeck in Koninschen Creise"); `iiihamdaiiinr12765-018` lines 831–836 (the Kalisz judgment "publ den 24ten May 1806"); `iiihamdaiiinr12765-019` lines 902–903 (the returned enclosures); `oe1bu9454-24` lines 1669, 1677 ("Seehausen. 5000"); `oe1bu9454-179a` lines 12942–12944 ("11. Für Seehausen des gleichen 5000 rt."); `oe1bu9454-191` line 13597; `oe1bu9454-303` lines 21519, 21589 (entry 66, "Der verwitt. Fr. Oberst. Brehmer.").
+
+**Belongs to.** a new connection joining `iiihamdaiiinr12765-15`, `-16`, `-17`, `-18`, `-19` with `oe1bu9454-24`, `-179a`, `-191`, `-303`; the `hohenlohe` era essay lines 414–419 (the Brehmer paragraph); the `brehmer` and `seehausen` bios (reference/people_bios.yml lines 394, 446); units/iiihamdaiiinr12765/notes.md.
+
+**Identifications.** High on the quotations. Claude's identification: that the "Seehausen" entries of the 1806 schedules and the protocol are Seehausen's 5,000 rt bond (same name and sum in the same years). The March 1806 schedule's "des gleichen" (after the Trąbczyn entries) may mean "on Trąbczyn" where the widow says the bond pledged Szetlewek; Stägemann's note ("Szettlewek ist ein zu Trąbczyn gehörendes Gut", line 659) may ease the difference. Entry 66's 5,000 stands in the Courant column, as the bond says "rt Cour:".
+
+**Status.** Candidate.
+
+#### f195 — The generals von Zastrow and von Sanitz as the common measure of compensation: invoked by Michalina and Princess Radziwill in 1817, answered by the King's order that the generals' compensation was "without reference to former owners", cited by Hohenlohe's heirs in 1820 and turned against them by Alopeus's note pointing to the report made for Michalina
+
+**Finding.** In October–November 1817 Michalina and Princess Luise Radziwill made the King's compensation of Generals von Zastrow and von Sanitz for their lost donations the measure of her claim (`iharep74nr4680-10`, `-11`, `-12`: "Die Generäle v. Zastrow und v. Sanitz, für gehabte confiscirte Donationen entschädigen zu lassen"; the Princess: "dans la meme position qu'elle vis a vis du P.d de Hohenlohe & ont été généreusement dédomagés par sa majesté"). The King's cabinet order of 31 January 1818 (`-13`) answered that the generals' compensation was given "außer aller Beziehung auf deren vorige Eigenthümer". In 1820 Hohenlohe-Ingelfingen's heirs argued with the same two examples; Alopeus's note of 31 January 1820 (`iiihamdaiiinr12765-22`) answered that the fact "se trouve amplement éclairci par un rapport du Prince Zajączeck communiqué au Ministère du Roi à l'appui des réclamations de Madame la Comtesse Miaczynska" — the Warsaw report of 29 April 1818 (`iiihamdaiiinr12366-1`), which tells how Sanitz was indemnified with "une autre terre dite Hetzendorff"; the 1827 Kalisz judgment (`iiihamdaiiinr12366-5`) dates Sanitz's deed 7 September 1818 (Hintzendorff for the Pawłowo and Dzwonowo given him in 1796, `ihagrrep7cnr3570-1`). The pair is thus the common precedent on both sides of the restitution.
+
+**Documents.** `iharep74nr4680-10` lines 1036–1040; `-11` lines 1110–1116; `-12` lines 1162–1165; `-13` lines 1266–1286 ("so geschahe dieß außer aller Beziehung auf deren vorige Eigenthümer ... einen Schaden, welchen si[e] allein als Folge ihrer eigenen Handlung betrachten müssen"); `iiihamdaiiinr12765-22` lines 964–968; `iiihamdaiiinr12366-1` lines 63–66 ("jugea convenable de l'indemniser en lui concédant une autre terre dite Hetzendorff"); `iiihamdaiiinr12366-5` line 193 ("Siodmego Wrzesnia Tysiącznego Osmsetnego Osmnastego Roku przeznaczył dla wzmiankowanego Generała Sanitz Dobra Hintzendorff na wynadgrodzenie za odięte mu Dobra Pawłowo i Dzwonowo"); `ihagrrep7cnr3570-1` line 38 ("int. Obrist von Sanitz erhält die Güter Pawlow, Dzwonow und Burenbusch"). Already on record: `hohenlohe` essay lines 449–457; bios `zastrow` and `sanitz` (people_bios.yml lines 151–154, 502–504).
+
+**Belongs to.** a new connection joining `iharep74nr4680-10/-11/-12/-13` with `iiihamdaiiinr12765-22` (and `-23`), `iiihamdaiiinr12366-1` and `-5`, `ihagrrep7cnr3570-1`; the `hohenlohe` era essay lines 449–457 and the `restitution` essay lines 28–32; the zastrow and sanitz bios; extend `fled-ringleaders-restitution-1807` with `iharep74nr4680-11`. (The iiihamdaiiinr12765 sweep's candidate 4 and the iharep74nr4680 sweep's candidate 2 are entered once, here.)
+
+**Identifications.** High on the quotations. Claude's identifications: that the "rapport du Prince Zajączeck" is the Warsaw report of 29 April 1818 (not the report of 4 June 1819 enclosed in 12765-22, which is about Bethusy only); that "Hetzendorff" and "Hintzendorff" are one estate. The 7 September 1818 date is the 1827 judgment's, the year the Prince died; in 1817 the compensation was still recent or in prospect.
+
+**Status.** Candidate.
+
+#### f196 — (weaker) The Russian note of refusal: dated 10 November 1816 in Alopeus's note of 1820, delivered "only yesterday" (22 November) in Schöler's report of 23 November 1816
+
+**Finding.** Schöler wrote from St Petersburg on 23 November 1816 that "Erst unter gestrigem dato ist mir eine Antwort hierauf ertheilt" — an answer given him only under yesterday's date (22 November 1816), a refusal. Alopeus's note of 31 January 1820 speaks of "la Note remise à Mr. de Schoeler en date du 10. Novembre 1816". The Russian note itself is not in the file; two dates, twelve days apart, for the same refusal. Nothing says whether 10 November is the note's own date and 22 November its delivery, or one is a slip.
+
+**Documents.** `iiihamdaiiinr12765-020` lines 911–919 ("Erst unter gestrigem dato ist mir eine Antwort hierauf ertheilt, die ... abschläglich ausgefallen ist. / St. Petersburg den 23/11ten November 1816."); English -020.yml lines 7–10. `iiihamdaiiinr12765-022` line 965 ("la Note remise à Mr. de Schoeler en date du 10. Novembre 1816."); English -022.yml line 79.
+
+**Belongs to.** a discrepancies note (noted, a question: the date of the Russian note of refusal) or units/iiihamdaiiinr12765/notes.md; the `hohenlohe` era essay lines 410–412 if the date is told.
+
+**Identifications.** Weaker: 10 and 22 November can both be right (the date a note bears and the day it was handed over); no third witness exists in the edition.
+
+**Status.** Candidate.
+
+#### f197 — (weaker; the books as witnesses) No book in `literature/` records the 1814–1820 compensation file: Seidel's one sentence on it; Rostworowski's journal is the one book showing the 21 July 1807 sitting at Dresden the documents' order presumes
+
+**Finding.** Searches over `literature/` for Alopeus, Bethusy, Schuckmann, Nesselrode and Sokolnik found no work recording the Prussian ministry's file on the Prince's claim. Seidel (2018, p. 197) has one sentence: he "had tried to obtain compensation for the estates of FL's that had been lost there", naming no amount, no Sokolnik and no answer. Rostworowski's edition of the Governing Commission's journal (sitting 210, extraordinary, "On 21 July, at Dresden") extends f096's date with a book witness; the edition's own `iiihamdaiiinr12765-015` (the 1816 creditor's petition naming "das Erkenntniß der regierende Commission d. d. Dresden den 21. July 1807") and `iiihamdaiiinr12366-1`, `-5` add more.
+
+**Documents.** literature/seidel2018/english.md line 2059; literature/rostworowski1918/english.md lines 59–65 ("Sitting 210. Extraordinary." / "On 21 July, at Dresden."); `iiihamdaiiinr12765-015` lines 673–682; `iiihamdaiiinr12366-1` line 15.
+
+**Belongs to.** literature/seidel2018/notes.md (if the editor wants the one-line mention); f096 (extend with these witnesses).
+
+**Identifications.** High on the greps and quotations; the remark that the books omit the file is a statement of what the searches found. That Rostworowski's sitting 210 is the decision the documents name is the edition's reading.
+
+**Status.** Candidate.
+
+### From `oe1bu14525` (Oe 1 Bü 14525, the grants and valuations of 1796–1797)
+#### f198 — Hoym's letter of 3 October 1797 encloses the chambers' instruction "vom 26ten v. M."; the copy in the holding of that instruction is dated Breslau 20 October 1797
+
+**Finding.** Hoym's letter to the Prince of 3 October 1797 says he appends copies of the "Verfügungen vom 26ten v. M." — the instruction to the chambers at Poznań and Petrikau on the delivery of the granted estates, despatched by courier on 26 September 1797; the copy of the instruction in the holding (doc 40) is subscribed "Sind p G. Breslau den 20. Octbr. 1797", headed "Copia" — seventeen days after the letter that encloses it and twenty-four days after the date the letter gives. The era essay dates the order "In October 1797" from doc 40.
+
+**Documents.** `oe1bu14525-041`: units/oe1bu14525/corpus.txt lines 3953–3960 ("Bloßer Mißverstand liegt zum Grunde ... bloß Abschrift, der, an die p. Cammer zu Posen und Petrikau erlaßnen, und zur Beschleunigung der Sache mit Staffetten abgeschickter Verfügungen vom 26ten v. M. hierbeyfügen"), date lines 4044–4046 ("Breslau den 3ten Octobr. 1797."); English oe1bu14525-041.yml lines 12–16. `oe1bu14525-040`: corpus lines 3851 ("Copia."), 3939–3944 ("Sind p G. Breslau den 20. Octbr. 1797. ... sign. Gr. v. Hoym / An die p Kammer zu Posen und Petrikau."); English oe1bu14525-040.yml lines 57–60. Era essay site/eras/hohenlohe.md lines 90–94 ("In October 1797 the King ordered ...", citing 040).
+
+**Belongs to.** units/oe1bu14525/notes.md; a `reference/discrepancies.yml` entry ("the chambers' instruction enclosed with Hoym's letter of 3 October 1797: 26 September or 20 October 1797"); site/eras/hohenlohe.md line 90 if the editor wants the letter's date.
+
+**Identifications.** High on both readings and the edition's English. That doc 40 is the instruction doc 41 encloses is Claude's identification (same sender, addressees and subject; "Copia"). Either doc 40's date is an error in the original or the copy is of a later rescript; neither is proved.
+
+**Status.** Candidate.
+
+#### f199 — The Prince's own valuation of Kamionna and Kolno (199,463 Rthl; 255,833 Rthl 12 gr with a projected settlement of 22 families on 344 Morgen) against the sale of 30 August 1804 for 142,000 Rthl "ohne Anschlag", which took the disputed Krobilaw wood right
+
+**Finding.** The valuation of Kamionna and Kolno made "ad instantiam" of the Prince (Rochlitz, Kalisz, 10 February 1803; certified at Berlin, 16 May 1804) puts the estates at 186,943 Rthl by the West Prussian principles of 1794, plus 12,520 Rthl from a projected dismemberment of 344 Morgen of forest to 22 families of half a Hufe each — "der werth von Kemen und Kollno nachgewiesen sein auf. 199. 463 rt" — and with the excess lands at "255833 rthl 12 g". By contract of Breslau, 30 August 1804, the Prince sold the same two estates to the banker George Conrad Leixner for 142,000 Rthl, "Der gegenwärtige Kauf geschiehet ohne Anschlag, in Bausch und Bogen", the buyer taking the wood right in the Gory and Krobilaw forests as a res litigiosa (the valuation's servitude: "Gegenwärtig wird dieses Servitut streitig gemacht"). The valuation's town description counts at Kamionna 75 hearths (74 burgesses), 466 souls, "419 Katholicken 39 Lutheraner 8. Juden" — the 8 Jews extend f163.
+
+**Documents.** `oe1bu14525-013`: units/oe1bu14525/corpus.txt lines 1404–1420, 1464–1501 ("75 Feuerstellen incl. 1 Waßer mühle, daher sind nur 74 Bürger.", "= 466 Seelen, worunter / 419 Katholicken / 39 Lutheraner / 8. Juden."), 1555–1561 ("Gegenwärtig wird dieses Servitut streitig gemacht."), 1645–1653; English oe1bu14525-013.yml lines 207–236, 259–289, 421–454. `oe1bu14525-014`: corpus lines 1671–1677 ("in Summa 344. M 151 R"), 1707–1708, 1726–1731 ("der werth von Kemen und Kollno nachgewiesen sein auf. 199. 463 rt"), 1776–1788 ("255833 rthl 12 g ... Kalisch den 10ten Febr. 1803. Rochlitz"). `oe1bu14526-005` (contract, 30 August 1804): units/oe1bu14526/corpus.txt lines 604–631 ("für ein Kauf Pretium von 142,000 rthl."), 671–673 ("Der gegenwärtige Kauf geschiehet ohne Anschlag, in Bausch und Bogen."), 761–774 (the Kwilecki wood suit), 1108–1113.
+
+**Belongs to.** the `hohenlohe` era essay §III lines 156–169 (beside the sale, lines 160–163); a new connection `oe1bu14525-013`/`-014` ↔ `oe1bu14526-005`; the Kamionna and Kolno place pages; units/oe1bu14525/notes.md; f163 (extend: 8 Jews at Kamionna).
+
+**Identifications.** High on the figures, dates and words. Not claimed: that the 142,000 price was fixed on this valuation or that the difference measures a loss. The 22-family settlement is Rochlitz's plan, not a settled dismemberment. That the "streitig" servitude is the Leixner contract's wood right (same forests, the Kwilecki suit of 1804–05) is Claude's identification. The town's census rests on a valuation of 1794 principles (corrected 1803, attested 1804) and lies in the Międzyrzecz district, outside the Konin district of the 1797 table (f163).
+
+**Status.** Candidate.
+
+#### f200 — The two capital sums for the church of Kamionna: a consistory instrument of 26 June 1591 and Johann von Prusimski's inscription of 1673, entered on Kolno in 1801 and taken over by Leixner in 1804
+
+**Finding.** The Kolno mortgage certificate of 29 August 1803 keeps two old capital charges on the church of Kamionna: 250 Rthl (1,500 Polish gulden) at 3½ per cent resting on Kolno "ex Inscriptione des Johann von Prusimski in Judiciis castrensibus Posnaniensibus de feria II. post festum visitationis Mariae 1673", acknowledged at protocol of 15 December 1800 and entered by decree of 11 May 1801; and "Ein jährlicher Zins von Vier Mark polnisch" from a capital of 100 Polish gulden paid from Kamionna to the church "auf den Grund der Verschreibung in actis consistorii generalis posnaniensis vom 26ten Juny 1591", likewise entered 11 May 1801. In the Leixner sale contract of 30 August 1804, § 3, the buyer takes over both: "Die Zinsen dieser beiden Posten übernimmt Herr Käufer von Johannis 1804." The 1591 consistory instrument is witnessed nowhere else opened; the 1673 "Johann von Prusimski" is already on record as very probably Jan na Kolno Prusimski (reference/estate_tree.yml line 789; NEEDS_CONFIRMATION lines 319–332).
+
+**Documents.** `oe1bu14525-012`: units/oe1bu14525/corpus.txt lines 1313–1343 ("250 rt. oder Ein tausend fünf Hundert Gulden polnisch ... ex Inscriptione des Johann von Prusimski ... 1673.", "Ein jährlicher Zins von Vier Mark polnisch ... auf den Grund der Verschreibung in actis consistorii generalis posnaniensis vom 26ten Juny 1591 ... ex Decreto vom 11ten May 1801. eingetragen worden ist."); English oe1bu14525-012.yml lines 70–73, 106–116. `oe1bu14526-005`: corpus lines 655–669 ("ein Capital von 100. Floren ... für die Kirche zu Kaemen ... für eben dieselbe Kirche ein Capital von 250. rthl. ... Die Zinsen dieser beiden Posten übernimmt Herr Käufer von Johannis 1804.").
+
+**Belongs to.** the Kamionna place page; the `hohenlohe` era essay §III lines 160–163 if told; a new connection `oe1bu14525-012` ↔ `oe1bu14526-005`; units/oe1bu14525/notes.md; reference/genealogy.yml if the 1591 charge is added beside the 1673 note.
+
+**Identifications.** High on the readings. That the two charges of the 1803 certificate are the two capitals of the 1804 contract § 3 is Claude's identification (same sums, church and estate). Neither the 1591 instrument nor the 1673 inscription is in the edition; both are known only through the certificate's words.
+
+**Status.** Candidate.
+
+#### f201 — Within a year of the entry of the Pszczew title the Prince borrowed 65,000 Rthl on it (53,000 from Glenck, the Łowyń heath kept out of the pledge), and the July 1804 sale to the townspeople made them take over the same five debts plus 72,000 Rthl to Meyer Bernhard — 137,000 Rthl in all
+
+**Finding.** The Pszczew certificate of 1 May 1802 said no debts were entered; by the certificate of 9 August 1803 five debts stand, each owed by "der Herr Eigenthümer" (the Prince): 48,000 Rthl to Johann Wilhelm Glenck (2 January 1803, the pledge "jedoch mit Ausnahme der Lowiner Heide"); 2,000 to Abraham Moses Hirschel at Wrocław; 5,000 to Baron von der Marwitz (pledge excluding "des Lewiner Eichenwaldes"); 5,000 to Christiane Dorothea Michaelis; and 5,000 more to Glenck — 65,000 Rthl. In the contract of Betsche, 29 July 1804 (§ 3, `oe1bu14526-018`), the buyers take over these same five debts (the 48,000 ceded 36,000 to Salomon Natan Nathan junior and 12,000 to Meyer Bernhard; the 5,000s ceded to Meyer Bernhard) plus 72,000 Rthl already entered for Meyer Bernhard: "137000 Rthl" — the exact sum whose treatment as "Bayonner Summen" Triebenfeld disputed in letter 299 (f213).
+
+**Documents.** `oe1bu14525-015`: corpus lines 1825–1852 ("sind nicht eingetragen."), 1864 ("Gegeben Posen d: 1ten May 1802."). `oe1bu14525-025`: corpus lines 3269–3278 ("48000 rtl. ... Johann Wilhelm Glenck ... mit Ausnahme der Lowiner Heide"), 3279–3330 (the other four debts), 3338 ("Gegeben Posen d 9ten August 1803."); English oe1bu14525-025.yml lines 121–151 ("save however for the Łowyń heath"), 154–165, 204, 210–224. `oe1bu14525-026` lines 3360–3381 (Posen rescript of 11 July 1803). `oe1bu14526-018`: units/oe1bu14526/corpus.txt lines 5874–5920 ("1, 48,000 rt für den Baurath Glenck eingetragen, von welcher Summe 36,000 rtt an den Banquier Salomon Natan Nathan junior zu Berlin und 12000 rtl. an den Banquier Meyer Bernhard zu Frankfurth a/o cedirt sind", "... 6, 72,000 Rthl. welche für den Banquier Meyer Bernhard zu Frankfurth a/o bereits intabulirt ... 137000 Rthl"), 6195 ("Actum Betsche den 29ten Juli 1804.").
+
+**Belongs to.** the `hohenlohe` era essay §III lines 163–169 and 224–239; the Glenck bio (reference/people_bios.yml lines 10–11: add the 48,000 Rthl loan); the Marwitz bio (lines 1352–1354: its debtor should be the proprietor, not Glenck); the letter-299 thread (f213); a new connection `oe1bu14525-025` ↔ `-026` ↔ `oe1bu14526-018` (and `oe1bu9454-299`); units/oe1bu14525/notes.md.
+
+**Identifications.** High on the readings and the total (48,000 + 2,000 + 5,000 + 5,000 + 5,000 = 65,000; plus 72,000 = 137,000). That the 137,000 of the 1804 contract is letter 299's 137,000 is identified by the same figure and estate. Caution: the Marwitz bio says Glenck owed the 5,000, but the certificate says "welche der Herr Eigenthümer dem Freyherrn v. d. Marwitz ... schuldig geworden ist" (English: "which the Lord proprietor has become owing to the Baron von der Marwitz of Rudnik").
+
+**Status.** Candidate.
+
+#### f202 — Hoym's "15 per cent administration costs and 50 per cent taxes" against the Declaration of 28 July 1796 and its Instruction of 10 September 1796 as the Materialien prints them (10% provisional administration costs, the "geistlichen Divisor"; the estates accounted to the Fiscus from 1 June 1796, the handover put off to June 1798)
+
+**Finding.** Hoym told the Prince on 3 October 1797 that the former ecclesiastical holders "sitzen bereits seit dem 1sten Juny 1796 nicht mehr für ihre Rechnung sondern für Rechnung des Fisci", that they might farm the estates "noch bis zum Junio 1798 ... für Rechnung des Fisci", and that by the Declaration everything was assured to the clergy "was nach Abzug von 15 pro Cent Administrations Kosten und 50 pro Cent. Steuern am Ertrage übrig bleibt". The Materialien (1861) prints the Declaration (Berlin, 28 July 1796) and the Instruction (10 September 1796): the Declaration promises the net remainder after "Abzug der Administrations-Kosten der auf gewisse Procente bestimmten Steuern" without naming any percentage and is dated 28 July 1796, nearly two months after Hoym's "seit dem 1sten Juny 1796"; the Instruction's § 5 fixes "vorläufig 10% der Brutto-Einnahme" for administration costs (besides 5% for advances and 5% of the net for extraordinary dues) and uses the "geistlichen Divisor"; the book's chapter on the 1772 West Prussian contribution puts the ecclesiastical lands at "bei den geistlichen Gütern 50 p. C.".
+
+**Documents.** `oe1bu14525-041`: units/oe1bu14525/corpus.txt lines 3966–3972 ("sitzen bereits seit dem 1sten Juny 1796 nicht mehr für ihre Rechnung sondern für Rechnung des Fisci"), 3988–3997 ("noch bis zum Junio 1798 ... für Rechnung des Fisci bewirthschaften könnten"), 4021–4031 ("was nach Abzug von 15 pro Cent Administrations Kosten und 50 pro Cent. Steuern am Ertrage übrig bleibt."); English oe1bu14525-041.yml lines 20–26, 49–55, 88–95. literature/materialien1861/original.md lines 1123–1163 (Declaration; "Berlin, 28. Juli 1796."), 1169–1171 ("Vom 10. Septbr. 1796."), 1250–1258 ("vorläufig 10% der Brutto-Einnahme bestimmt sind"), 444 ("bei den geistlichen Gütern 50 p. C."), 1618; English materialien1861/english.md lines 1173, 1191, 1281.
+
+**Belongs to.** the `hohenlohe` era essay §I lines 85–88 and §III; a link in literature/links.yml pairing the Materialien's Declaration and Instruction with `oe1bu14525-041`; units/oe1bu14525/notes.md; literature/materialien1861/notes.md.
+
+**Identifications.** High on every quotation. That Hoym's "15" may be the Instruction's 10 + 5 and his "50" the "geistlichen Divisor" is Claude's observation, not certain. Why the account runs from 1 June is not said in anything opened.
+
+**Status.** Candidate.
+
+### From `oe1bu14526` (Oe 1 Bü 14526, the sale and lease contracts)
+
+#### f203 — The King's 1806 approval of the Pszczew sale (cabinet resolution of 29 April 1806) made the buyers a district estate (Kreisstand) with the Prince as their representative and left him the forests; the 1805 refusal's forest ground is met by a condition
+
+**Finding.** After the Posen Chamber had refused the hereditary lease of Pszczew (18 May 1805, doc 23, already in f169), the copy No. 92 of the contract (doc 18) carries an appendix, the South Prussian War and Domains Chamber's letter from Posen of 10 May 1806 (G. O. Köller): the King has been pleased, "by the tenor of the cabinet resolution of the 29th of last month, to grant Our approval to the said alienation and dismemberment in the manner set on foot". The rescript grants three requests of the acquirers: their society is "always regarded as a district estate, which through the Prince of Hohenlohe-Ingelfingen is represented and whose rights are exercised in his name through them"; the oversight of the forests is left "to the Prince exclusively and under the lawful concurrence of the provincial police"; and the district administrator's office is given them as the authority of their dependence as a district estate of Międzyrzecz. It also charges the addressee to collect the liquidation of the per diems of Ober-Amtmann Jahr and the head forester Feller. This answers the 1805 refusal's second ground (the Pszczew forest, "die einzige beträchtliche in der dortigen Gegend"); the twin copy No. 93 (doc 19) lacks the rescript.
+
+**Documents.** `oe1bu14526-018` (the Pszczew contract of 28–29 July 1804, copy No. 92, with the appendix): units/oe1bu14526/corpus.txt lines 6242–6292 (6261 "1, ihre Societät stets als ein Kreisstand, welcher durch", 6266–6268 "2, dem Herrn Fürsten die Aufsicht auf die dasige Forsten ausschließend und unter gesetzlicher Concurrents der Landes-Polizey gelaßen", 6270–6273 "3, ihnen ... das landräthliche Officium zum Abhängigkeits-Rehort gegeben werden möge", 6290 "Posen den 10ten May 1806.", 6291–6292 "Königliche Südpreußische Krieges- und Domainen-Kammer G. O. Köller"); English oe1bu14526-018.yml lines 852–882, 894–897. The refusal's forest ground: `oe1bu14526-023` lines 7666–7671. The twin copy: `oe1bu14526-019` (rulings.yml lines 138–145). Era essay site/eras/hohenlohe.md lines 163–169 ("the King approved it only in 1806").
+
+**Belongs to.** the `hohenlohe` era essay §III lines 163–169 (add the cabinet resolution's date and the conditions); extend f169; units/oe1bu14526/notes.md ("Documents 18, 19 and 24 are one matter"); optionally a connection joining `oe1bu14526-023` with `oe1bu14526-018`.
+
+**Identifications.** High on the words and the date: "29ten v. M." is 29 April 1806 by the letter's own date line. That the "Alienation und Dismembration" approved is the July 1804 contract (doc 18) is the edition's ruling (rulings.yml relation 23 refuses 18). That the forest condition answers the refusal's second ground is Claude's reading of the two documents.
+
+**Status.** Candidate.
+
+#### f204 — Prusimski's commissary von Kramplitz is the edition's only witness that the Trąbczyn Hauländer's contract confined the privilege to the first holders, their sons and grandsons — said of the lost 1746 privilege whose other witnesses make the Oléder charters perpetual
+
+**Finding.** Writing from Zagórów on 27 May 1799, Glenck reports: "In den Contract der Trąbczyner Hauländern, soll wie nur den Commissair des von Prusimski H. von Kramplitz versichert, der vorbehalt eingeruckt stehen, daß die Privilegium nur auf die ersten Besitzer, ihre Sohn und Enckeln gehe, und daß Sie iezo schon ein neues Privilegium nachsuchen mußten." The Trąbczyn Hauland's privilege of 1746 does not survive; the edition's witnesses of it are the 1775 boundary decree (Konin Gr.145-1) and the 1860 summons, joined as the connection `privilege-1746-chain`, and Chodyła's book, which knows the 1746 foundation only "by a charter of theirs that has not survived" and describes the final Oléder charters generally as "collective, final, emphyteutic-perpetual foundation charters". Kramplitz's report is the one statement in the edition that the Trąbczyn Hauländer's tenure was limited to first holders and two generations — and it is hearsay, hedged by Glenck's own "soll ... versichert".
+
+**Documents.** `oe1bu14526-027` (Glenck to Kalisz, Zagórów, 27 May 1799): units/oe1bu14526/corpus.txt lines 7986–7991 and 7998; English oe1bu14526-027.yml lines 51–54. The connection `privilege-1746-chain`: reference/connections.yml lines 80–126. literature/chodyla2015/english.md line 747 (the charters), line 265 ("by a charter of theirs that has not survived"). reference/people_bios.yml lines 1217–1219 (`kramplitz`); NEEDS_CONFIRMATION lines 30–32 (the Kramplitz identity kept open).
+
+**Belongs to.** the connection `privilege-1746-chain` (add `oe1bu14526-027` as its third witness, with a sentence that this is hearsay of the contract's terms and not of the grant); the Trąbczyn Hauland / Łazińsk place pages; the era essay's Hauländer paragraph (site/eras/hohenlohe.md lines 171–177); the `kramplitz` bio; units/oe1bu14526/notes.md.
+
+**Identifications.** High on the German and the edition's English. That the "Contract der Trąbczyner Hauländern" is the Hauland's contract under the 1746 privilege is Claude's identification. Whether this Kramplitz is the 1795 attorney is an open question of identity the edition keeps open. Chodyła's words are the book's general statement on final Oléder charters, not a finding about Trąbczyn's own lost instrument.
+
+**Status.** Candidate.
+
+#### f205 — The 6 April 1805 punctation's Pro Memoria already counts 156 Hufen 25 Morgen as dismembered to eleven named takers and leaves only 113 Hufen 4 Morgen for the seventeen entrepreneurs; three of those takers' own contracts are dated a month later
+
+**Finding.** The last sheet of the 6 April 1805 punctation (doc 15, 270 Hufen let at Trąbczyn, Łazy, Osiny, Neudorff and Przybysław at 300 Rthl the Hufe) carries a Pro Memoria: "Von denen verliehenen: 270 Hufen gehen ab diejenigen Hufen, welche die Entrepreneurs mit Consens des Dominii bereits vereinzelt und dismembriret haben, nehmlich" — eleven takers listed, 1. Kuh[n?]t et Consorten 42; 2. Henrichs 6; 3. Christoph Schönfisch 1 Hufe 5 Morgen 9 R; ... 11. Kommer 6 Hufe 20 Morgen — "= 156 Hufe 25 Morgen 9 Ruten", and "bleiben für die Entrepreneurs übrig 113. Hufe 4. Morg 17 R." Tschachmann's 20 Hufen (doc 13, dated 7 May 1805), Seymert's 3 Hufen (doc 11, 10 May 1805) and Kommer's 6 Hufe 20 Morgen (doc 12, 10 May 1805) have engrossed contracts dated a month after the punctation. The essay (lines 179–185) and f119 use only § 16; the note is new.
+
+**Documents.** `oe1bu14526-015`: units/oe1bu14526/corpus.txt lines 4938–4955, date line 4918 ("Trąbczyn d 6ten Aprill 1805."), measure lines 4782–4783 ("die Hufe zu Dreyßig Morgen und den Morgen zu 180 Ruthen gerechnet"), signature "Schenck" line 4956; English oe1bu14526-015.yml lines 285–320. `oe1bu14526-013` line 4354 ("7 May 1805"), 4194–4198 ("den Flächen Inhalt von 20. Hufen"); `oe1bu14526-011` line 3350, 3401–3406; `oe1bu14526-012` line 3750, 3800–3807.
+
+**Belongs to.** the `hohenlohe` era essay lines 179–185 (the 270 Hufen paragraph: add the note's 156 Hufen already taken); extend f119; the timeline entry of 6 April 1805 (site/_data/timeline.yml lines 684–697); units/oe1bu14526/notes.md.
+
+**Identifications.** High on the figures and names as transcribed. That "Kommer" is the Kammer of doc 12 is Claude's reading (same area, near name); "Kuh[n?]t" carries the transcription's query mark. The note is undated and signed by Schenck; its own "bereits" is the reason to ask whether it was written with the punctation or added later. Arithmetic (Claude's): by the punctation's own measure 270 Hufen less 156 Hufen 25 Morgen 9 Ruten leaves 113 Hufen 4 Morgen 171 Ruten where the note has "17 R." — a question to check on the scan, not asserted.
+
+**Status.** Candidate.
+
+#### f206 — Triebenfeld held a 100,000 Rthl mortgage on Kolno and Kamionna by a Prince's bond of 1 June 1804, ceded to Leixner and paid off out of the purchase price; the edition's other bond of the same day is the 250,000 Rthl one registered on the Zagórów estates
+
+**Finding.** In the Kolno and Kamionna sale to George Conrad Leixner (142,000 Rthl), the contract of 16 January 1805 (doc 4, recited in the King's confirmation, doc 22) states in § 6: "stehet auf den Güthern ein hypothecarisches Capital von 100,000. rthl. ... aus einer Schuld-Verschreibung Sr Hochfürstl. Durchlaucht vom 1ten Jun. 1804. für den Herrn Kriegs- und Forst-Rath von Triebenfeld eingetragen, welcher diese Hypothek dem Herrn Käufer cedirt hat. Es ist jedoch diese Schuld bereits völlig berichtiget". The contract of 30 August 1804 (doc 5, § 11 d) gives the clearance: Leixner paid 76,000 Rthl to Bernhardi, and the Prince consents "daß diese Quittung zum Behuf der Löschung des Capitals von Einhundert Tausend Reichsthaler, welches der Herr Kriegs und Forst Rath von Triebenfeld am 15. Juny an den Herrn Käufer coram notario cedirt hat, vorgetragen werden könne". The Prince's power of 5 September 1804 (in doc 22) instructs his representative to apply "daß die für den Herrn Krieges-Rath von Triebenfeld auf diese Güter intabulirten Ein Hundert Tausend Reichsthaler gelöscht werden mögen". The edition's other bond of the same day is the 250,000 Rthl obligation to Triebenfeld registered on the eight Zagórów estates (`iharep162nr295-1`, `-3`), of which 50,000 was pledged to the Invalids' Fund (f189); the 1817 Justice Minister's report also names "100,000 rtl." on Kolno.
+
+**Documents.** `oe1bu14526-004`: units/oe1bu14526/corpus.txt lines 732–741, 800–801; English oe1bu14526-004.yml lines 201–204. `oe1bu14526-022` lines 7140–7149, 7406–7411. `oe1bu14526-005` lines 1063–1075, 1111. `iharep162nr295-1` lines 41–54, 86–91; `iharep162nr295-3` lines 250–264. `iharep74nr4680-005` lines 340–344; English -005.yml lines 137–139.
+
+**Belongs to.** the `hohenlohe` era essay's debt paragraph (lines 224–235: name the 100,000 on Kolno and Kamionna alongside the 250,000 on the Zagórów estates); extend f170 and f189; the `triebenfeld` bio; the Kamionna and Kolno place pages; units/oe1bu14526/notes.md; a question for NEEDS_CONFIRMATION: one bond or two?
+
+**Identifications.** High on the quoted words and dates. That the 100,000 capital on Kolno/Kamionna and the 250,000 bond of 1 June 1804 are two entries of one obligation or two obligations of one day is not said by any document (same creditor, same date, different sums and estates; the Zagórów register records the full 250,000 as entered) — put as a question, not asserted. The cession's notarial date (15 June 1804) is doc 5's own.
+
+**Status.** Candidate.
+
+#### f207 — The sale of Kolno and Kamionna went through three contract texts in seven months, and the promise to further Leixner's dismemberment that stood in the August 1804 text is gone from the contract confirmed in March 1805
+
+**Finding.** The edition has two sale contracts for Kolno and Kamionna and the recital of them in the King's confirmation: doc 5 (Breslau, 30 August 1804), doc 4 (Breslau, 16 January 1805; Frankfurt an der Oder, 25 January 1805), confirmed at Posen 18 March 1805 (doc 22); a third text precedes them, the contract of Frankfurt an der Oder, 15 June 1804, between Glenck and Leixner. In the 30 August 1804 text (doc 5) § 9 records the King's July 1804 concession "so daß also gegen deßen Besitzfähigkeit nichts zu erinnern ist", and § 10: "Die Absicht des Herrn Käufers geht dahin die Güther Kollno und Kamionne zu dismembriren. Sr. Durchl. wollen diesem Geschäfte keine Hinderniße in den Weg legen, sondern sie genehmigen es auch befördern, daß sie auf Rechnung des Herrn Käufers vollzogen werde." The 16 January 1805 contract (doc 4) has ten sections and no clause on dismemberment; Leixner's power (doc 22) already anticipates the change: Guderian is authorised "auch der §. 12. wegen Mitwirkung zur dismembra tion der Güter, für wegfallend zu achten, oder auch, falls Sr Durchlaucht es verlangen, einen neuen KaufContract nach Maasgabe des vorgedachten vom 15ten Juni 1804. abzuschließen". On 8 March 1805 Leixner extended the power because the government held his representative not legitimated, "weil solche von einem frühern Contracte redet".
+
+**Documents.** `oe1bu14526-005`: units/oe1bu14526/corpus.txt lines 1011–1016 (§ 9), 1018–1028 (§ 10), 1111–1113; English oe1bu14526-005.yml lines 200–210. `oe1bu14526-004` lines 612–800, 800–801, 840. `oe1bu14526-022` lines 6977–6988, 7439–7464, 7530–7554, 7601–7621 ("Gegeben Posen den 18ten Mærz 1805."). Timeline site/_data/timeline.yml lines 642–655.
+
+**Belongs to.** the `hohenlohe` era essay §III (site/eras/hohenlohe.md lines 161–162, 186–190); extend f169; the timeline entry of 30 August 1804; units/oe1bu14526/notes.md.
+
+**Identifications.** High on the quoted words, dates and the absence of a dismemberment clause in doc 4 and doc 22's recital. That the "§. 12" is the dismemberment section of the 15 June 1804 contract is plain from the power's words ("wegen Mitwirkung zur dismembra tion"), though that text is not in the edition. That the clause was dropped by will is Claude's inference from "für wegfallend zu achten"; no document states the reason for the new contract.
+
+**Status.** Candidate.
+
+#### f208 — (weaker) The two attempts to sell Witów turned on the buyer's Besitzfähigkeit: Honrichs "weder Besitz fähig noch weniger Solvendo", Meierowitz "die Besitzfähigkeit Adlicher Güther dermalen nicht nachweisen kann" — the qualification the 1806 cabinet order names for hereditary leases
+
+**Finding.** Triebenfeld's punctation with Franz Meierowitz of Kalisch, 9 March 1805 (doc 21) is conditional "so bald der Verkauf mit dem Honrichs der weder Besitz fähig noch weniger Solvendo ist, aufgehoben worden", and § 10: "Da der Herr Käufer die Besitzfähigkeit Adlicher Güther dermalen nicht nachweisen kann, so verpflichtet sich Herr Verkäufer zur Erlangung der Concession das Guth Wittow zu besitzen ... beizutragen und sich deshalb selbst bei des Königs Majestät zuverwenden." The earlier punktation with Martin Honrichs and Valentin von Kwasieborski (Kalisch, 21 April 1803, doc 2) made the same the seller's duty ("6. Verspricht Herr Verkäufer der Consens zur Acquisition dieses Guts ... zu beschaffen"). In the same word the Leixner sale records the King's concession "so daß also gegen deßen Besitzfähigkeit nichts zu erinnern ist" (doc 5 § 9), and Triebenfeld's letter of 1 May 1806 (`oe1bu9454-179`, quoted in f169) names the cabinet order: "selbst Vererbpachtungen Adelicher Güter, an nicht besizigfähige sind durchaus untersagt".
+
+**Documents.** `oe1bu14526-021`: units/oe1bu14526/corpus.txt lines 6848–6852 ("weder Besitz fähig noch weniger Solvendo"), 6916–6923 ("die Besitzfähigkeit Adlicher Güther dermalen nicht nachweisen kann"); English oe1bu14526-021.yml lines 142–146. `oe1bu14526-002` lines 154–160; `oe1bu14526-005` lines 1011–1016; `oe1bu9454-179` lines 12832–12833.
+
+**Belongs to.** the `hohenlohe` era essay, the Witów and "Division" paragraphs (lines 171–190) / units/oe1bu14526/about.md line 19; the `honrichs` and `meierowitz` bios (reference/people_bios.yml lines 55–57, 230–232); optionally NEEDS_CONFIRMATION.
+
+**Identifications.** The word "Besitzfähigkeit" is in doc 21 § 10 and "besizigfähige" in the 1806 letter; the reading that the Witów failures and the lease policy are one legal category is Claude's. Doc 2 speaks only of "der Consens zur Acquisition" and does not use the word.
+
+**Status.** Candidate.
+
+### From `oe1bu9454` (Oe 1 Bü 9454, Triebenfeld's letters 1798–1816)
+
+#### f209 — The register of claims (letter 303) and the era essay: Charlotte von Triebenfeld is not the largest creditor, and the "112,000 advance" of the letters is the sum to pay off the Courland heirs
+
+**Finding.** The era essay says that of Hohenlohe-Ingelfingen's 142 creditors "the largest private creditor was a *Frau Charlotte von Triebenfeld*, owed 112,000 Reichsthaler, the sum of an advance Triebenfeld had often mentioned". The register itself (letter 303, "Auszug aus Den Fürstlich Hohenloheschen Liquidations Protocollen") shows four claims larger than her 112,000: Carl v. Stoessel 191,000; Goldstücker 170,000; the Stoesselsche Curator 169,400; Kretschmer Hein 165,000 (112,000 stands at no. 22). And the "advance of 112,000" of the letters is not a private lender's money: it is the sum agreed with the Courland heirs for their whole claim of 426,000 (letter 245: "diese für die ganze Forderung von 426000 rt. — 112000 nehmen, über alles quittiren"), which the King/Hardenberg is asked to advance (letter 1, 29 January 1815: "daß des Fürsten Durchlaucht den Vorschuß von 112000 rt gewähren ..."). Both the essay's statements fail on the documents as they stand.
+
+**Documents.** `oe1bu9454-303`: units/oe1bu9454/corpus.txt line 21519 (header), 21543 ("22,Fr. Charlotte von Triebenfeld,,,,\"112,000\",,"), 21547 ("26,Goldstücker,,,,\"170,000\",,"), 21576 ("54,H Carl v Stoessel,,,,\"191,000\",,"), 21593 ("70,dem Sigism. v Stoesselschen Curator,,,,\"169,400\",,"), 21632 ("106,Kretschmer Hein in Breslau,,,,\"165,000\",,"); summaries_de.yml line 317. `oe1bu9454-245` lines 17758–17759 ("...welches mit Inbegrif der Intresse v[?] 1805 — 426000 rt. beträgt"), 17772 ("der Cur[ische]. Erben ein Übereinkommen getroffen nach welchen diese für die ganze Forderung von 426000 rt. — 112000 nehmen, über alles quittiren"), 17776 ("einen Vorschuß von 112/m rt zur Bezahlung der Cur[ische] Erben"); `oe1bu9454-1` lines 53–55; `oe1bu9454-1a` lines 94–95. Essay site/eras/hohenlohe.md lines 444–447.
+
+**Belongs to.** site/eras/hohenlohe.md lines 441–447 (§ VII, "Claim"); a note in units/oe1bu9454/about.md or notes.md.
+
+**Identifications.** High on every quotation and register figure. That the register's 112,000 and the letters' 112,000 are the same money is already the essay's open caution; the letters' 112,000 is a State advance pleaded from Hardenberg to satisfy the Courland heirs. The register gives only the name, the sum and the Courant column for her claim; whether "Fr. Charlotte von Triebenfeld" is Triebenfeld's daughter (letter 7) stays open.
+
+**Status.** Candidate.
+
+#### f210 — The mortgages the Polish courts struck out in 1827 (Lichnowski 42,000; Grotowska 20,000) and Weigel's 30,000 (Grotowski's) are already Hohenlohe's own acknowledged debts in the letters of 1804–1806
+
+**Finding.** The Kalisz civil tribunal's judgment of 30 July 1827 struck from the Trąbczyn and Szetlewek register the Lichnowski brothers' 42,000 talers (252,000 Polish florins) and the widow Grotowska's 20,000 talers (120,000 Polish florins) — sums raised under Hohenlohe-Ingelfingen. Triebenfeld's 'Sämtliche Passiva' of 25 April 1806 enters "9. An Lichnowski steht auf Trąbczyn. 42000 rt. 10. Für Grotowski des gleichen 20000 rt."; the Sept 1806 "Schulden des Fürsten" list has "An Lignowski 42000 An Grotowski 20000 ... Summa 366000". The 30,000 the letters call "die Grotowskische Hypotheque die Weigel hatt 30000" on Trąbczyn (letter 25) is the 30,000 écus Schöler's note (1827) says the new owner contracted "envers le Sr. François de Grottowsky", registered and ceded to Weigel "ce n'est qu'alors (22 mars 1808) que la cession susmentionnée des 30,000 écus a été enrégîtrée"; Triebenfeld was arranging that cession in February 1804 (letter 117: "Ehe nun aber nicht von dem v. Grotowski jura cessa gegeben worden, wird die Banque nicht discontiren").
+
+**Documents.** `oe1bu9454-179a` lines 12933–12952 ("9. An Lichnowski steht auf Trąbczyn. 42000 rt. 10. Für Grotowski des gleichen 20000 rt."); `oe1bu9454-24` lines 1669–1684 ("An Lignowski 42000 An Grotowski 20000 ... Summa 366000."); `oe1bu9454-25` line 1706 ("Auf Trąbczyn für die Grotowskische Hypotheque die Weigel hatt 30000."); `oe1bu9454-117` lines 8852–8859 ("Ehe nun aber nicht von dem v. Grotowski jura cessa gegeben worden, wird die Banque nicht discontiren ... daß die 30/m rt ... bey ihm lägen"); `oe1bu9454-191` lines 13589–13596 ("dem Grotowski den Rest gegen Cedirung seiner Instrumente 20000 rt abgeben"); `oe1bu9454-285` lines 20267–20279 ("1. von Lichnowski 70000 rt. 2. Weigel 30000 rt. 3. Grotowski 20000 rt."); `iiihamdaiiinr12366-4` lines 111–113 ("contracta une dette de 30,000 écus envers le Sr. François de Grottowsky ... ce n'est qu'alors (22 mars 1808) que la cession susmentionnée des 30,000 écus a été enrégîtrée"); `iiihamdaiiinr12366-5` lines 202–205 (the 1827 judgment).
+
+**Belongs to.** extend the connections `weigel-settlement-1832` and `lichnowski-suit-1827-1835` (or a new one) with `oe1bu9454-117`, `-25`, `-24`, `-179a`, `-285`, `-191`; the `restitution` era essay lines 33–39 and 62–70; the `hohenlohe` essay lines 459–471; the people entries `weigel`, `lichnowski`, `grotowski`.
+
+**Identifications.** High on the quotations and on the identity of the Grotowski mortgage with Schöler's 30,000 écus; medium on the 42,000 and 20,000 matching the 1806 passiva list. Claude's readings: the 70,000 to Lichnowski in letter 285 differs from 42,000; whether the payments of letter 285 are on these mortgages is not reconcilable from the edition. The edition's people register assigns the Weigel of the 1826–1832 documents to the son and the 1803/04 Weigel to the father (t932).
+
+**Status.** Candidate.
+
+#### f211 — The Brautschatz (dowry) of the Prusimska on Trąbczyn: the 1797 guardianship order to enter 100,000 fl, and the letters' protestation of 8,333 rt (1806), execution for 22,000 rt (1806) and entry of 22,000 rt (1810)
+
+**Finding.** Antoni Prusimski's marriage contract of Warsaw, 12 November 1783, secured his wife's dowry, "ein Dos von 100000. fl. auf den Gütern des Anton von Pruszinski"; in October 1797 the Prussian government ordered the guardianship to "die Eintragung der Brautschatz und Reformations Summe zu den ihrem Vater zugehörig gewesenen Gütern nachzusuchen", setting out the claims: the Brautschatz of 100,000 fl, the 50,000 fl Polish inscription of 11 December 1773 and a Gegenvermächtnis of 100,000 fl Polish. The letters show these claims running against Trąbczyn during Hohenlohe-Ingelfingen's tenure: the 25 April 1806 passiva list enters "13. eine Protestation für die Prusimska do 8333 rt."; the Sept 1806 list "Prusimska circa 16000"; in 1806 "der Prusimska 10000 fl brautschazz nebst Interesse und Kosten, also zusammen an 22000 rt bezahlt werden solten"; in November 1810 "die eingetragene 22000 rt Brautschatz".
+
+**Documents.** `ihagrrep7cnr1413-9`: units/ihagrrep7cnr1413/corpus.txt lines 526–532 ("ein Dos von 100000. fl. auf den Gütern des Anton von Pruszinski versichert worden ist"); `ihagrrep7cnr1413-8` lines 409–415; `ihagrrep7cnr1413-12` lines 788–803, 827–830 ("die Eintragung der Brautschatz und Reformations Summe ... nachzusuchen"). `oe1bu9454-179a` line 12946 ("13. eine Protestation für die Prusimska do 8333 rt."); `oe1bu9454-24` line 1679 ("Prusimska circa 16000"); `oe1bu9454-191` lines 13619–13628 ("ein Executions Decret von Posen nach Trąbczyn gesandt ... 10000 fl brautschazz ... 22000 rt", "daß Prusimski jenen Brautschazz schon zum Theil bezahlt habe"); `oe1bu9454-210` lines 14882–14883 ("wir gleich die eingetragene 22000 rt Brautschatz").
+
+**Belongs to.** a new connection joining `ihagrrep7cnr1413-9`, `-8`, `-12` with `oe1bu9454-191` and `-210`; the `hohenlohe` essay §II–III lines 120–137; the person pages `prusimski` and `prusimska`; reference/genealogy.yml; units/oe1bu9454/notes.md.
+
+**Identifications.** High on the quotations. Claude's arithmetic: the 1806 "circa 16000" agrees with the 100,000 fl dowry at six florins the taler (the rate of the edition's 1827 judgment, 20,000 Talers = 120,000 złotych polskich), and 8,333 rt with the 50,000 fl inscription; the letter's "10000 fl brautschazz" is read as the page gives it (the scan check of letter 191 kept its doubtful words, the "10000 fl" not among them). Whether the 22,000 rt was ever paid is not said; the register of 303 has no Prusimska entry.
+
+**Status.** Candidate.
+
+#### f212 — Triebenfeld himself had the Krotoszyn lease: the King's refusal of the exchange (4 December 1798) counts the 26,000 rt he got in 1795 for giving it up, and letter 86's 30,100 rt is the rent Held (1801) records Früson engaging in 1791
+
+**Finding.** The King's letter of 4 December 1798 refusing Hohenlohe-Ingelfingen's exchange raises the value of Krotoszyn with the ground that "der Kr[ieges]. Rath v. Triebenfeld für die A. 95. geschehene Abtretung der Pacht, einen baaren Abstand von 26,000. Rthl. erhalten hat". The Prince's rejoinder of 7 December 1798 answers that "Krotoszyn dermalen 30100 rt Pacht zalt" — the very rent which Held (1801) says the Amtmann Früson "engaged to give" in 1791 for the Krotoszyn lease, after Triebenfeld had administered the lordship for the Seehandlung; Held's footnote adds that after Früson's expulsion in August 1792 Triebenfeld continued the administration and that the Seehandlung was made to sell Krotoszyn from Trinity 1795 (cabinet order of 4 March 1795) — the year of the King's "Abtretung der Pacht". The letters and the book together say that the man negotiating the Prince's exchange was the former administrator and lessee of the estate the Prince wanted, whose 1795 surrender the Crown charged him with having been paid for.
+
+**Documents.** `oe1bu9454-85`: units/oe1bu9454/corpus.txt lines 6842–6844 ("für die A. 95. geschehene Abtretung der Pacht, einen baaren Abstand von 26,000. Rthl. erhalten hat."), 6834–6835 (the exchange of the South Prussian estates against Krotoszyn and Polajewo); `oe1bu9454-86` lines 6925–6928 ("Krotoszyn dermalen 30100 rt Pacht zalt"), 6913–6914; `oe1bu9454-87` lines 6991–6993. literature/held1801/english.md line 119 ("the Amtmann *Früson*, who engaged to give 30,100 reichsthalers yearly"); original.md line 1268, 2026 (the cabinet order of 4 March 1795; the sale from Trinity 1795); notes.md lines 26–27 (Held's charge to be held against the documents). Essay site/eras/hohenlohe.md lines 100–118.
+
+**Belongs to.** the `hohenlohe` era essay §II lines 100–118 (a sentence on the King's count and Triebenfeld's own Krotoszyn lease); the `triebenfeld` bio (reference/people_bios.yml line 1); literature/held1801/notes.md. Extends f186.
+
+**Identifications.** High on the King's letter and letter 86; "A. 95." read as anno 95 = 1795. High on the Held quotations, but they are a hostile book's charge (the edition's own note). The exact match of Held's 30,100 rt and letter 86's "30100 rt" and the 1795 year of the King's "Abtretung" support the conjunction. Not claimed: that the 26,000 rt is the 50,000 thalers of Held's Gajewski story; nor that Held's "administrirt" and the King's "Abtretung der Pacht" are one contract (Held gives no 26,000).
+
+**Status.** Candidate.
+
+#### f213 — The 1805 Invalids' Fund loan (iharep162nr295-1) pursued across the 1807 change: the Kalisz prefecture lumps the Fund's mortgage into the "Bayonner Summen", the Fund itself arrests the 80,000 rt Sacken legacy in Berlin (letter 74a), and the letters of 1811 and 1815 dispute the classification
+
+**Finding.** On 1 February 1805 the Prussian General-Invalids' Casse lent Triebenfeld 50,000 rt on the security of his own estate and the Prince's obligation of 1 June 1804 for 250,000 rt (bond `iharep162nr295-1`); after 1807 the Kalisz prefecture of the Duchy of Warsaw (in a resolution enclosed to the Fund in July 1811) "auch die von der Gen[eral]. Invaliden Casse in das Herzogthum Warschau hergeliehenen, und auf dasige Güter Hypothezirten Kapitalien zugleich mit den restierenden Zinsen zu den Bayonner Summen geschlagen". The Fund's arrest application (letter 74a, Berlin, 30 July 1811) quotes it while praying the Kammergericht to arrest on the 80,000 rt the Prince was to receive from Princess Sacken's legacy, the 50,000 rt with 9,375 rt interest unpaid. In the same week Triebenfeld writes (letter 216, 29 July 1811) that "jede privat Schuld, so wie die sogenannten Bayonner Summen / Das heißt, Bank, Invaliden und Pupillen Gelder / behandelt, und dem 41 3/4 Jährigen moratorio unterworfen werden"; in December 1815 (letter 299) he complains that the 137,000 rt entered on Pszczew/Betsche was "zur Ungebühr als Bayonner Summen gerechnet" although the Prince's "reines privat Eigenthum".
+
+**Documents.** `iharep162nr295-1` lines 41–55 (the 1 June 1804 obligation on the Zagórów estates); `oe1bu9454-74a` lines 6117–6126 ("am 1sten Febr. 1805 von der Gen. Invaliden Casse hieselbst ein Darlehn von 50000 rt"), 6137–6139 ("Resolution der Kalischen Prefectur auch die von der Gen[eral]. Invaliden Casse ... zu den Bayonner Summen geschlagen worden sind"), 6148–6154 (the Sacken legacy of 80,000 rt and the arrest prayer for 50,000 rt and "9375 rt. Cour[ant]"); `oe1bu9454-216` lines 15610–15616; `oe1bu9454-299` lines 21274–21278 ("daß man die auf Betsche eingetragenen Summe von resp. 137000 rt zur Ungebühr als Bayonner Summen gerechnet hat, sondern daß es reines privat Eigenthum Ewr Durchlaucht ist."); summaries_de.yml lines 84, 230.
+
+**Belongs to.** a new connection joining `iharep162nr295-1` with `oe1bu9454-74a` and `-216` (the 1805 loan across 1807); the `hohenlohe` essay §III lines 224–239 and §VI lines 310–345; the `restitution` essay lines 22–26. (Linked with f187 and f201.)
+
+**Identifications.** High on all quotations; the German summaries say the same. That "Bayonner Summen" names one class of public debts under a moratorium is letter 216's own gloss; no document explains the name's origin. That the Kalisz prefecture's resolution in 74a is the one Triebenfeld expects in letter 216 is Claude's identification.
+
+**Status.** Candidate.
+
+### From `oe1u199` (Oe 1 U 199, the confirmation of the family entail, 19 December 1805)
+
+#### f214 — The 1805 majorat's fallback clause (§ XXIV) rests on the 1799 Transact (§ 10 no 8): the Sacken settlement of 9/19 November 1799 that the 1811 settlement and the 1834–36 claim file also put in issue
+
+**Finding.** The charter recites the Prince's will, whose § XXIV gives the Silesian works (Sławięcice, Birawa, Stara Kuźnia/Althammer, Lasowice, with Bytków and a Landsberg still to be bought) to his eldest daughter Adelheid, Koszęcin with the Saxon estates to Emilie and the South Prussian estates to Auguste should his male line fail, and grounds that disposition on a power conveyed to him "in dem Transacte von 1799. §10 no 8" to dispose freely of "die zu Majoraten für Meinen Mannsstamm gemachten Uxoral Güter". That Transact is the separation settlement of 9/19 November 1799 concluded by the Princess von Sacken (Osten-Sacken) for her daughter Marianne: Kraus (2001) cites it as "HZAN, PA Oehringen K2 F7, Transact vom 9. November 1799, S. 7 ff."; Seidel (2018) describes it as a text of "33 densely written pages, divided into 25 paragraphs". The same 1799 act is named later: the Oberlandesgericht at Ratibor reported on 15 March 1836 that "Die Frau Fürstin von Sacken ... hatte im Jahre 1799 aus den Gütern Slawentzitz pp ein Familien-Fideicommiß für dessen männliche Descendenz errichtet", and the executor's petition of 1 June 1825 speaks of "das per transactum vom 9/19" November 1799 gestiftete ... Fürstlich Hohenlohesche Fideicommiß"; Triebenfeld's Vienna petition of 20 October 1814 calls Sławięcice, Lasowice and Oppurg the estates "welche laut der ... Urkunde von Sr Majestät 1799 als Majorat bestättiget sind". The charter is thus the edition's one document that cites a numbered clause of the 1799 Transact.
+
+**Documents.** `oe1u199-001`: units/oe1u199/corpus.txt lines 170–204 (§ XXIV: "so habe Ich Mir schon in dem Transacte von 1799. §10 no 8 die Befugniß übertragen laßen, auch in Absicht der zu Majoraten für Meinen Mannsstamm gemachten Uxoral Güter"); English oe1u199-001.yml lines 446–496. `iiihamdaiiinr12368-027` lines 2437–2439 ("Die Frau Fürstin von Sacken, Schwiegermutter des Gemeinschuldners, hatte im Jahre 1799 aus den Gütern Slawentzitz pp ein Familien-Fideicommiß für dessen männliche Descendenz errichtet"); `iiihamdaiiinr12368-028` lines 2685–2688 ("das per transactum vom 9/19" November 1799 gestiftete ... Fideicommiß"); `oe1bu9454-245` lines 17717–17719, 17727. literature/ostensacken2001/english.md line 128 ("the so-called \"Zransact\""), line 149 (the Transact reference); literature/seidel2018/english.md lines 895, 897, 907, 929, 933.
+
+**Belongs to.** the `hohenlohe` era essay IV. Entail (site/eras/hohenlohe.md lines 250–259) and VIII. Heirs (lines 449–457); a new connection joining `oe1u199-001` ↔ `iiihamdaiiinr12368-027`/`-028` ↔ `oe1bu9454-245`; the Hohenlohe-Ingelfingen bio; the notes of literature/ostensacken2001 and literature/seidel2018.
+
+**Identifications.** That the § XXIV Transact is the 9/19 November 1799 settlement is Claude's identification; no witness except the charter gives a clause number. Cautions: Kraus describes the 9 November instrument as "a house regulation ... the so-called 'Zransact'" about Marianne's renunciation of the Hoym inheritance, while Seidel describes a 33-page, 25-paragraph settlement; whether fideicommissum and separation settlement were one instrument or two is not uniformly stated.
+
+**Status.** Candidate.
+
+#### f215 — (weaker) The certified extract of the will is dated 7 October 1805, two days before the deposit it recites (9 October 1805)
+
+**Finding.** The charter's narration and the rubric of the extract date the will to Breslau, 7 October 1805; the extract's own heading says the will was deposited with the Breslau Gouvernements-Gericht "d 9t Octobr 1805"; yet the court's attestation closes "So geschehen Breslau d 7ten October im Jahre 1805" — two days before the deposit it certifies. The edition's notes give only 7 October.
+
+**Documents.** `oe1u199-001`: units/oe1u199/corpus.txt line 27 ("in seinem unterm 7ten October 1805 errichteten Testamente"), lines 47–55 ("Extract des Sub dato Breslau den 7ten October 1805", "bey dem Breslauer Gouvernements Gericht d 9t Octobr 1805. niedergelegt hat"), 266–267 ("So geschehen Breslau d 7ten October im Jahre 1805."); English oe1u199-001.yml lines 181, 248–253, 621. units/oe1u199/rulings.yml lines 14–15; notes.md line 24.
+
+**Belongs to.** a discrepancies note (new or in `slips-of-date`); units/oe1u199/notes.md; site/eras/hohenlohe.md line 252 if the date is told.
+
+**Identifications.** The words are plain; whether the clerk copied the will's date into the attestation cannot be settled from this witness.
+
+**Status.** Candidate.
+
+#### f216 — Bątkowo, one of the five South Prussian lordships of the 1805 entail, came by the supplementary grant of 1 December 1797 as an appurtenance of Wieniec; its mortgage certificate of 1802 records no debts
+
+**Finding.** The charter's recital and § XV list the South Prussian lordships entailed as "Betsche, Zagorowo und Trąbczyn, Bątkowo und Winiec". Bątkowo is not among the sixteen former church villages of the grant of 19 June 1797; it came by the separate royal grant of 1 December 1797 (`oe1bu14525-006`, `-011`), which added the appurtenances of Betschen, Zagorowo and Wienietz — "bey Wienietz, Konty Szedlemin, Botkow, und Karezin". Its own mortgage certificate (Posen, 26 August 1802) describes "adliche Guth Batkowo" as "vormalige geistliche, dem Dohm Capitel zu Wraclawek gehörig gewesene Güter", held "besage der VerleihungsUrkunde de dato Berlin den 1ten December 1797", and "II. Gerichtlich versicherte Schulden und andere Realverbindlichkeiten: Sind nicht eingetragen." The entail's five lordships thus join estates of three royal grants — 1796 (Trąbczyn), 19 June 1797 (Pszczew, Zagórów, Wieniec) and 1 December 1797 (Bątkowo etc.).
+
+**Documents.** `oe1u199-001` lines 33–35, 166–169 ("die Herrschaften, Betsche, Zagorowo und Trąbczyn, Bątkowo und Winiec"). `oe1bu14525-006`: units/oe1bu14525/corpus.txt lines 573–584 ("bey Wienietz, Konty Szedlemin, Botkow, und Karezin"), 640 ("Berlin d. 1ten December 1797."); `oe1bu14525-011` lines 1189–1191, 1248; `oe1bu14525-028` lines 3434–3438 ("adliche Guth Batkowo"), 3444–3446 ("vormalige geistliche, dem Dohm Capitel zu Wraclawek gehörig gewesene Güter"), 3453–3455 ("VerleihungsUrkunde de dato Berlin den 1ten December 1797."), 3512–3515 ("Sind nicht eingetragen."), 3532–3533; `oe1bu14525-024` lines 3213–3216 ("Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"). reference/places.yml lines 1122–1124 (Batkowo/Botkowo one place); site/eras/hohenlohe.md lines 85–88 (the 19 June 1797 grant only).
+
+**Belongs to.** the `hohenlohe` era essay's grant paragraph (lines 85–88: add the 1 December 1797 grant and Bątkowo among the entailed lordships); a new connection `oe1u199-001` ↔ `oe1bu14525-006`/`-011`/`-028`; the Bątkowo place page and reference/places.yml lines 1111–1124; units/oe1bu14525/notes.md and units/oe1u199/notes.md.
+
+**Identifications.** High on the wording of the grants and the certificate. That "Botkow/Botkowo/Batkowo/Bątkowo" are one place is the edition's own note. "The five lordships join three grants" is Claude's reading. The "Batkowo u. Slupi" of the 1803 lease note as this Bątkowo is Claude's reading.
+
+**Status.** Candidate.
+
+#### f217 — The crown confirmed the entail of Zagórów and Trąbczyn on 19 December 1805, twelve days after the cabinet order of 7 December 1805 that allowed their parcelling, and confirmed Pszczew to the entail while its sale to its townspeople lay unapproved until the cabinet resolution of 29 April 1806
+
+**Finding.** The Kalisz chamber's printed consent of 28 January 1806 reads that on the Prince's request to dismember the lordships Zagurowo and Trompczyn, lease Oleśnica and Szetlewek and convert dues, the King "mittelst Cabinets Ordres vom 22. October und 7. Dezember vorigen Jahres beschlossen, diesem seinem Ansuchen in der Art zu willfahren und dasselbe zu genehmigen". The entail charter is dated Berlin, 19 December 1805: the King confirmed the majorat of the same two lordships (with Betsche, Bątkowo and Winiec) twelve days after the second cabinet order and forty days before the consent. The Pszczew contract of 28 July 1804 had been refused in May 1805; the chamber's rescript of 10 May 1806 conveys the King's approval "Inhalts Kabinets- Resolution vom 29ten v. M." — the cabinet resolution of 29 April 1806. So the King confirmed Pszczew to the family entail in December 1805 while the sale of the same lordship awaited his approval.
+
+**Documents.** `app539680801-002` lines 34, 38 ("mittelst Cabinets Ordres vom 22. October und 7. Dezember vorigen Jahres beschlossen, diesem seinem Ansuchen in der Art zu wilfahren und dasselbe zu genehmigen"), 46 ("Kalisch den 28. Januar 1806."); `oe1u199-001` lines 166–169, 313 ("Berlin den 19ten December 1805."); `oe1bu14526-018` line 5764 ("Actum Betsche den 28ten Juli 1804."), 6257–6260 ("Inhalts Kabinets- Resolution vom 29ten v. M. ... unserer Genehmigung zu ertheilen geruhet"), 6290 ("Posen den 10ten May 1806.").
+
+**Belongs to.** the `hohenlohe` era essay III. Division lines 160–169, 186–190 and IV. Entail lines 250–259; a new connection `oe1u199-001` ↔ `app539680801-002` ↔ `oe1bu14526-008` ↔ `oe1bu14526-018`; units/oe1u199/notes.md. Extends f169.
+
+**Identifications.** High on the dates and words. "29ten v. M." is 29 April 1806 from the rescript's "Posen den 10ten May 1806". Whether the cabinet orders were taken with knowledge of the entail charter is not said; the finding records only the order of the dates.
+
+**Status.** Candidate.
+
+#### f218 — The books as witnesses: Seidel's 925,000 Reichsthaler for Koszęcin fits the will's "about a million", and the Landsberg the will still hoped to buy the Princess Sacken bought herself
+
+**Finding.** The will (§ XIV) says Koszęcin with Boronów, Olszyna, Harbultowitz and Cieszowa was bought "für ohngefähr eine Million Thaler", its true worth "an Vierzehn hundert tausend Thaler", and gives Koszęcin as a majorat to the eldest son, "Meinem ältesten Sohne, dem Erb Prinzen August"; § XXIV clause I names among Adelheid's fallback share "dem allenfalls noch zuzukaufendem Gute Landsberg". Seidel (2018) gives the exact price — "FL acquired in 1804 the great domain of Koschentin (with Boronow, a neighboring locality) ... But it had been expensive — 925,000 thalers!" — and adds that "The Princess Sacken had acquired Landsberg, neighboring Koschentin, shortly before drawing up her will. It went, like Koschentin, later to her grandson Adolph." Elsewhere the book records that Koschentin "was in the end taken over by Adolf" and that "Prince Adolph resided at the Koschentin estate acquired by FL in 1804". So the book bears out the will's "about a million" and gives the year 1804; it also shows that Landsberg, which the will hoped the heir would still buy, went to the Princess Sacken and that Koszęcin went to the second son Adolph in the end.
+
+**Documents.** `oe1u199-001` lines 135–140 ("für ohngefähr eine Million Thaler erkauft. Ihr wahrer Werth mag aber wohl an Vierzehn hundert tausend Thaler reichen"), 151–154, 187–193; English oe1u199-001.yml lines 396–399, 404–406, 491. literature/seidel2018/english.md line 1607 ("925,000 thalers"), line 2059 ("Koschentin was in the end taken over by Adolf."), line 2159; literature/seidel2018/work.yml line 121 ("Koschentin, 1804 für 925.000 Taler gekauft, Landsberg, Bytkow, Lassowitz").
+
+**Belongs to.** the `hohenlohe` era essay IV. Entail lines 250–259 and "Who is who" lines 28–32; units/oe1u199/notes.md; literature/seidel2018/notes.md; the `hohenlohe` person bio.
+
+**Identifications.** High on every quotation. Seidel's passage carries no footnote in the edition's text for the sum. "About a million" against 925,000 is not a contradiction. The passing of Koszęcin from the eldest son to Adolph is the book's statement; no edition document opened explains it.
+
+**Status.** Candidate.
+
+#### f219 — The books as witnesses: the will's order to complete the coke blast furnace and keep John Baildon was overtaken within three years, when the Princess Sacken took Bytków and united it with Sławięcice into her own fideicommissum
+
+**Finding.** § XIII of the will makes Bytków a majorat and joins it "zu dem Schlawentzizer Hütten Departement", making it the duty of the lord of the entail "das von Mir errichtete, aber noch nicht ganz vollendete Etablissement eines Steinkohlen Hohen Ofens in möglichster Extention zu beendigen, und den hierüber von mir mit dem Herrn Baildon abgeschloßenen Societäts Contract fest und unverbrichlich zu halten, auch diesen Herrn stets in seiner jezigen Verbindung mit dem Schlawenzizer Werken zu conserviren". Kraus (2001) gives the outcome: Bytków bought "on 24 April 1801 for a consideration of 43,000 Reichsthaler"; "With John Baildon's support a blast furnace provided with coke firing could then be lit at Hohenlohe-Hütte in 1804"; in 1808 the Princess Sacken "had the possession transferred to herself, paid the debts resting on it, and united Bytkow with Schlawentzitz into a Fideikommiß" (letter of 13 October 1808; Baildon's letter of 8 March 1808 is Anlage 7), putting "a bar before the complete selling-off of the estates" into "the existing family Fideikommiß of Schlawentzitz". Later lists of the "Majorats Güter" name only "Schlawenschitz, Lassowitz, Oppurg" (`oe1bu9454-245`), Bytków not among them; Seidel says "For Bytkow and Slaventzitz, both in Silesia, protection existed through the entail (Fideikommiss) secured by the Princess Sacken." The 1805 entail's Bytków clause thus ended in the Princess's fideicommissum.
+
+**Documents.** `oe1u199-001` lines 114–129 ("auch das von Mir erkaufte bisherige Allodial Gut Byttkow zu Majorat hiermit gemacht und namentlich dasselbe zu dem Schlawentzizer Hütten Departement geschlagen", "das von Mir errichtete, aber noch nicht ganz vollendete Etablissement eines Steinkohlen Hohen Ofens", "den hierüber von mir mit dem Herrn Baildon abgeschloßenen Societäts Contract"); English oe1u199-001.yml lines 354–362. `oe1bu9454-245` lines 17717–17719; `oe1bu9454/rulings.yml` line 184 ("Schlawenschitz, Lassowitz, Oppurg"). literature/ostensacken2001/english.md line 75 ("24 April 1801 for a consideration of 43,000 Reichsthaler"), 88 ("a blast furnace provided with coke firing could then be lit at Hohenlohe-Hütte in 1804"), 105, 109 ("united Bytkow with Schlawentzitz into a Fideikommiß"), 117, 147 ("the existing family Fideikommiß of Schlawentzitz"); literature/seidel2018/english.md line 2059; reference/people_bios.yml lines 801–804 (`baildon`).
+
+**Belongs to.** the `hohenlohe` era essay IV. Entail lines 250–259 and III; the `baildon` bio (reference/people_bios.yml lines 801–804); units/oe1u199/notes.md; literature/ostensacken2001/notes.md; optionally a literature link for Kraus pp. 39–40 beside the charter.
+
+**Identifications.** High on the quotations. That the Princess's "Fideikommiß" of 1808 was the existing family fideicommissum of Sławięcice (of 1799, f214) is Kraus's and the 1836 court's wording. Kraus's furnace "lit ... in 1804" and the will's October 1805 "noch nicht ganz vollendet" are not strictly contradictory.
+
+**Status.** Candidate.
+## restitution
+
+### From `agad1174016` (AGAD 1/174/0/1/6, the Governing Commission's register, 1807)
+
+#### f220 — The resolution of 21 July 1807 was made with Wybicki, its beneficiary, in the Commission: the register calls him "Our Colleague", the printed journal's sitting names him present
+
+**Finding.** The register's entry of 21 July 1807 (`agad1174016-2`) calls Wybicki "Our Colleague" ("Kolledze Naszemu") and extends the Emperor's judgment "given for Wybicki" to Michalina Dąbska, General Niemojewski and Wichrowski; the draft (`agad11740273-1`) has the same phrase. The Commission's printed journal of the same day records sitting 210, extraordinary, at Dresden, "W przytomności JWW. Małachowskiego Prezesa, Gutakowskiego, Stan. Potockiego, Wybickiego, Działyńskiego, Bielińskiego, Sobolewskiego"; its text omits "Our Colleague" and uses the third person ("Komisya ... rozciąga") where the register and draft use the first person ("rozciągamy"). The register's fair copy names no one present, only the signatures of Małachowski and Łuszczewski. Why it matters: the precedent that gave Michalina Dąbska her father's estates back was made by a body of which the decree's own beneficiary was a member and, as the journal shows, at the sitting.
+
+**Documents.** `agad1174016-1`: units/agad1174016/corpus.txt line 6 ("Dekret N° Cesarza Francuzów i Króla Włoskiego w dniu 5. Czerwca r. b. w Finckenstein wydany, powracaiący JW. Wybickiemu Kolledze Naszemu Possessyą Dóbr Maniezki, Przylepki, Boreczek i Esterpol"); English agad1174016-001.yml lines 14–18. `agad1174016-2` line 18 ("biorąc przykład z wymierzoney przez JCK. Mość sprawiedliwości JW. Wybickiemu Kolledze Naszemu ... Wyrok N° Cesarza JW° Wybickiemu służący, tak co do przypadku JP. Michaliny Dambskiey, iako JP. Generała Niemojewskiego i JP. Wichrowskiego rozciągamy", "Działo się w Dreznie na Sessyi dnia 21. Lipca 1807."); English -002.yml lines 24–30. `agad11740273-1` line 4 (the draft's same phrase). Rostworowski (1918) sitting 210: literature/rostworowski1918/original.md lines 59–65 ("W przytomności JWW. Małachowskiego Prezesa, Gutakowskiego, Stan. Potockiego, Wybickiego, Działyńskiego, Bielińskiego, Sobolewskiego.", "Komisya wyrok N. Cesarza ... rozciąga"); English lines 59–65.
+
+**Belongs to.** the `restitution` era essay lines 12–20; the `hohenlohe` era essay lines 277–283; the connection `dabska-resolution-two-offices` and the hand-made link `rostworowski1918-decree`; the bios of Wybicki and Małachowski (people_bios.yml lines 923–926, 959–962).
+
+**Identifications.** The edition's: the resolution is `agad1174016-2`, the draft and petitions `agad11740273`; the printed sitting 210 as the same act is the edition's link. Claude's caution: whether the print's omissions are the manuscript's or the 1918 editor's cannot be told; the same seven names stand at sitting 51 and six at sitting 58, so Wybicki's presence is the ordinary attendance, not a special one.
+
+**Status.** Candidate.
+
+#### f221 — Hawich, 5 October 1807, on the taking of Trąbczyn by the Commission's order: at Warsaw "nothing is likely to be achieved, since estates have been confiscated from some of its members, and thus their own interest guides them"
+
+**Finding.** Hawich's report from Pyzdry of 5 October 1807 (`oe1bu9454-028`) says the Trąbczyn estates were taken on the 3rd by the appeal judge Lipski and handed to Canon Jezierski, Mrs von Dąbska's general attorney; the order was issued "aus Verordnung der regierenden Commission". He then writes that His Serene Highness will know best what is to be done, "denn bey der regierenden Commission zu Warschau ist wohl nichts auszurichten, da einigen Mitgliedern Güther confiscirt sind, also eigenes Interesse selbige leitet." It is the estate official's own explanation, written at the moment the 21 July resolution was being executed, of why Hohenlohe-Ingelfingen's cause could get no hearing at Warsaw; the register shows one member, Wybicki, whose decree the Commission had extended (f220). The `hohenlohe` essay §V stops at the seizure and does not give this sentence.
+
+**Documents.** `oe1bu9454-028`: units/oe1bu9454/corpus.txt lines 1874, 1883–1884 ("daß diese Abnahme aus Verordnung der regierenden Commission geschehen."), 1904–1909 ("denn bey der regierenden Commission zu Warschau ist wohl nichts auszurichten, da einigen Mitgliedern Güther confiscirt sind, also eigenes Interesse selbige leitet."), 1948–1950 ("Peysern d 5. Octobr. 1807."); English oe1bu9454-028.yml lines 14–19, 53–55.
+
+**Belongs to.** the `hohenlohe` era essay §V (site/eras/hohenlohe.md lines 284–292); the opening of the `restitution` essay lines 12–20; the `hawich` bio (people_bios.yml lines 145–147); units/oe1bu9454/notes.md.
+
+**Identifications.** Quoted from the corpus and the edition's English. Hawich's "wohl" marks the remark as opinion, and he names no member; that a member with confiscated estates is Wybicki is the edition's own identification (connection `fled-ringleaders-restitution-1807`). That the sentence is a local witness of the Commission's composition is Claude's reading.
+
+**Status.** Candidate.
+
+#### f222 — The 1818 report turns Napoleon's decree for Wybicki into a general abolition of all confiscations; the Duchy's register and the Commission's journal show a decree for one man extended to three — and in 1807 Mrs General von Sanitz, appealing to Napoleon, was told only Manieczki was returned and all else left in statu quo
+
+**Finding.** The Warsaw report of 29 April 1818 (`iiihamdaiiinr12366-1`) has the Emperor, "voulant faire droit aux réclamations de tous les Polonais dont les biens avaient été confisqués par le Gouvernement Prussien", issue a decree "en vertu du quel toutes les confiscations ont été abolies". The record of the Governing Commission gives the decree as made at Finckenstein on 5 June 1807, returning to Wybicki his four estates only ("Dóbr Maniezki, Przylepki, Boreczek i Esterpol") (`agad1174016-1`), and the resolution of 21 July 1807 (`agad1174016-2`) extends "Wyrok N° Cesarza JW° Wybickiemu służący" to Michalina Dąbska, General Niemojewski and Wichrowski; the printed journal (Rostworowski 1918, sitting 210) records the same, and shows the February 1807 sittings (51, 58) referring her memorial to the Director of Justice and resolving to ask the Emperor for the repeal of the confiscations. The Prussian ministry's reader pencilled beside the report's "toutes les confiscations": "Nicht einmal Napoleon hat ihnen einen Anspruch wegen des in der Zwischenzeit geschehenen, zugestanden." The contemporary reading of the decree as one man's is Triebenfeld's letter of 19 October 1807 (`oe1bu9454-027`): Mrs General von Sanitz wrote to Napoleon and asked for a declaration, "weil er nur allein dem Wibicki das Gut Maniecki zurück zu geben, alles andere aber in Statu quo zu laßen befohlen".
+
+**Documents.** `iiihamdaiiinr12366-1`: units/iiihamdaiiinr12366/corpus.txt lines 36–38 ("toutes les confiscations ont été abolies, et les propriétaires légitimes réintégrés en possession des biens"), 42 (the pencil note), 65 (Sanitz indemnified "en lui concédant une autre terre dite Hetzendorff"); English -001.yml lines 232–235, 294–295. `agad1174016-1` line 6; `agad1174016-2` line 18; `oe1bu9454-027` lines 1832–1838 ("weil er nur allein dem Wibicki das Gut Maniecki zurück zu geben, alles andere aber in Statu quo zu laßen"), 1838; English oe1bu9454-027.yml lines 24–27. literature/rostworowski1918/english.md lines 17, 41–45, 59–65.
+
+**Belongs to.** the `restitution` era essay lines 15–19; the `hohenlohe` essay §V lines 277–283; the connection `fled-ringleaders-restitution-1807` (add `agad1174016-1` and `oe1bu9454-027`); the `wybicki` bio (people_bios.yml lines 923–926); units/iiihamdaiiinr12366/notes.md and units/oe1bu9454/notes.md. (The agad1174016 sweep's candidate 3 and the iiihamdaiiinr12366 sweep's candidate 3 are entered once, here.)
+
+**Identifications.** High on every quotation. That the report's "octobre/24 mars 1796" (f232) and the decree's dates are as quoted; the 5 June / 5 July date slip is already in discrepancies.yml `slips-of-date` lines 78–79. Triebenfeld's sentence is his report of what Mrs von Sanitz wrote (her letter is not in the edition); the register's quotation is the Commission's summary, not the decree itself. That the letter's reading is at odds with the 1818 report's general abolition is Claude's reading.
+
+**Status.** Candidate.
+
+#### f223 — (weaker; the books as witnesses) Iwaszkiewicz's list as Łukasiewicz prints it gives Wybicki three estates (no Przylepki) and Niemojewski Borkowo and Ostrowo; Muszyńska (1947) gives the 12 September 1795 edictal citation naming Wybicki, Lipski and Niemojewski
+
+**Finding.** Łukasiewicz (1997), note 33 (p. 37), quotes Janusz Iwaszkiewicz's list of the estates confiscated from insurgents in the Prussian partition ("only 11"): Józef Wybicki had "Manieczki, Boreczek, Esterpol" confiscated; Józef Niemojewski "Borkowo and Ostrowo"; Antoni Nałęcz Prusiński "Pawłowo". The register's order of 12 July 1807 names four estates of Wybicki — Maniezki, Przylepki, Boreczek and Esterpol; Iwaszkiewicz's list has no Przylepki. Muszyńska (1947) gives the edictal citation of the Royal Regierung of South Prussia of 12 September 1795 calling for the return of "Józef Wybicki, of Generals Lipski and Niemojewski, and of the Rev. Canon Prolewicz", and notes the 19 September 1794 sequestration of Niemojewski's and Sokolnicki's property.
+
+**Documents.** dataset/literature/lukasiewicz1997/37.en.txt line 19 (note 33: "The estates confiscated from insurgents in the Prussian partition were, according to Janusz Iwaszkiewicz, only 11:", "Wybicki had Manieczki, Boreczek, Esterpol confiscated", "Niemojewski ... — Borkowo and Ostrowo"); literature/muszynska1947/english.md lines 1083, 1095, 1813; `agad1174016-1` line 6; `agad1174016-2` line 18.
+
+**Belongs to.** notes of literature/lukasiewicz1997 and literature/muszynska1947; the `niemojewski` and `wybicki` person entries (people.yml lines 2954–2967; people_bios.yml lines 923–929); the `restitution` era essay lines 15–19; possibly `reference/people_bios.yml` `wybicki` if the four estates are named.
+
+**Identifications.** Already recorded: the identification of General Niemojewski with Józef Niemojewski, starosta of Śrem, from Łukasiewicz and Muszyńska (literature/index.yml lines 420–430). Claude's weaker reading: that the absence of Przylepki in Iwaszkiewicz's list is an omission; Muszyńska's "Generals Lipski" (1795) is not identified with the appeal judge Lipski of 1807 — shared surname only.
+
+**Status.** Candidate.
+
+### From `agad11740273` (AGAD 1/174/0/2/73, the Commission's Dresden file, July 1807)
+
+#### f224 — The draft resolution's struck clause and the 1835 imperial ordinance that called the 1807 decree "truly incomplete" for not saying who pays the debts
+
+**Finding.** The Commission's draft of 21 July 1807 (`agad11740273-1`) once went on after "wróciły" with a clause about rights, "z zachowaniem praw Im służących", struck out on the page (by the editor's rule of 2026-10-05 struck-out text is not transcribed; recorded in the notes and intake/unresolved.md). The draft also shows other corrections: "wyświadczoney" replaced by "wymierzoney", "wszelkie" replaced by "tych wyżey wyrażonych Osob", "Czerwca" replaced by "Lipca". Neither the fair copy (`agad1174016-2`) nor the printed journal carries the clause; the resolution as published names no estate and says nothing of the debts. The later litigation turned on that silence: the Kalisz tribunal's grounds of 1819 as Schöler reports them (`iiihamdaiiinr12366-4`): "even though it is not said in this order that the mortgage debts ... were to be extinguished, this condition must nevertheless be understood, because without it the act of grace ... would have no effect"; Nicholas I's ordinance of 3/15 June 1835 (`iiihamdaiiinr12368-12`) declared the decree "wirklich unvollständig" because it placed Miączyńska in possession "ohne zu bestimmen, wer die ... Schulden zu bezahlen verpflichtet ist", and completed it (Art. 1: only "das Eigenthumsrecht" was withdrawn from Hohenlohe-Ingelfingen, the bona fide mortgages stand; Art. 2: debts already recognised as fit for deletion stay deleted).
+
+**Documents.** `agad11740273-1`: units/agad11740273/corpus.txt line 4 ("do Nas przez N° Cesarza został odesłany ... Działo się w Dreznie 21. Lipca 1807."), line 5 (signature); English agad11740273-001.yml lines 7–15. units/agad11740273/notes.md lines 112–118 (the struck clause, "Im" the least certain word; not transcribed); intake/unresolved.md lines 9–20. `iiihamdaiiinr12366-4` lines 116–117 ("Que, quand même il ne soit pas dit dans cet arrêt que les dettes hypothécaires ... devoient être amorties, cette condition devoit néanmoins être sous-entendue"); English -004.yml lines 132–134. `iiihamdaiiinr12368-12` lines 923–927 ("ohne zu bestimmen, wer die ... Schulden zu bezahlen verpflichtet ist"), 941–944 ("wirklich unvollständig ist ... daß es demnach erläutert und vervollständigt werden müße"), 958–976 (Arts 1–2); English -012.yml lines 253–256, 264–268, 302–306, 309–312. Era essay site/eras/restitution.md line 19 ("The resolution named no estate and said nothing of Hohenlohe-Ingelfingen's debts."), lines 63–64.
+
+**Belongs to.** the `restitution` era essay lines 12–20 and 62–70; extend the connection `dabska-resolution-two-offices` or a new one joining `agad11740273-1`/`agad1174016-2` ↔ `iiihamdaiiinr12366-4` ↔ `iiihamdaiiinr12368-12`; a timeline note at 15 June 1835; units/agad11740273/notes.md.
+
+**Identifications.** The edition's: the struck clause's reading, its non-transcription (the editor, 2026-10-05). Claude's observation and caution: that the struck clause and the 1835 "incomplete" belong together as a thread is a reading; the clause's sense cannot be settled from the two uncertain words.
+
+**Status.** Candidate.
+
+#### f225 — Bischoffwerder's bio says "No other document counts him among them", against the edition's own 1796 and 1803 papers
+
+**Finding.** The short bio of `bischoffwerder` (reference/people_bios.yml lines 967–969) says Michalina Dąbska named him in her petitions of 20 and 21 July 1807 "among those given her father's confiscated estates. No other document counts him among them." That sentence is wrong on the edition's own papers: the ministers' report of 30 April 1803 (`ihagrrep7cnr3132-5`) says Prusimski's Smiłowice estates were given to "dem General Lieutenant von Bischofswerder"; Hoym's letters of 19 November 1796 (`ihagrrep7cnr1413-2`) and 10 December 1796 (`-4`) name him with Hohenlohe and Sanitz among the donees ("die Königlichen Güter Smilowice und Zubehör ... erhalten haben"); Triebenfeld's letter of March 1799 (`oe1bu9454-103`) speaks of "die Bischofswerderschen Güter" he sold for 207,000 rt; the `insurgency` essay already says "his Smiłowice estates to General von Bischofswerder". The person entry's `identity` cites the 1803 report and the connection `prusimski-estates-three-donees` says the same — so the bio is stale, not the register. The one-f match pattern ("Bischoffs?werder\w*|Bischofswerder(?= geschenkt)", reference/people.yml line 3174) does not tag the 1796 letters.
+
+**Documents.** `agad11740273-2` line 8 ("Oycu memu na rzecz Generałów Pruskich, Xięcia de Hohenlo[h]e, Bischoffswerder i Zanitz skonfiskowanych"); `agad11740273-3` line 15. `ihagrrep7cnr3132-5`: units/ihagrrep7cnr3132/corpus.txt lines 198–203 ("seine Smilowicer Güter dem General Lieutenant von Bischofswerder geschenkt"); English -005.yml lines 38–40. `ihagrrep7cnr1413-2` lines 92–97; `ihagrrep7cnr1413-4` lines 160–162 ("die Königlichen Güter Smilowice und Zubehör, welche des Herrn General Lieutenants von Bischofswerder Exzellenz erhalten haben."); `oe1bu9454-103` lines 8162–8163 ("die Bischofswerderschen Güter ... ich habe sie für 207000 rt. verkauft."). Bio: reference/people_bios.yml lines 967–969; site/eras/insurgency.md lines 33–35.
+
+**Belongs to.** reference/people_bios.yml lines 967–969 (drop "No other document counts him among them" and add Smiłowice; rebuild site/_data/people.yml); optionally the `bischoffwerder` match pattern in reference/people.yml line 3174 (the editor's ruling on the one-f form is open, NEEDS_CONFIRMATION lines 2504–2510); the connection `prusimski-estates-three-donees` already has the substance.
+
+**Identifications.** The edition's own: the Bischoffswerder of the 1807 petitions as Smiłowice's recipient is already its identification (f150). The "probably Johann Rudolf von Bischoffwerder" and the 30 April 1803 death day stay open.
+
+**Status.** Candidate.
+
+#### f226 — "She has had no answer": the Commission's printed journal records the February 1807 memorial and an answer ordered to be given her
+
+**Finding.** Her letter to the Commission of 20 July 1807 (`agad11740273-2`) says she "had the honour to submit my petition twice" and was "having as yet received no answer in my matter". The Commission's journal as printed by Rostworowski (1918) records those earlier approaches: at sitting 51 (13 February 1807) "the memorial of Michalina née Prusimska Dąbska was referred for an opinion to His Excellency the Director of Justice"; at sitting 58 (18 February 1807), on the Director's opinion that the petition was "a matter of a purely political character", the Commission resolved to ask the Emperor for the repeal of the confiscations and "ordered that an extract of this article of the Journal, with a copy of the recommendation to the Director of the Interior communicated, be given to Madame Dąbska in answer to her memorial" (Polish: "Wyciąg tego artykułu Dziennika ... JP. Dąbskiej w odpowiedzi na jej memoryał Komisya wydać rozkazała."). The ordered answer and its contradiction with the July letter are recorded in neither the existing link `rostworowski1918-february` nor discrepancies, connections or FINDINGS.
+
+**Documents.** `agad11740273-2`: units/agad11740273/corpus.txt line 8 ("Miałam honor podwakroć podać prósbę moją do Kommissyi Rządzącey", "nie mając ieszcze żadney dotąd w Interesie moim odpowiedzi"); English -002.yml lines 4–7. Rostworowski: literature/rostworowski1918/original.md line 17 (sitting 51), line 45 (sitting 58, "Wyciąg tego artykułu Dziennika ... Komisya wydać rozkazała."); English lines 17, 41–45. literature/links.yml lines 2679–2738 (`rostworowski1918-february`; lines 2720–2721 "The file in Warsaw holds her petitions of July but not this memorial.").
+
+**Belongs to.** the `restitution` era essay lines 12–20 (the February prehistory); units/agad11740273/notes.md line 111 and about.md line 11; optionally a discrepancies note ("she says no answer; the journal records an answer ordered given her"); the link `rostworowski1918-february` (add the answer sentence).
+
+**Identifications.** High on the quotations. Claude's inference: that the Commission's 18 February resolution to petition the Emperor is the act behind the resolution's "referred to Us by the Emperor"; no document says so. Whether the extract ever reached her is not stated.
+
+**Status.** Candidate.
+
+#### f227 — (weaker) Smiłowice is missing from her 1807 claim and from the 1818 report's list of her father's estates, though she names Bischoffwerder and the 1796 and 1803 papers give him Smiłowice
+
+**Finding.** Michalina's petition of 20 July 1807 names Bischoffwerder with Hohenlohe and Sanitz, yet her list of estates ("Trąbczyna ... Kamionna, Kolna, Pawłowa, Pawłówka, Magazynu w Wrocławku") contains none of his: Hoym's list of 10 December 1796 gives him "die Königlichen Güter Smilowice und Zubehör", and the 1803 report "seine Smilowicer Güter". The 1818 Warsaw report's list of Prusimski's hereditary estates likewise has only three groups (Kamienno et Kolno; Pawłowo, Dzwonowo et Berenkusz; Trąbczyn et Szetlowek) with no Smiłowice. The guardianship file shows Smiłowice was a royal estate held under a privilege of 16 January 1783, vacant by the mother's death in 1782, and claimed for the girl through her mother; the King's order of 25 October 1797 allowed the guardians its revenues only from the mother's death.
+
+**Documents.** `agad11740273-2` line 8 ("Trąbczyna w Departamencie Kaliskim; Kamionna, Kolna, Pawłowa, Pawłówka, Magazynu w Wrocławku ... Oycu memu na rzecz Generałów Pruskich, Xięcia de Hohenlo[h]e, Bischoffswerder i Zanitz skonfiskowanych"); `ihagrrep7cnr1413-4` lines 160–162; `ihagrrep7cnr3132-5` lines 200–203; `iiihamdaiiinr12366-1` lines 17–22 ("1. Kamienno et Kolno ... 2. Les terres Pawłowo, Dzwonowo et Berenkusz ... 3. Trąbczyn et Szetlowek"); `ihagrrep7cnr1413-9` lines 516–525 ("beyde v Pruszinskische Eheleute ein Privilegium vom 16n Januar 1783"); `ihagrrep7cnr1413-12` lines 804–808 ("Wegen der Ansprüche der Vormundschaft auf die Revenüen der Smielowicer Güter ... erst von dem Todes Tage der Mutter der Curandin angerechnet werden können.").
+
+**Belongs to.** `reference/people_bios.yml` `bischoffwerder` (with f225); the `restitution` era essay (a note if the editor wants); units/ihagrrep7cnr3132/notes.md and units/iiihamdaiiinr12366/notes.md; possibly a question in NEEDS_CONFIRMATION.
+
+**Identifications.** High on the quotations and the lists' contents. Claude's inference: that the omission is because Smiłowice was treated as the mother's royal-estate privilege; no document says why the 1807 petition omits it; nor is it certain that a royal estate was meant to be covered by the resolution's "Dobra Dziedziczne" (hence weaker). The 1803 report's contrary "his Smiłowice estates" is f150/f152.
+
+**Status.** Candidate.
+
+### From `agad118501169` (AGAD 1/185/0/1/169, the Council of State report of 28 October 1834)
+
+#### f228 — The Council of State ruled on 10 November 1834 that the Weigel jurisdiction dispute was dismissed, thirteen days after the report advised it; the ruling's date survives only in the Berlin file
+
+**Finding.** The report of 28 October 1834 closes with the Commission of Instruction's opinion that the Council of State "écarté la demande de la Commission des finances comme n'étant basée sur aucun principe légal". What the Council actually decided is not in AGAD's file: the Polish Commission of Revenue and Treasury's letter of 4/16 November 1835 (enclosed in Niederstetter's report of 5 December 1835, `iiihamdaiiinr12368-016`) states "Der Staatsrath wies durch ein Erkenntniß vom 10. November v. J. den eingeleiteten Jurisdictions-Streit zurück" — the edition's English: "The Council of State dismissed by a judgment of the 10th of November of last year the jurisdictional dispute that had been instituted." The letter goes on to the Tsar's determination of 3/15 June 1835 (Art. II). The ruling's date is thus a Berlin witness on a Warsaw file, not in the restitution era essay, timeline or the connection that cites the report.
+
+**Documents.** `agad118501169-1`: units/agad118501169/corpus.txt line 297 ("Que tout en reconnaissant la non existence du conflit de juridiction au sujet du procès entre le Sr. Weigel et la Dame Miączyńska, le Conseil d'État écarté la demande de la Commission des finances comme n'étant basée sur aucun principe légal."), 301 ("Fait à la Séance de la Commission d'Instruction Varsovie le 28 Octobre 1834."); English -001.yml lines 673–681. `iiihamdaiiinr12368-016`: units/iiihamdaiiinr12368/corpus.txt lines 1610–1612 ("Der Staatsrath wies durch ein Erkenntniß vom 10. November v. J. den eingeleiteten Jurisdictions-Streit zurück,"); English -016.yml lines 184–192.
+
+**Belongs to.** the `restitution` era essay lines 54–60; the timeline (a new event for 10 November 1834); the connection `weigel-settlement-1832` (extend); units/agad118501169/notes.md and units/iiihamdaiiinr12368/notes.md.
+
+**Identifications.** High on every quotation. That the "Erkenntniß" is the Council's decision on the report of 28 October 1834 is Claude's reading from the sequence and parties. Caution: the giving up of the jurisdiction dispute in 12368-012 is the Lichnowski dispute (42,000 and 20,000 rt), not the Weigel one.
+
+**Status.** Candidate.
+
+#### f229 — The authorisation of the conflict of jurisdiction: 4 October 1829 in the 1834 report, "the month of August last" in Mohrenheim's letter of 8/20 February 1830
+
+**Finding.** The report says the former Council of Administration, adopting Prince Lubecki's proposal, authorised the Finance and Treasury Commission by a decision "prise à la séance du 4 Octobre 1829" to raise the conflict of jurisdiction. Baron Mohrenheim's official letter to the Prussian consul general Schmidt of 8/20 February 1830 (`iiihamdaiiinr12367-004`) says instead that the Administrative Council "rendu compte à Son Altesse Impériale au mois d'Août dernier" that the Tribunals' competence in the affair of "the bankers Weigel and Eisenhardt" could be questioned, and "que le Conseil avait conséquemment autorisé la Commission des Finances et du Trésor, à déclarer un conflit de juridiction". Either the decision was taken in August 1829 and the 4 October sitting only recorded it, or the two witnesses differ by two months. The edition dates the event 4 October 1829 only.
+
+**Documents.** `agad118501169-1` line 115 ("l'ancien Conseil d'Administration en adoptant la proposition de Mr. le Prince Lubecki Ministre des finances d'alors, s'autorisa par décision prise à la séance du 4 Octobre 1829 la Commission des finances et du trésor à formé un conflit de juridiction"), 117; English -001.yml lines 237–240. `iiihamdaiiinr12367-004`: units/iiihamdaiiinr12367/corpus.txt line 30 ("le Conseil d'Administration a rendu compte à Son Altesse Impériale au mois d'Août dernier ... le Conseil avait conséquemment autorisé la Commission des Finances et du Trésor, à déclarer un conflit de juridiction"), 32; English -004.yml lines 19–25, 51.
+
+**Belongs to.** a discrepancies note (new, or an addition to `report-1834-dates`); the `restitution` era essay lines 43–45; the timeline event of 4 October 1829; the Lubecki bio and genealogy (people_bios.yml lines 943–944; genealogy.yml lines 1268–1277).
+
+**Identifications.** High on the quotations. The discrepancy is Claude's: the two statements can be reconciled (a decision in August, a formal session on 4 October), but neither document says so. Not in discrepancies.yml at present.
+
+**Status.** Candidate.
+
+#### f230 — Hohenlohe-Ingelfingen's action before the Tribunal of Kalisz: 1808 in the report (the restored passage), 1810 in Triebenfeld's letter and in the edition's own genealogy and Falz bio
+
+**Finding.** The report's restored p. 159 passage dates Hohenlohe-Ingelfingen's action against Miączyńska before the Tribunal of Kalisz to 1808 and gives the Tribunal's ground for declaring itself incompetent ("l'examen des actes de l'autorité Souveraine n'est pas du ressort du Tribunal et ... l'objet en question a été décidé par l'autorité Suprême"). Triebenfeld's letter of 22 April 1810 (`oe1bu9454-194`) says the justice of the peace's decision had gone "zum grösten Vortheil" and "die Sache mit dem günstigten Bericht ans Tribunal nach Kalisz gewiesen" — the action began in 1810; the edition's genealogy and Falz bio have 1810. Triebenfeld's petition of 2 March 1815 (`iiihamdaiiinr12765-002`) describes the same order (Konin peace court first, then the Kalisz Tribunal, which declined to set aside the Governing Commission's order) without dates. The report's passage is a second, dated witness to the Tribunal's refusal.
+
+**Documents.** `agad118501169-1` line 19 ("En 1808 le Prince Hohenlohe voulant rentrer en possession des dits biens intenta action devant le Tribunal de Kalisz contre la Dame Miączyńska. — Le Tribunal de Kalisz ayant allégué que l'examen des actes de l'autorité Souveraine n'est pas du ressort du Tribunal et que l'objet en question a été décidé par l'autorité Suprême, s'est reconnu incompétent pour juger cette affaire. —"); English -001.yml lines 38–42; notes.md lines 40–44 (Block A restored from the scan). `oe1bu9454-194` lines 14043–14045, 14073–14075; `iiihamdaiiinr12765-002` lines 80–83, 88–89.
+
+**Belongs to.** extend `report-1834-dates` (third date) in reference/discrepancies.yml; the `hohenlohe` era essay lines 335–337 (add the report's 1808 and its ground); the Michalina genealogy paragraph (reference/genealogy.yml lines 1218–1220, "from 1810"); the `falz` bio (people_bios.yml line 439, "in 1810"); units/iiihamdaiiinr12765/notes.md.
+
+**Identifications.** The 1808 date is the report's alone; the 1810 date rests on Triebenfeld's letter and the edition's genealogy and bio. It is possible there were two actions (an earlier in 1808 and a renewed one after the Konin peace court in 1810); no document says so. The report and letter agree on substance.
+
+**Status.** Candidate.
+
+#### f231 — The "Educational Institute" of the 1827 judgment is the v. Grotowski Educational Institute (Stiftung) at Lubliniec: the widow's 20,000 thaler sum, its intabulations Nos. 2 and 4, and the Lubliniec court office certificate pursued by the curator Ziegler Kliphausen and the Government at Opole in 1834–35
+
+**Finding.** In the Kalisz judgment of 30 July 1827 (`iiihamdaiiinr12366-5`) the court orders struck out "the twenty thousand thalers, or one hundred and twenty thousand Polish florins ... for the benefit and in the name of Marya Anna née Blachow, widow of the late Franciszek Grotowski, together with the intabulation entered with this sum for the benefit of the Educational Institute, entered under Numbers 2 and 4". In the Berlin file of 1834–35 the same 20,000 rt is the claim of "the brothers v. Lichnowski and the curator of the v. Grotowski Educational Institute at Lubliniec, Ziegler Kliphausen" (`iiihamdaiiinr12368-8`); the Commission names the case "in der Sache der Gebrüder v Lichnowski und des Grotowskischen Erziehungs Instituts zu Lublinitz wider die Michaline geborne Prusinska und Stanislaus Miączynskaschen Eheleute wegen zwei ... Summen von 42000. und 20000 rt" (`-16`); "p Ziegler als Curator der Grotowskischen Erziehungs-Anstalt zu Lublinitz" (`-12`); the ministry treats "die K. Regierung zu Opeln als die, die Grotowskische Stiftung vertretende K. Behörde" (`-15`); its capital "von 20000. Rrthlr" (`-18`); the appeal from the judgment of 30 July 1827. So the "Educational Institute" is not a third creditor: it is the Grotowski school foundation at Lubliniec, joined in the register to the widow's sum.
+
+**Documents.** `iiihamdaiiinr12366-5`: units/iiihamdaiiinr12366/corpus.txt lines 202–205 ("b Dwadziescia Tysięcy Talarow ... wraz przy tey Summie zapisanym Intabulatem na rzecz Instytutu Edukacyinego, pod Numerami 2m i 4m zapisane"); English -005.yml lines 377–379, 397–398; corpus line 168 (the "swiadectwo Urzędu Sądowego Dobr Lublinca"). `iiihamdaiiinr12368-8` lines 462–467 ("In der Sache der Gebrüder v Lichnowski und des Curators des v Grotowskischen Erziehungs-Instituts zu Lublinitz, Ziegler Kliphausen, wider die Gräfin v Miączynska wegen zweier Summen von resp: 42000 rthl und 20000 rthl"); `-12` lines 870–875 ("dem p Ziegler als Curator der Grotowskischen Erziehungs-Anstalt zu Lublinitz"), 889–893; `-15` lines 1483–1494; `-16` lines 1568–1573; `-18` lines 1784–1787 ("der von Grotowskischen Stiftung ... Kapitals von 20000. Rrthlr"). units/iiihamdaiiinr12368/about.md line 13.
+
+**Belongs to.** the connection `lichnowski-suit-1827-1835` (extend with `iiihamdaiiinr12368-8`, `-12`, `-15`, `-16`, `-18` and the foundation); units/iiihamdaiiinr12366/about.md line 21 and notes.md lines 209–212; the `grotowski` person entry (people_bios.yml lines 276–278); the `hohenlohe` essay line 465; units/iiihamdaiiinr12368/notes.md. (The agad118501169 sweep's candidate 4, the iiihamdaiiinr12366 sweep's candidate 5 and the iiihamdaiiinr12368 sweep's candidate 5 are entered once, here.)
+
+**Identifications.** High on the quotations. That the 1827 judgment's "Instytut Edukacyjny" is the Grotowski foundation at Lubliniec is Claude's high inference (same sum 20,000 rt / 120,000 florins, same estate, Lubliniec named in the judgment's certificate); no document read calls it so in terms.
+
+**Status.** Candidate.
+
+#### f232 — The confiscation judgment: four dates for it (24 March, 31 March, 27 June 1796; before St John's Day 1795), the court at Toruń named, and the summonses of October 1795 and February 1796
+
+**Finding.** The edition now has four dates for the confiscation of Anton Prusimski's estates: 24 March 1796 (the Warsaw report of 29 April 1818, `iiihamdaiiinr12366-1`: "le 24 mars 1796 c'est à dire un mois après la seconde sommation"; Zerboni's report of 28 June 1817, `iharep74nr4680-6`: "Durch das den 24t Maerz 1796 von der damaligen Regierung zu Thorn gefällte Erkenntniß"; Michalina's petition of 18 June 1817, `iharep74nr4680-7`: "Erkenntniß der Königl. Südpreuß. Regierung zu Thorn vom 24. Maerz 1796"); 31 March 1796 (Kircheisen's report of 6 September 1817, `iharep74nr4680-5`, and f094); 27 June 1796 (the Kolno mortgage certificate of 1803, `oe1bu14525-12`, f183); and before St John's Day 1795 (Chełmski's petition of 1799, f183). The report and the two 1817 witnesses add for the first time the judging authority — the Royal South Prussian Government at Toruń (which the `hohenlohe` essay calls "a court at Toruń" without a date) — and the report dates the summonses October 1795 and February 1796 (against the 1817 report's 9 November 1795 and 25 February 1796). The 1819 ministry draft's "en 1795" for the rising is a slip against 1794.
+
+**Documents.** `iiihamdaiiinr12366-1` lines 24 ("Le Gouvernement Prussien somma en octobre 1795 et en février 1796 ... Plus tard le 24 mars 1796 ... fit confisquer tous les biens"), 77 ("Varsovie le 29 avril 1818"); English -001.yml lines 113–121. `iharep74nr4680-6` lines 474–478 ("Durch das den 24t Maerz 1796 von der damaligen Regierung zu Thorn gefällte Erkenntniß, wurde sein Vermögen dem Fiscus zugesprochen."); `-7` lines 704–710 ("Erkenntniß der Königl. Südpreuß. Regierung zu Thorn vom 24. Maerz 1796"); `-5` lines 250–252 ("Erkenntniß vom 31. März 1796"); `oe1bu14525-12` lines 1279–1281 ("rechtskräftige Confiscations Erkenntniß vom 27ten Juny 1796"); `iiihamdaiiinr12366-2` line 85 ("Le Staroste Prusimski prit part en 1795 à l'insurrection"). NEEDS_CONFIRMATION lines 2538–2545.
+
+**Belongs to.** extend docs/FINDINGS.md f183 and f094 with the 24 March date and the court; the open `prusimski-flight-and-summons` entry (t971) or a new discrepancies entry; the `hohenlohe` era essay line 53 (the Toruń court's date); units/iiihamdaiiinr12366/notes.md, units/iharep74nr4680/notes.md, units/oe1bu14525/notes.md. (The candidates of the iiihamdaiiinr12366, agad118501169 and iharep74nr4680 sweeps are entered once, here.)
+
+**Identifications.** High on every quotation. That the four statements describe one judgment is f183's identification; the 24 March witnesses are not wholly independent (Zerboni answers her petition; sub A is her own copy), but Zerboni's "die damalige Regierung zu Thorn" is his own. Whether 24 March is the judgment, the confiscation order or the seizure the words do not distinguish.
+
+**Status.** Candidate.
+
+#### f233 — The report alone names the Trilateral Liquidation Commission and the Polish-Prussian convention of 8/20 February 1822
+
+**Finding.** The report is the only document in the edition that names the "Commission Trilatérale de liquidation" and the "Convention du 8/20 février 1822 conclue entre les Gouvernements Polonais et Prussien". The 1818 liquidation commission's opinion, as the report gives it, was that Miączyńska's claims should first be put to the King of Prussia by diplomatic channels, and only if he refused should they be brought before the Trilateral Liquidation Commission to be counted among the passive debts of the Duchy of Warsaw, which fall on "trois hautes Cours". The Finance Commission in 1830 relied on the convention of 8/20 February 1822 for the purpose of the decree of 1807. Neither appears in the 1818 report enclosed in `iiihamdaiiinr12366-001` nor in any other corpus or translation searched.
+
+**Documents.** `agad118501169-1`: units/agad118501169/corpus.txt lines 77–81 ("la Commission Trilatérale de liquidation pour y être comprise au nombre des dettes passives du Duché de Varsovie, qui retombent à la charge de trois hautes Cours."), 83, 127 ("plus clairement la Convention du 8/20 février 1822 conclue entre les Gouvernements Polonais et Prussien"); English -001.yml lines 164–170, 263–264. `iiihamdaiiinr12366-001` line 14 (the 1818 report's opening, no Trilateral Commission).
+
+**Belongs to.** the `restitution` era essay lines 28–32 and 43–45; the Czapski bio (people_bios.yml lines 25–27); units/agad118501169/about.md lines 13–15; a note in units/iiihamdaiiinr12366/notes.md.
+
+**Identifications.** High on the quotations. The three Courts are not named by the report; the report says nothing of the fallback's outcome. Whether the liquidation commission's 1818 report to Prince Czapski and the 1818 Warsaw report in `iiihamdaiiinr12366-001` are the same paper is open (Alopeus's note calls the enclosed paper the report of the Lieutenant of the Kingdom). The convention is named only here.
+
+**Status.** Candidate.
+
+### From `app539680782` (APP 53/968/0/-/782, the school contract of 14 March 1820)
+
+#### f234 — The school land of Łazińsk: three Morgen in the 1820 contract, 20 Morgen 218 rods in the 1868 liquidation table (and Breyer's copy), against Breyer's 18 Morgen (1935a) and the 2024 volume's 20 Morgen 218 rods — the 1892 exchange left the school farmstead out
+
+**Finding.** The 1820 contract gives the school "drey Morgen Land und etwas Wiese"; the Łazińsk liquidation table of 1868 enters the "Farmstead of the village school" (no. 92) with 20 Morgen 218 rods in all and dues of 24 roubles 87⅕ kopecks; the survey of 1897 gives the "Village school" (no. 92) 9 desiatins 2219 sazhens in all. Breyer's published survey (1935a, p. 45) says the Łazińsk school had 18 Morgen — while his own notebook copy of the 1868 table (`app539680716-4`) has the table's 20 Morgen 218 rods. The holding's three Morgen is the earliest figure. Chodyła (2015) records schools endowed with half a huba (15 morgen) in neighbouring colonies, sometimes far less; the 1805 punctation (6 Morgen, f119) and 1806 Drzewce lease (15) are the Prussian new villages' figures; Breyer's 1935 list carries "15,Zur Schule gehörig,15" for the Adler-Holland school, and the 1936 notebook's "Schule 7 Morgen" for Michalinów matches the Emilienheim table's school farmstead 7 Morgen 116 rods. The 2024 volume (Połom's chapter) gives Łazińsk's teachers "twenty Morgen and 218 rods", exactly no. 92, which the 1894 exchange did not touch (its list runs nos. 1–91 and 96).
+
+**Documents.** `app539680782-1`: units/app539680782/corpus.txt lines 13–16 ("2. Zu dieser Schule sind drey Morgen Land und etwas Wiese, welches er nach seinen ohnentgeltlich gebrauchen kann und das Land wird von der Gemeine beackert."); English app539680782-001.yml lines 18–22. `apl399806603-1`: units/apl399806603/corpus.txt line 116 ("92,Усадьба сельской школы,91,,,,,,,,,,,20,218,24,87 ⅕"), 124, 126; `apl399806603-4` lines 320–332 ("№№ 8, 14, 59, 61, 63, 66 и 75 по 6 морговъ ... а всего 383 мор."); `apl399806603-6` line 480 ("92,Сельская школа,,326,7,2014,1,1630,,,,649,9,2219"). `app539680716-4` line 215 ("Усадьба сельск. шк.,20,218"); `app539680716-2` line 96 ("Школьн. усадьба,,7-116"); `app539680716-009` line 386 ("15,Zur Schule gehörig,15"); `app539680669-001` line 81 ("Schule 7 Morgen."). Breyer (1935a): literature/breyer1935gaue/original.md line 139 ("Manche Schulen, wie in Adler-Holland, Łazińsk, Obory besaßen je 15, 18 und 22 Morgen Land."); Chodyła 2015 english.md lines 819, 847, 887, 911, 965, 821, 915. literature/slowinskipolom2024/work.yml line 86 ("the village gave its teachers twenty Morgen and 218 rods"). f119's documents: `oe1bu14526` lines 4873–4878; `app539680801` lines 114–117.
+
+**Belongs to.** the `wlodzimierz` era essay lines 33–34 (the school's own extent); the `prusimski-boundary` era essay (extends f064); the Łazińsk / Trąbczyńskie Stare Olędry place page; units/apl399806603/notes.md and units/app539680782/notes.md; possibly a discrepancies note for Breyer's 18 Morgen against the table; extend f064's connection with `apl399806603-1`, `-4`, `-6` and `app539680716-4`. (The app539680782, apl399806603 and app539680716 sweeps' school-land candidates are entered once, here.)
+
+**Identifications.** The 20 and 218 sit in the "in all" columns (the row's shape matches the cemetery's row 93). The 1897 survey is not converted to Morgen here; the 1868 and 1820 figures are directly comparable. Breyer's "18 Morgen" carries no source; whether the two figures are of different dates is Claude's guess only. The comparison with Chodyła's endowments is Claude's reading; that the Adler-Holland "15" ties Breyer's list to that school is Claude's weaker inference.
+
+**Status.** Candidate.
+
+#### f235 — The 1820 contract's terms are the earliest written witness of the Łazińsk schoolmaster's double office as Schulhalter and cantor, from the contract to the "uralte Kantoratschule" of 1942
+
+**Finding.** The 1820 contract binds Samuel Adolph to keep "die Sontags Schule so wie auch Kinder Lehre", and fixes his income as lay cantor as well as teacher: a present of 1 fl. from every child confirmed, 7 Böhm 3 gr. for the burial of an old corpse and 1 fl. for a child, an Opfertorium of 6 gl. from every Wirt at the three high feasts, and the New Year's round (6 gr. pohl. at New Year, 3 gr. pohl. on Green Thursday). These are the duties and fees the books describe as the Schulhalter's second office: Breyer (1935a) ("das allsonntägliche Predigtvorlesen, das Taufen und Beerdigen"); Kneifel (1964) ("Schulhalter" also "Kantoren ... hielten an Sonn- und Festtagen Lesegottesdienst, verrichteten Amtshandlungen (Taufen und Beerdigungen)"); Chodyła (2015). The thread runs on: the Zagórów parish's 1882 report counted 7 more schools combined with prayer houses and one elementary school at Michalinowo, about 240 children in 8 schools; Breyer's 1936 notebook lists the Łazińsk teachers (Mielke since 1925, Klingbeil 9 years, Zelmer 34, Radke 10, Rasch 50; 186 children on the first day); the Ostdeutscher Beobachter of 1942 calls the old school "die uralte Kantoratschule, in der gleichzeitig der Gottesdienst abgehalten wurde", teaching German children until 1933.
+
+**Documents.** `app539680782-1`: units/app539680782/corpus.txt lines 23–24 ("6. Von demjenigen Kinder welche eingesegnet werden zum Präsent 1 fl."), 25–26 ("8. Vor Begräbniß einer alten Leiche 7 Böhm 3 gr. von einem Kinde 1 fl."), 27–29 ("9te. ... ein Opfertorium vom Wirthe 6 gl."), 30–31 ("10. ... Neujahr 6 gr. pohl. gründon 3 gr. pohl"), 32–37 ("Die Sontags Schule so wie ... auch Kinder Lehre"); English app539680782-001.yml lines 42–60, 118–120. Breyer (1935a): literature/breyer1935gaue/original.md line 139; Kneifel (1964): literature/kneifel1964/original.md line 61 ("Außer ihrem Dienst als Lehrer waren die „Schulhalter" auch Kantoren ..."); Chodyła 2015 english.md lines 2016–2020. `agad14320139-1`: site/_data/translations/agad14320139-001.yml lines 33–35 ("Besides the religious school in Zagórow there are 7 more schools combined with prayer houses in the congregation, among them only one elementary school, at Michalinowo.– The number of children in the 8 schools ... about 240."). `app539680669-1`: units/app539680669/corpus.txt lines 202–206, 233–247; `ostdeutscherbeobachter19420197` original.md lines 12, 29 ("Auch die Kantoratsschule, in der gleichzeitig der Gottesdienst abgehalten wurde, sieht auf ein stattliches Alter zurück." ... "Bis zum Jahre 1933 sind in der alten Kantoratsschule deutsche Kinder unterrichtet worden!"); English lines 25.
+
+**Belongs to.** the `prusimski-boundary` era essay's Oléder section (extends f064, whose chain stops at 1820); the `twentieth-century` era essay lines 19–22; the Łazińsk place page; a connection `app539680782-1` ↔ `app539680669-1` ↔ `ostdeutscherbeobachter19420197`.
+
+**Identifications.** The edition's: the contract is the editor's transcription (corrected against the scan 2026-12-01); the 1942 article's Lazinsk is Łazińsk by the editor's rulings. Claude's inference: that the contract's Sunday school, confirmation present and burial fees are the cantor's fees the books describe; that the 1882 report's seven schools include Łazińsk's.
+
+**Status.** Candidate.
+
+#### f236 — (weaker) The 1797 report of Pastor Grimm in the two books: Breyer's ten villages plus five "already existing" (15) against Kneifel's 15, of which six named as already existing in 1797, and Kneifel's 16 schools with Orlina; both give the Łazińsk school before 1820
+
+**Finding.** Both Breyer (1935a, pp. 44–45) and Kneifel (1964) cite a report of Pastor Grimm of Stawiszyn, written in 1797 for the consistory at Posen, on the German schools of the Kalisz land. They disagree: Breyer names ten villages given by Grimm's report and adds the schools at Obory, Łazińsk, Białobłoty, Gadowskie Hol. and Wierzchy "die damals auch schon bestanden", making 15; Kneifel says "15 deutsch-evangelische Schulen genannt" of the same report and names six "als schon 1797 existierend": Zamenty, Zakrzyn, Przespolew, Czachulec, Grodziec and Mycielin; his list of the Kalisz-land schools has 16 names, with Orlina and without Breyer's "Grojetz". Either way the books place a school at Łazińsk before 1820, beside f064's 1775 record and 1791 visitation.
+
+**Documents.** Breyer (1935a): literature/breyer1935gaue/original.md line 135 ("Ein von Pastor Grimm aus Stawischin für das Konsistorium in Posen im Jahre 1797 verfasster Bericht gibt deutsche Volksschulen in folgenden Holländerdörfern an: ... Mit den Schulen in Obory, Łazińsk, Białobłoty, Gadowskie Hol. und Wierzchy, die damals auch schon bestanden, ergibt sich eine Gesamtzahl von 15 deutschen Volksschulen."); Kneifel (1964): literature/kneifel1964/original.md line 139 ("15 deutsch-evangelische Schulen genannt. Davon als schon 1797 existierend: Zamenty, Zakrzyn, Przespolew, Czachulec, Grodziec und Mycielin."), line 55 (the 16 schools with Orlina).
+
+**Belongs to.** the `prusimski-boundary` era essay's Oléder section (extends f064 with the books' 1797 witness); units/app539680782/notes.md; literature/breyer1935gaue/notes.md and literature/kneifel1964/notes.md; `reference/discrepancies.yml` only if the editor counts book against book.
+
+**Identifications.** Both are the books' statements; neither prints Grimm's report. Whether Breyer's "Grojetz" is a slip for Grodziec is Claude's caution only.
+
+**Status.** Candidate.
+
+#### f237 — (weaker) In March 1820 the colony's own board — Schulz, Beisitzer and gerichten — contracted the teacher without naming owner or manor: the restitution era's one document from the estate's inhabitants
+
+**Finding.** The eight holdings of the era `restitution` are the owner's petitions and the authorities' papers on the title and mortgages. The 1820 school contract is the one from the estate's inhabitants: the board of Tropiczyner Holland — "Johann George Lindner, Schulz", "Christoph Rimpel, beysitzer", "Samuel Gellert, gerichten" — engages the teacher and binds itself, the contract naming no owner and no manor. Chodyła (2015) describes such self-government (a sołtys and assessors) and counts the Trąbczyńskie Stare and Nowe Olędry among the 14 two-village communes, whereas the 1820 contract is made by the board of Tropiczyner Holland (the Stare colony) alone. The colonists reappear in 1860 (the summons, f264) and their farmsteads in the 1868 table (f264). The contract's date, 14 March 1820, is the year the restitution essay has the Court of Appeal set aside the Kalisz judgment (1820).
+
+**Documents.** `app539680782-1`: units/app539680782/corpus.txt lines 4–11 ("Es erschien der Schul-Lehrer Samuel Adolph aus Borwiezer Holland, und ließ sich gestalt verlauten hiesige Schule anzunehmen ..."), 32–42 ("Auf dieses ertheilen wir demselben den Contract auf 1 Jahr."), 43–45 ("Johann George Lindner, Schulz. Christoph Rimpel, beysitzer Samuel Gellert, gerichten"); English app539680782-001.yml lines 4–12, 123–130. Chodyła (2015): literature/chodyla2015/english.md lines 1754 (the two-village communes "the Trąbczyńskie St. and Nw. Ol."), 1752. Era essay site/eras/restitution.md lines 35–36.
+
+**Belongs to.** the `restitution` era essay lines 12–39; the `wlodzimierz` essay lines 12–18; units/app539680782/notes.md; a possible connection `app539680782-1` ↔ `app539680783-1`.
+
+**Identifications.** The other seven restitution holdings are the owner's petitions and authorities' papers on their unit.yml titles; that the contract names no owner is its own text. That the 1820 officers are the successors of the charters' sołtys and assessors is Chodyła's general description applied here, not a ruling.
+
+**Status.** Candidate.
+
+### From `iharep74nr4680` (I. HA Rep. 74, Nr. 4680, the State Chancellor's file of 1817–1818)
+
+#### f238 — The grounds of the King's refusal of 31 January 1818: the many claims from "den wiedererworbenen und neuen Provinzen", and the distinction between sacrifice for the state and a loss which the owners "allein als Folge ihrer eigenen Handlung betrachten müssen"
+
+**Finding.** The cabinet order of 31 January 1818 (`iharep74nr4680-13`) says: "Die vielfachen Forderungen, welche in den wiedererworbenen und neuen Provinzen von allen Seiten gegen den Staat erhoben werden, sind so bedeutend und nehmen die Staatsfonds dergestalt in Anspruch, daß Ich Ihrem ... Gesuche ... nicht willfahren kann"; then: "Eine große Zahl meiner Unterthanen hat für die Vertheidigung des Staats den Zeitereignißen die bedeutendsten Opfer gebracht, deren Vergütigung mit noch größerer Billigkeit gefordert werden könnte, wenn die Kräfte des Staats dazu hinreichten"; and the former owners' loss is a damage "welchen sie allein als Folge ihrer eigenen Handlung betrachten müssen". The order is a local witness of the wave of compensation claims after 1815 and of the state's own distinction between the subject's sacrifice for the state and the former owner's loss from his own act. The restitution essay gives the refusal without its grounds; the Prussian ministry's draft of 11 May 1819 (`iiihamdaiiinr12366-2`) refers back: "s'était déja adressée directement au Gouvernement Prussien; mais des raisons de justice et d'equité avoient fait rejeter sa demande" and "un nouveau refus."
+
+**Documents.** `iharep74nr4680-13`: units/iharep74nr4680/corpus.txt lines 1241–1257, 1258–1265, 1276–1286 ("einen Schaden, welchen si[e] allein als Folge ihrer eigenen Handlung betrachten müssen, sogar auf Kosten des Staats zu ersetzen."); English -013.yml lines 16–20, 22–24, 39–42. `iiihamdaiiinr12366-2`: units/iiihamdaiiinr12366/corpus.txt lines 90–93 ("elle s'était déja adressée directement au Gouvernement Prussien; mais des raisons de justice et d'equité avoient fait rejeter sa demande", "un nouveau refus."). `iharep74nr4680-14` lines 1306–1310 ("aus den, in der abschriftlich beigefügten Cabinets¬Order vom 31sten v. M. angeführten Gründen außer Stande gesehn, diesem Gesuche zu willfahren.").
+
+**Belongs to.** the `restitution` era essay lines 28–32 (the grounds); the `hohenlohe` era essay lines 459–462; units/iharep74nr4680/about.md line 15; units/iiihamdaiiinr12366/notes.md (could cite the 1818 refusal behind its "refused before").
+
+**Identifications.** High on the quotations. That the 1819 draft's "raisons de justice et d'equité" refer to the 31 January 1818 refusal is Claude's reading (it could cover an earlier rejection).
+
+**Status.** Candidate.
+
+#### f239 — The petitioner's two languages in the same weeks: "ni terres, ni argent; aucune sorte de compenssation" to Princess Radziwill beside "einige Entschädigung, wenn auch nur in Grundstücken" to the King
+
+**Finding.** In her letter to Princess Luise Radziwill (enclosed with the Princess's of 2 November 1817, `iharep74nr4680-12`), Michalina writes: "Nous ne demandons d'ailleurs ni terres, ni argent; aucune sorte de compenssation: tout ce à quoi nous osons prétendre, est de n'être pas obligés à payer les dettes du P.ce de Hohenlohe". In the same weeks her petition to the King (31 October 1817, `-10`) asks "Gewähren mir einige Entschädigung, wenn auch nur in Grundstücken", and her letter to Hardenberg (`-11`) renews "meinen Antrag auf Entschädigung wenn auch nur mit andern Gütern". The Princess's covering letter proposes an indemnity ("peut-être pourroit-on lui accorder un dédomagement ...").
+
+**Documents.** `iharep74nr4680-12` lines 1217–1220 ("Nous ne demandons d'ailleurs ni terres, ni argent; aucune sorte de compenssation ..."), 1194–1199 ("peut-être pourroit-on lui accorder un dédomagement comme Sa Majesté a daigner en donner aux Messieurs Prussiens ..."), 1193; English -012.yml lines 52–54, 36–37. `iharep74nr4680-10` lines 1049–1051 ("Gewähren mir einige Entschädigung, wenn auch nur in Grundstücken, weil ich kein Mittel habe eine so große Schuldenlast zu tilgen"); English -010.yml line 42. `iharep74nr4680-11` lines 1123–1124 ("erneuere ich meinen Antrag auf Entschädigung wenn auch nur mit andern Gütern"); English -011.yml line 47.
+
+**Belongs to.** units/iharep74nr4680/about.md ("Her account") or its notes.md; a new discrepancies entry (`status: noted`) if the editor wants it; not the era essay.
+
+**Identifications.** High on the quotations. Whether the two statements contradict or express the same claim in two registers (the debts' cancellation as the compensation she wants) is Claude's reading; the enclosed letter carries no date of its own.
+
+**Status.** Candidate.
+
+#### f240 — (weaker; the books as witnesses) The 1817 memoir extract's 21 August 1794 at Smiłowice against Muszyńska's 20 August at Brześć Kujawski for the first act of the Kuyavian rising
+
+**Finding.** The "Auszug aus dem Memoire raisonné" enclosed with Kircheisen's report (`iharep74nr4680-5`) puts the decisive day at Smiłowice on 21 August 1794: "Am 21. Aug: wurden zu Smilowice die lezten entscheidenden Schritte zum Ausbruch der Insurrection gethan."; the evening arrival of the Skarbek brothers and Mniewski's mustering of "etwa 50. Reuter" before the inn and setting out for Brześć. Muszyńska (1947) has the first act in Kuyavia a day earlier: "On 20 August, with a detachment of Kuyavian partisans, he attacked the Prussian posts at Brześć Kujawski ... There fell then \"the valiant citizen Skarbek\" ... From Brześć Mniewski hastened to Włocławek and halted there on 22 August."
+
+**Documents.** `iharep74nr4680-5`: units/iharep74nr4680/corpus.txt lines 405–406 ("Am 21. Aug: wurden zu Smilowice die lezten entscheidenden Schritte zum Ausbruch der Insurrection gethan."), 421–422, 425–427, 434 ("1., die Gebrüder Michael, Eugenius u. Caspar v. Skarbek,"), 448–453; English -005.yml lines 208, 228–232, 237, 251–257. literature/muszynska1947/english.md line 369. Already on record: f092; the `insurgency` essay lines 28–35.
+
+**Belongs to.** the `insurgency` era essay lines 28–35 (if the outbreak in Kuyavia is told); the connection of f092; literature/muszynska1947/notes.md; the `prusimski` person page.
+
+**Identifications.** Weaker. The extract is a commission's summary quoted in the 1817 report; Muszyńska is a history written from other sources; whether the difference is a slip or another event (the attack on the Prussian posts) is Claude's juxtaposition.
+
+**Status.** Candidate.
+
+#### f241 — (weaker; a slip of the edition's own page) The English about page names the wrong addressee of document 14: Hardenberg's letter of 28 February 1818 went to the Princess von Radziwill, not to Prince Hohenlohe-Ingelfingen
+
+**Finding.** units/iharep74nr4680/about.md line 15 reads: "He told Prince Friedrich Ludwig of Hohenlohe-Ingelfingenss that the King had refused [[14]], and she acknowledged it [[15]]." Document 14 is addressed to the Princess von Radziwill at Poznań; the German about page line 15 has it right ("Der Prinzessin teilte er mit, der König habe abgelehnt [[14]], und sie bestätigte den Empfang [[15]]"), and correspondents.json gives Hardenberg to Luise Radziwill.
+
+**Documents.** units/iharep74nr4680/about.md line 15; about_de.md line 15; corpus.txt lines 1290–1294 ("Schloß Engers am 28. Februar 1818. An die Frau Fürstin von Radziwill Königl. Hoheit in Posen"); English -014.yml lines 4–12; correspondents.json lines 80–85.
+
+**Belongs to.** units/iharep74nr4680/about.md line 15 (correct the English; check the built page).
+
+**Identifications.** High; a slip of the edition's own page, not one of the four kinds sought.
+
+**Status.** Candidate.
+
+### From `iiihamdaiiinr12366` (III. HA MdA, III. Nr. 12366, the first Miączyńska claim volume)
+
+#### f242 — Two dates for the Council of Ministers' opinion in the Sanitz matter: 5 December 1810 in the Warsaw report against 5 October 1810 in the Kalisz judgment of 1827 (one opinion used by both sides)
+
+**Finding.** The Warsaw report (document 1) has the Council of Ministers of the Duchy of Warsaw, "dans le rapport qu'il adressa au Roi en dâte du 5 décembre 1810", give its opinion that Madame Dąbska must be maintained in possession and General Sanitz referred to the Prussian Government. The Kalisz judgment of 30 July 1827 (document 5) cites "the Opinion of the Council of Ministers in the matter of General Sanitz, laid before the Throne on the fifth of October of the year one thousand eight hundred and ten" on the Treaty of Tilsit. The same opinion stands with two dates, and the two documents use its halves for opposite arguments.
+
+**Documents.** `iiihamdaiiinr12366-1`: units/iiihamdaiiinr12366/corpus.txt lines 41–46 ("Le Conseil sus mentionné dans le rapport qu'il adressa au Roi en dâte du 5 décembre 1810 avait émis son avis ...", "Que Madame Micheline Dąbska ... doit être maintenue dans leur possession, et que le Général Sanitz ... être renvoyé devant le Gouvernement Prussien."); English -001.yml lines 287–288, 301–303. `iiihamdaiiinr12366-5` line 189 ("Opinia Rady Ministrow w Interesie Generała Sanitz na dniu piątym Pazdziernika Tysiącznego Osmsetnego dziesiątego Roku Tronowi przedstawiona"); English -005.yml lines 295–299.
+
+**Belongs to.** a discrepancies note (new, or a row in `slips-of-date`); units/iiihamdaiiinr12366/notes.md; the report's paragraph in units/iiihamdaiiinr12366/about.md line 11.
+
+**Identifications.** High on both quotations and the difference of date. That the two passages name one opinion is Claude's identification (same Council, Sanitz matter, the report's conclusion and the court's Tilsit reasoning). Which date is right is not established.
+
+**Status.** Candidate.
+
+#### f243 — Mitschke at Kalisz: the Prince's justiciary and general advocate in 1808, the Invalids' Fund's attorney against Zagórów in 1811, and in 1819 the advocate sending on the acts of the creditor's suit against Miączyńska
+
+**Finding.** On 3 April 1808 Triebenfeld wrote that he had engaged "den Justiz Commissarius Mitschke in Kalisz" as justiciary in the estates and to conduct all lawsuits (300 rt a year; "Mitschke als General Advocat erhält statt Grimm 300 rt."). On 30 July 1811 the Invalids' Fund's arrest application (letter 74a) says the Fund authorised "den König Sächst und Herzog Warschau Tribunals Advocat, Mitschke zu Kalisz" to sue against the owner of the Zagórów estates for the arrears on its 50,000 rt loan. On 16 November 1819 the Warsaw advocate Tarczewski writes to his client (very probably Weigel) that "M. Mitschke de Kalisz m'a envoyé les actes de votre procês contre Madame Miączyńska". The people register has Mitschke only as "Justiz Commissarius Mitschke of Kalisz (letter 31)".
+
+**Documents.** `iiihamdaiiinr12366-3`: units/iiihamdaiiinr12366/corpus.txt lines 97–101 ("M. Mitschke de Kalisz m'a envoyé les actes de votre procês contre Madame Miączyńska"); English -003.yml lines 4–22. `oe1bu9454-31` lines 2090–2092 ("ich hatte den Justiz Commissarius Mitschke in Kalisz engagirt, daß er als Justitiarius in den Gütern schalten, und zugleich die Führung aller Prozeße besorgen solte. dafür hatte ich demselben 300 rt. Gehalt ... zugesagt."), 2117; `oe1bu9454-74a` lines 6131–6134 ("den König Sächst und Herzog Warschau Tribunals Advocat, Mitschke zu Kalisz ... gerichtlich bevollmächtiget ... gegen den Besitzer der Zagorower Güter auf die von dem Capitale der 50000 rt rückständigen Zinsen gerichtlich zu klagen"), 6197–6198. reference/people.yml lines 2454–2459.
+
+**Belongs to.** reference/people.yml lines 2454–2459 (extend the identity with `oe1bu9454-74a` and `iiihamdaiiinr12366-3`); units/oe1bu9454/notes.md; units/iiihamdaiiinr12366/notes.md ("Authorities"); optionally a connection joining `oe1bu9454-31`, `-74a` and `iiihamdaiiinr12366-3`.
+
+**Identifications.** Medium-high: that the three Mitschkes are one man is Claude's identification (same surname, same town, advocate at the Tribunal there). In 1808 he serves the Prince's estate administration; in 1811 the Fund's attorney against the Zagórów estates; in 1819 his acts concern a creditor's suit against the new owner. Tarczewski's client as Weigel is the edition's probable ruling.
+
+**Status.** Candidate.
+
+#### f244 — "Berenkusz", the third village of Sanitz's group in the 1818 report, is the "Beerenbusch"/"Burenbusch" of the 1796 grant papers and Hoym's list of 10 December 1796 (extends f140)
+
+**Finding.** The Warsaw report lists Prusimski's hereditary estates as "2. Les terres Pawłowo, Dzwonowo et Berenkusz District de Wągrowice". The 1796 grant papers give Sanitz's three villages as "Pawlow, Dzwonow und Burenbusch"; Hoym's letter of 10 December 1796 lists "die Dörfer Bawlowe, Dzworow und Beerenbusch welche dem Obristen von Sanitz zu Theil worden sind"; the report to the King (14 July 1796) names "die Dörfer Pawlow, Dzwonow und Beerenbusch". So "Berenkusz" is the same village, one of the three granted to Sanitz; the holding's notes had listed "Berenkusz" among places not added for want of identification.
+
+**Documents.** `iiihamdaiiinr12366-1` line 21 ("2. Les terres Pawłowo, Dzwonowo et Berenkusz District de Wągrowice dans le même Duché."); English -001.yml line 106. `ihagrrep7cnr3570` lines 153–157 ("die Dörfer Pawlow, Dzwonow und Beerenbusch"), 160–161 ("diese Pawlower Güther dem Obristen von Sanitz zu bewilligen."), 38 ("int. Obrist von Sanitz erhält die Güter Pawlow, Dzwonow und Burenbusch"); `ihagrrep7cnr1413-4` lines 168–169 ("Bawlowe, Dzworow und Beerenbusch"). units/iiihamdaiiinr12366/notes.md lines 224–226; reference/people.yml line 2745.
+
+**Belongs to.** f140 (extend: the 1818 report's "Berenkusz" is the same village); reference/places.yml / the index (add Berenkusz as a matched variant, or a place entry); the `prusimski` and `sanitz` entries in reference/people.yml.
+
+**Identifications.** Medium-high, Claude's identification: the three names occur together in every list, all three the Pawłowo group granted to Sanitz, spellings varying (Berenkusz / Beerenbusch / Burenbusch / Bawłowe). Offered as a variant, not a ruling; defer to the editor.
+
+**Status.** Candidate.
+
+### From `iiihamdaiiinr12367` (III. HA MdA, III. Nr. 12367, the second Miączyńska claim volume, 1828–1832)
+
+#### f245 — Weigel's claim against the fisc of the Kingdom (1830), and the fisc buying that claim from him (1832): the state he claimed against became the claim's owner
+
+**Finding.** On 29 September 1830 the Warsaw official writing to the Prussian consul general Schmidt says, at Schmidt's wish, he reminded the finance minister of "the claim which the banker Weigel raises against the fisc of the Kingdom on account of the judgments which dismissed him from a claim of this category". In 1832 that same Treasury became the owner of the claim: the Finance Commission's letter of November 1835 (`iiihamdaiiinr12368-16`) says that, after the Supreme Court's judgment, "the public treasury instituted the jurisdictional dispute, and later acquired from Weigel, by the composition concluded on the 25th of July 1832 between the President of the Polish Bank, Councillor of State von Lubowidzki, and Weigel, and confirmed by the Royal Council of Administration, the pursuit of the capital of 180,000 złoty ... and paid the value in full to the assignor", and meant to pursue Hohenlohe-Ingelfingen or his heirs for it. The restitution essay tells the settlement of 25 July 1832 and the recourse, but not that in 1830 the claim was raised against the fisc itself.
+
+**Documents.** `iiihamdaiiinr12367-5`: units/iiihamdaiiinr12367/corpus.txt line 42 ("la réclamation que le banquier Weigel élève contre le fisc du Royaume du chef des arrêts qui l'ont débouté d'une créance appartenant à cette catégorie."), 41, 43; summaries_de.yml line 10. `iiihamdaiiinr12368-16` lines 1599–1610 ("Gegen das Erkenntniß des Gerichts höchster Instanz, leitete der öffentliche Schatz den Jurisdictions-Streit ein, und später acquirirte derselbe von dem Weigel, durch den am 25. July 1832. zwischen dem Präses der Polnischen Bank, Staatsrath v Lubowidzki und dem Weigel geschlossenen, vom Königlichen Administrations-Rathe bestätigten Vergleich, die Verfolgung des Kapitals von 180000 flr: nebst Zinsen und Kosten, und zahlte dem Cedenten vollständig die Valuta aus."), 1632–1636; English dataset/text/iiihamdaiiinr12368-16.txt line 186.
+
+**Belongs to.** the `restitution` era essay lines 43–60 (a clause naming the claim's target and the fisc's later purchase); the connection `weigel-settlement-1832` (add `iiihamdaiiinr12367-5`); units/iiihamdaiiinr12367/notes.md.
+
+**Identifications.** All words and figures are the documents'. "The fisc of the Kingdom" in 1830 as the Polish Treasury of the 1835 letter is Claude's identification. The 1830 letter's signer stays unread (NEEDS_CONFIRMATION lines 846–848).
+
+**Status.** Candidate.
+
+#### f246 — The instrument behind the settlement: the Convention of 17/29 May 1830, whose plenipotentiary commissioner Lubowidzki settled with Weigel in 1832 and signed as such in 1834; Fuhrmann's letter names the obstacle of Lubecki's special authority (extends `weigel-settlement-1832`)
+
+**Finding.** Engel's letter to Schmidt of 13 March 1832 names the instrument Lubowidzki was charged to execute: "the stipulations of the Convention of 17/29 May 1830", and says the Commissioner is "likewise authorised to smooth out the questions that derive from the claim raised by the Banker Weigel". The settlement of 25 July 1832 was made between Lubowidzki, "President of the Polish Bank, Councillor of State", and Weigel (`iiihamdaiiinr12368-16`), and on 13 February 1834 Lubowidzki writes under the title "Der bevollmächtigte Commissarius zur Ausführung der Convention vom 17/29 Mai 1830" (`iiihamdaiiinr12368-3`). Fuhrmann's letter of 14 December 1831 supplies the obstacle removed between the two: "the special authorisation which His Majesty had given to Prince Lubecki to treat with Mr Weigel cannot serve any other person", and he had taken steps to remove it.
+
+**Documents.** `iiihamdaiiinr12367-9`: units/iiihamdaiiinr12367/corpus.txt line 138 ("que c'est Monsieur le Conseiller d'Etat Joseph Lubowidzki Président de la Banque de Pologne qui vient d'être chargé, d'ordre de Sa Majesté l'Empereur et Roi mon Maître, de la mise à exécution des stipulations de la Convention du 17/29 Mai 1830", "ce nouveau Commissaire, qui est également autorisé à applanir les questions qui dérivent de la prétention élevée par le Banquier Weigel"); English dataset/text/iiihamdaiiinr12367-9.txt lines 23, 25. `iiihamdaiiinr12367-8`: corpus lines 126–129 ("l'autorisation spéciale que Sa Majesté avait donnée au Prince Lubecki pour traiter avec le Sieur Weigel ne peut servir à aucune autre personne", "circonstance j'ai fait à cet égard les demarches nécessaires pour l'ecarter."); English dataset/text/iiihamdaiiinr12367-8.txt lines 26, 28, 30. `iiihamdaiiinr12368-3` lines 149–153 ("Der bevollmächtigte Commissarius zur Ausführung der Convention vom 17/29 Mai 1830., No: 411., Warschau d 13. Februar 1834."), 177.
+
+**Belongs to.** the connection `weigel-settlement-1832` (add `iiihamdaiiinr12367-8` and `iiihamdaiiinr12368-3`); the `restitution` era essays (name the convention, lines 49–60); the `lubowidzki`, `lubecki`, `engel` bios (people_bios.yml lines 943–952); units/iiihamdaiiinr12367/notes.md lines 205–206 ("named but not explained").
+
+**Identifications.** All words are the documents'. That the 1834 "Commissarius" is the same man as the 1832 commissioner is from the same name and title; that the 1832 settlement was made under the Convention is stated only for the appointment; no clause of the Convention is quoted anywhere.
+
+**Status.** Candidate.
+
+#### f247 — The Kalisz Mortgage Commission's notice of 19 August 1820 (the only newspaper witness of the register in the suit years) sets 7 October 1820 for "Trąbczyn, Osiny, Lary, Nowawieś zarobna Trąbczynek, Szetlewek", against the estate list Weigel sends in 1830
+
+**Finding.** In the years of the creditors' suits, the Mortgage Commission of the Kalisz Voivodeship published in the Dodatek to Dziennik Urzędowy Województwa Augustowskiego nr 38 (Suwałki, 16 September 1820) that it was proceeding to regulate the mortgage of the landed estates of the Konin District in October 1820, and its item f) lists the Trąbczyn group, setting the date 7 October 1820: "Trąbczyn, Osiny, Lary, Nowawieś zarobna Trąbczynek, Szetlewek d. 7 8br". This is the only newspaper in the edition naming the register's regulation of these estates. Its list differs from Weigel's estate list of 14 October 1830 ("Trąbczyn, Osiny, Łazy, Nowawieś, Zarobna, Trąbczyner Hauländer"): the notice adds Szetlewek and "Trąbczynek" and prints "Lary" where the 1830 letter has "Łazy" (Łazy is Claude's inference from the list's order and the neighbouring village).
+
+**Documents.** `newspapers/dziennikurzwojwagustowskiego1820n38`: original.md lines 12–17 ("KOMMISSYA HYPOTECZNA WOIEWÓDZTWA KALISKIEGO ... przystępuje do regulacyi hypoteki dóbr ziemskich w Obwodzie Konińskim ..."), 21–22 ("f) Dla dóbr [...] Trąbczyn, Osiny, Lary, Nowawieś zarobna Trąbczynek, Szetlewek d. 7 8br"); English english.md lines 8–12, 16–17; notes.md lines 3–6, 26–32, 40–44. `iiihamdaiiinr12367-7` (Weigel to Lubecki, 14 October 1830): units/iiihamdaiiinr12367/corpus.txt lines 67–69 ("von den Güthern Trąbczyn, Osiny, Łazy, Nowawieś, Zarobna, Trąbczyner Hauländer cum att."). `agad118501169-1` line 41 (the Court of Appeal's arrêt of 9 November 1820); `iiihamdaiiinr12366-4` line 113 (the Kalisz judgment of 6 March 1819).
+
+**Belongs to.** newspapers/dziennikurzwojwagustowskiego1820n38/notes.md "What it bears on" (lines 40–44: add the 1830 estate list); the `restitution` era essay lines 33–39; units/iiihamdaiiinr12367/notes.md; a link in reference/connections.yml; reference/places.yml (`lazy-trabczyn` / `nowawies`; the newspaper index's place hits do not include "Lary").
+
+**Identifications.** "Lary" very probably Łazy (Claude's inference); the item's notes' ruling stands for "Trąbczynek"; the 1830 list omits Szetlewek, valued separately in 1803.
+
+**Status.** Candidate.
+
+#### f248 — (weaker) The "diplomatic path" doctrine: Prussia's 1827 note that the tribunals judged a matter of the law of nations, the Administrative Council's own recognition (1829/30), and its rejection in 1834
+
+**Finding.** The ground on which the conflict of jurisdiction was raised runs from a Prussian diplomatic note of 1827 to the Administrative Council's recognition in 1830 and its rejection in 1834. Schöler's note of 10 February 1827 (`iiihamdaiiinr12366-4`) says the tribunals "exceeded the bounds of their power in wishing to judge a question belonging to the law of nations and which ... should necessarily have been reserved for political discussion, which Prussia had already asked in 1819"; Mohrenheim's letter of 8/20 February 1830 (`iiihamdaiiinr12367-4`) reports the Council's recognition that the case "could by its nature be resolved only by the diplomatic path" and its authorisation to declare a conflict of jurisdiction; the 1834 report recounts the same ground and sets aside the Finance Commission's demand as based on no legal principle.
+
+**Documents.** `iiihamdaiiinr12366-4`: units/iiihamdaiiinr12366/corpus.txt line 130 ("Non seulement ces tribuneaux ont excédé les bornes de leur pouvoir en voulant juger une question qui appartient au droit des gens ... auroit nécessairement dû être reservée à la discussion politique, ce que la Prusse avoit demandé déjà en 1819"), 132. `iiihamdaiiinr12367-4` line 30 ("attendu que le cas dont il s'agit ne pouvait par sa nature être résolu que dans la voie diplomatique"); English dataset/text/iiihamdaiiinr12367-4.txt line 33. `agad118501169-1` lines 93 ("le Ministère de Berlin ... exposa en voie diplomatique que le Tribunal de Kalisz ... sortit des bornes de ses pouvoirs en décidant sur une question de droit politique et de droit de gens"), 97, 297, 301.
+
+**Belongs to.** the `restitution` era essay lines 41–60 (a clause linking the 1827 note, the 1829/30 ground and the 1834 answer); units/iiihamdaiiinr12367/notes.md; optionally a connection `iiihamdaiiinr12366-4` ↔ `iiihamdaiiinr12367-4` ↔ `agad118501169-1`.
+
+**Identifications.** All words are the documents'. Weaker as a finding (a thread of an argument rather than a new fact); the 12367 document is the middle link. The 1829 date question is f229 and not repeated.
+
+**Status.** Candidate.
+
+#### f249 — (weaker) Eysenhardt: the 1806 debt schedule's "6. An Eysenhardt steht Szetlewek 10000 rt.", the 1811 Pro Memoria's "Jeremiaden des Grotowski, Lichnowski, Zerboni und Eysenhardt", and the "banquiers Weigel et Eisenhardt" of 1829/30
+
+**Finding.** Mohrenheim's undated private note (doc 2) and letter of 20 February 1830 call the matter the affair of "Weigel & Eisenhardt" / "des banquiers Weigel et Eisenhardt"; the edition gave "Eisenhardt" a person entry kept apart from the Berlin agent and later creditor Eysenhardt of 1798–1808 ("the banker not being shown to be the same man"). Two documents of the Prince's estate affairs show an Eysenhardt among the mortgage creditors: Triebenfeld's 1806 schedule has "6. An Eysenhardt steht Szetlewek 10000 rt." beside "5. An Zerboni auf Szetlewek 10000 rt.", and his Pro Memoria of July 1811 complains of "die Jeremiaden des Grotowski, Lichnowski, Zerboni und Eysenhardt, welche auf Trąbczyn und Szetlewek ihre Gelder stehen haben". So an Eysenhardt held 10,000 rt on Szetlewek in 1806 and was still counted among the Trąbczyn/Szetlewek creditors in 1811 — beyond the 1798–1808 window of the old matching; the 1836 Ratibor list names "die Eisenhardtschen Erben" (f251).
+
+**Documents.** `iiihamdaiiinr12367-2`: units/iiihamdaiiinr12367/corpus.txt line 15 ("j'ai lu hier mon mémoire au Conseil sur l'affaire Weigel & Eisenhardt"); `iiihamdaiiinr12367-4` line 30 ("des banquiers Weigel et Eisenhardt"). `oe1bu9454-179a` line 12939 ("6. An Eysenhardt steht Szetlewek 10000 rt."), 12938 ("5. An Zerboni auf Szetlewek 10000 rt."); `oe1bu9454-215` lines 15397–15398 ("Wegen den Jeremiaden des Grotowski, Lichnowski, Zerboni und Eysenhardt, welche auf Trąbczyn und Szetlewek ihre Gelder stehen haben"); units/oe1bu9454/rulings.yml line 150 (dated between 21 and 29 July 1811). units/iiihamdaiiinr12367/notes.md lines 210–215; reference/people_bios.yml lines 213–215 (`eysenhardt`), 956–958 (`eisenhardt`).
+
+**Belongs to.** reference/people_bios.yml `eisenhardt` (lines 956–958) and `eysenhardt` (lines 213–215): add the 1806 debt schedule and the 1811 Pro Memoria; units/iiihamdaiiinr12367/notes.md; NEEDS_CONFIRMATION if the editor wants.
+
+**Identifications.** Weaker, Claude's inference: same surname and same estate (Szetlewek). The edition's two entries stay separate until the editor rules; nothing here proves one man.
+
+**Status.** Candidate.
+
+### From `iiihamdaiiinr12368` (III. HA MdA, III. Nr. 12368, the third Miączyńska claim volume, 1834–1836)
+
+#### f250 — The Prince's own agent Triebenfeld's bankrupt estate stands among the 135 creditors of the Prince's estate, with Weigel & Son and the Eisenhardt heirs
+
+**Finding.** The list of the 135 "Special Fascikel" in the liquidation of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's estate (enclosed with the Ratibor court's report of 15 March 1836) has at no. 127 the "Kriegsrath v. Triebenfeldsche Concurs Masse" (curator J. C. Wirth), 62,000 rt with interest: the bankrupt estate of Peter Friedrich von Triebenfeld, the Prince's general agent, who had died by 13 April 1816. The same list names other persons of the Trąbczyn story: "Handlung Weigel et Sohn zu Breslau" (no. 37, 2,710 rt), "die Eisenhardtschen Erben" (no. 107), the executor of Princess von der Osten-Sacken, J. C. Rath Kunowsky (no. 124, 44,000 rt; no. 135), and "Carl v. Zerboni zu Wien" (no. 130, 5,000 rt). The agents and lenders of the lost Polish estates are thus creditors of the estate of the Prince who held them, eighteen years after his death.
+
+**Documents.** `iiihamdaiiinr12368-25`: units/iiihamdaiiinr12368/corpus.txt lines 2190–2192 ("Verzeichniß der in dem Fürst Hohenlohe'schen erbschaftlichen Liquidations Processe geschwebter Special Fascikel."), 2333 ("127.,Kriegsrath v. Triebenfeldsche Concurs Masse Curator J. C. Wirth.,62000 rt nebst Zinsen,desgl."), 2234 ("37.,Handlung Weigel et Sohn zu Breslau,2710 rt,die Instruction ist geschlossen"), 2311 ("107.,die Eisenhardtschen Erben,Diversa,desgl"), 2330 (no. 124), 2342 (no. 135), 2337 (no. 130), 2312 (no. 108); English -025.yml lines 1406–1407, 401, 1156, 1515, 1505–1506. `iiihamdaiiinr12368-23` lines 2100–2101 ("ein vervollständigtes Verzeichniß der geschwebten Special Fascikel, welches von No 1 bis 135. fortläuft"); summaries_de.yml line 29. Context: reference/genealogy.yml lines 1519–1521, 1553–1554; site/eras/hohenlohe.md lines 312–316.
+
+**Belongs to.** the `hohenlohe` era essay §VI (line 312) or the `restitution` essay lines 67–70; the `triebenfeld` entries in reference/genealogy.yml lines 1519–1555 and reference/people_bios.yml lines 1–4 (neither yet mentions a bankruptcy); units/iiihamdaiiinr12368/notes.md.
+
+**Identifications.** The list's entry and its 62,000 rt are the edition's text. That "Triebenfeldsche Concurs Masse" is Triebenfeld's own insolvent estate follows from the entry. Claude's weaker inference: the identical sum of 62,000 rt occurs in Triebenfeld's letter of 22 December 1815 ("Es bleiben mir gerade 62000 rt übrig"); whether the claim is that money is not stated. "Carl v. Zerboni zu Wien" and the "Zerbonischer Concurs" are not identified with Zerboni di Sposetti; "die Eisenhardtschen Erben" left as spelled.
+
+**Status.** Candidate.
+
+#### f251 — The Prince's "Renten- und Vergleichsmasse" (98,585 rt in 1836): the 1799 family Fideikommiss and the 1811 settlement, with a claim of over 400,000 rt still pending; Kraus (2001) as witness to the 1799 Transact
+
+**Finding.** The Ratibor court's second report of 15 March 1836 (`iiihamdaiiinr12368-27`) follows the separate "Renten- und Vergleichs-Masse": 55,710 rt at the Prince's death, 98,585 rt on 18 February 1836. Its history: Princess von Sacken established the family Fideikommiss out of Sławięcice in 1799; in 1811 the foundress, the Prince and his eldest son August made a settlement by which the Prince gave up the usufruct and received a fixed rent of 24,000 rt (5,000 deducted for the education of his minor children), the foundress renouncing her claims with a reservation; the creditors attached the rent; the judgment of 15 December 1815 ordered it paid into the court's deposit; a special priority judgment of 16 April 1825 was set aside by the resolution of 5 September 1826, and the main locatoria of 3 May 1827 extended to all claims. In 1836 the Osten-Sacken executor Kunowsky, joined by Prince August, claimed over 400,000 rt and vindicated the whole fund in a suit still pending. The books: Kraus (2001) gives the "Transact" as of 9 November 1799 on p. 41 and in note 42 while Anlage 8's letter of 12 October 1811 has 19 November 1799 (the book contradicts itself); the edition's enclosure 3 has "das per transactum vom 9/19" November 1799 gestiftete ... Fideicommiß" — both dates together. Kraus also gives the sales "weit unter Wert" of "Betsche, Zogorowo, Trobczyn, Botkowo und Winiec".
+
+**Documents.** `iiihamdaiiinr12368-27` lines 2423–2434 ("eine ... sogenannte Renten- und Vergleichs-Masse ... = 98,585 rt —"), 2437–2441, 2448–2454 ("der Gemeinschuldner den Nießbrauch des Fideicommisses seinem gedachten Sohne abtrat und statt der Hälfte der Revenüen eine fixirte Rente von 24000 rt erhielt, wovon jedoch 5000 rt zur Erziehung seiner noch minderjährigen Kinder in Abzug kamen."), 2495–2500, 2516–2536, 2572–2589; English -027.yml lines 22–41, 99–108, 164–174, 216–233, 263–284, 306–324. `iiihamdaiiinr12368-28` lines 2685–2692 ("das per transactum vom 9/19" November 1799 gestiftete", "durch den Transact vom 23. April, 4t Mai und 1. Juni 1811 vermehrte"); `-26` lines 2344–2408. literature/ostensacken2001/english.md lines 128 ("a house regulation drawn up on 9 November 1799 in Berlin, the so-called \"Zransact\""), 149 (the Transact reference), 147; original.md line 166 ("den Transact vom 19. November 1799"); notes.md lines 169–173.
+
+**Belongs to.** the `hohenlohe` era essay lines 494–495 (Cosmar and the settlement of 1811) and the `restitution` essay lines 67–70; the bios `sacken`, `fuerst-august`, `hohenlohe` (people_bios.yml lines 163–166, 100–103, 5–8); a hand-made link in literature/links.yml from Kraus pp. 41–42 to `iiihamdaiiinr12368-27` and `-28`; a new connection pairing them with `-23`. (Relates to f214, the same Transact cited in the will's § XXIV.)
+
+**Identifications.** The court's account and figures are the document's. Claude's reading: that Kraus's "Transact" is the "per transactum vom 9/19 November 1799 gestiftete" Fideikommiss. Comparison to check: the `hohenlohe` essay calls this "the settlement of 1811 with the creditors", whereas the Ratibor report describes the 1811 settlement as made between the foundress, the Prince and Prince August, not with creditors.
+
+**Status.** Candidate.
+
+#### f252 — The Polish treasury founds its recourse on the General Prussian Code (§ 494 I 20; § 727 I 11) beside Polish law; the ministry calls it a "bloße Rechtsfrage" and asks for the original, and the disputed word means "solvent"
+
+**Finding.** The Commission of Finance's letter of 4/16 November 1835 (`iiihamdaiiinr12368-16`) says the public treasury has recourse against the original debtor of the 180,000 złoty "both according to the provisions of the General Prussian Code, namely § 494., Part I., Tit: 20., and of § 727., Part I., Tit: II., and according to the provisions of the law in force in the Kingdom of Poland", and asks who the heirs are, where they live, what funds they hold and whether the Prince or his heirs "are answerable in respect of their property". The ministry's draft of 23 December 1835 (`-17`) finds that phrase obscure, declines to give an opinion "as upon a mere question of law", and asks for the Polish original; Niederstetter (31 December 1835, `-19`) replies that the passage merely asks "whether the heirs of the said Prince are solvent"; the ministry's draft of 19 January 1836 (`-20`) adopts it.
+
+**Documents.** `iiihamdaiiinr12368-16`: units/iiihamdaiiinr12368/corpus.txt lines 1627–1636 ("sowohl nach den Vorschriften des Allgemeinen Preußischen Landrechts und zwar des § 494., Theil I., Tit: 20., und des § 727., Theil I., Tit: II., als auch nach den Vorschriften des bestehenden Gesetzes im Königreiche Polen ... der Regreß gegen den ursprünglichen Schuldner ... zusteht"), 1637–1643; English -016.yml lines 195–204. `-17` lines 1674–1687 ("noch dunkel"), 1712–1729; English -017.yml lines 11–18, 90–99 ("as upon a mere question of law"). `-19` lines 1820–1826 ("ob die Erben des gedachten Fürsten zahlungsfähig sind."); English -019.yml lines 9–12. `-20` lines 1859–1863 ("und ob sie zahlungsfähig sind?").
+
+**Belongs to.** the `restitution` era essay lines 67–70; units/iiihamdaiiinr12368/about.md line 15; the holding's notes.
+
+**Identifications.** The legal citations and "bloße Rechtsfrage" are the documents' text. "Solvent" is Niederstetter's own explanation of the Polish word, not a ruling.
+
+**Status.** Candidate.
+
+#### f253 — The court answered a late creditor in practice while answering the Polish treasury: the Breslau firm Bauch & Focke, precluded for its own oversight, is the case behind the reply
+
+**Finding.** At the same time as the ministry asked the Ratibor court whether a foreign creditor presenting himself so late could still be admitted (`iiihamdaiiinr12368-20`), the court was answering that question in a real case: its report of 15 March 1836 (`-27`) answers the "Immediat-Vorstellung" of the Wrocław firm Bauch & Focke of 6 January 1836 — the firm is told it is precluded and referred after all other creditors (locus post omnes), the court noting "daß sie irrthümlich, mithin aus eigenem Versehen, der Meinung gewesen, daß die Handlung v. d. Brehling & Comp. den ganzen Forderungsbetrag per 4000 Stük Friedrichsdor gegen die Masse liquidiren würde, was jedoch nicht geschehen". The court's answer to the Polish treasury in its other report of the same day (`-23`) is that a foreign creditor "no prospect whatever of receiving anything is to be opened to him, and only a place after all others (locus post omnes) is to be assigned".
+
+**Documents.** `iiihamdaiiinr12368-27` lines 2413–2422, 2549–2564 ("daß sie irrthümlich, mithin aus eigenem Versehen, der Meinung gewesen, daß die Handlung v. d. Brehling & Comp. den ganzen Forderungsbetrag per 4000 Stük Friedrichsdor gegen die Masse liquidiren würde, was jedoch nicht geschehen"), 2570–2604; English -027.yml lines 19–21, 263–284, 306–324. `iiihamdaiiinr12368-23` lines 2133–2147; English -023.yml lines 288–303 ("only a place after all others (locus post omnes) is to be assigned"). `-25` line 2282 ("80.,Handlung Brehling zu Dresden,10000 rt,desgl"). `-22` lines 1987–1995 ("Der Ausfall, den die locirten Gläubiger erleiden, beträgt über 1½ Million Thaler.").
+
+**Belongs to.** the `restitution` era essay lines 67–70; units/iiihamdaiiinr12368/about.md line 17; the holding's notes.
+
+**Identifications.** The edition's summary of `-27` already tells the Bauch & Focke case; reading it as the practical parallel to the Polish treasury's question is Claude's inference from the dates. That "v. d. Brehling & Comp." is the "Handlung Brehling zu Dresden" (no. 80) is a reading of names only.
+
+**Status.** Candidate.
+
+#### f254 — The Lichnowski suit held up by the rising's criminal court (1834), and an appellate judgment of "27 and 28 February of last year" sent in November 1835 while the brothers said no second-instance judgment existed
+
+**Finding.** On 3 January 1834 Niederstetter reported that the Court of Appeal at Warsaw had had the Lichnowskis' case adjourned several times because its advocates were engaged in the defence of the accused before the Extraordinary Criminal Court set up for "the participants in the last Polish insurrection" (`iiihamdaiiinr12368-1`) — the suit's long aftermath after the Kalisz judgment of 30 July 1827. On 5 October 1835 the brothers still wrote that the Court of Appeal had not yet drawn up the second-instance judgment (`-10`); yet the Commission's letter of 4/16 November 1835 (`-16`) sends "an official copy of the judgment of the Court of Appeal of the 27 and 28 February of last year" ("v. J."). "Of last year" would be February 1834 — before the brothers' own complaint; whether the clerk wrote "v. J." for "d. J." (February 1835) or sent another decision is left open, the Polish original not being in the edition.
+
+**Documents.** `iiihamdaiiinr12368-1`: units/iiihamdaiiinr12368/corpus.txt lines 24–37 ("die mit der Wahrnehmung derselben beauftragten Advokaten bei dem hiesigen für die Theilnehmer an der letzten polnischen Insurrektion niedergesetzten außerordentlichen Kriminal-Gerichte, mit der Defension der implicirten Individuen beschäftigt sind"); English -001.yml lines 4–11. `-4` lines 189–193 ("von dem polnischen Appellationsgerichte unterm 28ten Februar d. J. an den hiesigen Staatsrath zur Entscheidung verwiesen worden ist"); `-10` lines 577–582 ("Von letzterem ist indeß bis jetzt das Erkenntniß zweyter Instanz noch nicht abgefaßt worden."); `-16` lines 1578–1580 ("ingleichen eine Ausfertigung des Erkenntnißes des Appellations-Gerichts vom 27 und 28 Februar v. J. in obiger Sache zu übersenden"); English -016.yml lines 107–108 ("an official copy of the judgment of the Court of Appeal of the 27 and 28 February of last year in the above matter").
+
+**Belongs to.** the connection `lichnowski-suit-1827-1835` (a note on the appellate judgment's date); the `restitution` era essay lines 62–70; NEEDS_CONFIRMATION lines 12–20 (a question on the "v. J.").
+
+**Identifications.** The delay through the extraordinary criminal court is the document's own. That "v. J." may be the clerk's slip for "d. J." is Claude's inference only. The Kalisz judgment of 30 July 1827 as the first-instance judgment appealed is "very probably" (NEEDS_CONFIRMATION lines 19–20).
+
+**Status.** Candidate.
+## wlodzimierz
+
+### From `agad14320139` (AGAD 1/432/0/1/139, Pastor Erdmann's reports of 1882)
+
+#### f255 — The 1882 report is the document of the new Zagórów church on the eve of its consecration (first Advent 1882), still without font, organ and bells
+
+**Finding.** Erdmann's report for 1882 says the congregation "besitzt eine gemauerte Kirche; zur völligen Einrichtung derselb[en?] [feh-] len noch Taufstein, Orgel und Glocken.–". Kneifel (1937) has the church standing by late autumn 1882, the organ ordered on 1 July 1883 and the congregation's vote of 29 June 1884 to be taxed for two bells, and dates the consecration to the first Advent Sunday 1882 only "nach mündlicher Überlieferung (die Akten berichten darüber nichts Näheres)"; Kneifel (1964), the parish chronicle and the 2024 book give 1882 too. The report is therefore the only document in the edition for the state of the new church before its consecration, and it extends the recorded discrepancy on the town webpage's "church of 1884" (`book-slips-stage4`) with a document of 1882 in which a brick church stands. The 2019 plaque says "Kościół poświęcony w 1882 roku."
+
+**Documents.** `agad14320139-1`: units/agad14320139/corpus.txt lines 16–18 ("Die Gemeinde Zagórow besitzt eine gemauerte Kirche; zur völligen Einrichtung derselb[en?] [feh-] len noch Taufstein, Orgel und Glocken.–"); English agad14320139-001.yml lines 30–32. literature/kneifel1937/original.md line 1413 ("Im Spätherbst 1882 war die Kirche bereits errichtet. Am 1. Juli 1883 bestellte das Kirchenkollegium ... eine Orgel. Die Gemeindeversammlung vom 29. Juni 1884 beschloß auch, sich ... zum Ankauf zweier Glocken zu besteuern. Die Einweihung ... fand nach mündlicher Überlieferung ... am 1. Adventssonntag 1882 statt."); literature/kneifel1964/original.md line 207; newspapers/luteraniezagorow/original.md lines 37–39; places/zagorowo/zagorowpl20220614/english.md line 23 ("the Evangelical-Augsburg church of 1884"); reference/discrepancies.yml line 232; site/_places/zagorowo.md line 256 (the plaque).
+
+**Belongs to.** the `wlodzimierz` era essay line 53; the Zagórów place page; the `book-slips-stage4` discrepancy entry (extended by a document of 1882).
+
+**Identifications.** The year 1882 is the edition's; the day and month do not survive. The plan's "30 October" order is burnt (year not on the page); Claude's inference: the order was of 30 October 1882 and Erdmann wrote before the first Advent of 1882.
+
+**Status.** Candidate.
+
+#### f256 — The signer of the 1882 reports, E. Erdmann, is Karl Eduard Erdmann (1847–1892), pastor at Grodziec and administrator of Zagórów from Grodziec, 1878–1892
+
+**Finding.** The edition's person entries know the signer only as "E. Erdmann" (people_bios.yml lines 1085–1087; genealogy.yml lines 1334–1343). The church's own tablet and the books name him: Karl Eduard Erdmann, born at Godlewo on 7 July 1847, died at Grodziec on 17 October 1892, "GEW. PASTOR-ADMINISTRATOR ZU ZAGORÓW" (the marble tablet of 1892, the editor's photograph IMG_5571). Kneifel (1937) lists him at Zagórów as local pastor 1876–1878 and then among the "Auswärtige Administratoren" as "Karl Eduard Erdmann (von Grodziec aus), 1878—1892", who laid the church's foundation stone on 8 May 1878. The report's address block, "Pastor-Administrat[or der Evan-] gelisch-Augsburgischen [Gemeinde] Zagórow", is the office the tablet names.
+
+**Documents.** `agad14320139-1`: units/agad14320139/corpus.txt lines 7–9 ("Pastor-Administrat[or der Evan-] gelisch-Augsburgischen [Gemeinde] Zagórow.–"), 56–57 ("E. Erdmann" "Pastor"); `agad14320139-2` lines 64–66, 112–113. Tablet: site/_places/zagorowo.md line 254 ("ZUM ANDENKEN IHREM GELIEBTEN SEELSORGER KARL EDUARD ERDMANN GEW. PASTOR-ADMINISTRATOR ZU ZAGORÓW GEB. IN GODLEWO D. 7 JULI 1847. GEST. IN GRODZIEC D. 17 OKTOBER 1892."). literature/kneifel1937/original.md lines 1413, 1415, 1403, 1457, 1463; places/grodziec/place.yml lines 41–42 ("Karl Eduard Erdmann (from Zagórów)"); literature/slowinskipolom2024/english.md lines 3257, 3267, 3269.
+
+**Belongs to.** the person entries `erdmann` (reference/people_bios.yml lines 1085–1087; reference/genealogy.yml lines 1334–1343: give the name, dates and career); the Zagórów place page; the Grodziec place page.
+
+**Identifications.** Claude's inference: "E. Erdmann" of the 1882 reports is Karl Eduard Erdmann, from the office, the 1878–1892 administration, the tablet and Kneifel. Caution: the recorded discrepancy "The 2024 book has Pastor Erdmann serve from 1887 against 1878 in Kneifel" (discrepancies.yml line 231).
+
+**Status.** Candidate.
+
+#### f257 — The parsonage and the cantor's house, "very small and low, and in very poor condition" (1882), in a building story from 1877 to 1938
+
+**Finding.** Erdmann's report is the earliest document in the edition on the state of the Zagórów parsonage and cantor's house: "Sowohl das Pastora[t als] auch das Kantorhaus, sind sehr klein und niedrig und in[?] [...] sehr schlechtem Zustande.–". The visitation of 22 August 1877 had found the parish buildings "in einem unerfreulichen Zustande" (Kneifel 1937). The sequel: the 3 October 1893 resolution to buy a house for 2,600 roubles (permission 18 January 1896; Kneifel 1964: "1896 kaufte man hier ein Haus zum Pfarrhaus"); the 13 December 1907 resolution for a new cantor's house and parsonage; the plot from Johann Milner for 311 roubles on 7 March 1913; the damp parsonage sold that year; the foundation stone of 16 October 1913; the war's interruption; the cantor and school house completed 1916–17; the parsonage resumed 1931, roofed 1934, completed 1938 (Kneifel 1964: Pastor Alexander Groß completed it in 1938; the chronicle: consecration of the rectory on 16 October 1938). Where Kneifel 1937 names the 1913 seller Johann Milner (the cantor 1909–1917), the 2024 book names Jan Hilman, for the same 311 roubles.
+
+**Documents.** `agad14320139-1`: units/agad14320139/corpus.txt lines 18–20 ("Sowohl das Pastora[t als] auch das Kantorhaus, sind sehr klein und niedrig und in[?] [...] sehr schlechtem Zustande.–"); English -001.yml lines 31–32. literature/kneifel1937/original.md lines 1411, 1397, 1403 (the little house, threshold taken up, damp), 1419 (1893 house for 2600 Rub.), 1423 (18 January 1896), 1425 (1907 resolution; 7 March 1913 Johann Milner 311 Rub.; the sale of the damp parsonage; 16 October 1913 foundation stone; 1916–17 cantor house), 1433 (1931 resumed, 1934 roofed), 1467 (Johann Milner, 1909–1917); literature/kneifel1964/original.md lines 207, 223, 231; newspapers/luteraniezagorow/original.md lines 41, 43; literature/slowinskipolom2024/original.md lines 475 ("na placu zakupionym od Jana Hilmana za 311 rubli"), 477, 465, 3267.
+
+**Belongs to.** the Zagórów place page (places/zagorowo/place.yml); the `wlodzimierz` era essay; possibly a discrepancies note for the seller's name (Hilman / Milner) and the dates of the cantor's house.
+
+**Identifications.** The 1882 words stand in a damaged sentence; the 1877 "unerfreulichen Zustande" is Kneifel's report of the visitation, not a document. Differences among the witnesses as to what was built when are set out in the sweep's file; none is ruled. The seller's name difference is Claude's comparison.
+
+**Status.** Candidate.
+
+#### f258 — The schools of the parish and its filial, 1830s–1940s: the visitation of 1877 and the report of 1882 agree (1 elementary school and 7 cantorate schools; 5 in the filial); the land and the children to 1936–1942
+
+**Finding.** Erdmann's report counts the schools for 1882: "Außer der Religions-Sch[u-] le in Zagórow, giebt es noch 7 Schulen verbunden mit Beth[äusern] in der Gemeinde, worunter nur eine Elementar-Schule in Michalinowo.–", 8 schools with about 240 children; the filial five schools with prayer houses, about 120 children, where the cantors baptise and the pastor confirms when present. This is the same count as the visitation of Superintendent Teichmann on 22 August 1877 (Kneifel 1937: "nur 1 Elementarschule mit 60 Kindern in Michalinów und 7 Kantoratsschulen mit annähernd 230 Schülern"). Kneifel (1964) counted seven schools "im Bezirk Zagórow" in the 1840s and named Orlina Wielka, Łazińsk and Obory among the schools endowed with land (15, 18, 22 Morgen). The liquidation tables of 1868 record the school lands (Łazińsk 20 Morgen 218 rods, f234; Emilienheim 7 Morgen 116 rods; Breyer's 1936 "Schule 7 Morgen"). In the 1930s Kneifel (1937) lists the parish's six German-language schools (Łazińsk over 160 children; Anielewo 60–70; Olchowo over 40; Michalinów gm. Oleśnica about 60; Michalinów gm. Trąbczyn about 70; Wrąbczynkowska Kolonia about 70) and about 20 Evangelical children at the general school in Zagórów; Breyer's July 1936 notebook at Łazińsk has "Im ersten Unterrichtstag waren i. d. Schule 186 Kinder", "10 Jahre hindurch 170 Schüler bei einem Lehrer", "Seit 2 Jahren eine Hilfskraft, da ein neues Schulgebäude gebaut wurde" and the teachers; the Ostdeutscher Beobachter of 1942: German children taught in the old cantor school "Until 1933", the new school built by teacher Mielke, "four teachers care for 153 German children".
+
+**Documents.** `agad14320139-1`: units/agad14320139/corpus.txt lines 21–25 ("Außer der Religions-Sch[u-] le in Zagórow, giebt es noch 7 Schulen verbunden mit Beth[äusern] in der Gemeinde, worunter nur eine Elementar-Schule in Michalinowo.–", "Die Zahl der Kinder in den 8 Schulen der [Ge-] meinde kann sich etwa auf 240 belaufen.–"); English -001.yml lines 33–36. `agad14320139-2` lines 75–78 ("Im Filiale giebt es fünf Religi[ons-] Schulen verbunden mit Bethäusern ...", "Die Zahl der Kinder in den fünf Schulen des Filial[...] beläuft sich etwa auf 120.–"), 81–84; English -002.yml lines 31–39. literature/kneifel1937/original.md lines 1411 (1877 visitation), 1493, 1519–1531 (the 1930s schools), 1674–1676, 1658, 1435 (the 1934 Kantorland suit); literature/kneifel1964/original.md lines 183 ("im Bezirk Zagórow sieben"), 185 (school land 15/18/22); `units/apl399806603/summaries_de.yml` line 4; `units/app539680716/summaries_de.yml` line 5; `units/app539680669/corpus.txt` line 81, 233–241, 202–206, 398, 413–415; newspapers/ostdeutscherbeobachter19420197/english.md lines 25, 29. literature/slowinskipolom2024/work.yml lines 86, 80.
+
+**Belongs to.** the `wlodzimierz` era essay (the 1882 report's paragraph: the schools); the place pages of the colonies and of Zagórów / Michalinów / Łazińsk; the person page of Mielke (reference/genealogy.yml lines 1345–1350); possibly a connection between `agad14320139-2` and `app539680669-1` (the Łazińsk school in 1936).
+
+**Identifications.** Claude's comparison that the report's seven schools with prayer houses are the seven Kantoratsschulen of the 1877 visitation. Caution: the report's "Michalinowo" has no qualifier and the register has two Michalinóws; which had the elementary school is not settled. Kneifel's lists are c. 1934–37, not 1882.
+
+**Status.** Candidate.
+
+#### f259 — The Evangelical families of Pyzdry: 80 in 1820, 50 in 1841, 9 in 1882, about 50 in 1934; the filial's life in the five colonies and its churchless centre until 1909
+
+**Finding.** Erdmann's report on the filial Lissewo-Pyzdry says the Evangelicals of Pyzdry would like a school of their own but are too poor, "da der Flecken nur 9 Familien zählt[?]", while the filial's life is in the colonies: five schools with prayer houses, about 120 children, five cemeteries and 734 communicants (131 more than 1881). Kneifel (1937) sets the town's Evangelical families in a series — in Peisern 76 Lutheran and 4 Reformed families in 1820; 50 Evangelical families with 181 souls in 1841; "gegen 50 evangelische Familien" about 1934 — so the report's nine families are the low point. The filial had no church at all: services in rented premises in Pyzdry from 1842 until 1909, when the Evangelicals received leave to buy a house at the New Market 101 for 1,500 roubles; "Keine Filialkirche." The name dates from 1851: the consistory refused the request of 7 February 1851 of the cemetery boards of Lissewo, Wierzchy, Ciemierów and Koszelewska Łąka to dissolve the Peisern filial, "das seitdem die Bezeichnung „Lissewo-Pyzdry“ führt". Werner (1904) has the beginning across the 1817 border: the Wreschen parish lost "Eine an deutschen Hauländereien reiche Gegend mit den Städten Peisern und Zagorowo" in 1817.
+
+**Documents.** `agad14320139-2`: units/agad14320139/corpus.txt lines 86–89 ("Communicanten: Männliche 326 Weibliche 408 Summa 734 [...] Jahre 1881 gegen über mehr 131.–", "Die Einwohner [von?] Pyzdry [möch-] ten gerne eine Evangelische Schule bei sich ein[richten] sind [aber] zu arm dazu, da der Flecken nur 9 Familien zählt[?]"); English -002.yml lines 40–43, 30–34. literature/kneifel1937/original.md line 1682 ("Im J. 1820 wohnten in Peisern 76 lutherische und 4 reformierte Familien ...", "1841 zählte man in Peisern ... 50 evangelische Familien mit 181 Seelen.", "In Peisern selbst sind es gegen 50 evangelische Familien"), 1646 ("Am 7. Februar 1851 ... das seitdem die Bezeichnung „Lissewo-Pyzdry“ führt"), 1648 ("Erst 1909 ... am Neuen Markt Nr. 101", the rented premises 1847/1860/1864), 1708 ("Keine Filialkirche."), 1680 ("Gründungsjahr: 1842."); literature/werner1904/original.md line 28; newspapers/luteraniezagorow/original.md lines 24, 26–27; reference/gazetteer/pyzdry.yml line 16.
+
+**Belongs to.** the Pyzdry place page (and gazetteer entry); the `wlodzimierz` era essay (the report's filial); the place entries of the filial's villages.
+
+**Identifications.** Caution: "zählt" is marked uncertain by the edition, which translates "counts only 9 families[?]"; that the nine are Evangelical families is Claude's inference. The series 1820/1841/1882/1934 is Kneifel's; the filial's founding year has three forms (1842; 1840/1843).
+
+**Status.** Candidate.
+
+#### f260 — (weaker) The men above Erdmann: the unnamed General Superintendent of 1882 (probably Everth), Superintendent Manitius at Warsaw and Superintendent von Boerner at Płock
+
+**Finding.** The 1882 reports are addressed to the unnamed "Herrn General-Superin[tendenten] des Warschauer Evangelisch-Augsburg[ischen] Consistorial-Bezirks.–" and send the mission collections to "Superintendenten Pastor Manitius nach Warschau" and the widows' and orphans' money to "[S]uperintendenten von Boerner nach Plock". Kneifel (1937) lists "am 10. August 1884 Bischof Everth, am 10. Mai 1903 Gen.-Sup. G. Manitius" as visitors; Kneifel (1964) has General Superintendent Everth consecrating the churches at Włocławek (1881) and Rypin (1888) — the unnamed General Superintendent of 1882 is presumably Everth. Manitius, a superintendent in Warsaw in 1882, is again General Superintendent G. Manitius at the visitation of 10 May 1903. Kneifel (1964) lists the superintendents of an earlier generation (Ludwig since 1838; von Modl of Kalisz; Ignatius Karl Wilhelm Boerner of Płock since 1836; Bergemann of Augustowo since 1851), a list shown by Kneifel (1937) to be of the time before von Modl's death in 1860, not of 1882; the report's Boerner is presumably the Boerner of that list (the edition's bio keeps the identity open). Kneifel (1937) names another Boerner, Eduard Ignatius of Zduńska Wola, Superintendent of the Kalisch diocese 1902–1910.
+
+**Documents.** `agad14320139-1`: units/agad14320139/corpus.txt lines 3–6 ("[Sei]ner Hochwürden dem Herrn General-Superin[tendenten] des Warschauer Evangelisch-Augsburg[ischen] Consistorial-Bezirks.–"), 36–40 ("an den [Herrn] Superintendenten Pastor Manitius nach Warschau"), 52–55 ("an Herrn Superintendenten von Boerner"); `agad14320139-2` lines 93–96, 109–111; English -001.yml lines 45–47, 63–65; -002.yml lines 49–50, 68–69. literature/kneifel1937/original.md line 1439 ("am 10. August 1884 Bischof Everth, am 10. Mai 1903 Gen.-Sup. G. Manitius"), 131, 103; literature/kneifel1964/original.md line 191 ("Superintendent der Płocker Diözese Ignatius Karl Wilhelm Boerner, seit 1836"), 201 ("General-Superintendent Everth am 25. Oktober 1881", "Am 10. Juni 1888 ... Bischof von Everth"); reference/people_bios.yml lines 1088–1093 (`manitius`, `boerner`).
+
+**Belongs to.** the person entries `manitius` and `boerner` (people_bios.yml lines 1088–1093; people.yml lines 545–558); the open questions of NEEDS_CONFIRMATION lines 2598–2599, 2608–2609.
+
+**Identifications.** Claude's inference: the unnamed General Superintendent of 1882 is Everth; the 1882 Manitius and the 1903 G. Manitius may be the same man (books do not state it); the edition keeps Boerner's identity open.
+
+**Status.** Candidate.
+
+### From `apl399801333` (APŁ 39/98/0/-/1333, the liquidation-tables file of Trąbczyn, part I)
+
+#### f261 — The Łazińsk servitudes 1860–1868: the 1860 counterclaim to cut the Studzianka servitude to 7 or 14 holdings against the 1868 table's pasture and fallen wood twice a week and "no other rights", while the renewed petition of 10/22 August 1868 still asks for the fuller rights of the 1805 privilege and says no decision has come
+
+**Finding.** In October 1860 Miączyński asked the Civil Tribunal at Kalisz to award the servitude of pasture and wood-gathering in the Studzianka district only to the seven holdings of the contract of 21 December 1828 (or at most the fourteen of 18 May 1805), to limit the cattle by article 4 of the law of 16/28 June 1830. The Łazińsk liquidation table, confirmed on 8 February 1868 by the Central Commission for Peasant Affairs, records the opposite: for "Всѣ крестьяне сел. Лазинскіе Голендры" pasture for "весь свой наличный скотъ" in the forest "Студзіанка", and gathering twice a week of fallen wood, carried away "плахтами", and "Болѣе никакихъ правъ на сервитуты крестьяне не имѣютъ" — in the 1869 copy and, word for word, in Breyer's copy. In 1884 the board entered 104 cloth-loads a year and 408 head of horned cattle; in 1892 the peasants gave pasture and wood-gathering up for 393 Morgen 154 rods. Yet the colonists' petition of 10/22 August 1868 — half a year after the confirmation — still asks for what they say the 1805 privilege gave them (pasture in the Studzienka section in common with the manor's stock to the Biskupice boundary, wood with carts two days a week, litter raking, stump digging, 6 Morgen of clay land) and states they have received no decision and the copy of the privilege has not been returned; their first petition (6/18 December 1867) had asked the same of the Trąbczyn forest. The 1860 list had 97 named defendants, persons rather than farmsteads.
+
+**Documents.** `app539680783-001`: units/app539680783/corpus.txt lines 18 ("2. Ażeby tym tylko kolonjom prawo służebności pastwiska i zbieraniny w rewirze Studzianka było przyznane, które były przedmiotem kontraktu ... dnia 21 Grudnia 1828 roku ..."), 19 (at most 14 colonies of 18 May 1805), 44 ("nigdy w stosunku do liczby osadników ... i ilości bydła przez nich utrzymywanej."); English app539680783-001.yml lines 225–232. `apl399806603-002` (copy of 1869): units/apl399806603/corpus.txt lines 163–166 ("Всѣ крестьяне сел. Лазинскіе Голендры имѣютъ право: 1) Пасти весь свой наличный скотъ въ лѣсу „Студзіанка" 2) Собирать въ томъ же лѣсу два раза въ недѣлю сбиранину состоящую изъ лежанины и сухихъ вѣтвей. Собранное уносить плахтами. Болѣе никакихъ правъ на сервитуты крестьяне не имѣютъ."), 126, 269–272; English apl399806603-002.yml lines 78–89. `app539680716-005` lines 229–241; `apl399806603-3` lines 287, 291, 293 (the 1884 inscription); `apl399801333-005` line 235 ("to jest wolnego pastwiska, w lesie Trąbczyńskim, grabienia ściółki, Kopania pieńków i Sp. a przecież dotąd żadnej nie odebraliśmy decyzji"); `apl399801333-006` lines 247 ("wolno nam paść Inwentarze w Leśie wspolnie z dworskiem na Rewiorże Studźienkowskim do granicy Biskupskiej — wolno nam także gajć się w Boru furami 2 dni w tydzień i grabić Ściółką każdego roku — i oprócz gruntu ornego, mieliśmy 6. mórg gruntu gliniastego na kopalnie gliny do swojej potrzeby"), 253 ("Lecz gdy do obecnej Chwili upragnionego skutku ani żadnej Decyzji nie otrzymaliśmy, i Kopia przywileju zwróconą nam nie jest"); English apl399801333-006.yml lines 17–23, 45–46. Era essay site/eras/wlodzimierz.md lines 36–39.
+
+**Belongs to.** the `wlodzimierz` era essay lines 20–39 (the 1860 suit, the petitions, the table's clause); the timeline entries `1868-the-colonists-of-lazinsk-are-given-their` and `1868-the-colonists-of-lazinsk-petition-warsaw-for`; a new connection (`lazinsk-servitudes-1867-68`): `apl399801333-005`, `-006` ↔ `apl399806603-002` ↔ `app539680716-005`, and `app539680783-1`; units/apl399801333/notes.md. (The app539680783 sweep's candidate 2 and the apl399801333 sweep's candidate 1 are entered once, here.)
+
+**Identifications.** The servitude clause is read in the copy of 1869 and Breyer's copy; the original table's transcription carries the column heading and the resolution but not the clause. That the clause belonged to the confirmed table rests on the copy's own words. That the August 1868 petition does not mention the table is plain; no document reconciles the two and the Committee's answer of 31 January 1868 referred them to the Kalisz Commission. "gajć się" and "ugaj" remain not understood. The 1868 table does not mention the 1860 suit; that its clause is the administrative outcome or reading of the right in suit is Claude's inference.
+
+**Status.** Candidate.
+
+#### f262 — (extends f121) The privilege of 1805 as two witnesses give it: the 1860 summons quotes its § 4 (pasture on the Biskupice boundary in the Zarzyński, that is Studzianka, district, and wood on ordinary wood-days); the 1868 petition adds grazing "wspolnie z dworskiem", carts two days a week, litter and 6 Morgen of clay
+
+**Finding.** The printed summons of 19 October 1860 quotes the contract of 18 May 1805 it concerns — Hohenlohe-Ingelfingen's sale of "części boru i błót", "hub 42 miary Magdeburgskiej", to fourteen colonists before his patrimonial court at Zagórów — and its § 4: "Obejmują wolne i bezpłatne pastwisko części boru nad granicą Biskupice, zwanej Zarzyńskim rewirem, jako też w tej swojej części wolne zbieranie drzewa w zwyczajnych dniach gajowych." The Łazińsk colonists' petition of 10/22 August 1868 rests its whole claim on the "Kontraktu kupna Osad, od Księcia Hohenlohe b. Dziedzica Dóbr Trąbczyna i nadanego nam przez Niego przywileju prawa, w roku 1805", but states the rights more widely: pasture in the Studzienka district to the Bishop's boundary "wspolnie z dworskiem", wood "gajć się w Boru furami 2 dni w tydzień", litter, stump digging and 6 Morgen of clay land. The owner's 1860 plea had argued that the 1805 contract did not bind him and that at most the seven colonists of 1828, or the fourteen of 1805, could claim; the petition of 1868 mentions none of this and appeals to "the Supreme Ukases found us in possession". The 1746 privilege is lost; the summons quotes one sentence of it: "Pastwiska dla ich inwentarza wszelkiego nie zabraniam, którego będą zażywali za ugodzeniem się."
+
+**Documents.** `app539680783-001`: units/app539680783/corpus.txt line 32 ("zawarł kontrakt kupna i przedaży części boru i błót ... hub 42 miary Magdeburgskiej. W kontrakcie tym, w § 4 powiedziano:"), 33 (the § 4 quoted), 37 ("§ III, obejmujący zastrzeżenie prawa wspólnego pastwiska i zbierania drzewa w rewirze Zarzyńskim czyli Studzianka, od strony dóbr Biskupice."), 28, 30 ("„Pastwiska dla ich inwentarza wszelkiego nie zabraniam, którego będą zażywali za ugodzeniem się.“"); English app539680783-001.yml lines 148–150, 133. `apl399801333-006` lines 247 (quoted in f261), 249 ("hipotecznej z roku 1805 na dzień 3/15 Sierpnia Dziedzica zobowiązał"); English -006.yml lines 17–23, 25. Chodyła 2015 original.md line 265 ("swym nie zachowanym przywilejem"); note 34 line 267. `app53170koningr145-1` line 234 (1746 rights referred to, no words quoted). The connection `privilege-1746-chain`: reference/connections.yml lines 80–126. f121 (FINDINGS lines 6106–6149).
+
+**Belongs to.** the `wlodzimierz` era essay lines 15–27 (the privilege of 1805 and the suit); the `hohenlohe` essay where the contract is told (f121); a connection `privilege-1805-lazinsk`: `app539680783-001` ↔ `apl399801333-006` ↔ `apl399806603-002`; units/apl399801333/notes.md. (The app539680783 sweep's candidate 3 and the apl399801333 sweep's candidate 2 are entered once, here.)
+
+**Identifications.** High on the quoted words. That the petition's "privilege" is the sale contract whose § 4 the summons quotes is the connection proposed in NEEDS_CONFIRMATION, not a ruling; that "gajć się" is the § 4's "zbieranie drzewa w zwyczajnych dniach gajowych" is Claude's reading and the word is not understood. The 6 Morgen of clay land, litter and carts appear in no earlier document; the 1860 summons gives fourteen takers and the 1828 contract seven, while the 1868 petition speaks for "all" and the table lists 91 farmsteads.
+
+**Status.** Candidate.
+
+#### f263 — The Łazińsk colony's rolls 1839–1868: the 1839 attachment's 90 tenants and about 1,348 Morgen, the 1860 summons's 97, the 1867/68 petitions' signers, the 1868 table's 91 farmsteads, and Breyer's 1840 row (87; 1,368)
+
+**Finding.** The Kalisz governorate gazette's sale notice of 1839 (repeated, with small changes, in 1840) enters the colony land of the "Kolonii staro i nowo Łazińskiej" at "około morg 1348" and lists its colonist tenants by name under 90 numbers (the print repeats 75 and omits 76), among them "23. Krystyan Merk sołtys", "24. Michał Kinas i Krystyan Merk", Merk, Zelmer, Kinas(t), Sztyrtzenbecher, Bitner, Seer, Reich, Fogel, Bartel. The summons of 1860 names 97 defendants (80 of the Staro-Łazińska colony and 17 of the Nowo-Łazińska) with the same names and forenames: "1. Daniela Hom.", "44. Wilhelma Hohm.", "30. Krystjana Sehr.", "58. Marcina Heck.", "86. Krystjana Rejch.", "87. Jana Schwebs.", "82. Bogusława Moritz.", "39. Macieja Kinast.", "36. Krystjana Betka", "79. Bogusława Kuhn", and the Celmers. The petitions of 6/18 December 1867 and 10/22 August 1868 are signed "Daniel Hohm" / "Wilhelm Moritz" and "Ludwig Hintz" / "Krystyan Sehr"; the table's rows are 4 "Холмъ Даніель", 14 "Холмъ Вильгельмъ", 47 "Зееръ Кристіянъ", 59 "Гинцъ Людвикъ" (Ludwig Hintz, not among the 97 of the summons); Wilhelm Moritz is in neither document (the table's Moritz rows are 48 "Бандзертъ Морицъ" and 70 "Морицъ Готфрідъ"). The 1868 table lists 91 farmsteads plus the school (20 Morgen 218 rods), cemetery (2.282), common land (1.89), sołtys's plot (2.263), no. 96 and roads, 1,691 Morgen 219 rods in all (the original table of 8 February 1868 and its copy of 29 June 1868; the sołtys's plot stands unnamed where the 1839 notice named Krystyan Merk). Breyer's table of farmers has a row for 1840 (87 farmers, 1368 Morgen) beside 1868 (91; 1,691). The file's Russian index lists further Łazińsk petitions not held: no. 89 Zelmer and Hohm (10 September 1868), no. 90 Gośka and Hohm (21 September/3 October 1868), no. 91 Wilhelm Hohm alone "with documents" (15/27 January 1868, ten leaves) — the largest single piece of the colonists' papers in the file. The 1838 new table ("w roku 1838 nową Tabelle ułożył, i rewior ... na 3 Rewiory podzielił, i na 2ch wcale paść Bydła, zabrania ... zrobił 11 porębów i zagaja") and the owner's forest management the 1860 summons defends ("Przy urządzeniu lasów Trąbczyńskich i gospodarstwa, służebność pastwiska i zbieraniny ... jest nader uciążliwą"; and the 1840 notice's "Bory i lasy do dóbr Trąbczyna należące zajmują w ogólności około morg. 2000.") stand behind the counterclaim; the 1858 Administrative Council resolution the summons pleads is not the published pardon resolution of 1/13 August 1858.
+
+**Documents.** newspapers/dziennikurzgubkaliskiej1839n45/original.md lines 71–73 ("około morg 1348"), 108–137 (the 90 names; notes.md lines 47–49 "the print skips 76 and repeats 75"); newspapers/dziennikurzgubkaliskiej1840n5/original.md lines 55–56 ("około morg. 1348."); `app539680783-001` lines 14 ("1. Daniela Hom.", "30. Krystjana Sehr.", "44. Wilhelma Hohm.", "58. Marcina Heck.", "79. Bogusława Kuhn"), 16 ("82. Bogusława Moritz.", "86. Krystjana Rejch. 87. Jana Schwebs."), 44 ("Przy urządzeniu lasów Trąbczyńskich ..."), 43 (the 1858 resolution), 40 ("postanowienie Rady Administracyjnej w roku 1858 wyrzekło"), 22; `apl399801333-005` lines 238–240 ("xxx Daniel Hohm" / "xxx Wilhelm Moritz"); `apl399801333-006` lines 249 (the 1838 table), 261–264 ("Ludwig Hintz" / "Krystyan Sehr" / "Kolonia Łazieńska dnia 10/22 Sierpnia, 1868 r."); `apl399801333-001` lines 101–104 ("89,... Цельмера и Гома", "90,... Госьки и Гома", "91,... Вильгельма Гома ... 10,136"); `apl399806603-1` lines 124, 126–131, 13; `apl399806603-002` lines 163–166 (f261); `app539680716-004` lines 118 (the 1875 pencil heading), 138, 163, 220, 224 ("Вообще 1691 мор. 219 пр."), 262 ("1840,87,1368"), 263 ("1868,91 Wirte.,1691"); `app539680716-002` lines 55, 58–101 (Emilienheim table 28 March 1868); `app539680716-001` lines 40, 16–52 (the 1858 Emilienheim roll; its households in the same order as the 1868 table); `app539680716-007` lines 262–263; `apl399806603-1` lines 116, 124. units/apl399801333/notes.md lines 65, 215–217; NEEDS_CONFIRMATION lines 2565–2566.
+
+**Belongs to.** the `wlodzimierz` era essay lines 12–39 (the 1839 roll, the 1860 list, the 1868 table); newspapers/dziennikurzgubkaliskiej1839n45/notes.md ("What it bears on", lines 69–76); the gazetteer entries `lazinskie-oledry`, `trabczynskie-stare-oledry`, `michalinow-olesnicki`; connections joining `apl399801333-001`, `-005`, `-006` with `apl399806603-001`/`-002`, `app539680783-001`, `app539680716-001`/`-002`/`-004`/`-007` and the 1839/1840 items; units/apl399801333/notes.md and units/app539680716/notes.md. (The candidates of the app539680783, apl399801333, apl399806603 and app539680716 sweeps on the colony rolls, the tenants and their figures are entered once, here.)
+
+**Identifications.** The edition's ruling: Daniel and Wilhelm Hohm are "probably" the table's Холмъ Даніель and Холмъ Вильгільмъ. Claude's reading: the summons's Daniel Hom and Wilhelm Hohm, Krystyan Sehr, and the petitions' signers are the table's men (name and colony); Wilhelm Moritz in neither document; that the 1838 table and the summons's "urządzenie lasów" are the same forest arrangement; that Breyer's 1840 row rests on the gazette's 1,348 read as 1,368 (only an inference; the row carries no source). The 1839 list's "90 numbered entries (75 twice, 76 missing)" is Claude's count of the printed numbers; the newspaper item's own summary says 91 names. The 1860 list numbers 97 persons, not 97 farmsteads; the 1868 table 91 farmsteads. The Emilienheim table and its 1858 tax roll (29 householders) name the same households in largely the same order: no. 1 Krystyan Szejnwald / Шенвальдъ Кр., no. 8 Jan Berger / Berger Joh., no. 9 Gottfried Lieske / Liske Gottfr., no. 10 Gottlieb Szeinfisz / Schönfisch Gottl., etc.; the 1868 table is the old roll carried over the reform with the school farmstead (7 Morgen 116 rods), the sołtys's plot, cemetery and roads added.
+
+**Status.** Candidate.
+
+#### f264 — "Komisarz Baron Rosen": the commissioner of the Łazińsk papers who both granted Krystian Lippeldt his pasture at the "smugi" of Włodzimirów (appealed, 23 July 1865) and, as the 1868 petition says, recognised the colonists' 1805 privilege
+
+**Finding.** On 23 July 1865 Count Włodzimierz Miączyński appealed to the Kalisz Commission for Peasant Affairs against "the attached decision of the Honourable Baron von Rosen", which had granted a certain Krystian Lippeldt, of a neighbouring village, a servitude of grazing 2 horses and 7 head of horned cattle "na majem territorium", namely on the folwark Włodzimirów at the places called "smugi". Three years later the Łazińsk colonists wrote that "J.W. Komisarz Baron Rosen" recognised all the rights of their privilege as lawful for them, and bound the owner to produce the mortgage map of 1805 "na dzień 3/15 Sierpnia". The same commissioner thus stands in the file on both sides of the forest question. The petition adds that the owner drew up the new table at the visit of "Komisarza Wielmożnego Władimirowa" (the 10th district commissioner), with false witnesses paid 12 roubles each.
+
+**Documents.** `apl399801333-004`: units/apl399801333/corpus.txt line 207 ("Jak przekonywa załączająca się decyzja Wielmożnego Barona v Rosen, przyznane zostało niejakiemu Krystianowi Lippeldt służebność pasania 2 koni i 7iu sztuk bydła rogatego na majem territorium a mianowicie na folwarku Włodzimirów w miejscach zwanych smugi."), 211 ("W jednym polu nad granicą Emilienhejm, znajdują się trzy dołki tak zwane smugi"), 224, 227; English apl399801333-004.yml lines 10–13. `apl399801333-006` line 247 ("i to wszystko J.W. Komisarz Baron Rosen przyznał nam, za prawne ..."), 249 ("hipotecznej z roku 1805 na dzień 3/15 Sierpnia ..."), 249–250 (the false witnesses); English -006.yml lines 22–25. `apl399801333-003` line 175 ("Wgo Komisarza 5 Rewiru"); timeline site/_data/timeline.yml line 1263.
+
+**Belongs to.** the `wlodzimierz` era essay lines 20–27; units/apl399801333/notes.md; possibly the gazetteer's Włodzimirów entry; no person entry for Rosen (the editor's ruling).
+
+**Identifications.** The documents call him "Barona v Rosen", "Baron Rosen" and "J.W. Komisarz Baron Rosen" but do not say he was the Commissioner of the 5th District (whose decision of 13/25 May 1865 the owner also appealed); that the two are one commissioner is Claude's inference from name and title only. The bribery allegation is the colonists' own.
+
+**Status.** Candidate.
+
+#### f265 — The file's index lists further Łazińsk petitions that the edition does not hold: Wilhelm Hohm alone "with documents" (15/27 January 1868, ten leaves, no. 91), Zelmer and Hohm (10 September 1868, no. 89), Gośka and Hohm (21 September/3 October 1868, no. 90)
+
+**Finding.** The Russian index of file no. 167 (document 1) lists further petitions of the colonists beside the two photographed: no. 89 "Прошеніе Цельмера и Гома, отъ 10 Сент. 1868г." (1 leaf, folio 134); no. 90 "Прошеніе Госьки и Гома, отъ 21 Сент./3 Окт. 68г." (1 leaf, folio 135); no. 91 "Прошеніе Вильгельма Гома, отъ 15/27 Янв. 68г., съ документами" (10 leaves, folio 136) — the largest single piece of the colonists' papers in the file. The index also has the Central Commission's orders (nos. 95, 92, 98) and the Słupca district commission's reports (nos. 99, 105) alongside Commissioner Vladimirov's reports (nos. 83, 93, 96). These papers are not among the editor's photographs.
+
+**Documents.** `apl399801333-001`: units/apl399801333/corpus.txt lines 101–104 ("89,... Цельмера и Гома ...", "90,... Госьки и Гома ...", "91,... Вильгельма Гома, отъ 15/27 Янв. 68г., съ документами",10,136), 105, 108, 111–112, 116, 119, 127; English apl399801333-001.yml lines 397, 399, 425, 433, 439, 441, 472–473, 480, 521–522. units/apl399801333/notes.md line 65 ("Гома" (nos. 89-91) is Hohm).
+
+**Belongs to.** units/apl399801333/notes.md and about.md; the `wlodzimierz` era essay (the colonists' petitioning continues after the 1868 table); possibly a timeline note; a connection if the entries are linked.
+
+**Identifications.** Index entries only. "Гома" = Hohm is the edition's reading; "Цельмеръ" = Zelmer; "Госьки" is given "Gośka" in the edition's English. That Wilhelm Hohm's January petition answers the Central Commission's order of 14 December 1867 is Claude's inference; what the ten leaves held is not said.
+
+**Status.** Candidate.
+
+#### f266 — The ukase of 26 May (7 June) 1846 in the estate's papers: the Nowa Wieś appeal builds on its article 2 and a "tabelli dodatkowej z r. 1846", and the Łazińsk table of 1868 classes its farmsteads under the ukases of 1846 and 1864
+
+**Finding.** In his appeal of 10/22 August 1865 against the Commissioner of the 5th District's decision of 13/25 May 1865 (no. 83), Włodzimierz Miączyński writes that when the Supreme Ukase of 1846 was issued Nowa Wieś had eight peasant farmsteads; that under article 2 of the 1846 ukase the owner had to find new takers within two years and gave them farmsteads out of his folwark land; and that the exchange stands in a supplementary table of 1846. He reads article 6 of the 1864 ukase (only land that passed to the owner without exchange is subject to return) and article 8. The Łazińsk liquidation table of 1868 heads its first class "Усадьбы подходящія подъ дѣйствіе Указовъ 26 Мая (7 Іюня) 1846 и 19 Февраля (2 Марта) 1864" — the same 1846 ukase. The appeal names the estate's "rejestru pomiarowego w dobrach Trąbczynie" and denies any common pasture ("Co do pastwiska — to włościanie z Nowej wsi nigdy niemieli wspólnego z dworem. —").
+
+**Documents.** `apl399801333-003`: units/apl399801333/corpus.txt lines 175, 187 ("w Nowej wsi znajdowało się ośm osad włościańskich ..."), 190 ("w ścisłem zastosowaniu się do Ukazu Najwyższego z r. 1846 — i spełniając obowiązek w Art. 2 pomienionego prawa ..."), 193 ("ta zamiana wreszcie zamieszczona w tabelli dodatkowej z r. 1846 ..."), 194, 196–198 ("Co do pastwiska — to włościanie z Nowej wsi nigdy niemieli wspólnego z dworem. —"); English -003.yml lines 21–24, 60–62, 71–73, 91–98, 113–114, 120. `apl399806603-001` line 13 ("I. Усадьбы подходящія подъ дѣйствіе Указовъ 26 Мая (7 Іюня) 1846 и 19 Февраля (2 Марта) 1864."), 147 (copy); English apl399806603-002.yml line 50.
+
+**Belongs to.** the `wlodzimierz` era essay lines 29–39; units/apl399801333/notes.md; units/apl399806603/notes.md; the gazetteer's Nowa Wieś entry.
+
+**Identifications.** The appeal is the owner's own account; the edition holds no text of the ukases of 1846 or 1864. That the "tabelli prestacyjnej z r. 1846" of Nowa Wieś is the same instrument as class I's heading of the Łazińsk table is Claude's inference; the documents do not join them.
+
+**Status.** Candidate.
+
+### From `apl399806603` (APŁ 39/98/0/-/6603, the Łazińsk liquidation table and its inscriptions)
+
+#### f267 — The 1897 inscription and the 1896 map's explication split the survey as usable 1,034 des. 2,102 saz. / unusable 33 des. 1,570 saz., but the 1896 statement's own columns total usable 1,033 des. 1,478 saz. / unusable 34 des. 2,194 saz. — 3,024 square sazhens apart, though all three give the same total of 1,068 des. 1,272 saz.
+
+**Finding.** The inscription of 29 November 1897 records the result of the 1896 survey as 1,068 desiatins 1,272 sazhens, "of that usable 1,034 des. 2,102 saz. and unusable 33 des. 1,570 saz."; the Pełzucki map drawn for the same survey gives the same split in its explication and the same total. The statement of the survey (document 6) gives in its columns of buildings, arable, meadow and pasture 17 des. 501 + 558 des. 1269 + 106 des. 567 + 351 des. 1541 = 1,033 des. 1,478 saz. of usable land, and unusable 34 des. 2,194 saz. The total agrees in all three witnesses (1068.1272); the split differs by 1 desiatin 624 sazhens (3,024 square sazhens). The edition's notes record the four rows of the statement that do not add up as written, but not this difference between the statement's totals and the surveyor's summary.
+
+**Documents.** `apl399806603-5`: units/apl399806603/corpus.txt lines 368–370 ("опредѣленъ въ 1068 дес. 1272 саж. въ томъ числѣ удобной 1034 дес. 2102 саж. и неудобной 33 дес. 1570 саж."), 372–373 ("по исключеніи прежнихъ цифръ, оказавшихся невѣрными."); English apl399806603-005.yml lines 34–38. `apl399806603-6` lines 485–486 ("Неудобной земли,,,,,,,,,12,741,12,741" / ",Всего,17,501,558,1269,106,567,351,1541,34,2194,1068,1272"). maps/pelzucki1896/texts.yml lines 169–176 (the explication: 842 des 219 saz usable basic; 28 des 1235 saz unusable; 870 des 1454 saz; 192 des 1883 saz; 5 des 335 saz; 197 des 2218 saz; total 1068 des 1272 saz); maps/pelzucki1896/notes.md lines 70–75. units/apl399806603/notes.md lines 48–55 (the edition's row check).
+
+**Belongs to.** `reference/discrepancies.yml` `lazinsk-counts` (add a version with these three witnesses); units/apl399806603/notes.md; maps/pelzucki1896/notes.md; NEEDS_CONFIRMATION lines 1744–1749.
+
+**Identifications.** Arithmetic is Claude's from the documents' own figures. Which split is right is not settled; the surveyor's explication and the 1897 inscription agree against the statement.
+
+**Status.** Candidate.
+
+#### f268 — The Łazińsk settlers' own memory of the servitude exchange (Breyer, July 1936: "Servitut bekommen vom Gute Trombczyn um 1880? Grünwald um 1904") against the documents' 1892–1897 dates
+
+**Finding.** In July 1936 Albert Breyer wrote in his Łazińsk notebook: "Servitut bekommen vom Gute Trombczyn um 1880? Grünwald um 1904. Die Servitute wurden zum alten Land beim Rejenten zugeschrieben, müssen auch davon hohe Steuern zahlen." The documents date the exchange to a voluntary transaction of 14 June 1892, confirmed 29 April 1894, entered 12 October 1894; the survey followed in 1896, its figures entered 29 November 1897. The settlers' memory, forty-four years later, is not the documents' date (the notebook asks "um 1880?" and gives Grünwald "um 1904"); the second notebook (Grodziec, July 1936) records the same kind of memory for the neighbouring colonies — at Józefów "Laut Inventar bekamen Servitut vor 45 Jahren" (c. 1891), at Białobłoty and Orlin "Vor 10 Jahren".
+
+**Documents.** `app539680669-1`: units/app539680669/corpus.txt lines 142–148 ("Servitut bekommen vom Gute Trombczyn um 1880?", "Grünwald um 1904", "Die Servitute wurden zum alten Land beim Rejenten zugeschrieben, müssen auch davon hohe Steuern zahlen."); `app539680669-2` lines 751–757, 863–864 ("Laut Inventar bekamen Servitut vor 45 Jahren."). `apl399806603-4` lines 310–318 ("согласно добровольной сдѣлкѣ, отъ 14 Іюня 1892 года ... и утвержденной Губернскимъ Присутствіемъ 29 Апрѣля 1894 г."); English apl399806603-004.yml lines 22–36. `apl399806603-5` lines 359–360 ("29 ноября 1897 года вслѣдствіе измѣренія, произведеннаго въ 1896 году"), 374 ("Городъ Калишъ 14 Іюля 1901 года.").
+
+**Belongs to.** the `twentieth-century` era essay lines 19–29; the `wlodzimierz` essay lines 41–51; units/app539680669/notes.md; units/app539680716/notes.md.
+
+**Identifications.** The quotes are the edition's transcription of Breyer's notebook; "um 1880?" is Breyer's own question mark; "Grünwald um 1904" names a man or farm. The comparison with the documents' dates is Claude's reading (weaker on "Grünwald um 1904").
+
+**Status.** Candidate.
+
+### From `app539680783` (APP 53/968/0/-/783, the printed summons of 1860)
+
+#### f269 — The estate's debts across two generations: the 1839/40 attachment and sale of Trąbczyn for 250,000 złoty, and the 1860 summons's Bank of Poland Treasury loan and a Credit Society loan still to be taken up
+
+**Finding.** In September 1839, at the suit of Marcin Radoński of Jarantów, the Kalisz tribunal's clerk attached Trąbczyn and Szetlewek "na satysfakcyą summy 250000 złotych polskich" (acts of 4/16, 5/17 and 6/18 September 1839); at the third announcement of the auction (5/17 January 1840) Radoński offered "za dobra Szetlewek złotp. 124687 w Listach Zastawnych a za dobra Trąbczyn złtp. 495000 w Listach Zastawnych białych", the provisional adjudication set for 6/18 February 1840. Twenty years later the 1860 summons asks the experts to regard "wymagania Banku Polskiego, z tytułu udzielonej pożyczki Skarbowej, jak niemniej Towarzystwa Kredytowego, z tytułu zaciągnąć się mającej najwyższej pożyczki". The 1840 notice is followed on its own page by a notice of the Land Credit Society (not transcribed). The thread is the estate's debt from Michalina's years into her son's.
+
+**Documents.** `dziennikurzgubkaliskiej1840n5-1`: newspapers/dziennikurzgubkaliskiej1840n5/original.md lines 17–24 ("na satysfakcyą summy 250000 złotych polskich zajęte zostały", "aktem zajęcia w dniach 4/16 5/17 i 6/18 Września 1839 r."), 27–28, 63–64 ("około 199 włók 20 morgów i 103 prkw."), 151–154 ("za dobra Szetlewek złotp. 124687 w Listach Zastawnych a za dobra Trąbczyn złtp. 495000 ... na dzień 6/18 Lutego 1840 roku"); English -1.yml lines 13–20, 156–161. `dziennikurzgubkaliskiej1839n45-1` (the attachment start, 950,000 złoty, line 20 "na satysfakcyą Summy 950,000 złotych polskich"); `app539680783-001` lines 22 ("i na wymagania Banku Polskiego, z tytułu udzielonej pożyczki Skarbowej, jak niemniej Towarzystwa Kredytowego, z tytułu zaciągnąć się mającej najwyższej pożyczki."), 47; English app539680783-001.yml lines 103–105, 254–255.
+
+**Belongs to.** the `restitution` era essay (the 1839/40 attachment and sale, after the debts) and the `wlodzimierz` essay lines 12–27; a new connection `app539680783-1` ↔ `dziennikurzgubkaliskiej1840n5-1` (and the 1839 item); reference/genealogy.yml lines 1291–1310 (Włodzimierz bio) and the Michalina bio.
+
+**Identifications.** The 1860 summons says the Credit Society loan "zaciągnąć się mającej" (projected); the Bank of Poland's loan is "udzielonej" (granted). No document read links the 1839/40 claim of 250,000 złoty to the 1860 loans. The 1840 notice calls the debtor "Michaliny z Piusińskich" (printed so; the 1839 "Maryanny").
+
+**Status.** Candidate.
+
+#### f270 — Count Włodzimierz Miączyński before the 1860 summons: restored to civil rights in 1858 after a 1856 sentence of confiscation, and paid liquidation money for Szatumek in 1868
+
+**Finding.** Count Włodzimierz Miączyński, at whose request the counterclaim of 19 October 1860 was issued, had been sentenced to confiscation of property by the Administrative Council on 3 (15) April 1856 (No. 10,578); by the Council's resolution of 1 (13) August 1858 (Kurjer Warszawski of 25 September / 7 October 1858), on the Supreme permission to return, he and Father Piotr Falkiewicz were restored to the enjoyment of civil rights from 23 March (4 April) 1857. The summons therefore comes three and a half years after the sentence and two years after its publication; and the summons's own "postanowienie Rady Administracyjnej w roku 1858" on perpetual leaseholders is a different resolution of the same Council in the same year. Five weeks after the Łazińsk table was confirmed, the Liquidation Commission's notice in the Dziennik Warszawski of 19/31 March 1868 names "Hr. Włodzimierz Miączyński, właścicielowi dóbr Szatumek" in gmina Trąbczyn as due rs. 2,895 kop. 93 by its resolution of 14 (26) March 1868 — beside the table's 10,055 roubles 70 kopecks "въ пользу бывшаго владѣльца селенія" (unnamed there).
+
+**Documents.** `app539680783-001` line 10 ("Na żądanie Włodzimierza Hrabiego Miączyńskiego, dziedzica dóbr Trąbczyna ..."), 40, 43; English -001.yml lines 7–9, 206–218. `kurjerwarszawski1858n265-1`: newspapers/kurjerwarszawski1858n265/original.md lines 22–28 ("Włodzimierz Miączyński, postanowieniem Rady Administracyjnej z dnia 3 (15) Kwietnia 1856 roku, Nro 10,578, i Piotr Falkiewicz ... powracają do używania praw cywilnych od dnia 23 Marca (4 Kwietnia) 1857 r., jako od daty Najwyżej udzielonego im ułaskawienia."), 40–41; English lines 19–23. `dziennikwarszawski1868n63-1`: newspapers/dziennikwarszawski1868n63/original.md lines 12–17 ("w ilości rs. 2,895 kop. 93, przypadające ... Hr. Włodzimierzowi Miączyńskiemu, właścicielowi dóbr Szatumek ... Gminie Trąbczyn"); English lines 7–11. `apl399806603-1` lines 130–131 ("ликвидационный капиталъ въ десять тысячъ пятьдесятъ пять руб. семьдесятъ коп. (10055 руб. 70 коп.)").
+
+**Belongs to.** reference/genealogy.yml lines 1291–1310 (Włodzimierz bio: extend with the 1856 sentence, 1857 pardon, 1858 resolution and 1868 Szatumek payment); reference/people.yml line 888; the `wlodzimierz` era essay lines 12–27 and reference/eras.yml lines 315–324; new connections `app539680783-1` ↔ `kurjerwarszawski1858n265-1` and `app539680783-1` ↔ `dziennikwarszawski1868n63-1` ↔ `apl399806603-1`. (The app539680783 sweep's candidate 1 and the apl399806603 sweep's candidate 3 are entered once, here.)
+
+**Identifications.** The edition's: the 1858 published resolution and the summons's 1858 resolution are different acts (plain from the printed text); the Włodzimierz of the 1858 resolution, the Count of the summons and the owner of Szatumek are one man (people.yml line 888); "Szatumek" itself is not identified in the register (NEEDS_CONFIRMATION). That the table's unnamed "former owner" is Włodzimierz is the era's account, not the table's word. The cause of the 1856 confiscation is not stated.
+
+**Status.** Candidate.
+## twentieth-century
+
+### From `app539680545` (APP 53/968/0/-/545, Breyer's sheets on the Polonisation of surnames)
+
+#### f271 — Breyer's "Polonisirte" pairs stand already in the edition's own records of the Trąbczyn estate's colonies (1839, 1840, 1860, 1868), and both forms of the Schmechel/Szmigielski name stand side by side in 1860
+
+**Finding.** The edition's Breyer sheets give German surnames with their Polonised forms for the gmina Zagórów (Schmeckel – Szmigielski, Betke – Bedtka, Gerke – Gierka, Pidda – Peda, Nachtigall – Słowiński, Fuhrmann – Fuhrmański, Bobel – Rybicki, 1843 and 1855). The edition's own records of the Trąbczyn estate's colonies carry the same class of name a generation earlier: the Kalisz governorate's sale notice of 1839 (repeated 1840) lists colonist tenants already as Szmigielski, Zieliński, Fuhr, Nachtigal and Betke; the 1860 summons names Rybicki, Gerke, Betka, Peda, Szmigielski — and in the same list one Marcin Schmechel (Nowo-Łazińska: "65. Samuela Szmigelskiego" and "89. Marcina Schmechel."); the 1868 liquidation table of Łazińsk writes Шмигельскій, Шмигель, Бетке, Герке. The drift Breyer recorded in the 1930s is visible in official documents over thirty years, decades before his sheets; the 1860 list cautions against taking his equations as identifications.
+
+**Documents.** `app539680545-001`: units/app539680545/corpus.txt line 3 ("P. Winkler Polonisierte Namen."), 5 ("Gem. Zagórów"), 9 ("Schmeckel - Szmigielski"), 10 ("Betke - Bedtka"), 11 ("Gerke - Gierka."); `app539680545-002` line 23 ("4. Nachtigall - Słowiński"), 24 ("5. Fuhrmann - Fuhrmański"), 28 ("9. Pidda - Peda"); units/app539680545/about.md line 9. newspapers/dziennikurzgubkaliskiej1839n45/original.md lines 127, 131, 140–141, 146–152 ("59. Wilhelm Fuhr ... 73. Krystyan Betke ... 6. Marcin Szmigielski ... 5. Antoni Zieliński ... 11. Samuel Szmigielski ... 22. Krystyan Nachtigal."); `dziennikurzgubkaliskiej1840n5/original.md` lines 93–113; `app539680783-001` lines 14 ("36. Krystjana Betka", "65. Samuela Szmigelskiego"), 16 ("89. Marcina Schmechel."); `apl399806603-1` lines 38 ("23,Шмигельскій Вильгельмъ"), 59 ("42,Наслѣд. Бетке Кристіяна"), 71 ("52,Шмигельскій Самуилъ"), 83 ("64,Герке Готфридъ"); `app539680716-004` lines 142, 162, 173–174.
+
+**Belongs to.** the `wlodzimierz` era essay lines 20–39 and the `twentieth-century` essay lines 19–29 (Breyer's work); units/app539680545/about.md line 9; possibly a connection `breyer-names-and-the-colony-lists`.
+
+**Identifications.** The edition's: the lists are undated sheets of Breyer's (1843, 1855 are the dates of the named changes); no person is named; about.md gives 1843 and 1855 as the earliest dates for gmina Zagórów. Claude's observation: the 1839/1840 notices name tenants of the Trąbczyn estate's colonies — gmina Trąbczyn, not Zagórów: shared surnames, not proved same households. Caution: the records do not show the German original of Szmigielski or Zieliński; the 1860 summons names both "Samuela Szmigelskiego" and "Marcina Schmechel".
+
+**Status.** Candidate.
+
+#### f272 — The two pastors Breyer names as the makers of the Polonised names (Winkler of Wieluń, Boerner of Zduńska-Wola) are both in Kneifel, who also gives a Wilhelm Winkler as Zagórów's first pastor (1856–1860) — the Winkler of the list's heading and its dates (1843, 1855) remain unreconciled
+
+**Finding.** Breyer's essay says commune heads and evangelical pastors, "Pastor Winkler in. Wieluń, Pastor v. Boerner in Zduńska-Wola", had German names transferred into Polish wholesale; the first sheet is headed "P. Winkler Polonisierte Namen." with "Gem. Zagórów" and the dates 1843 and 1855. Kneifel (1937) lists "Wilhelm Winkler, 1856—1860" as the first pastor of the newly independent parish of Zagórów and names "Winkler-Wieluń" among the pastors at Haberkant's jubilee on 16 July 1904; Kneifel (1964) gives a Pastor Boerner at Zduńska-Wola in 1895. Kneifel (1937) also gives two further Winklers at Kalisch and says the Zagórów Winkler left in 1860 after dissensions; no source dates the Wieluń pastorate to 1843 or 1855. The about page's "presumably the Pastor Winkler in Wieluń" therefore still stands open.
+
+**Documents.** `app539680545-001`: units/app539680545/corpus.txt lines 3, 5, 4, 15. `app539680545-007` lines 215–216 ("Pastor Winkler in. Wieluń, Pastor v. Boerner in Zduńska-Wola"); English app539680545-007.yml lines 30–32; units/app539680545/about.md line 13 ("Pastor Winkler is presumably the \"P. Winkler\" whose list of names opens the collection"). literature/kneifel1937/original.md line 1395 ("Seit Weihnachten 1856 amtierte als erster Ortspfarrer ... Pastor Wilhelm Winkler."), 1403, 285 ("Winkler-Wieluń"), 1453 ("Wilhelm Winkler, 1856—1860."), 373, 377; literature/kneifel1964/original.md line 201 ("Auf Pastor Boerners Antrag hin errichtete man 1895 ..."), 191 (the earlier Płock Boerner).
+
+**Belongs to.** the holding's page (units/app539680545/about.md line 13) and NEEDS_CONFIRMATION (the identity of the list's "P. Winkler"); the `twentieth-century` era essay lines 19–29; possibly a connection `breyer-polonising-pastors`.
+
+**Identifications.** The edition's ruling: "Pastor Winkler is presumably the P. Winkler" (about.md). The book evidence is Kneifel's. Claude's caution: if the heading and the essay's Winkler are the same pastor of Wieluń, the years 1843 and 1855 are the dates of the changes he noted, not of his time in Zagórów.
+
+**Status.** Candidate.
+
+#### f273 — Breyer's essay on the German middle schools of the Łódź region stands beside the books' record that the German schools were Polonised in 1937 (the one-class German school of Wrąbczynkowskie Holendry renamed a public school on 15 November 1937)
+
+**Finding.** Breyer's sheet (doc. 6) describes the five German middle schools of the Łódź region — boys' and girls' gymnasium at Lodz, the coeducational gymnasiums at Pabjanize, Zgierz and Sompolno — agreeing a common 12-year course on the recommendation of a directors' conference, and calls for subject conferences "Im Interesse des ehmalig kongreßpolnischen Deutschtums". Słowiński & Połom (2024) puts next to it the end of that school world: its chronology's entry for 1937 is "Die deutschen Schulen werden polonisiert", and it records that the one-class German public school at Wrąbczynkowskie Holendry was renamed a public school as of 15 November 1937. Breyer's essay is undated (the sheets are of the 1930s); the book supplies the term to which the schools he described were tending.
+
+**Documents.** `app539680545-006`: units/app539680545/corpus.txt lines 163–168 ("Die übrigen fünf deutschen Mittelschulen und zwar: das deutsche Knabengymnasium zu Lodz, das deutsche Mädchengymnasium zu Lodz, die deutschen Koedukationsgymnasien zu Pabjanize, Zgierz und Sompolno haben sich ... auf einer gemeinsamen Grundlage hin verständigt."), 173–177, 191 ("Im Interesse des ehmalig kongreßpolnischen Deutschtums"); English app539680545-006.yml lines 8–14, 52. literature/slowinskipolom2024/original.md line 3332 ("| 1937 | Die deutschen Schulen werden polonisiert, Bau des Pfarrhauses."), english.md line 3334; original.md line 1359 ("Z dniem 15 listopada 1937 roku jednoklasowa niemiecka szkoła powszechna przemianowana zostaje na publiczną szkołę"), english.md line 1357; original.md line 1324 (the Wrąbczynkowskie Holendry school chronicle).
+
+**Belongs to.** the `twentieth-century` era essay lines 19–34 (Breyer's Sompolno school is already there) and the holding's page.
+
+**Identifications.** The book's 1937 line is the chronology of the parish book and names no school; the Wrąbczynkowskie Holendry school is an elementary school, not one of Breyer's five middle schools; the connection is Claude's inference, a candidate. Breyer's own related remark in breyer1938 original.md line 570 ("Die Gründe dieser völkischen Gefährdung sehen wir im Nichtvorhandensein von deutschen Schulen ...").
+
+**Status.** Candidate.
+
+#### f274 — Two 1930s witnesses of the German name in the Zagórów country: the Kurjer Poznański's colonists asserting German (1933) and Breyer's townspeople hiding it (1930s)
+
+**Finding.** The anonymous note in the Kurjer Poznański of 12 July 1933 (the communes of Oleśnica, Trąbczyn, Szymanowice) shows the German colonists raising their German again: "nie w polskim a niemieckim języku się odzywają", their school children answering in German, the Evangelical teacher dismissed after the inspector's visit. Breyer's essay of the same decade shows the opposite side in the towns: "Als ein öffentliches Ärgernis ist derart Leuten nur noch ihr deutscher Familienname geblieben"; the legal change of name through the "Monitor Polski" is slow and costly, and commune heads and pastors take the simpler way of translating the name into Polish. Read together they put the name question of the 1930s in two lights (national assertion in the colonies; shedding the name in the towns) for the era essay.
+
+**Documents.** newspapers/kurjerpoznanski19330712/original.md lines 20–21 ("nie w polskim a niemieckim języku się odzywają"), 26–31; english.md lines 11–12, 17–20. `app539680545-007`: units/app539680545/corpus.txt lines 205–206 ("Als ein öffentliches Ärgernis ist derart Leuten nur noch ihr deutscher Familienname geblieben."), 207–208, 208–210 ("Wer aufmerksam die ersten Jahrgänge der Staatszeitung „Monitor Polski“ durchblättert, wird manche schöne Blüte dieser Art vorfinden."), 214–216; English app539680545-007.yml lines 16–18, 20–24, 30–32.
+
+**Belongs to.** the `twentieth-century` era essay lines 19–34 (a paragraph on Breyer's sheets and the Kurjer note); the Kurjer note is already on the site (`site/_newspapers/kurjerpoznanski19330712.md`) and in NEEDS_CONFIRMATION lines 508, 583–607; the connection to Breyer's essay is proposed only as a reading.
+
+**Identifications.** Claude's reading (a contrast of two witnesses), not the edition's ruling; different places (rural communes; towns) and times within the 1930s (1933; the undated essay).
+
+**Status.** Candidate.
+
+### From `app539680669` (APP 53/968/0/-/669, Breyer's field notebooks of July 1936)
+
+#### f275 — Włodzimierów: Breyer's notebook gives two dates for its parcelling (about 1896 and about 1911), and the name is older than either
+
+**Finding.** In the second notebook the villagers of Łazińsk told Breyer that Włodzimierów was parcelled out of the Trąbczyn estate "vor 25 Jahre" (doc 2: about 1911), "fast alles Deutsche", the owner "Graf Miączyński"; but a later page of the same notebook puts "Włodzimierzow" arising out of Trąbczyn "Bei 40 Jahre" (about 1896); and the first notebook twice asks the question without an answer ("Wann parzelliert Restgut Trąbczyn? Jesse gekauft, wann?"). The edition's twentieth-century era essay ("about 1911") and the owners' tree (Tadeusz Miączyński, ABT 1911) rest on the 25-year figure only. Set beside this: the gazetteer's Włodzimirów entry has the name from an 1826 Trąbczyn Catholic parish record, as a folwark on Richter 1843, and on Kozłowski 1861 and Trąbczyn 1886; Pełzucki 1901 gives "Kolonia Włodzimirów"; NEEDS_CONFIRMATION records Tadeusz's repurchase in 1896. So the 1901 "colony" and the 1896 repurchase fit the "40 years" estimate, and the place-name itself predates the parcelling.
+
+**Documents.** `app539680669-2`: units/app539680669/corpus.txt lines 577–587 ("Włodzimierow parzeliert fast alles Deutsche.", "Parzeliert Włodzimierow vor 25 Jahre vom Gute Tramb¬czyn, Besitzer hiess: Graf Miączyński.", "Restgut hatte an 60 Morgen. Jesse kam aus Białobłoty."), 620–622 ("Bei 40 Jahre als Wło¬dzimierzow entstand von Trąbczyn aus"); `app539680669-1` lines 90–92 ("Restgut Trąbczyn. Jesse gekauft, wann?"), 367–370 ("Wann parzelliert Restgut Trąbczyn? Jesse gekauft, wann? Heisst heute Wlodzimierow. Noch lange vor dem Kriege."). reference/gazetteer/wlodzimirow.yml lines 15, 27–28, 30–33; site/eras/twentieth-century.md lines 12–15 ("about 1911 it too was parcelled out, almost all of it to German settlers"); reference/estate_tree.yml lines 1606–1611; NEEDS_CONFIRMATION lines 424–432.
+
+**Belongs to.** site/eras/twentieth-century.md lines 12–15; reference/estate_tree.yml lines 1605–1611; NEEDS_CONFIRMATION lines 424–439; reference/gazetteer/wlodzimirow.yml. A discrepancy note could be added.
+
+**Identifications.** The edition's printed date is "about 1911" (Breyer's "25 years ago"). "Bei 40 Jahre" is Breyer's own same notebook. Claude's inference (candidate): the 40-year estimate (c. 1896), the 1896 repurchase and the 1901 "Kolonia Włodzimirów" fit together better than 1911; no document dates the parcelling. The owner's forename remains unnamed in the notebook; the era's ownership line ends the Miączyński span in 1901.
+
+**Status.** Candidate.
+
+#### f276 — Mielke at Łazińsk: a teacher "seit 1925" still in office in July 1936, a school building of 1933 or 1934, a book that removes him in 1932 — the dismissed teacher of the 1933 note is not him
+
+**Finding.** Breyer's notebook of July 1936 lists the teachers of Łazińsk as "Mielke seit 1925" and records a new school building then being built ("Seit 2 Jahren eine Hilfskraft, da ein neues Schulgebäude gebaut wurde": under way since about 1934), 186 children on the first day and "10 Jahre hindurch 170 Schüler bei einem Lehrer". The Ostdeutscher Beobachter's feature on Łazińsk of 19 July 1942 has Mielke build a new German school "aus eigenen Mitteln" in 1933, the Poles letting him work "Nur vier Jahre noch" (to about 1937) before transferring him to Galicia and dismissing him in 1939, and his return in 1940 as head of a school of 153 children with four teachers. Słowiński & Połom (2024) draw from Kneifel 1937 the start "od 1925 roku", from the Łazińsk school chronicle (Magryta, 1946) the start "od 1932 roku", from Eugeniusz Plitt's memoir the removal in 1932, and from another passage the departure in 1936 and the schoolhouse of 1933. The witnesses contradict each other on the year of his coming (1925 or 1932), of his removal (1932, 1936, c. 1937), and of the building (1933 or 1934). So the Evangelical teacher dismissed in the Kurjer Poznański's note of 12 July 1933, left unidentified there, cannot be Mielke, since Breyer found him teaching in Łazińsk in July 1936.
+
+**Documents.** `app539680669-1`: units/app539680669/corpus.txt lines 235–238 ("Lehrer i. Łazinsk: Mielke seit 1925. Klingbeil war 9 Jahre. Zelmer Ed[uard] war 34 Jahre."), 202–206 ("10 Jahre hindurch 170 Schüler bei einem Lehrer. Seit 2 Jahren eine Hilfs¬kraft, da ein neues Schul¬gebäude gebaut wurde."), 233–234 ("Im ersten Unterrichtstag waren i. d. Schule 186 Kinder."). newspapers/ostdeutscherbeobachter19420197/original.md line 29 ("Bis zum Jahre 1933 sind in der alten Kantoratsschule deutsche Kinder unterrichtet worden! In diesem Jahre nämlich faßte Lehrer Mielke ... den Entschluß, aus eigenen Mitteln eine neue deutsche Schule ... bauen zu lassen.", "Nur vier Jahre noch ließen ihn die Polen gewähren ... Sie versetzten ihn einfach nach Galizien ... 1939 entließen sie den verdienten Schulmann ganz"); line 31 ("Vier Lehrpersonen betreuen gegenwärtig die 153 deutschen Kinder."); English lines 25, 27. literature/slowinskipolom2024/original.md lines 1212 ("Łazińsk: kantor i nauczyciel Gustav Adolf Mielke, od 1925 roku."), 1282 ("od 1932 roku"), 1284, 1584, 3331; `kurjerpoznanski19330712` original.md lines 26–31; English lines 17–20. NEEDS_CONFIRMATION lines 595–601.
+
+**Belongs to.** NEEDS_CONFIRMATION lines 595–601 (the dismissed teacher); newspapers/ostdeutscherbeobachter19420197/notes.md lines 132–135, 147–149; the `twentieth-century` era essay lines 19–29; a connection between `app539680669-1` and the 1942 item; a discrepancies note for the differing dates.
+
+**Identifications.** The edition's: the 1942 feature's teacher is the Mielke of Breyer's notebook; the 1942 article's dates and numbers are the paper's. Claude's inference: "Mielke seit 1925" speaks of the teacher then in office in July 1936; the 1932 removal in Słowiński & Połom cannot stand with Breyer's July 1936 notebook or the 1942 feature's four years; therefore the 1933 note's dismissed teacher is not Mielke. Open: the building's date and who paid for it.
+
+**Status.** Candidate.
+
+#### f277 — The Łazińsk Brethren circle (Kneifel 1964) against the religious dissent Breyer found in 1936, and the pastor he names, Alexander Groß, close to the Łódź Christian Community
+
+**Finding.** Kneifel 1964 (pp. 235–236) says that in Łazińsk a "Hahnsche Gemeinschaft" existed before 1914, and that at the head of the Łazińsk Brethren circle stood first the lay preacher Buchinski, last the farmers Schmechel and Polsfuth; when the Łódź Christian Community gained a footing in Łazińsk the Brethren lost ground. Kneifel also has Pastor Alexander Groß at Zagórów 1923–1945, "der der Christlichen Gemeinschaft in Lodz nahestand" (p. 226). Breyer's notebooks of 1936 record the same ground: a passage on a spring of water "den Pastoren verboten" and a Rutkowski taken to Warsaw and rescued by the community (p. 35, the editor's reading, with doubt); a "P. Gross" in a note on marriages; and in his Orlin notebook "die Betbrüder, im Dorfe zwei Prediger, seit 2 Jahren Pfingstler u. Baptisten", "Evang. Kommunisten, glauben an nichts".
+
+**Documents.** literature/kneifel1964/original.md line 239 ("In Łazinsk, in der Gemeinde Zagórow, bestand vor 1914 eine Hahnsche Gemeinschaft ..."), 245 ("der Spitze des Łazinsker Brüderkreises stand zuerst der Laienprediger Buchinski, zuletzt die Bauern Schmechel und Polsfuth. Als die Lodzer Christliche Gemeinschaft in Łazinsk Fuß faßte, verloren die „Brüder" an Boden."), 231 ("Von 1923 bis 1945 war in Zagórów Pastor Alexander Groß tätig ... der der Christlichen Gemeinschaft in Lodz nahestand"); `app539680669-1` lines 536–538 ("den Rutkowski nach Warschau abgeholt, die Gem. [ihn?] herausgerettet."), 532–537 ("Wasserquelle haben d. Pastoren verbo¬ten ..."), 29 ("P. Gross"); `app539680716-10` lines 358–359 ("In Orlin: die Betbrüder, im Dorfe zwei Prediger, seit 2 Jahren Pfingstler u. Baptisten."), 340 ("Evang. Kommunisten, glauben an nichts."); `app539680716-9` line 417 (",Polzfu[h?]l,18"); literature/slowinskipolom2024/original.md line 1130 ("pastor Aleksander Gross").
+
+**Belongs to.** the `twentieth-century` era essay; a new connection (`app539680669-1` / `app539680716-10` ↔ Kneifel 1964 pp. 235–236, and `app539680669-1` line 29 ↔ Kneifel p. 226); the literature's call-outs for Kneifel 1964; a person entry for Alexander Groß if the editor wants one.
+
+**Identifications.** Kneifel's statements are the book's. Claude's inference: Breyer's "P. Gross" is Pastor Alexander Groß of Zagórów; weaker: that the Orlin farmer "Polzfu[h?]l" of `app539680716-9` is Kneifel's "Polsfuth", and that the Schmechel of Kneifel and of 1860 are the family of the other head — surname and locality only. The Rutkowski passage is faint and not settled.
+
+**Status.** Candidate.
+
+#### f278 — The Volhynian emigration told in March 1871, a second wave at about 1890 and the return before 1914 — against Breyer's own book ("no village was noticeably weakened") and his "um 1875"
+
+**Finding.** Breyer's field notes of July 1936 date the great emigration from Łazińsk to Volhynia to "Vor 65 Jahren im März" (doc 2: March 1871), a month on the road; they give its destination (Novograd-Volynsk; the neighbourhood of [Wolwachówka?], district of Żytomierz), a second departure "vor 46 Jahr" (about 1890), the return "Kurz vor d. Kriege", family-level traces (four brothers of Schulz; the Budendorfs from Michalinów; a Janke 30 years there and back poor). Set beside this, Breyer's own book of 1935 (breyer1935gaue): "Die Abwanderung nach Wolhynien hat im Kalischer Lande nicht so stark umgestaltend gewirkt, wie in anderen deutschen Gegenden. Kein Dorf wurde durch sie fühlbar geschwächt."; his 1938 memoir dates the "Wolhynische Auswanderung" "um 1875". The notebook's oral date (March 1871) and its second wave (c. 1890) sit with the printed "um 1875" as touches of the same macro-movement; the Polish book of 2024 has the wartime resettlers from Volhynia among the villagers of 1940–45.
+
+**Documents.** `app539680669-2`: units/app539680669/corpus.txt lines 548–553 ("Łazinsk Vor 65 Jahren im März, sehr viele nach Russland. Ein Monat gewandert, wenn es gut war."), 559–560 ("Kurz vor d. Kriege sind auch Wolhyn. zurückgek."), 686–690 ("Ein Janke war 30 Jahre i. Wolhynien ist doch zurück gekommen ..."), 877–878 ("Nach Russland: ein Onkel Zimmer Kochanek, vor 46 Jahr."); `app539680669-1` lines 85–87 ("Nach Wolhynien sind viele ausgewand. nach Nowograd-Wolyn."), 287–291, 417–421 ("Nach Wolhynien sind aus¬gewandert 4 Brüder d. Schulz, in d. Gegend v. [Wolwachówka?], Kr. Żytomierz."), 214–216. literature/breyer1935gaue/original.md line 113 ("Kein Dorf wurde durch sie fühlbar geschwächt."); literature/breyer1938/original.md line 247 ("Infolge der Wolhynischen Auswanderung um 1875 ..."), 251; literature/slowinskipolom2024/english.md line 3210 ("resettlers from Volhynia").
+
+**Belongs to.** the `twentieth-century` era essay lines 19–29; a connection between `app539680669-1`/`-2` and `breyer1935gaue`, `breyer1938`; a paragraph on emigration for the Łazińsk/Emilienheim place pages.
+
+**Identifications.** "Vor 65 Jahren im März" is the edition's reading; the arithmetic (1936 − 65 = 1871; 1936 − 46 = 1890) is Claude's, as is the counting of "vor 46 Jahr" as a second wave. The name [Wolwachówka?] stands with a doubt mark.
+
+**Status.** Candidate.
+
+#### f279 — "Die Rekruten d. Gem. Trąbczyn nicht polnisch können": a soldier's complaint to the Ministry, the German and Polish teachers of the schools, and a farmer's son who served in the Polish Army
+
+**Finding.** Breyer notes in July 1936 that "Militärbehörden beklagten sich im Unter.-Min., dass die Rekruten d. Gem. Trąbczyn nicht polnisch können", and his second notebook records the school side: in Józefów "Kein deutscher Unterricht an 60 deut. Kinder. Ein poln.-evang. Lehrer, der nichts Deutsch versteht, gibt Relig.-Unt."; in Michalinów a school enlarged two years before with 300 zł from the gmina; Emilienheim joining Drzewce's school district because it was 11 persons short of 200. The edition's 1933 Kurjer Poznański note and the 1942 Ostdeutscher Beobachter feature are the Polish state's side of the same conflict; the Polish book of 2024 gives Rudolf Poschitzki of Olchowo, "narodowość niemiecką, a język polski", serving in the Polish Army 1931–1933 and a soldier of the Poznań Army in 1939, and Bruno Mielke refused the right to teach by the education authorities. These are local witnesses of the language policy of the Polish state in the German villages in the 1930s.
+
+**Documents.** `app539680669-1`: units/app539680669/corpus.txt lines 207–210 ("Militärbehörden beklagten sich im Unter.-Min., dass die Rekruten d. Gem. Trąb¬czyn nicht polnisch können."), 275–285 ("Vor zwei Jahren Schule ver¬grössert, bezäunt, Gmina dazu gegeben 300 zł. ... Emilienheim angeschlossen an Drzewce, weil 11 Person fehlten zur Zahl 200."); `app539680669-2` lines 848–856 ("Kein deutscher Unterricht an 60 deut. Kinder. Ein poln.-evang. Lehrer, der nichts Deutsch versteht, gibt Relig.-Unt. ..."); newspapers/kurjerpoznanski19330712/original.md lines 26–31; newspapers/ostdeutscherbeobachter19420197/original.md line 29 ("die sie unverzüglich zu einer polnischen Schule erklärten"); literature/slowinskipolom2024/original.md line 158 ("Rudolf Poschitzki z Olchowa ma odnotowaną w dokumencie narodowość niemiecką, a język polski. ... Służy w latach 1931-1933 w Wojsku Polskim ...", "Bruno został odrzucony przez władze oświatowe, czy też odmówiono mu prawa nauczania."); English line 158.
+
+**Belongs to.** the `twentieth-century` era essay or a connection between `app539680669-1`/`-2`, the 1933 Kurjer and 1942 Ostdeutscher Beobachter items, and `slowinskipolom2024`; a sentence in the era essay's paragraph on the 1930s.
+
+**Identifications.** High on the quoted words. "Militärbehörden" and "Unter.-Min." are Breyer's abbreviations of 1936. Caution: whether the Polish state school at Józefów is the one in the Kurjer note is not said; the identity of the 1933 dismissed teacher is not Mielke (f276). That Poschitzki's document and the refusal of Bruno Mielke are witnesses of the same policy is Claude's reading of the book's own sentences.
+
+**Status.** Candidate.
+
+#### f280 — The four families the 1942 feature calls Silesians of 1718 are the names of the 97 colonists Count Miączyński sued in 1860 and of the 1868 liquidation table
+
+**Finding.** The Ostdeutscher Beobachter's feature of 19 July 1942 says that besides Michalinow "die rein deutsche Siedlung Lazinsk" was founded in 1718 by fourteen Silesian families, that "Nachweisbar führten einige Familien die Namen Kuhn. Merk, Schönfisch, Haupt", and that these names are still met in "dem jetzt etwa 170 Familien umfassenden Lazinsk". All four names stand among the 97 colonists of the Staro- and Nowo-Łazińska colonies whom Włodzimierz Miączyński summoned before the Kalisz tribunal in October 1860 (Kuhn no. 79; Merk nos. 5, 11, 13; Schönfisch nos. 8, 9; Haupt nos. 3 ...) and among the holdings of the Łazińsk liquidation table of 1868 (Kuhn no. 46; Mertz nos. 3, 16, 49; Schönfisch/Scheinfisch nos. 10, 33, 85; Haupt nos. 39, 74, 75, 76, 77). This is the documented continuity the 1718 story claims: from the colonists of 1860 and the owners of 1868 to the families of 1942.
+
+**Documents.** newspapers/ostdeutscherbeobachter19420197/original.md line 22 ("Nachweisbar führten einige Familien die Namen Kuhn. Merk, Schönfisch, Haupt. Das sind Namen auf die wir auch beute noch in dem jetzt etwa 170 Familien umfassenden Lazinsk treffen."), line 20; English lines 16, 18. `app539680783-001` line 14 ("3. Krystjana Haupt. ... 5. Marcina Merk. ... 8. Ferdinanda Wilhelma Schönfisch 9. Krzysztofa Schönfisch. ... 11. Marcina Merk. ... 13. Krystjana Merk.", "79. Bogusława Kuhn — wszystkich w kolonji Staro-Łazińskiej mieszkających."); `app539680716-004` lines 121, 167, 170, 208, 210 ("46,Кунъ Готфр.,38,66", "49,Мерцъ Авг.,33,93", "85,Кинастъ Кристіянъ — Кристь. Шейнфишъ,2,12", "86,Хауптъ Готфр. — Фр. Гиршъ,4,37"); `apl399806603-1` (the same rows); literature/breyer1935gaue/original.md line 83 ("Das Dorf Łazińsk besitzt 757 Seelen").
+
+**Belongs to.** the `twentieth-century` era essay; the Ostdeutscher Beobachter item's page and notes (its list of families "matched by no pattern"); a connection `app539680783-1` ↔ `app539680716-4` ↔ the 1942 item.
+
+**Identifications.** High on the presence of the four surnames in the 1860 summons and the 1868 table as transcribed. They are surnames only; the edition's caution on the 1718 is untouched (NEEDS_CONFIRMATION lines 527–539: the edition keeps Łazińsk's foundation at 1746). No genealogy is asserted between any 1860 colonist and any 1942 family.
+
+**Status.** Candidate.
+
+### From `app539680716` (APP 53/968/0/-/716, Breyer's notebook on Łazińsk, Emilienheim and Orliny)
+
+#### f281 — Breyer's pencil of 1875 marks another holder or a figure of division on 55 of the 91 Łazińsk farmsteads
+
+**Finding.** In his copy of the Łazińsk liquidation table Breyer entered in pencil, under the heading "Bleistift Jahr 1875", the holder of each farmstead in 1875, seven years after the table's confirmation (8 February 1868; copy dated Słupca 29 June 1868). 55 of the 91 entries carry such a pencil addition: most often one other name (no. 2 "Гебель Март. — Войц. Рунга"; no. 3 "Мерцъ Карлъ — Авг."; no. 6 "Гиршъ Крист. — Вильг. Холмъ"), on some a widow ("61,Кинастъ Войц. — Вдова,52,94"), on several a division of the holding into two parts with their Morgen and rods (no. 4 "Холмъ Дан. — Эрнстъ 26-161; Авг. Холмъ 14"; no. 23 "Шмигельскій Вильг. — 31-70; 18 Карлъ Морицъ"; no. 24 "Насл. Рогацкаго Петра — Пав. 15; Вдова Рогацк. 15"; no. 47 "Зееръ Крист. — Ив. Генке 29; [Геп.?] Зееръ 13"), on a few only a figure ("29,Госка Осипъ — + 3 м.,15,188"). The table's own heirs' entries of 1868 and the 1875 pencil together show farmsteads circulating and dividing within a few years of the emancipation. Breyer put the same observation in print for Święcia-Schwenz in 1938: of the farming families of about 1818 only five had direct descendants left in the village.
+
+**Documents.** `app539680716-004`: units/app539680716/corpus.txt line 118 (",Bleistift Jahr 1875,Мор.,пр."), 120 ("2,Гебель Март. — Войц. Рунга,29,262"), 121 ("3,Мерцъ Карлъ — Авг.,48,56"), 122 ("4,Холмъ Дан. — Эрнстъ 26-161; Авг. Холмъ 14,40,161"), 124, 127, 130, 139, 142 ("23,Шмигельскій Вильг. — 31-70; 18 Карлъ Морицъ,49,70"), 143, 145, 148, 168 ("47,Зееръ Крист. — Ив. Генке 29; [Геп.?] Зееръ 13,42,99"), 183, 193, 203. English app539680716-004.yml lines 18 ("In pencil: the year 1875"), 22, 26. units/app539680716/notes.md lines 68–69 (the pencil reading); literature/breyer1938/original.md line 653 ("Von den Bauernfamilien um 1818 sind nur in fünf Fällen die direkten Nachkommen im Dorf geblieben, was 12,5 von Hundert ausmacht.").
+
+**Belongs to.** the `wlodzimierz` era essay lines 29–51 (the farmsteads' turnover); the `twentieth-century` essay's sentence on Breyer's counts lines 24–26; a connection `app539680716-004` ↔ `apl399806603-1` (copy and original).
+
+**Identifications.** The ruling: the pencil is Breyer's, headed "Bleistift Jahr 1875" and read as who held each holding in 1875. The count 55 of 91 is Claude's from the transcription (lines 120–213 whose name cell carries " — "). The figures beside names are Morgen and rods, Claude's reading of the convention. "nur[?]" on nos. 20 and 26 is the editor's form for a word read with doubt.
+
+**Status.** Candidate.
+
+#### f282 — Emilienheim's table (319 Morgen 250 rods) against the Kalisz surveyor's measurement of 26 November 1870 (331 M 179 r usable, 5 M 179 r unusable), and Breyer's 1933 classes (337 Morgen)
+
+**Finding.** The Emilienheim liquidation table of 28 March 1868 totals 319 Morgen 250 rods (doc 2). Breyer's extract (doc 3) records that already on 26 November 1870, after measurement by the Kalisz surveyor, the village had 331 Morgen 179 rods usable and 5 Morgen 179 rods unusable — with 300 rods to a Morgen (the table's own addition: 1681 M 295 r good + 9 M 224 r unusable = 1691 M 219 r in all) that is 337 Morgen 58 rods, some 17 Morgen more than the table's total. Breyer's July 1936 notebook has the 1933 classes of Emilienheim's land: I 14, II 235, III 25, IV 49, waste 14, 337 Morgen, which follows the 1870 figure and not the 1868 table. The same pattern (a table's figures found wrong on a later survey) is explicit for Łazińsk in the Łódź file: the inscription of 29 November 1897 says the former figures were found wrong, "оказавшихся невѣрными", and gives 1,068 desiatins 1,272 sazhens.
+
+**Documents.** `app539680716-002` lines 99 ("Всего 319 мор. 250 пр.,,"), 101 ("28 марта 1868 г.,,"); English app539680716-002.yml line 136. `app539680716-003` lines 104 ("Bereits 26 Nov. 1870 nach Messung"), 105 ("d. Geom. Kal. удобной 331 мор. 179 пр."), 106 ("неудобной 5 \" 179 \""); English app539680716-003.yml lines 4–8. `app539680669-001` lines 462–467 ("I Kl. 14 Mor.", "II \" 235 \"", "III \" 25 \"", "IV \" 49 \"", "Nieużyt. 14 \"", "337 morg."). `apl399806603-5` lines 360 ("измѣренія, произведеннаго въ 1896 году"), 373 ("оказавшихся невѣрными.").
+
+**Belongs to.** the `wlodzimierz` era essay lines 41–51; a connection `app539680716-003` ↔ `apl399806603-5`/`-6` and `app539680716-002` ↔ `-003`; the gazetteer entry `michalinow-olesnicki`; possibly NEEDS_CONFIRMATION (no question mentions the 1870 measurement).
+
+**Identifications.** The ruling: doc 3 is dated by its first entry, 26 November 1870. Claude's own and weak: the addition 331-179 + 5-179 = 337-58 rests on 300 rods to the Morgen (proved by the Łazińsk table's sums); whether the 1870 survey and the 1868 table cover the same categories is not said; the class figures add to 337, Claude's addition. No discrepancy is recorded in reference/discrepancies.yml for the 1868 table against the 1870 measurement.
+
+**Status.** Candidate.
+
+#### f283 — Breyer's July 1935 notes on the German settlers' politics and religion beside the 1933 Kurjer Poznański note
+
+**Finding.** Breyer's notes of July 1935 (in the Orlin and Białobłoty neighbourhood, with Łazińsk and Grodziec as comparisons) record the settlers' national and religious position: "Keine Assimilationstendenzen! Politische Tätigkeit nicht besonders, aber Mitgliedsbeiträge zahlen sie nicht. Volksverband hat mehr Einfluss durch d. „Volksfreund" u. d. Kalender. Volksverband: Wirte - J.D.P. - Jugend"; "In Orlin: die Betbrüder, im Dorfe zwei Prediger, seit 2 Jahren Pfingstler u. Baptisten."; and "Die Polen sprechen alle gut deutsch". This is the same countryside as the Kurjer Poznański note of 12 July 1933 ("Zhitleryzowani koloniści"): the German colonists of the communes of Oleśnica, Trąbczyn and Szymanowice, whose colonies "nosiły dawniej nazwy niemieckie, np. Emilienhain, Ludwigslust", and who speak German at the commune office and whose children answer "dzień dobry" in German; the Evangelical teacher dismissed after no German child came to school on the inspector's visit. Breyer's July 1936 notebook adds the military authorities' side ("Militärbehörden beklagten sich ... dass die Rekruten d. Gem. Trąbczyn nicht polnisch können", f279). The 1882 consistory report of the Evangelical parish of Zagórów, by contrast, says there were no Baptists, Irvingians or other sects and names only one elementary school, at Michalinowo. The three witnesses (1882, 1933, 1935–36) make a local series for the twentieth-century essay.
+
+**Documents.** `app539680716-008`: units/app539680716/corpus.txt lines 350–354 ("Keine Assimilationstendenzen! ... Volksverband: Wirte - J.D.P. - Jugend"), 358–359 ("In Orlin: die Betbrüder, im Dorfe zwei Prediger, seit 2 Jahren Pfingstler u. Baptisten."), 349 ("Die Polen sprechen alle gut deutsch"); English app539680716-008.yml lines 144–154, 160–162. `app539680669-001` lines 207–210. newspapers/kurjerpoznanski19330712/original.md lines 10 ("Zhitleryzowani koloniści"), 16–21 ("Ludności tej, od czasu objęcia w Niemczech władzy przez Hitlera, jakby się w głowach przekręciło. ... nie w polskim a niemieckim języku się odzywają."), 25–31; `agad14320139-1` lines 23–24 ("worunter nur eine Elementar-Schule in Michalinowo."), 41–42 ("Baptisten, Irvingianer oder [an]dere Sekten giebt es nicht.").
+
+**Belongs to.** the `twentieth-century` era essay lines 19–34 (the settlers' politics); newspapers/kurjerpoznanski19330712/notes.md "What it bears on"; possibly a note in the `wlodzimierz` era essay's church paragraph line 53.
+
+**Identifications.** The ruling: the 1933 note's "Emilienhain" stands against the documents' "Emilienheim"; the dismissed teacher is unidentified (f276). "J.D.P." is not expanded; that "Volksverband" is the same German minority organisation in Breyer's note and the 1933 press is a reading of the word alone. The 1882 report's "Michalinowo" cannot be ruled Emilienheim (a second Michalinów on the Trąbczyn estate). The Orlin Betbrüder passage is also cited in f277.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -8816,3 +10049,376 @@ and about pages; other holdings beyond cited passages and greps (`oe1bu9454`
 four letters; `oe1bu14525` document 12; `12765` document 4; `iharep74nr4680`
 cited lines); the books by grep and cited lines; maps, photographs,
 newspapers; gazetteer beyond named entries.
+
+### hohenlohe — the last six holdings swept in the batch of 2027-01-01
+
+#### `iharep162nr295` (swept 2027-01-01)
+
+I. HA Rep. 162, Nr. 295: three documents on 12 pages (Triebenfeld's 50,000-Rthl
+bond to the Invalids' Fund of 28 January 1805, Beda's note of 13 March 1805, the
+mortgage certificate for Zagórów of 13 March 1805). Read notes, unit.yml, rulings,
+about, corpus, summaries, unresolved, the three English translations (001 in
+part); cross-read oe1bu9454 (letters 32, 74a, 136, 150–151, 158–160, 179a, 186–188),
+oe1bu14525 (docs 5, 21), app539680801 (doc 2), iiihamdaiiinr12366-5,
+iiihamdaiiinr12367-7, era essay, timeline, books (Dorow, Materialien, Seidel).
+Findings f187–f191 (f189 shared with oe1bu14525). Checked without a finding: the
+250,000 "loan" (triebenfeld-250000-bond), the Giese/Bagans/Gietzinger protestation
+(f170), the 50,000 on three estates only, the 88 rt Competenz, the 1801 titulus,
+the 1809 figures, the bond's repeated line. Not read: page images; German pages;
+oe1bu9454's 21,671 lines not straight through; other holdings by grep; books
+beyond cited lines; newspapers, maps, photographs, gazetteer.
+
+#### `iiihamdaiiinr12765` (swept 2027-01-01)
+
+III. HA MdA, III. Nr. 12765: 24 documents on the 1814–1820 compensation file (the
+Prince's claim for Kamionna/Kolno, Sokolnik, the heirs; Alopeus, Zerboni,
+Schöler). Read notes, unit.yml, about, rulings (rough), summaries, the whole
+corpus, the English of the documents quoted; cross-read oe1bu9454 letters 286,
+288, 290, 295, 297, 6, the 2015/2017 letters; iiihamdaiiinr12366-1, -5;
+iharep74nr4680; app539680801-003; ihagrrep7cnr3570-1; the books (Seidel,
+Rostworowski), era essay. Findings f192–f197 (f195 shared with iharep74nr4680).
+Checked without a finding: the July 1807 Dresden restitution (f096), the
+Kamionna sale and 55,000 (f182), the Petersburg support, Triebenfeld's death,
+Leixner's arrest reasons, "the Emperor confirmed", Szetlewek, Bethusy, the
+registry marks. Not read: scans; German about/era pages; other holdings not read
+at all (iharep162nr295, iharep74nr4680, oe1bu14525, oe1bu14526) or by grep;
+books beyond cited lines; newspapers, maps, photographs, gazetteer.
+
+#### `oe1bu14525` (swept 2027-01-01)
+
+HZAN Oe 1 Bü 14525: 44 documents on 165 transcribed pages, 1794–1804 (grants of
+1796/1797, mortgage certificates, two valuations, correspondence with Hoym).
+Read notes, unit.yml, rulings, about, summaries, the whole corpus, the English
+translations of docs 1–41 (cited ones in full); cross-read oe1bu14526 (docs 5,
+18, Marwitz/Krobilaw), oe1bu9454, oe1u199, app539680801, ihagrrep7cnr3570, the
+era essay, books (Materialien, others by grep). Findings f198–f202; f189 (with
+iharep162nr295) is the sweep's candidate 5. Checked without a finding: recorded
+f183, f184, f094, f140/f165/f166/f168, f170, f167, f179/f176, f118–f121; the
+ruled slips; the Competenz figures; the Szetlewek valuation. Not read: scans;
+German about/era pages; intake files beyond greps; docs 42–44 translations;
+other holdings beyond cited passages and greps; books beyond cited lines;
+newspapers, maps, photographs, gazetteer.
+
+#### `oe1bu14526` (swept 2027-01-01)
+
+HZAN Oe 1 Bü 14526: 29 documents in the contract packages for the South Prussian
+estates (sale and lease contracts, Kolno/Kamionna, Pszczew, Kolno, Drzewce).
+Read notes, unit.yml, rulings, about, summaries; the whole corpus except important
+parts of docs 8, 16, 17 and doc 19's middle; translations by grep and selected
+lines; era essay; cross-read oe1bu14525, oe1bu9454, iharep162nr295, iharep74nr4680,
+app539680801, the books (Chodyła, Seidel, others by term). Findings f203–f208.
+Checked without a finding: the 1808 engrossments, the Wollenhaupt lease, the
+Weigel cession on Witów, the Witów purchase, the Pszczew 137,000 and further
+terms, Głażewo, the Swięcia gift (Götzinger/Gietzinger spelling open), the doc
+25 name variants, Kopojno, Althütte. Not read: scans; German about/era pages;
+other holdings beyond grep/cited lines; books beyond cited lines and terms;
+newspapers, maps, photographs.
+
+#### `oe1bu9454` (swept 2027-01-01)
+
+HZAN Oe 1 Bü 9454: the letters of 1798–1816 from Peter Friedrich von Triebenfeld
+(about 300 numbered letters, 21,671 lines). Read notes whole, unit.yml, rulings,
+about; the letters and enclosures cited read whole or in quoted ranges; the 313
+summaries sampled; cross-read iiihamdaiiinr12366 (docs 4–5), ihagrrep7cnr1413
+(docs 8, 9, 12), iharep162nr295 (doc 1), Held (1801), the hohenlohe/restitution
+essays, people, connections, discrepancies. Findings f209–f213. Checked without a
+finding: the register's largest entries, the 112,000 letters, the Weigel/Stössel
+plan letters, the register's scope, 171/191/210 demands, Oleśnica arrears (f171),
+letter 32's list, the 250,000 discrepancy, the 1805 colony list (f119/f121),
+Breyer's Wanderungen, letter 245's 1799 Act, letter 286 (f182), letter 5, the
+285 Pro Memoria (f184), letter 299's Pszczew terms (f169). Not read: the corpus
+not straight through (targeted reads and greps); scans; German about page;
+English translations not read (German quoted); other holdings by grep; books
+beyond Held; newspapers, maps, photographs, gazetteer.
+
+#### `oe1u199` (swept 2027-01-01)
+
+HZAN Oe 1 U 199: one charter on 15 pages, Berlin, 19 December 1805, confirming
+the family entail (the will of 7 October 1805 recited). Read notes, unit.yml,
+rulings, about and about_de, summaries, the whole corpus, the whole English
+translation; cross-read oe1bu14525 (docs 6, 11, 24, 28), oe1bu14526 (docs 8, 18),
+oe1bu9454 (letter 245), app539680801 (doc 2), iiihamdaiiinr12368 (docs 27, 28),
+the era essay, places, books (Kraus, Seidel). Findings f214–f219. Checked without
+a finding: the "Reck" countersignature (people.yml ruling), the 1804 cabinet
+orders named, the Batkowo/Botkowo identity, Pszczew's sale and the entail,
+estates absent from the list, the Scheitnig park and monuments, Harbultowitz,
+the "Schulzius" house, the 10,000 fee, the Oehringer capital, scan-check
+corrections. Not read: scans; German era essay; other hohenlohe holdings in full;
+site/eras/restitution.md; connections in full; NEEDS_CONFIRMATION by grep; the
+black-register lists not opened; newspapers, maps, photographs, gazetteer.
+
+### restitution — the eight holdings swept in the batch of 2027-01-01
+
+#### `agad1174016` (swept 2027-01-01)
+
+AGAD 1/174/0/1/6: two documents on three pages (the Governing Commission's
+register: order of 12 July 1807 for Wybicki, resolution of 21 July 1807 extending
+the decree to Michalina Dąbska, General Niemojewski and Wichrowski). Read notes,
+unit.yml, rulings, about, corpus, both translations, summaries, unresolved,
+correspondents; cross-read its twin agad11740273, iiihamdaiiinr12366,
+iharep74nr4680, oe1bu9454 letters 27–28, Rostworowski (1918), Muszyńska,
+Łukasiewicz, Pachoński, the era essays, connections, discrepancies, people.
+Findings f220–f223. Checked without a finding: the register's heading reading, the
+spellings Finckenstein/Finkenstein, Maniezki, signatures, vocabulary, the
+execution chain, letter 28's other content, the register's other entries, the
+1818 report's precedents, the date slips (discrepancies), f096, "estates" metadata.
+Not read: scans; German about pages and hohenlohe essay; other holdings beyond
+cited lines/greps; books beyond cited lines; maps, photographs, newspapers,
+gazetteer.
+
+#### `agad11740273` (swept 2027-01-01)
+
+AGAD 1/174/0/2/73: four documents on five pages (the draft resolution of 21 July
+1807, Dąbska's petitions of 20 and 23 July, her French petition to Napoleon of 21
+July). Read notes, unit.yml, rulings, about, corpus, office notes, correspondents,
+summaries, unresolved, the four translations; cross-read its twin agad1174016,
+iiihamdaiiinr12366, iiihamdaiiinr12368, iharep74nr4680, agad118501169,
+app539680782, oe1bu9454 letters, ihagrrep7cnr1413/3132, Rostworowski, the era
+essays, connections, discrepancies, people. Findings f224–f227. Checked without a
+finding: the date slips already recorded, the three donees, the Dresden thread
+f096, the two-office connection, the 1818 report points (in the sibling sweeps),
+the execution chain, the office numbering, the torn words, "Magazynu w
+Wrocławku", "Pawłówko", the household language, Kamionna/Kolno's sale, f152, the
+name spellings, the French petition's address, Rostworowski's February sittings.
+Not read: scans; German about pages/era essays; many holdings by grep/cited
+passages; books beyond Rostworowski's excerpts and searches; FINDINGS head/tail
+and by term, not whole; maps, photographs, newspapers, gazetteer.
+
+#### `agad118501169` (swept 2027-01-01)
+
+AGAD 1/185/0/1/169: one report of 28 October 1834 to the Council of State on the
+Weigel/Miączyńska jurisdiction dispute (the restored p. 159). Read notes, unit.yml,
+rulings, about, summaries, corpus, the English; cross-read iiihamdaiiinr12366,
+12367, 12368, agad1174016, agad11740273, app539680782, iharep74nr4680, oe1bu9454
+(letters 25, 117, 194, 198, 284), iiihamdaiiinr12765-2, the restitution essay,
+timeline, connections, discrepancies, people, the books (Kneifel, Breyer,
+Żychliński, Karwowski, Słowiński & Połom, searches). Findings f228–f233 (f231
+shared with iiihamdaiiinr12366/12368; f232 shared with iiihamdaiiinr12366 and
+iharep74nr4680). Checked without a finding: the report's dates already recorded
+(report-1834-dates), the heading year, "écus" rendered "Reichsthaler", the 6 March
+1819 judgment, the 1820/1821 dates, the Weigel arrangements, the 1810 refusal and
+1811 petition, Godłewski, the 1818 report relation, the books' Weigel, the 12368
+docs 10–11 account. Not read: scans; intake files; about_de; other restitution
+holdings not in full; the hohenlohe holdings beyond cited letters; German era
+essays by grep; books by cited pages/term; newspapers, maps, photographs,
+gazetteer; FINDINGS by searches, not whole.
+
+#### `app539680782` (swept 2027-01-01)
+
+APP 53/968/0/-/782: one document, the contract of 14 March 1820 engaging the
+teacher Samuel Adolph for the colony's school (ten numbered terms). Read notes,
+unit.yml, rulings, about, corpus, the English, summaries; cross-read
+app539680669, app539680716, apl399806603, app539680783, app539680545, adwl85,
+app53170koningr145, oe1bu14526, app539680801, the books (Chodyła, Breyer, Kneifel,
+Werner), the era essays, gazetteer, NEEDS_CONFIRMATION. Findings f234–f237 (f234
+shared with apl399806603/app539680716). Checked without a finding: the words
+"gerichten", "beysitzer", "Opfertorium", "Böhm", the missing "7" (copy's), the
+Borwiezer Holland identification, the signers' names elsewhere, "Rasch" name
+only, the 1820 contract's "Wiese", the 1822 first mention, the 1940 Messtischblatt
+school symbol, Werner, the 1930 copy's provenance, the 1868 totals, the 1860/1868
+counts. Not read: scans/page images; German about page by grep; German era pages;
+intake files beyond greps; other holdings by grep/cited passages; books in part;
+maps, photographs, newspapers, gazetteer.
+
+#### `iharep74nr4680` (swept 2027-01-01)
+
+I. HA Rep. 74, Nr. 4680: fifteen documents (cover as front matter), 1817–1818, on
+Michalina Miączyńska's request for compensation. Read notes, unit.yml, rulings,
+about, about_de, office notes, correspondents, the whole corpus, the English of
+docs 1, 4, 5, 6, 7, 10–15 (translations of 2, 3, 8, 9 not opened); cross-read
+iiihamdaiiinr12366, iiihamdaiiinr12765, ihagrrep7cnr3570, oe1bu14525, Muszyńska,
+the era essays, connections, discrepancies, people, NEEDS_CONFIRMATION.
+Findings f238–f241 (the Zastrow/Sanitz candidate is f195; the 24 March confiscation
+date is f232). Checked without a finding: Zerboni's valuation and 160,000;
+Trąbczyn in the Kingdom and the Posen estates; the 142,000 and 1805; the 16 years
+of revenues; the mother's illness and death; Prusimski's flight and summonses;
+the Smiłowice extract (f092, f093, f095, f106); the Black Register's rows;
+"Wiener Convention"; the King's promise of oblivion; the enclosures. Not read:
+scans and intake files; translations of docs 2, 3, 8, 9; summaries; German era
+essays; holdings beyond cited ranges; books beyond cited lines/searches;
+reference files by grep; maps, photographs, newspapers, gazetteer.
+
+#### `iiihamdaiiinr12366` (swept 2027-01-01)
+
+III. HA MdA, III. Nr. 12366: six documents (the first Miączyńska claim volume,
+1818–1819). Read notes, unit.yml, rulings, office notes, correspondents,
+summaries, about, the whole corpus, the five English translations, the restitution
+essay; cross-read iiihamdaiiinr12367, 12368, agad1174016, agad11740273,
+agad118501169, iharep74nr4680, ihagrrep7cnr1413/3570, oe1bu9454 (31, 74a and the
+1806 debt lists), Rostworowski, Karwowski. Findings f242–f244 (f222, f231, f232
+shared). Checked without a finding: the date slips recorded; Prusimski's death;
+Michalina's guardian; the flight and summonses; Weigel's capital; the 156,000 /
+160,000 figures; Weigel's 1830 reckoning; the 1808/1810 statement; the 1817
+referral; the conventions; the 1820/1821 dates; the books. Not read: scans;
+about_de; German era pages; site/eras/hohenlohe.md; other holdings by partial
+reading/grep; books by search only; newspapers, maps, photographs, gazetteer.
+
+#### `iiihamdaiiinr12367` (swept 2027-01-01)
+
+III. HA MdA, III. Nr. 12367: ten documents under the current numbering (7 = old
+7+8; notes and NEEDS_CONFIRMATION still say eleven), the second Miączyńska claim
+volume, 1828–1832. Read the whole holding files (notes, unit.yml, rulings, about,
+corpus, the ten translations, summaries, unresolved, merges); cross-read
+iiihamdaiiinr12366, 12368, agad118501169, agad1174016, agad11740273,
+iharep74nr4680, app539680782, oe1bu9454, oe1bu14525, the restitution essays,
+timeline, connections, discrepancies, people, the 1820 newspaper item, books by
+grep. Findings f245–f249. Checked without a finding: Weigel's capital, the 1826/
+1830 judgment date, the earlier wrong citation (site-restitution-1832), the
+settlement and Lubowidzki, the 1827 judgment, Zarobna, Weigel of Kopojno, the
+black register, the Szetlewek valuation, the 1806 passiva, the register numbering,
+the authorisation date (f229), the "12/24 Décembre", the unread signatures,
+"Weigel & Eisenhardt", the conventions' terms, the books' silence. Not read:
+scans; about_de; German translations beside Lubecki's letters; other holdings by
+notes/cited passages/grep; books by grep; gazetteer, maps, photographs; other
+era essays.
+
+#### `iiihamdaiiinr12368` (swept 2027-01-01)
+
+III. HA MdA, III. Nr. 12368: thirty documents on 119 page parts, 1834–1836, the
+third Miączyńska volume. Read the whole corpus (3,517 lines), notes, rulings,
+unit.yml, about, office notes, margin notes, correspondents, the translations of
+the documents cited; cross-read iiihamdaiiinr12366, 12367, agad118501169,
+iharep74nr4680, agad1174016, iiihamdaiiinr12765, oe1bu9454 (299, greps), the
+connections, discrepancies, people, genealogy, era essays, Kraus (2001), other
+books by search. Findings f250–f254 (f231 shared). Checked without a finding:
+Weigel's capital; the 17 July 1830 against 1826 date; the annuity-fund dates; the
+22,506/22,560; the decree's 101,000 rt; the mortgage register's numbering; Art. 2;
+Weigel's Valuta; the Eisenhardtschen Erben naming; the inventory's Betsch
+charters; Koschentin/Boronow's figures; Lichnowski's 1804 arrest; Kunowsky.
+Not read: scans and intake working files; about_de in full; summaries beyond
+1–34; German hohenlohe essay; FINDINGS in part by grep; other holdings in notes
+and cited parts; translations only in part; books by term searches; places,
+gazetteer, maps, photographs, newspapers not opened.
+
+### wlodzimierz — the four holdings swept in the batch of 2027-01-01
+
+#### `agad14320139` (swept 2027-01-01)
+
+AGAD 1/432/0/1/139, scans 128–130: Pastor E. Erdmann's annual reports for 1882 on
+the parish of Zagórów and its filial Lissewo-Pyzdry (two documents; burnt leaves;
+supplied-text layer). Read notes, rulings, corpus, translations, summaries,
+NEEDS_CONFIRMATION, CONSISTORY_1882_PLAN; cross-read aps 669/716/6603 and the
+books (Kneifel 1937, 1964, Werner, Słowiński & Połom, Breyer), newspapers
+(luteraniezagorow, kurjerpoznanski19330712, ostdeutscherbeobachter19420197,
+dziennikpoznanski19370807), the places and era essays. Findings f255–f260.
+Checked without a finding: communicant figures, the five cemeteries, the sects,
+the 1841 register, the 2019 plaque's date, the 1890 hurricane and 1898 fire, the
+1933 jubilee, the era essay's summary. Not read: scans; several holdings named in
+the prompt; books beyond cited passages; FINDINGS only in part; German pages;
+most place/gazetteer entries; the 2027-01-01 newspaper batch beyond the named
+items; person pages.
+
+#### `apl399801333` (swept 2027-01-01)
+
+APŁ 39/98/0/-/1333: the Kalisz peasant-affairs office's file on the liquidation
+tables of Trąbczyn, part I (Russian index; 1865 plan; Miączyński's 1865 appeal and
+petition; the Łazińsk colonists' petitions of 1867 and 1868). Read notes, unit.yml,
+rulings, about, summaries, the whole corpus, the six English translations;
+cross-read apl399806603, app539680783, app539680716, app539680669, app539680545,
+agad14320139, the newspapers (1839, 1840, 1842, 1858, 1863, 1868), the books
+(Chodyła, Breyer, Szwiec, Mielewczyk), the gazetteer, the era essays, timeline,
+connections, discrepancies, people. Findings f261–f266. Checked without a finding:
+the 1859–60 suit and summons, Chodyła's note 34, the 1858/1868 newspapers, the
+1842 Wykaz and other 2020s items, Breyer's 1936 servitude note, the 1868 school
+farmstead, the rewir question, f121, the schools of the parish. Not read: scans
+(the 1865 plan skipped); German about/era pages; the papers of file no. 167 other
+than the six documents; other holdings by search; maps, photographs.
+
+#### `apl399806603` (swept 2027-01-01)
+
+APŁ 39/98/0/-/6603: the Łazińsk liquidation table of 1868, its copy of 1869, the
+inscriptions of 1884, 1894 and 1897, the statement of the survey of 1896.
+Read notes, unit.yml, rulings, about, summaries, the whole corpus, the English
+of docs 1, 3, 4, 5, 6 (parts of 1 and 6), the table lists; cross-read
+apl399801333, app539680716, app539680783, app539680669, app539680545,
+agad14320139, the newspapers, the books, the gazetteer, maps/pelzucki1896, the
+era essays, timeline, discrepancies, connections, people. Findings f267–f268;
+the sweep's candidates 2, 3, 5 are in f263, f270, f234. Checked without a finding:
+the dues column, the names across the tables, the 65/59 and Breyer's figures
+(lazinsk-counts), Chodyła's owner name, the 1892 sale, the summons against the
+table's entries, the 1839 "75" twice, the name forms, the surveyor Pełzucki, the
+four non-adding rows, the 1884 inscription, the 1842 Wykaz, the 1882 report, the
+1895–1901 rows, the NEEDS_CONFIRMATION year inconsistency, no connections/links.
+Not read: scans; German pages; intake files beyond search; other holdings by
+greps; literature by terms/cited lines; other maps; photographs; other gazetteer
+entries; the 1829/1833/1820 items and the 1851 obituary; index.yml; people,
+genealogy, places by grep; connections/discrepancies lines only; FINDINGS in
+part; dataset files.
+
+#### `app539680783` (swept 2027-01-01)
+
+APP 53/968/0/-/783: the printed summons of 1860 served on Karolina Fridenberg
+(the counterclaim of Włodzimierz Miączyński against 97 colonists; five pages with
+cover). Read notes, unit.yml, rulings, about, the whole corpus, the English
+translation, summaries, claim check; cross-read apl399801333 (docs 3–6),
+apl399806603 (docs 1–3), app539680716 (docs 5, 7), app539680545, app539680669,
+agad14320139, the newspapers (1858 Kurjer Warszawski, 1868 Dziennik Warszawski,
+1839/1840, 1863), the books (Chodyła, Breyer 1938, Szwiec, Słowiński & Połom),
+the era essays, connections, discrepancies, places, gazetteer, genealogy,
+people, NEEDS_CONFIRMATION. Findings f269–f270; f261, f262, f263 and f234 carry
+the sweep's candidates 2, 3, 5 and its 1838 table point. Checked without a
+finding: the Weigel discrepancies; the two contracts of 1805 (f121); Chodyła's
+owner name; the 1746 privilege (connection); Karolina Fridenberg; Celmer/Zelmer;
+the two colonies; the table's figures; the 1863 item; the costs; the advocates;
+the 1859 suit; the other holdings; szwiec2009; the books' 1805 account; other
+newspapers; the Studzianka photograph captions. Not read: scans; German about/
+era pages; other holdings by grep/cited passages; books in part; FINDINGS in
+part (f052 and f121 full); maps, place pages, person maps beyond greps.
+
+### twentieth-century — the three holdings swept in the batch of 2027-01-01
+
+#### `app539680545` (swept 2027-01-01)
+
+APP 53/968/0/-/545: Albert Breyer's ten photographed sheets on the Polonisation of
+German surnames in the gmina Zagórów (seven documents; the tenth sheet skipped).
+Read notes, unit.yml, corpus, the seven English translations, about, summaries;
+cross-read the other Breyer holdings (app539680669, 716, 783), the liquidation
+tables (apl399806603, app539680716), the newspapers (1839, 1840, 1933 Kurjer,
+1942 Ostdeutscher Beobachter, 1937 Dziennik Poznański, 1931 Echo, luteranie),
+the books (Kneifel 1937, 1964, Słowiński & Połom 2024, Breyer's works), era
+essays, gazetteer, people, zero-mention rulings, FINDINGS. Findings f271–f274.
+Checked without a finding: the 1741 Breslau excerpt; the internal cross-
+references; name coincidences; the 18th-century registers searched; "Pydde"; the
+other newspapers; Breyer's published works; the Zelmer bio; the gazetteer and era
+essays. Not read: scans (tenth sheet untranscribed); German about page by grep;
+German era essays; app539680782, chodyla2015, werner1904, szwiec2009 not opened;
+other holdings and newspapers by grep and named passages; place pages not read
+(no site/places/ directory found).
+
+#### `app539680669` (swept 2027-01-01)
+
+APP 53/968/0/-/669: Breyer's two notebooks of July 1936 (Łazińsk, Emilienheim;
+"V. Grodziec Juli 1936"). Read notes, unit.yml, rulings, about, the whole corpus,
+both translations; cross-read app539680716, apl399806603, app539680783, the
+newspapers (1942 Ostdeutscher Beobachter, 1933 Kurjer, 1937 Dziennik Poznański,
+1931 Echo), the books (Kneifel 1964, Słowiński & Połom 2024, Breyer 1935/1938),
+the gazetteer, the owners' tree, the era essays. Findings f275–f280. Checked
+without a finding: the other sweeps' candidates; Łazińsk's counts; the servitude
+exchange; Emilienheim's land; Huta Trąbczyńska; the hymn books; the 1718 and the
+colony's names; dates of neighbouring colonies; Ostfelde; the 1936 class tables;
+tuberculosis. Not read: scans; German about page by grep; German era pages;
+app539680545 and app539680782 only by titles/greps; app539680716 read whole (corpus
+and notes); literature by targeted passages/greps (Kneifel, Słowiński & Połom,
+Breyer's works); newspapers in part; no map screens read; photographs not read;
+gazetteer entries read selectively; reference files by grep.
+
+#### `app539680716` (swept 2027-01-01)
+
+APP 53/968/0/-/716: Breyer's notebook on Łazińsk, Emilienheim and Orliny with the
+1858 loose sheet; thirteen documents by content (his copies of the Russian
+liquidation tables of 1868, his counts, the 1858 Polish hearth-tax roll of
+Emilienheim). Read notes, unit.yml, rulings, about, summaries, the whole corpus,
+translations 001–013 in the quoted rows; cross-read apl399806603, apl399801333,
+app539680669, app539680545, app539680782, agad14320139, the newspapers, the books,
+the gazetteer, the era essays, reference/eras.yml, connections, discrepancies,
+todo, NEEDS_CONFIRMATION. Findings f281–f283; the sweep's candidates 1, 2 and 5
+are in f263 and f234. Checked without a finding: the renaming of Emilienheim;
+lazinsk-counts; Breyer's sum on 5176_a2; the "Rus. Eintragung nach 1875"; the 1882
+report's "Michalinowo"; the 1842 Wykaz; Breyer's "Студзiанки"; the original
+table's two pencil figures; the 1935 book's 757 Seelen; the Orliny counts; "Orlin
+Hauland 1 Okt. 1806"; Mielke's "seit 1925"; the 1858 Kurjer Warszawski item; the
+1806 lease; the gazetteer searches. Not read: photographs and scans; German
+about/era pages; intake files except as cited; app539680545, app539680782 and
+app539680716's neighbours by notes/grep; other holdings by grep; books by term
+search and cited lines; newspapers in part; reference files by grep; FINDINGS by
+grep.
