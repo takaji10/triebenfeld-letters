@@ -1564,3 +1564,19 @@ mentions can be easily made since you'll preserve the sources", the editor).
   Minakowska's page), 1642 (the conveyance to Debrzyński), 1663 (Anna
   Bojanowska's dowry), 1692 (Teresa Prusimska's dowry). The person pages
   that cite them are in `reference/genealogy.yml`.
+
+## 35. Mucha and Olczak (1976), Bukowe (2027-01-01)
+
+`muchaolczak1976`: Maria Mucha and Jerzy Olczak, "Bukowe, gm. Zagórów, woj.
+konińskie. Stanowisko I", *Informator Archeologiczny* 9 (Badania. Rok 1975),
+1976, pp. 279-280 — a short report of the 1975 excavation of an early modern
+glassworks of the second half of the 17th century at Bukowe, gmina Zagórów,
+naming the seven glassmaking sites found in eastern Wielkopolska in 1974
+(Bukowe, Huta, Huta Stara I and II, Królików, Łukom, Trąbczyńska Huta). The
+editor's ruling of 2027-01-01: it is a work of the literature, not a
+newspaper item (the article is about the history), shown whole. Original from
+the AMU repository PDF (`scan:`); the repository record states CC BY-SA; the
+cover and citation pages (PDF pp. 1-2) are not transcribed. The English is
+Claude's, 2027-01-01, unchecked. Page marks `[p. 279]`, `[p. 280]`. No
+hand-made link yet; the index takes Bukowe, Zagórów, Trąbczyńska Huta and
+Łukom. See the work's `notes.md`.

@@ -2739,3 +2739,46 @@ Thirteen saved files, imported 2026-12-13. Open:
   texts") await the editor's ruling — to-do `t1021-place-photographs-tracking`;
   the other 97 are hidden by the editor's ruling and need no tracking
   (`docs/PLACE_PHOTOS_PLAN.md`, sections 3 and 4).
+
+## The newspaper items of 2027-01-01 (the "Trąbczyn Research" batch)
+
+- **Michalina's name in the 1839 notice.** The notice of the Clerk of the
+  Civil Tribunal (Dziennik Urzędowy Gubernii Kaliskiej, 1839, nr 45) calls the
+  debtor "Maryanny z Prusińskich pierwszego ślubu Dąbskiej, powtórnego
+  Stanisława Hrabi Miączyńskiego Małżonki"; the 1840 notice (nr 5, Dodatek
+  1szy) calls her "Michaliny z Piusińskich" (sic). The edition's person is
+  Michalina z Prusimskich Dąbska, later Miączyńska. Both texts keep what they
+  print; the editor's ruling on the reading (and whether to read "Maryanny"
+  as a printer's slip for Michaliny) is asked.
+- **The year 1830 in the 1839 notice.** The 1839 notice says the attachment
+  acts were entered in the Land Registers on 7/19 October 1830; the acts are
+  of September 1839 and the notice is of October 1839. Kept as printed.
+- **The 1842 file and its number.** The file named "1842 Nr. 25" contains
+  issue nr 25 (pp. 1-16; 6/18 June 1842) and then "Dodatek 1szy do Numeru
+  26go" (pp. 17-88; 13/25 June 1842). The item cites the supplement's own
+  heading; the editor may confirm the numbering.
+- **"Szetlew" in the 1842 Wykaz.** Row 94 reads "Szetlew wieś 1164"; the
+  register has both `szetlew` and `szetlewek`, and the `szetlewek` pattern
+  takes the bare "Szetlew". The item keeps the word as printed and the
+  newspaper index rules it out for `szetlewek`. Whether the row belongs to
+  `szetlew` (and whether its pattern should be widened) is open.
+- **"Szatumek" (1868).** The Liquidation Commission's entry names Hr.
+  Włodzimierz Miączyński as owner of "dóbr Szatumek ... w Powiecie Słupeckim,
+  Gminie Trąbczyn"; the place is not in the register. Identification asked.
+- **Michalinowo (1863).** The "Z Konińskiego" report names "kolonji
+  Michalinowo, Gminie Trabczyn" and Krystjan Nauman; the two Michalinóws of
+  the register (`michalinow-oledry`, `michalinow-olesnicki`) leave the
+  identification open, and Nauman has no person entry (asked whether one is
+  wanted).
+- **The 1858 confiscation and return.** The resolution of 1 (13) August 1858
+  says Włodzimierz Miączyński was sentenced to confiscation of property on
+  3 (15) April 1856 and restored to civil rights on 23 March (4 April) 1857,
+  the date of the pardon. This is new to the edition's biography of him
+  (reference/genealogy.yml; `miaczynski-wlodzimierz`): the editor may wish a
+  sentence added there, with the item as source.
+- **"Trąbczynek" (1820).** The notice's item f) has "Nowawieś zarobna
+  Trąbczynek"; the index rules the word out for the village Trąbczyn. The
+  working village is treated as Nowa Wieś; asked.
+- **The 1829 and 1833 arrival lists** name Michalina Miączyńska in Warsaw on
+  15 April 1829 and in October 1833; there is no further identification of
+  her journey.

@@ -19,6 +19,10 @@ patterns:
     # The 2015 report: "czy Aleksander i Włodzimierz Miączyński" - the Count of
     # the register (the editor, 2026-11-27).
     miaczynski-wlodzimierz: '(?<=Aleksander i Włodzimierz )Miączyński'
+    # The 1839 and 1840 notices print "Wojciech Zelwer" in the Stara Huta
+    # list; the Zelmer pattern (always with m) does not take the w, and the
+    # editor's standing rule names every spelling of the family.
+    zelmer: 'Zelwer'
 people:
   glowiecki:
     "Głowiecki": true     # the abbot of Ląd at the funeral (1754): the item is
@@ -46,9 +50,14 @@ people:
     # of national liberation; genealogy.yml has Aleksander an officer of the
     # November Uprising (Minakowska), and says nothing of the kind of the
     # other two.
-    "Miączyński": true
+    "Miączyński": 
+      default: true
+      except:
+        kurjerwarszawski1858n265/item: "Włodzimierz Miączyński, Stanisław's son (his own entry, miaczynski-wlodzimierz), restored to civil rights in 1858; not Stanisław"
   miaczynski-wlodzimierz:
     "Miączyński": true    # the report's "Aleksander i Włodzimierz Miączyński"
+    "Miączyńskiemu": true # the 1858 resolution and the 1868 liquidation entry:
+                          # Włodzimierz Miączyński, owner of Szatumek
   prusimski-pawel:
     "Pruſińſkie": true    # "Pana Pawłá Pruſińſkie-go": the dead chamberlain,
                           # the form the pattern was written for
@@ -75,15 +84,38 @@ people:
     # carry no signature. The item is where the edition's text names him,
     # and nowhere else in the corpus does.
     "Lidmanowski": true
+  erbet:
+    "Erbert": "no: Krystyan Erbert, colonist tenant of the Łazińsk colony in the 1839 and 1840 notices; the register's Erbet is Christoph Erbet of the 1806 Hauland lease, and nothing shows them to be the same man"
+  neumann:
+    "Neumann": "no: Walenty Neumann and Karol Neumann, colonist tenants of the Łazińsk and Michalinowo colonies in the 1839 and 1840 notices; the register's Neumann is not identified with them"
+  prusimska:
+    # The 1829 and 1833 arrival lists: "Miączyńska Michalina Hrabina/Hr: z
+    # Trąbczyna" — the entry's own Michalina, the feminine form its pattern
+    # takes.
+    "Miączyńska": true
+  zelmer:
+    # The editor's standing rule (2026-10-31): always tag a Zelmer, Celmer or
+    # Zellmer, in whatever spelling the page has. The 1839 and 1840 notices
+    # list Bogumił, Michał, Wojciech, Krystyna, Daniel and Bogusław Zelmer
+    # among the colonists of Łazińsk; "Zelwer" (Wojciech, Stara Huta) is the
+    # press-only pattern above.
+    "Zelmer": true
+    "Zelwer": true
 
 places:
   kalisz:
     "Kaliſza": true       # the report's dateline, from Kalisz
+    "Kalisza": true      # the 1829 arrival list; the 1839 and 1840 notices
+    "Kaliszu": true      # the Kalisz Tribunal and Land Office (1839, 1840)
   konin:
     "Koninie": true       # the exequies at the monastery of Konin (1754)
     "Konina": true        # the road from Oleśnica to Konin (1937)
     "Konin": true         # the Kreisstadt Konin on the Warta, where the 1942
                           # article's walk to the Amtsbezirk Drommin begins
+    "Konińskiego": true   # Powiat Koniński, the district named by its adjective
+                          # (1839, 1840; the 1863 "Z Konińskiego" report)
+    "Konińskim": true     # Obwód Koniński / Powiat Koniński (1820, 1839, 1840);
+                          # 1851 "w Konińskim" (the Konin district)
   pyzdry:
     # Kuryer Polski (1754): the Masses for Paweł Prusimski at the monasteries of Pyzdry, Konin and Kaźmierz
     # (the Polish locative, matched since the place index learnt the Latin and case forms, 2026-11-27).
@@ -134,6 +166,8 @@ places:
                           # ground by the school)
     "Trampczin": true     # the 2015 report: "Trąbczyn, a raczej Trampczin",
                           # the medieval form (the pattern widened 2026-11-27)
+    "Trabczyn": true      # 1863: "Gminie Trabczyn" (printed without the ogonek)
+    "Trąbczynek": "no: the 1820 notice's 'Nowawieś zarobna Trąbczynek' (the working village of the Trąbczyn estate), not the village of Trąbczyn"
     "Drommin": true       # the Amtsbezirk Drommin of the 1942 article: the
                           # occupation's name for the commune of Trąbczyn
                           # (the register's renamed name; the editor,
@@ -181,3 +215,27 @@ places:
     # Dziennik Poznański (1879): "Władysław hr. Miączyński z Pawłowa",
     # Pawłowo near Kiszkowo (added 2026-12-01, to-do t111).
     "Pawłowa": true
+    "Pawłowi": "no: the forename of Piotr Paweł Trzebuchowski, clerk of the Peace Court, in the 1839 and 1840 notices; not the village Pawłowo"
+  berlin:
+    "Berlinie": true      # 1851: Stanisław hr. Miączyński dead some years earlier in Berlin
+  mariantow:
+    # 1839 and 1840: the village and its people on the Trąbczyn estate
+    "Maryantów": true
+  nowawies-trabczyn:
+    # 1839, 1840, 1842 and 1820: the working village of the Trąbczyn estate
+    "Nowa wieś": true
+    "Nowawieś": true
+  osiny:
+    "Osiny": true         # 1839, 1840, 1842, 1820: the village of the estate
+  przybyslaw:
+    "Przybysław": true    # 1839, 1840: the farm of the Trąbczyn estate
+  szetlewek:
+    "Szetlewek": true
+    "Szetlewka": true
+    "Szetlewku": true
+    "Szetlew": "no: the 1842 Wykaz's own row for the village Szetlew, which the register has as a separate place (szetlew); its pattern does not take the bare form"
+  warschau:
+    "Warszawie": true     # 1858: the Administrative Council at Warsaw
+  zarobna:
+    "Zarobnej": "no: the adjective 'wieś zarobna' (a working village) in the 1839 and 1840 estate descriptions; not the former village Zarobna of the register"
+    "Zarobnych": "no: the adjective 'wsie zarobne' (working villages) in the 1839 description; not the former village Zarobna"

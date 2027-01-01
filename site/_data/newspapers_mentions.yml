@@ -29,6 +29,18 @@ person:
       en: The item
       de: Das Stück
   miaczynski-wlodzimierz:
+  - slug: dziennikwarszawski1868n63
+    cite: Dziennik Warszawski (1868)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: kurjerwarszawski1858n265
+    cite: Kurjer Warszawski (1858)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
   - slug: twojaslupca20150706
     cite: TwojaSłupca (2015)
     pages:
@@ -38,6 +50,19 @@ person:
   mielke:
   - slug: ostdeutscherbeobachter19420197
     cite: Ostdeutscher Beobachter (1942)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  prusimska:
+  - slug: gazetawarszawska1833n283
+    cite: Gazeta Warszawska (1833)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: przewodnikpolski1829n104
+    cite: Przewodnik Polski (1829)
     pages:
     - key: item
       en: The item
@@ -65,6 +90,19 @@ person:
   prusimski-pawel:
   - slug: kuryerpolski1754075
     cite: Kuryer Polski (1754)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  zelmer:
+  - slug: dziennikurzgubkaliskiej1839n45
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1839)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1840n5
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1840)
     pages:
     - key: item
       en: The item
@@ -102,9 +140,59 @@ place:
     - key: item
       en: The item
       de: Das Stück
+  osiny:
+  - slug: dziennikurzgubkaliskiej1839n45
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1839)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1840n5
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1840)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1842d26
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1842)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzwojwagustowskiego1820n38
+    cite: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
   pyzdry:
   - slug: kuryerpolski1754075
     cite: Kuryer Polski (1754)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  szetlewek:
+  - slug: dziennikurzgubkaliskiej1839n45
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1839)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1840n5
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1840)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1842d26
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1842)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzwojwagustowskiego1820n38
+    cite: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820)
     pages:
     - key: item
       en: The item
@@ -116,8 +204,56 @@ place:
     - key: item
       en: The item
       de: Das Stück
+  - slug: dziennikurzgubkaliskiej1839n45
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1839)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1840n5
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1840)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1842d26
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1842)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzwojwagustowskiego1820n38
+    cite: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikwarszawski1868n63
+    cite: Dziennik Warszawski (1868)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: gazetawarszawska1833n283
+    cite: Gazeta Warszawska (1833)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
   - slug: kurjerpoznanski19330712
     cite: Kurjer Poznański (1933)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: kurjerwarszawski1851n37
+    cite: Kurjer Warszawski (1851)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: kurjerwarszawski1863n282
+    cite: Kurjer Warszawski (1863)
     pages:
     - key: item
       en: The item
@@ -130,6 +266,12 @@ place:
       de: Das Stück
   - slug: ostdeutscherbeobachter19420197
     cite: Ostdeutscher Beobachter (1942)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: przewodnikpolski1829n104
+    cite: Przewodnik Polski (1829)
     pages:
     - key: item
       en: The item

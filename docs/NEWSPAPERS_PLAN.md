@@ -163,6 +163,36 @@ document list are left out when there are no documents).
 | `luteraniezagorow` | Luteranie Konin (luteranie.konin.pl), bd. [bez daty]: "Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie" — the parish's own chronicle of the Zagórów filial, dated entries from the Reformation among the monks of Ląd in the sixteenth century to the closing of the Evangelical Senior Citizens' Home in 2009 | Polish | yes, no picture, no era |
 | `kurjerpoznanski19330712` | Kurjer Poznański (12 lipca 1933): "(Zhitleryzowani koloniści)" — the German colonists of the rural communes of Oleśnica, Trąbczyn and Szymanowice around Zagórów speaking German at the commune office and answering German at school since Hitler's rise, and the evangelical teacher dismissed after not one of the colonists' children came to school on the inspector's visit | Polish | yes, with the clipping |
 | `dziennikpoznanski18791220` | Dziennik Poznański, R. 21, nr 292 (20 grudnia 1879), p. 4: the death notice of Count Włodzimierz Miączyński, proprietor of the Trąbczyn estates — dead at Trąbczyn on the 18th of December after long sufferings, the dispatch of the body on Monday the 22nd, the funeral the next day, signed by the grieving nephew Władysław hr. Miączyński of Pawłowa | Polish | yes, with the page |
+| `dziennikurzgubkaliskiej1839n45` | Dziennik Urzędowy Gubernii Kaliskiej, nr 45 (9 listopada / 28 października 1839), pp. 943-948: the notice of the Clerk of the Civil Tribunal on the attachment and sale of the Trąbczyn and Szetlewek estates — the estate description and the colonist lists (Zelmers among them) | Polish | yes, with the page |
+| `dziennikurzgubkaliskiej1840n5` | Dziennik Urzędowy Gubernii Kaliskiej, nr 5, Dodatek 1szy (1 lutego / 20 stycznia 1840), pp. 65-69: the later notice of the same sale — the repeated lists, the bids of December 1839 and January 1840, the term of 6/18 February 1840 | Polish | yes, with the page |
+| `dziennikurzgubkaliskiej1842d26` | Dziennik Urzędowy Gubernii Kaliskiej, Dodatek 1szy do Numeru 26go (13/25 czerwca 1842), pp. 19-21: the Trąbczyn-estate rows of the "Wykaz dowodów likwidacyjnych", Powiat Koniński | Polish | yes, with the page |
+| `dziennikurzwojwagustowskiego1820n38` | Dziennik Urzędowy Województwa Augustowskiego, nr 38 (16 września 1820), Dodatek, pp. 323-324: the Kalisz Mortgage Commission's notice of 19 August 1820, item f) (Trąbczyn, Osiny, Lary, Nowawieś zarobna Trąbczynek, Szetlewek on 7 October) | Polish | yes, with the page |
+| `dziennikwarszawski1868n63` | Dziennik Warszawski, nr 63 (19/31 marca 1868), p. 2: the Liquidation Commission's announcement, the entry for Hr. Włodzimierz Miączyński, owner of Szatumek in gmina Trąbczyn (rs. 2,895 kop. 93) | Polish | yes, with the page |
+| `przewodnikpolski1829n104` | Przewodnik Polski, nr 104 (17 kwietnia 1829), p. 4: the "Przyjechali do Warszawy d. 15 Kwietnia" column, naming "Miączyńska Michalina Hrabina z Trąbczyna" | Polish | yes, with the page |
+| `gazetawarszawska1833n283` | Gazeta Warszawska, nr 283 (21 października 1833), p. 2512: the "Przyjechali do Warszawy" column, naming "Miączyńska Michalina Hr: z Trąbczyna" | Polish | yes, with the page |
+| `kurjerwarszawski1851n37` | Kurjer Warszawski, nr 37 (8 lutego 1851), p. 3: the obituary of Michalina z Prusimskich Hr. Miączyńska, dead at Trąbczyn, signed J. S. | Polish | yes, with the page |
+| `kurjerwarszawski1858n265` | Kurjer Warszawski, nr 265 (25 września / 7 października 1858), p. 1: the Administrative Council's resolution of 1 (13) August 1858 restoring Włodzimierz Miączyński and ks. Piotr Falkiewicz to civil rights | Polish | yes, with the page |
+| `kurjerwarszawski1863n282` | Kurjer Warszawski, nr 282 (10 grudnia 1863), p. 2: the "Z Konińskiego" report — Krystjan Nauman taken from kolonia Michalinowo, gmina Trąbczyn, found hanged the next day | Polish | yes, with the page |
+
+**The 2027-01-01 batch.** Ten further items came in at once from the editor's
+folder "Trąbczyn Research (To-do)" (the eleventh file, Mucha and Olczak on
+Bukowe, went to the Literature at the editor's ruling): the two notices of the
+1839-1840 sale of the Trąbczyn and Szetlewek estates (the whole notices, for
+their colonist lists with the Zelmers), the Trąbczyn-estate rows of the 1842
+"Wykaz dowodów likwidacyjnych" (from the Dodatek 1szy do Numeru 26go, which
+the file names "Nr. 25"), the 1820 Mortgage Commission notice, the 1868
+Liquidation Commission entry for Szatumek, the 1851 obituary of Michalina, the
+1858 resolution returning Włodzimierz Miączyński and ks. Piotr Falkiewicz to
+civil rights, the 1863 "Z Konińskiego" report, and the two Warsaw arrival
+lists of 1829 and 1833. All are read from the page images (the ABBYY text
+layers are rough), the English Claude's; the index rulings are in
+`newspapers/index.yml` (the Zelmer standing rule, the `zelmer` "Zelwer"
+pattern, the extended `miaczynski-wlodzimierz` `only_in`, and the "no"
+rulings for the adjectives *wieś zarobna*, for the forename "Pawłowi", for
+the colonist Erbert and Neumann, and for "Szetlew" against `szetlewek`).
+Each item's `notes.md` records what stands as printed (the 1839 "Maryanny",
+"1830", the 1840 "Piusińskich", the 1842 "Szetlew") and what is open in
+NEEDS_CONFIRMATION.
 
 The third item came in the same day with the transcription and the English
 already made (the editor's file; "the transcription is secure" — no reading

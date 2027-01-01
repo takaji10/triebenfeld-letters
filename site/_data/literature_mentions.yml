@@ -4173,6 +4173,12 @@ place:
     - key: c33
       en: Łukom [Słownik geograficzny, t. XVI, p. 282]
       de: Łukom [Słownik geograficzny, t. XVI, p. 282]
+  - work: muchaolczak1976
+    cite: Mucha and Olczak (1976)
+    pages:
+    - key: '280'
+      en: p. 280
+      de: S. 280
   - work: chodyla2015
     cite: Chodyła (2015)
     pages:
@@ -5693,6 +5699,15 @@ place:
     - key: '257'
       en: p. 257
       de: S. 257
+  - work: muchaolczak1976
+    cite: Mucha and Olczak (1976)
+    pages:
+    - key: '279'
+      en: p. 279
+      de: S. 279
+    - key: '280'
+      en: p. 280
+      de: S. 280
   - work: nmpol
     cite: Nazwy miejscowe Polski
     pages:

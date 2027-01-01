@@ -8093,3 +8093,34 @@ zagorow.pl English is a source translation shown beside its original.
   antichretic pledge contract behind Broniewski's 80,000 beside Chełmski's 1794
   pledge; weaker: the parallel February 1796 terms, and the books — none mentions the
   claim). 43 of 64 holdings swept, 186 findings f001-f186. Next `iharep162nr295`.
+
+## The 2027-01-01 newspaper batch (the "Trąbczyn Research" folder)
+
+- **The ABBYY text layers of the Dziennik Urzędowy and the Kurjer Warszawski PDFs are a
+  first reading only.** In the 1839/1840 notices the layer drops letters and merges the
+  columns; read the page images and keep the print's lineation ("¬" at broken words). The
+  1842 file named "Nr. 25" has issue 25 on pp. 1-16 and the "Dodatek 1szy do Numeru 26go"
+  on pp. 17-88: cite the supplement from its own heading.
+- **Read a name against the edition's own genealogy before ruling.** The 1839 notice has
+  "Maryanny z Prusińskich", the 1840 one "Michaliny z Piusińskich" (both kept as printed;
+  NEEDS_CONFIRMATION). The 1839 notice's "1830" for the Land Register entry is a printer's
+  slip for 1839. These are left in the transcription and recorded in the notes, not
+  silently corrected.
+- **The index matches ordinary words as names and needs its exceptions.** "Pawłowi" (the
+  forename of Piotr Paweł Trzebuchowski) matched the village Pawłowo; "Zarobnej"/"Zarobnych"
+  (the adjective *wieś zarobna*) matched the former village Zarobna; "Szetlew" (the 1842
+  row for the village Szetlew) matched the `szetlewek` pattern; "Trąbczynek" matched
+  Trąbczyn. All were ruled "no" in `newspapers/index.yml` with reasons. The colonist names
+  "Erbert" and "Neumann" were ruled no (different men from the register's entries).
+- **`miaczynski-wlodzimierz`'s `only_in` had to be extended** to the 1858 and 1868 items so
+  that "Włodzimierzowi Miączyńskiemu" links to the Count and not Stanisław; the blanket
+  `miaczynski` rule got an exception for the 1858 item. The Zelmer standing rule took
+  "Zelmer" directly; "Zelwer" (Wojciech, Stara Huta) got a press-only pattern in
+  `newspapers/index.yml` `patterns.person.zelmer`.
+- **`newspapers_site.py` and `literature_site.py` ran after `build_literature.py`;
+  `search_indexes.py` must run after `build_site_data.py`** (running them in parallel let
+  build_site_data overwrite stats.yml's year_min/max and verify_site failed the search year
+  range). Run the steps in order; then Jekyll build and verify_site.
+- **Mucha and Olczak (1976), "Bukowe"** went to the Literature at the editor's word
+  (2027-01-01), not the newspapers; the index's existing rules take its places (Bukowe,
+  Zagórów, Trąbczyńska Huta, Łukom). The AMU repository record gives CC BY-SA.

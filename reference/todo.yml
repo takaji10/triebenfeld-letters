@@ -650,6 +650,67 @@ items:
       slug: karwowski1900
       label: Karwowski (1900)
   nc: ''
+- id: t1032-newspaper-batch-integration
+  group: Cross-project synthesis and era essays
+  title: Integrate the 2027-01-01 newspaper items into the place and person pages, and into the t948 findings sweep
+  kind: claude
+  text: 'The ten newspaper items and the Mucha and Olczak work added on 2027-01-01 name places, people and events that the site pages and the t948 cross-corpus findings sweep have not yet taken up. Read them against the place pages, person biographies, era pages and docs/FINDINGS.md; add the connections and page mentions the index does not give, and include these items in the t948 sweep. No answer is needed from you.'
+  points:
+    - 'Place pages: Bukowe and Huta Trąbczyńska (Mucha and Olczak), and Trąbczyn, Szetlewek, Osiny, Mariantów, Nowawieś and Michalinów Olędry (the 1839, 1840, 1842 and 1820 items) — check the "In the literature" and "In the newspapers" boxes and the page prose.'
+    - 'Person pages: Włodzimierz Miączyński (the 1858 return to civil rights and the 1868 Szatumek payment), Michalina Miączyńska (the 1829 and 1833 arrival lists; the 1851 obituary), the Zelmer family (the 1839 and 1840 colonist lists).'
+    - 't948: add the 1839 and 1840 sale notices, the 1842 Wykaz, the 1820 mortgage notice, the 1858 resolution, the 1863 report, the 1868 liquidation entry and the 1851 obituary to the findings sweep for the restitution and wlodzimierz eras.'
+    - 'The open readings from this batch are in docs/NEEDS_CONFIRMATION.md, "The newspaper items of 2027-01-01 (the Trąbczyn Research batch)".'
+  options: []
+  links:
+    - type: np
+      slug: dziennikurzgubkaliskiej1839n45
+      label: Dziennik Urzędowy Gubernii Kaliskiej 1839 nr 45
+    - type: np
+      slug: dziennikurzgubkaliskiej1840n5
+      label: Dziennik Urzędowy Gubernii Kaliskiej 1840 nr 5
+    - type: np
+      slug: dziennikurzgubkaliskiej1842d26
+      label: Dziennik Urzędowy Gubernii Kaliskiej 1842 Dodatek 26
+    - type: np
+      slug: dziennikurzwojwagustowskiego1820n38
+      label: Dziennik Urzędowy Województwa Augustowskiego 1820 nr 38
+    - type: np
+      slug: dziennikwarszawski1868n63
+      label: Dziennik Warszawski 1868 nr 63
+    - type: np
+      slug: przewodnikpolski1829n104
+      label: Przewodnik Polski 1829 nr 104
+    - type: np
+      slug: gazetawarszawska1833n283
+      label: Gazeta Warszawska 1833 nr 283
+    - type: np
+      slug: kurjerwarszawski1851n37
+      label: Kurjer Warszawski 1851 nr 37
+    - type: np
+      slug: kurjerwarszawski1858n265
+      label: Kurjer Warszawski 1858 nr 265
+    - type: np
+      slug: kurjerwarszawski1863n282
+      label: Kurjer Warszawski 1863 nr 282
+    - type: lit
+      slug: muchaolczak1976
+      label: Mucha and Olczak (1976), Bukowe
+    - type: place
+      slug: bukowe
+      label: Bukowe
+    - type: place
+      slug: huta-trabczynska
+      label: Huta Trąbczyńska
+    - type: place
+      slug: trabczyn
+      label: Trąbczyn
+    - type: place
+      slug: szetlewek
+      label: Szetlewek
+    - type: place
+      slug: michalinow-oledry
+      label: Michalinów Olędry
+  nc: ''
 done:
 - id: t1027-lessons-review-manual-sweep
   title: '''Finish the manual half of the lessons review across the edition'''
