@@ -44,10 +44,27 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | prusimski-boundary | `app53170koningr145` | 2026-12-31 | f061–f064 |
 | prusimski-boundary | `app53170koningr150` | 2026-12-31 | f084–f086 |
 | prusimski-boundary | `app53170koningr153` | 2026-12-31 | f079–f083 |
-| prusimski-boundary | `app5320pozgr1181` | — | next |
-| prusimski-boundary | 10 more holdings | — | |
-| insurgency | 2 holdings | — | |
-| hohenlohe | 17 holdings | — | |
+| prusimski-boundary | `app5320pozgr1181` | 2027-01-01 | f114–f117 |
+| prusimski-boundary | `app5321pyzdrygr115` | 2027-01-01 | f132–f135 |
+| prusimski-boundary | `app5321pyzdrygr75` | 2027-01-01 | f110–f113 |
+| prusimski-boundary | `app534062` | 2027-01-01 | f102–f105 |
+| prusimski-boundary | `app536017` | 2027-01-01 | f098–f101 |
+| prusimski-boundary | `app536036` | 2027-01-01 | f126–f128 |
+| prusimski-boundary | `app536040` | 2027-01-01 | f129–f131 |
+| prusimski-boundary | `app536045` | 2027-01-01 | f122–f125 |
+| prusimski-boundary | `app536046` | 2027-01-01 | f147–f148 |
+| prusimski-boundary | `app536047` | 2027-01-01 | f136–f139 |
+| prusimski-boundary | `app53640kalisztab21` | 2027-01-01 | f157–f159 |
+| insurgency | `agad13870t06p09` | 2027-01-01 | f096–f097 |
+| insurgency | `ossol2289` | 2027-01-01 | f143–f146 |
+| hohenlohe | `agad1169011745` | 2027-01-01 | f160–f163 |
+| hohenlohe | `app5371057` | 2027-01-01 | f153–f156 |
+| hohenlohe | `app539680801` | 2027-01-01 | f118–f121 |
+| hohenlohe | `ihagrrep7cnr1413` | 2027-01-01 | f149–f152 |
+| hohenlohe | `ihagrrep7cnr1414` | 2027-01-01 | f106–f109 |
+| hohenlohe | `ihagrrep7cnr3067` | 2027-01-01 | f140–f142 |
+| hohenlohe | `ihagrrep7cnr3132` | 2027-01-01 | f092–f095 |
+| hohenlohe | 10 more holdings | — | next |
 | restitution | 8 holdings | — | |
 | wlodzimierz | 4 holdings | — | |
 | twentieth-century | 3 holdings | — | |
@@ -3987,6 +4004,2762 @@ and the phrase could be a general plea of incompetence.
 
 **Status.** Candidate.
 
+### From `app536017` (Konin Gr.17, the 1589 suits)
+
+#### f098 — The 1589 manor farm Drzezgi: the gazetteer's "First mentioned in a 1630 marriage record" 41 years early (extends f043)
+
+**Finding.** The gazetteer entry for Drzęzgi (the editor's own text) says the
+water mill is "First mentioned in a 1630 marriage record from Trąbczyn
+Catholic parish metrical records", and the Drzęzgi place page carries no
+document at all; but document 4 of the 1589 Konin court book already names
+"the manor farm of Drzezgi" (praedium Drzezgi) in the estate of Trąbczyn, with
+ploughed fields, meadows and described bounds (from the boundary of Kurowo,
+Szetlewo and Biskupice along the river to the lake Garmyn, to the common pond,
+to the boundaries of Lesser and Greater Szetlewo). It is the earliest witness
+for the place in the edition and calls it a manor farm, before the 1773 miller
+and the 1775 "deserted Drzęzgi" of f043.
+
+**Documents.** `app536017-4` (units/app536017/corpus.txt line 22: "praedii
+Drzezgi proprii Actorum patris ipsorum ... praedium Drzezgi semper in
+haereditate Thrampczino consisten~ antiquitus pertinen~";
+site/_data/translations/app536017-004.yml: "the manor farm of Drzezgi, the own
+farm of the Plaintiffs' father ... no small quantity of ploughed fields and of
+meadows ... beginning from the boundary of Kurowo, Szetlewo and Biskupice, and
+running along the river which falls into the lake called Garmyn").
+`reference/gazetteer/drzezgi.yml` (the 1630 entry); `site/_places/drzezgi.md`
+(no document, the same text).
+
+**Belongs to.** `reference/gazetteer/drzezgi.yml` and `site/_places/drzezgi.md`
+(a note for the editor beside the editor's text);
+`docs/NEEDS_CONFIRMATION.md` ("The places"); extends f043.
+
+**Confidence.** High on the quoted words. That the gazetteer's Drzęzgi ("south
+of Maryantów") is the 1589 praedium and the 1775 "Trąbczyn Wielki sive
+Drzęzgi" rests on the name and the Trąbczyn estate (the same identification
+f043 assumes); no document gives the location of the 1630 record's mill.
+
+**Status.** Candidate.
+
+#### f099 — The 1589 sitting was also a Trąmpczyński family quarrel: two of its orders ran against Wojciech at his kinsmen's suit, which the 1775 recital of the "four decrees" passes over
+
+**Finding.** The 1775 boundary decree, attacking the 1589 inspection on which
+Chełmski rested his line, summarises its evidence as "four Kalisz land decrees
+in the Konin land court on Monday before Saint Vitus of 1589, between Wojciech
+Trąbczyński as plaintiff on the one side and the heirs of Łukomia as defendants
+on the other"; yet its own account of the same sitting recites further decrees
+there between Wojciech and his nephews and Mikołaj Trąmpczyński, heir of
+Szetlew, and the Ląd Convent, and the 1589 entries held here add two orders of
+that sitting against Wojciech himself — the suits of the brothers Nicolaus and
+Joannes Trąmpczyński Otha "of Lesser Szetlewo" over their half of the common
+pond between Trąbczyn and Lesser Szetlewo and over the manor farm Drzezgi, both
+calling Albertus only "heir of his share in Trąbczyn". The edition's first
+record of the "quarrel between the two estates" is therefore also a quarrel
+among the Trąmpczyńskis over their shares — the very division (Wojciech heir of
+a portion only) on which the 1775 decree later set the 1592 inspection aside.
+
+**Documents.** `app536017-3` (units/app536017/corpus.txt line 16: "Nobiles
+Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum
+Thrampczinski Otha in Thrampczino sortis eius haeredem";
+site/_data/translations/app536017-003.yml: "a pond, common and undivided,
+standing from of old in the stream ... between the villages of Trąbczyn and
+Lesser Szetlewo"). `app536017-4` (corpus.txt lines 21–22: "Thrampczinscze
+Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero
+et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores";
+translation: "Nicolaus and Joannes Trąmpczyński Otha of Lesser Szetlewo, heirs
+of their shares ... sons and lawful successors of the late Honourable Nicolaus
+Trąmpczyński Otha"). The 1775 decree:
+site/_data/translations/app53170koningr145-001.yml: "four Kalisz land decrees
+in the Konin land court on Monday before Saint Vitus of 1589, between Wojciech
+Trąbczyński as plaintiff on the one side and the heirs of Łukomia as
+defendants"; "two decrees of 1589 ... between ... Wojciech Trąbczyński, at that
+time heir only of a certain portion of the estates"; the decree of acquittal
+against "Mikołaj Trąbczyński, heir of a portion of Szetlew"; "three subsequent
+decrees of 1589 ... two ... against the late Honourable Mikołaj Trąbczyński,
+heir of a portion of Szetlew ... and a third ... against the Ląd Convent"; the
+four decrees between Wojciech and Tomasz, Jan and Stanisław Łukomski and
+Barbara Brodzińska. Era essay (the 1589 two-estate framing); timeline's 1589
+note (the Łukomski suits only).
+
+**Belongs to.** the `prusimski-boundary` era essay's 1589 paragraph and the
+timeline's 1589 note (the two-estate framing); a note in
+`units/app53170koningr145/notes.md` on the "four decrees" recital; not a new
+connection — `szetlewek-trampczynskis-1589` already links app536017-3/-4 to the
+1775 decree.
+
+**Confidence.** High on the quoted words. That the 1775 recital names none of
+the two suits of Nicolaus and Joannes against Albertus is from the recitals
+opened; it need not be exhaustive. That the two suits are themselves evidence of
+the divided ownership Prusimski argued in 1775 is Claude's inference (the 1775
+decree never cites them). The editor accepted (2026-12-01) that the 1775's
+"Mikołaj ... heir of a portion of Szetlew" is the Nicolaus of the entries — a
+project ruling.
+
+**Status.** Candidate.
+
+#### f100 — The 1589 inspection was held on the sixth week's last day (24 July 1589), as the four decrees' "exactly six weeks" required
+
+**Finding.** All four 1589 orders require the cited party to carry out the
+inspection "from the date of the present decree, within exactly six weeks"
+(recte in sex septimanis); the 1775 decree twice places that inspection "in the
+field in the same year 1589, on Monday on the vigil of Saint James the Apostle"
+— 24 July 1589, which was a Monday and exactly forty-two days (six weeks) after
+12 June 1589, the sitting day the edition takes from the 1775 decree's "Monday
+before Saint Vitus". The 1775 record thus confirms that the inspection was
+carried out on the last day the 1589 decrees allowed.
+
+**Documents.** `app536017-1` (units/app536017/corpus.txt line 4: "a data
+praesentis decreti recte in sex septimanis ... in loco differentiarum expedire
+debet"; translation: "within exactly six weeks"); `app536017-4` (translation:
+"within exactly six weeks"; corpus.txt line 24). `app53170koningr145-1`
+(site/_data/translations/app53170koningr145-001.yml: "on Monday on the vigil of
+Saint James the Apostle", "in the same year 1589"). `units/app536017/rulings.yml`:
+the sitting dated 12 June 1589 from the 1775 "Monday before Saint Vitus".
+
+**Belongs to.** `units/app536017/notes.md`, "The link to the decree of 1775"
+(the date chain now closed); optionally the `prusimski-boundary` era essay's
+1589/1775 paragraphs; not a new connection (the link is already in
+`lukom-pond-1589`).
+
+**Confidence.** High on all words (the "sex septimanis" is not among the marked
+readings). The arithmetic and the reading of the 1775's "Monday on the vigil of
+Saint James" as 24 July 1589 are Claude's, as is the observation that it falls
+on the sixth week's last day; the date 12 June is the edition's own.
+
+**Status.** Candidate.
+
+#### f101 (weaker) — The 1775 decree dates the 1592 attestation of the 1589 inspection "Thursday after" the Immaculate Conception twice and "Tuesday after" once
+
+**Finding.** The 1775 boundary decree, reciting the same 1592 attestation of the
+1589 field inspection, writes "on Thursday after the Feast of the Immaculate
+Conception of the Blessed Virgin Mary of 1592" in two places and "in 1592, on
+Tuesday after the Feast of the Immaculate Conception ... in the Konin municipal
+court" in a third; both readings stand in the Polish of the recital. The
+Immaculate Conception (8 December) fell on a Tuesday in 1592, so "Thursday
+after" is 10 December 1592 and "Tuesday after" is 15 December 1592. Nothing in
+the edition settles which the clerk wrote, and the date is not used for
+app536017 (whose date rests on the 1589 sitting).
+
+**Documents.** `app53170koningr145-1`
+(site/_data/translations/app53170koningr145-001.yml: "Thursday after the Feast
+of the Immaculate Conception of the Blessed Virgin Mary of 1592" in two places;
+"in 1592, on Tuesday after the Feast of the Immaculate Conception of the
+Blessed Virgin Mary, in the Konin municipal court" in a third; Polish
+units/app53170koningr145/corpus.txt: "we czwartek po święcie niepokalanego
+poczęcia ... 1592" and "we wtorek po Święcie niepokalanego poczęcia ...
+1592").
+
+**Belongs to.** `units/app53170koningr145/notes.md` and, if the editor wants it
+flagged, `reference/discrepancies.yml` (a slip within one witness). Not a
+connection.
+
+**Confidence.** High on the two readings and on the weekday (8 December 1592 =
+Tuesday, computed). Which day is right is not settled; no document of the
+edition dates the attestation independently.
+
+**Status.** Candidate.
+
+### From `app534062` (Kalisz Gr.62, the 1727 relation of Sebastian Szetlewicz)
+
+#### f102 — The Szetlewek place page calls the 1727 entry's court the "Kalisz municipal court"; the holding is the Kalisz land court's own book, and its year is supplied only
+
+**Finding.** The Szetlewek gazetteer/place page says "Sebastjan Szetlewicz from
+Szetlewko was mentioned in Kalisz municipal court records from 1727"
+(`reference/gazetteer/szetlewek.yml`; `site/_places/szetlewek.md`), and the
+gazetteer source register cites "Relationes, citationes [protocollon] 1726-1727
+(Kalisz municipal court)" (`reference/gazetteer_sources.yml`); but the edition's
+holding is the Kalisz land court's book (`units/app534062/unit.yml`: "Kalisz
+Land Court: Relationes, citationes [protocollon] 1726-1727", fonds "Księgi
+sądu ziemskiego w Kaliszu"), the entry is addressed "Ad Judicium praesenti"
+(`units/app534062/corpus.txt`), and the edition's people bio says "he reported
+to the land court at Kalisz" (`reference/people_bios.yml`;
+`reference/people.yml`). In the edition "municipal court" is used of the Kalisz
+grod court, a different court (`units/app53150kaliszgr414/unit.yml`: "Kalisz
+Municipal Court: Relationes [protocollon] 1771", fonds "Księgi sądu i urzędu
+grodzkiego w Kaliszu"); the holding's own page says "The land court at Kalisz
+was a court of the nobility". The place page also states "from 1727" flatly,
+whereas the edition's year 1727 is a supplied year only from the volume title
+1726–1727, the sitting's date and place still unread
+(`units/app534062/rulings.yml`: `"1": [1727, null, null, "year"]`;
+`docs/NEEDS_CONFIRMATION.md`).
+
+**Documents.** `reference/gazetteer/szetlewek.yml` (the 1727 mention and its
+footnote); `reference/gazetteer_sources.yml` (`kalisz-1727`, "Relationes,
+citationes [protocollon] 1726-1727 (Kalisz municipal court)");
+`site/_places/szetlewek.md`; `reference/people_bios.yml` and
+`reference/people.yml` (the land court at Kalisz);
+`units/app534062/unit.yml`, `corpus.txt` line 3, `about.md`, `rulings.yml`;
+`units/app53150kaliszgr414/unit.yml` (the Kalisz municipal court's own fonds);
+`docs/NEEDS_CONFIRMATION.md`.
+
+**Belongs to.** `reference/gazetteer/szetlewek.yml` and
+`reference/gazetteer_sources.yml` (the editor's own gazetteer text, kept as
+written, to flag); `docs/NEEDS_CONFIRMATION.md` ("The gazetteer", or the
+53/4/0/-/62 note); `units/app534062/notes.md`. Not a `reference/connections.yml`
+entry.
+
+**Confidence.** High on the quoted words. "Municipal court" is the editor's
+gazetteer wording, not a ruling; the land-court identification is the holding's
+own fonds and card title and the edition's consistent terminology.
+
+**Status.** Candidate.
+
+#### f103 — Szetlewek and Osiny place pages cite the 1784 inheritance decree as "Konin Gr.120" leaves 161-167v / 163v / 164, but the edition holds those leaves as Poznań Gr.1181
+
+**Finding.** The Szetlewek place page's footnotes ("APP, Konin Gr.120, fol.
+163v", "APP, Konin Gr.120, fols. 161-167v") and Osiny's ("APP, Konin Gr.120,
+fol. 164") go back to the gazetteer footnotes "Relationes [protocollon], 1786,
+163v", "Ibid 161-167v" and "Relationes [protocollon], 1786, 164", keyed to the
+source `konin-gr120`: "APP 53/17/0/-/Konin Gr.120, Relationes [protocollon]
+1785-1786 ... not leaves 161-167v ... wanted: leaves 161-167v: the challenge to
+the inheritance of Trąbczyn (1784), with Szetlewek's history from 1671". But
+the edition holds the 29 March 1784 decree on the Trąbczyn inheritance,
+reciting Szetlewek's 1671, 1704 and 1706 contracts, as `app5320pozgr1181`:
+ref "53/20/0/-/Poznań Gr.1181", archive_title "Relationes [protocollon] 1786",
+pages 161–167v. The footnotes' own title "Relationes [protocollon], 1786" is
+the Poznań volume's archive title, not Konin Gr.120 (whose edition entries are
+the two of `app53170koningr120`); so the leaves are held, under the wrong
+court, and the Szetlewek/Osiny footnotes stay unlinked.
+
+**Documents.** `reference/gazetteer/szetlewek.yml` (footnotes 76–77),
+`reference/gazetteer/osiny.yml` (footnote 57), `site/_places/szetlewek.md`,
+`site/_places_de/osiny.md`, `reference/gazetteer_sources.yml` (`konin-gr120`),
+`docs/MISSING_SOURCES.md`, `units/app5320pozgr1181/unit.yml` (ref, archive
+title, pages 161–167v), `units/app5320pozgr1181/notes.md`,
+`units/app5320pozgr1181/intake/translation/doc1.yml` (the Szetlewek contracts).
+
+**Belongs to.** `reference/gazetteer_sources.yml` (the `konin-gr120` entry
+and/or a source resolving to `app5320pozgr1181-1`),
+`reference/gazetteer/szetlewek.yml` and `reference/gazetteer/osiny.yml`, the
+place pages generated from them, `docs/MISSING_SOURCES.md` regenerated;
+`docs/NEEDS_CONFIRMATION.md` ("The gazetteer").
+
+**Identifications.** High that the quoted "Relationes [protocollon], 1786" and
+pages 161–167v are `app5320pozgr1181`'s. That the gazetteer's "challenge to the
+inheritance of Trąbczyn (1784), with Szetlewek's history from 1671" and the
+1784 decree are the same document is Claude's identification, resting on the
+identical volume title (1786), identical page range (161–167v; 163v; 164), and
+the same subject.
+
+**Status.** Candidate.
+
+#### f104 — The 1775 commission had a copy of the 1581 boundaries between the estates of Szetlew and Szetlewek
+
+**Finding.** At the boundary commission's document production in 1775 the
+Honourable Maci Jaroszewski submitted "a copy of the boundaries between the
+estates of Szetlew and Szetlewek of the year 1581", the earliest dated witness
+in the edition of the two villages as separately bounded estates, before the
+1589 entries (`app536017-3`/`-4`) and 146 years before the 1727 relation. It
+is not in the Szetlew/Szetlewek gazetteer entries nor in the ledger before this.
+
+**Documents.** `units/app53170koningr145/intake/translation/doc1.yml`: "The
+Honourable Maci Jaroszewski likewise submitted a copy of the boundaries between
+the estates of Szetlew and Szetlewek of the year 1581";
+`units/app53170koningr145/corpus.txt` line 41: "kopię granic między dobrami
+Szetlewem i Szetlewkiem roku ... pięćsetnego osiemdziesiątego pierwszego";
+the earlier separation `units/app536017/notes.md` and `reference/places.yml`;
+the 1727 relation `units/app534062/corpus.txt`.
+
+**Belongs to.** `reference/gazetteer/szetlew.yml` and
+`reference/gazetteer/szetlewek.yml` (note for the editor; text kept as
+written), the Szetlew/Szetlewek place pages,
+`units/app53170koningr145/notes.md`, the `prusimski-boundary` era essay only if
+the 1775 documents' production is told. Not a `connections.yml` entry.
+
+**Confidence.** High on the quoted words and the year 1581 (the document's own).
+"Earliest dated witness in the edition of the two villages as separately bounded
+estates" is Claude's reading of the corpus search, not a project ruling; the
+two names are the translator's Szetlew/Szetlewek and the Polish
+Szetlewem/Szetlewkiem.
+
+**Status.** Candidate.
+
+#### f105 (weaker; follow-up to s6_05) — The German holding page still says the 1727 report keeps Szetlew and Szetlewek apart "which other texts confuse"
+
+**Finding.** `units/app534062/about_de.md` (and the German page built from it)
+reads "...und hält die Dörfer Szetlew und Szetlewek auseinander, die andere
+Texte verwechseln"; the English `units/app534062/about.md` no longer has the
+clause, because discrepancy report `s6_05` item 5 showed the 1589 entries
+already name "minus Sethliewo" / "minoris et maioris Sethliewo". The German
+sentence is a leftover of the corrected claim; f104's 1581 boundary copy adds a
+witness earlier still.
+
+**Documents.** `units/app534062/about_de.md` line 1;
+`site/_holdings_de/app534062.md`; `units/app534062/about.md`;
+`reference/discrepancies/reports/s6_05.md` item 5; `reference/places.yml`;
+`units/app536017/notes.md`; `units/app53170koningr145/intake/translation/doc1.yml`.
+
+**Belongs to.** `units/app534062/about_de.md` (and the German page built from
+it); the same discrepancy record s6_05 item 5; the held German mirror to-do
+(t1029; the editor's hold on German pages, 2026-12-30).
+
+**Confidence.** High on the quotes. The underlying "first text" claim is already
+recorded in s6_05 and is not repeated here as a new finding; only the unapplied
+German wording (and its added "die andere Texte verwechseln") remains.
+
+**Status.** Candidate.
+
+### From `app5321pyzdrygr75` (Pyzdry Gr.75, Tracholz's transfer, 1768)
+
+#### f110 — The Pyzdry court sat outside the town on Friday 9 September 1768 because "the enemy of the Fatherland" had burned Pyzdry and its churches on 11 June 1768
+
+**Finding.** The sitting heading under the entry on leaf 19 verso runs "Actum
+in Advocatia Pyzdrensi extra Civitatem sitta, Feria Sexta in Crastino Festi
+Nativitatis Beatissimae Virginis Mariae anno Domini 1768 ob conflagrationem
+per hostem Patriae Die Undecima Mensis Junij anno praesenti totius Civitatis
+... Pyzdry et Ecclesiarum". It is the edition's one dated local witness of the
+1768 war in this town: neither the Pyzdry place page or gazetteer, nor the
+era essay's 1768 paragraph (the transfer only), nor the timeline's sole 1768
+entry, mentions the burning.
+
+**Documents.** units/app5321pyzdrygr75/intake/holding.py lines 38–42 (the
+editor's transcription of leaf 19 verso; not in corpus.txt);
+units/app5321pyzdrygr75/about.md ("The next sitting of the Pyzdry court, on
+Friday 9 September 1768, was held outside Pyzdry, because the enemy had burned
+the town on 11 June of that year"); silent on it: site/eras/prusimski-boundary.md
+(1768 = the transfer), site/_data/timeline.yml, site/_places/pyzdry.md,
+reference/gazetteer/pyzdry.yml.
+
+**Belongs to.** the Pyzdry place page / `reference/gazetteer/pyzdry.yml` (a
+note for the editor; the gazetteer text stays as written); the
+`prusimski-boundary` era essay's 1768 paragraph; possibly a timeline note.
+
+**Confidence.** High on the quoted heading (the editor's reading). Weekdays
+checked: 11 June 1768 Saturday, 7 September Wednesday, 9 September Friday. The
+heading says only "hostem Patriae"; naming the enemy is in no file opened and
+is not claimed.
+
+**Status.** Candidate.
+
+#### f111 — Chełmski bought a lawsuit already in being: the transfer of 7 September 1768 hands over Tracholz's own "legal process ... against the successors of the Prusimskis", two months after the Tribunal's Bydgoszcz decree of 4 July 1768
+
+**Finding.** With the claims the transfer cedes "with[?] the legal process
+instituted by the acknowledger against the successors of the Prusimskis": the
+land court's decree of Monday after Septuagesima 1766 (27 January 1766) had
+remitted the cause between Tracholz and Antoni Prusimski to a sitting on the
+ground, "and ... it has not been carried out", and Prusimski's 1778 protest
+says Tracholz had cited Katarzyna's successors "as recently as in the year
+1766". The cession of 7 September 1768 thus falls two months after the Crown
+Tribunal's Bydgoszcz decree of 4 July 1768, and Prusimski's 1778 Tribunal
+citation calls Chełmski's right "acquired ... from the Honest Jan Tracholz,
+unduly and for mere vexation and to entangle the boundary cause".
+
+**Documents.** `app5321pyzdrygr75-1` (units/app5321pyzdrygr75/corpus.txt line
+5: "ac[u?]um process[ae?] juris per Recognoscentem successoribus
+Prusimscianis instituto cessit contulit transposuit transtulit et transfudit";
+site/_data/translations/app5321pyzdrygr75-001.yml: the quotation).
+`app536046-002` (units/app536046/corpus.txt line 9: "Feria 2da post Dominicam
+Septuagesimae anno 1766 Inter honoratum Joannem Tracholz et M. Antonium
+Prusimski ... remissionis causae ad Terminum Condescensionis intercessisse et
+non effectuatum esse"). `app53170koningr117-007` (line 41: "adhuc in Anno
+1766to remissa fuerat ... Honoratus Tracholz Successores Catharinae de
+Rozdrażewskie Prusimska Relictae Viduae Patrui Sui post fata Ipsius");
+`app53170koningr117-002` (translation: the citation).
+
+**Belongs to.** the `prusimski-boundary` era essay (1768/1777 paragraphs);
+connection `tracholz-transfer-and-chelmski-suit` (a sentence: the cession
+carried a suit begun in 1766); the `tracholz` person page.
+
+**Confidence.** The cession clause is the editor's D5/D6 reading
+(`docs/NEEDS_CONFIRMATION.md`; notes.md: "the process instituted by the
+acknowledger against the Prusimski successors"), its letters partly doubtful
+("ac[u?]um process[ae?]"). "Successors of the Prusimskis" names no one in the
+transfer; joining them to the 1766/1777/1778 defendants is Claude's. The
+two-month proximity to 4 July 1768 is Claude's juxtaposition (f039); "to
+entangle the boundary cause" is Prusimski's pleading.
+
+**Status.** Candidate.
+
+#### f112 — The elder Antoni Prusimski was dead by 7 September 1768 (the transfer's "olim"), and he had himself seized Tracholz's nine stacks of sawn goods
+
+**Finding.** The transfer calls Antoni Prusimski, Paweł's full brother, "olim"
+(the late), so the elder Antoni was dead by 7 September 1768, where
+`reference/people.yml` has only "died before 1775" (from the 1775 decree). It
+also says the elder Antoni had seized Tracholz's 1,513 złoty of sawn goods,
+"nine stacks of Klapek, commonly called Rynek ... by reason of what followed
+upon the pine forests and woods in controversy and inquiry between them", so
+the forest quarrel with Tracholz involved both brothers before 1768.
+
+**Documents.** `app5321pyzdrygr75-1` (units/app5321pyzdrygr75/corpus.txt line
+3: "per olim Magnificum Antonium Prusimski ejusdem olim Magnifici Pauli
+Prusimski fratrem germanum ex ratione subsecuta Borrarum et sylvarum inter
+ipsos controversiae ac disquisitionis in haece borra interceptarum"; translation
+lines 19–23). `reference/people.yml` (`prusimski-krzysztof`: "the elder
+Antoni, his son ... the Starost's uncle, who died before 1775 (APP
+53/17/0/-/Konin Gr.145)"; "In Pyzdry Gr.75 (the transfer of 1768) 'Prusimski'
+is Paweł and his late brother, the elder Antoni").
+
+**Belongs to.** `reference/people.yml` (the `prusimski-krzysztof` note, or a
+line for the elder Antoni); the `tracholz` person page; the era essay's 1768
+paragraph if wanted.
+
+**Confidence.** High on the words; "olim" on the elder Antoni is explicit, and
+the seizure was in his lifetime. Whose quarrel "inter ipsos" is is not settled
+by the Latin.
+
+**Status.** Candidate.
+
+#### f113 (weaker, an indexing observation) — "Simon, merchant of Szczecin": the Stettin place page does not show the document
+
+**Finding.** The transfer names "honorato Simonis Mercatori Stetinensi" and
+"Simonis Mercatoris Stetinensis" (the Latin adjective, single t), which the
+Szczecin entry's pattern `Stettin(?![a-zà-ÿ])` does not catch: the document's
+place mentions are Trąbczyn twice only, and the Stettin place page's hits omit
+`app5321pyzdrygr75-1`, though the sale to this Szczecin merchant is the
+edition's one link of Trąbczyn timber to Szczecin.
+
+**Documents.** units/app5321pyzdrygr75/corpus.txt line 3 (quoted);
+units/app5321pyzdrygr75/about.md ("sold them to a merchant Simon of
+Szczecin"); reference/places.yml (`stettin ... match: Stettin(?![a-zà-ÿ])`);
+site/_places/stettin.md (hits omit this document).
+
+**Belongs to.** `reference/places.yml` (the `stettin` pattern, to take
+"Stetinens-") and a rebuild; a note on the Stettin place page. Not an
+era-essay entry.
+
+**Confidence.** Factual on the pattern and the hits list; whether to match the
+Latin adjective is the editor's call.
+
+**Status.** Candidate.
+
+### From `app5320pozgr1181` (Poznań Gr.1181, the condescensio of 29 March 1784)
+
+#### f114 — The "regest of 1786" on Minakowska's page is the edition's own Poznań Gr.1181
+
+**Finding.** The Teki Dworzaczka regest in the Uwagi of Minakowska's Antoni
+Prusimski page (sw.33423: Poznań court books, Relacje series, no. 197, "1786:
+Działy przeprowadzone we dworze dóbr Trąmpczyn 1784. 29/III ... (k. 161)") is a
+regest of the edition's own decree in Poznań Gr.1181 ("Relationes
+[protocollon] 1786", pp. 161–167v, at the manor of Trąbczyn, 29 March 1784):
+the date, place, parties, the 1740 schedas and their values 250,000 / 254,000
+/ 201,000 złoty all agree. The open question that calls this register "not a
+series the edition holds" and asks whether the holding behind it is to be
+sought is therefore answered: the holding is `app5320pozgr1181`.
+The regest's "254.000" also confirms the Latin audit's "Ducentorum" against
+the older "Decentorum" (the live English still prints "ten ... fifty-four" at
+the schedas, while the judgment occurrence reads "two hundred fifty-four
+thousand").
+
+**Documents.** `literature/minakowska2026prusimski/full.md` line 196
+("sw.33423 Teki Dworzaczka ... 1786: Działy przeprowadzone we dworze dóbr
+Trąmpczyn 1784. 29/III ... Szacunek schedy pierwszej: 250. 000 złp. ...
+drugiej: 254. 000 złp. ... trzeciej: 201. 000 złp. ... (k. 161)").
+`units/app5320pozgr1181/unit.yml` (ref "53/20/0/-/Poznań Gr.1181";
+archive_title "Relationes [protocollon] 1786"; pages 161–167v);
+`units/app5320pozgr1181/corpus.txt` lines 3–6 (at the manor of Trąbczyn,
+29 March 1784); translation (schedas 250,000; 254,000; 201,000).
+`literature/minakowska2026prusimski/notes.md` (the open question);
+`docs/NEEDS_CONFIRMATION.md` (the "regest of 1786" bullet, now settled).
+
+**Belongs to.** `docs/NEEDS_CONFIRMATION.md` (the "regest of 1786" bullet, now
+settled); `literature/minakowska2026prusimski/notes.md`; a literature link in
+`literature/links.yml` (Minakowska's Uwagi regest ↔ `app5320pozgr1181-1`) or a
+note in `reference/connections.yml`; optionally the era essay's Succession
+section.
+
+**Confidence.** High on the quoted words. That the regest and
+`app5320pozgr1181-1` are the same act is Claude's identification: same date,
+same place, same four heir families and Franciszek Tworowicz, the same 1740
+division and scheda values, the same 1786 Relacje volume and start page
+(k. 161). The regest's "(Jan ... zmarł ... w r. 1740 przed działami)" agrees
+with the decree's "Jan — dead before the division that followed in the year
+1740".
+
+**Status.** Candidate.
+
+#### f115 — The 1700 and 1708 divisions and the 1720 sale: Teki Dworzaczka c10 confirmed by the 1784 decree
+
+**Finding.** The 1784 decree recites the Prusimski brothers' two divisions —
+at Poznań on Monday after St Margaret 1700, wadioned 700,000 złoty, between
+Sebastian, Krzysztof and Ludwik, and the second after Ludwik's childless death
+at Kamionna on 23 July 1708, wadioned 223,000 złoty — with the same days, year
+and figures as the 1720 Poznań castellan inscription regested as Teki
+Dworzaczka c10, and adds the complanatio of 3–4 August 1720 with its wadion
+of 47,848 złoty 11½ grosz and the resignation for 350,000 złoty before the
+Poznań castellany acts. It adds the 1676 Wierzbowski donation (Wierzbno and
+Brzezno, 45,000 złoty), which the regest does not name.
+
+**Documents.** `units/app5320pozgr1181/corpus.txt` line 53 ("Feria 2da post
+Ferium S. Margarethae V et M Anno Millesimo Septingentesimo ... vadioque
+septies centum millium fp ... alterius post sterilem obitum ... Ludovici
+Prusimski in Kamionna die 23 Mensis Julii anno 1708 ... comp ... pro summa
+Trecentorum Quinquaginta Millium fp coram actis Castrensis Posnaniensis ...");
+translation lines 515–567; `literature/tekidworzaczka/english.md` line 35;
+`docs/NEEDS_CONFIRMATION.md` ("the sale of 1720 (regest c10, the Poznań decree
+of 1784)").
+
+**Belongs to.** `literature/tekidworzaczka/notes.md` (c10); a literature link
+c10 ↔ `app5320pozgr1181-1` in `literature/links.yml`; `reference/estate_tree.yml`
+(Krzysztof, Sebastian, Ludwik); optionally the `prusimski-boundary` essay's
+Succession paragraph or the Trąbczyn place page.
+
+**Confidence.** High on all quoted words. That c10 and the decree's 1720
+complanatio/resignation are the same transaction is Claude's identification, on
+the same 1700 and 1708 divisions with identical penalties, the same death day
+(23 July 1708), place (Kamionna) and 350,000 price; the regest's folios are not
+in the edition.
+
+**Status.** Candidate.
+
+#### f116 — Katarzyna's 40,000 złoty of 1745: her inscription on her own estates to her future husband, against the genealogy's "Paweł ... charged"
+
+**Finding.** The 1784 decree says that Katarzyna de Rozdrażewska — daughter of
+Karol Rozdrażewski and Joanna Marszłynówna, widow of Aleksander Poniński — in
+1745 inscribed 40,000 złoty before the Kalisz castellany acts on the estates
+Peczyska, Dubno and others to Paweł Prusimski "qua futuro marito" (as her
+future husband); the Minakowska Uwagi regest reads the same, whereas
+`reference/genealogy.yml`'s biography of Katarzyna, citing this very decree,
+says Paweł "in 1745 charged 40,000 złoty on his estates for her".
+
+**Documents.** `units/app5320pozgr1181/corpus.txt` line 80 ("olim Magnifico
+Paulo Prusimskii ... qua futuro marito summam quadraginta millium fp ... anno
+1745 super bonis Peczyska Dubno et aliis inscripisse"); translation ("as [her]
+husband to come, the sum of forty thousand florins Polish ... over the estates
+Peczyska, Dubno and others"); summary ("her 40,000 złoty inscribed in 1745 on
+Peczyska, Dubno and other estates"); `reference/genealogy.yml` (the biography,
+"who in 1745 charged 40,000 złoty on his estates for her", source
+app5320pozgr1181-1); `literature/minakowska2026prusimski/full.md` line 196;
+`reference/estate_tree.yml` (T041: marriage after 1745).
+
+**Belongs to.** `reference/genealogy.yml` (prusimska-katarzyna biography, hence
+`/people/prusimska-katarzyna/`); optionally the `reference/estate_tree.yml`
+T041 note; a note in `literature/minakowska2026prusimski/notes.md`.
+
+**Confidence.** High on the words. That Peczyska and Dubno were Katarzyna's
+estates and she is the subject who inscribed the sum is Claude's reading of the
+sentence's construction, confirmed by the edition's summary and the Polish
+regest; the edition's own translation keeps Paweł as the one for whom the sum
+was inscribed. The marriage after 1745 is already the estate tree's note.
+f086 covers only her "ultimo voto" and Poniński marriage.
+
+**Status.** Candidate.
+
+#### f117 — The succession cause's own Crown Tribunal decree at Piotrków, October 1782 (7 or 8 October), and the steps of the final limitation
+
+**Finding.** The 1784 condescensio executes a Crown Tribunal decree dated by
+its own recital at Piotrków "Feria Secunda post Ferium S. Francisci Confessoris
+proxima die videlicet 8ua Mensis 8bris anno 1782" — Monday after St Francis
+1782, which was 7 October (the scribe writes 8, as the edition's summary and
+notes record) — and recites the steps that followed: the primal limitation on
+the Trąbczyn grounds on Monday after Trinity, 16 June 1783 (entered at Gniezno
+20 June 1783), the bringing of documents in the acts of Kalisz and Konin by
+December 1783, and the sitting of 29 March 1784. Ten days after the succession
+decree, the Crown Tribunal at Piotrków gave the boundary decree of Thursday
+after St Hedwig, 17 October 1782, which the edition holds in Konin Gr.153.
+
+**Documents.** `units/app5320pozgr1181/corpus.txt` lines 19–24 ("robore Decreti
+Tribunalitii Regni Petricoviae Feria Secunda post Ferium S. Francisci
+Confessoris proxima die videlicet 8ua Mensis 8bris anno 1782 ... actu
+primitivae Limitationis ... die decima sexta Mensis Junii anno praeterito
+1783 ... eadem die 20 mensis et anni"); translation lines 39–72; notes
+(the 7-vs-8 October slip); `units/app53170koningr153-1` (translation: the
+boundary decree of 17 October 1782); era essay (Succession section).
+
+**Belongs to.** the `prusimski-boundary` era essay's Succession section (or a
+timeline note); optionally a note/connection with `app53170koningr153-1` (the
+same Piotrków term's boundary decree); the holding's notes.md.
+
+**Confidence.** High on all quoted readings. The 7-vs-8 October slip is already
+the edition's own note; that the two October 1782 decrees belong to the same
+Crown Tribunal term at Piotrków is ordinary chronology. That this decree now
+executory ordered the final limitation (not the 23 January 1782 boundary
+decree) is Claude's reading of "Decreto Tribunalio nunc executivo".
+
+**Status.** Candidate.
+
+### From `app536045` (Konin Gr.45, the potash decree of 1763)
+
+#### f122 — The boundary cause was already pending before the Crown Tribunal in 1763, with Katarzyna Prusimska a party
+
+**Finding.** The Konin land court's decree, dated by the sitting that opened on
+30 May 1763, suspends the potash suit because "inter has partes causa respectu
+limitum inter bona Trąpczyn et Łukom ac alia in Judicio Tribunalis Regni
+ventilatur indecisa" — the Trąbczyn–Łukom boundary cause, and other matters, is
+being argued undecided before the Crown Tribunal between "these parties": the
+widow Katarzyna Prusimska (with Józef Puchalski) and Stanisław Ścibor Chełmski
+(with Czajkowski). It is the edition's only record from the 1760s that shows
+the Crown Tribunal cause still pending and names the widow herself in it. The
+1775 commission recites a Piotrków Tribunal decree of 1760 "in this cause" and
+the 1771 delivery recites the 1766 Bydgoszcz decree against Antoni Prusimski
+(after Katarzyna's death, f075). The decree falls in the era essay's gap
+1728→1767 and the timeline's gap 1754→1767.
+
+**Documents.** `app536045-001` (units/app536045/corpus.txt line 3: "Inter
+Magnificam Catharinam de Rozdrazewska Prusimska relicta viduam actricem et
+citatam tum Generosum Josephum Puchalski actorem ... et Magnificum Stanislaum
+Ścibor Chełmski ac Generosum Czajkowski citatos et actores"; line 5: the
+quotation; translation; rulings.yml: the sitting of 30 May 1763).
+`app53170koningr145-001` (corpus line 438: "dekretowi trybunalskiemu
+piotrzkowskiemu roku tysiąc siedemset sześćdziesiątego we czwartek po Świętym
+Marcinie w sprawie tej nastąpionemu"; translation: "the Piotrków Tribunal
+decree of Thursday after Saint Martin of 1760 in this cause").
+`app53150kaliszgr414-001` (corpus line 4: the 1766 decree "inter ... Chełmski
+... et ... Antonium Prusimski"; about.md).
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1728→1767 gap; its 1771
+sentence) and a timeline entry for the sitting of 30 May 1763; a new
+`reference/connections.yml` connection `app536045-1` ↔
+`app53170koningr145-1` ↔ `app53150kaliszgr414-1`; `units/app536045/about.md`.
+
+**Confidence.** High on the decree's words and the recitals' dates. That the
+cause pending in 1763 is the one of the 1760/1766–68 decrees is Claude's
+identification (same object, same court, same adversary Chełmski); the 1763
+text names no later decree. Katarzyna dead before the 27 January 1766 term:
+f075.
+
+**Status.** Candidate.
+
+#### f123 — The potash claim suspended in 1763 is never mentioned again, though the boundary it waited on was fixed in 1775 and 1782
+
+**Finding.** The court does not decide the potash claim: "negotii praesentis
+resolutionem ad decisionem causae fundi Judicium suspendit" and orders the
+inquiries handed to the parties "in occluso rothulo". No later document of the
+edition names the potash suit or this decree: the 1771 delivery (Gr.414), the
+1775 decree (Gr.145) and the 1782 decree and delivery (Gr.153) contain neither
+"potash" nor "1763", though the 1775 commission and the 23 January 1782
+Tribunal decree fixed the very boundary the 1763 court awaited. The claim's
+outcome is left open in the edition; the era essay and timeline have no potash
+suit, while Katarzyna's person-page biography already tells the 1761–1763
+episode.
+
+**Documents.** `app536045-001` (units/app536045/corpus.txt line 5; translation:
+"on whose ground the potash was prepared will be shown only from the
+demarcation of the estates that is to follow — for that reason the court
+suspends the resolution of the present matter until the decision on the estate
+case ... in a closed roll"); `app53150kaliszgr414-001`,
+`app53170koningr145-001`, `app53170koningr153-001` (no "potash", no "1763");
+`units/app536045/about.md` ("suspends the matter until the boundary is
+decided").
+
+**Belongs to.** the `prusimski-boundary` era essay (a sentence, or none if the
+editor keeps the essay to the boundary); `units/app536045/about.md`; the 1763
+timeline entry (with f122).
+
+**Confidence.** High on the quoted words and the absences (whole-corpus grep).
+That no later record exists is an argument from silence; nothing says the claim
+was abandoned or settled.
+
+**Status.** Candidate.
+
+#### f124 — Katarzyna Prusimska alive at the sitting of 30 May 1763: the date sharpens her open death range and is her last act in the edition
+
+**Finding.** The 1763 decree has the widow as plaintiff and defendant and is
+dated by the sitting that opened on 30 May 1763, the day within the sitting not
+given. It is her last dated appearance in the edition and gives the living
+bound of `reference/genealogy.yml`'s "between 1763 and January 1768"; with f075
+(dead before the 27 January 1766 condescension term) the range becomes alive at
+the sitting of 30 May 1763 and dead by 27 January 1766. `reference/people_bios.yml`
+still says only "She was dead by 1768".
+
+**Documents.** `app536045-001` (units/app536045/corpus.txt line 3; rulings.yml:
+the sitting heading of 30 May 1763; notes.md). `reference/genealogy.yml`
+(`died: "between 1763 and January 1768"`, died_source "app536045-1;
+app53170koningr115-1"); `reference/people_bios.yml` ("She was dead by 1768");
+`docs/FINDINGS.md` f075.
+
+**Belongs to.** `reference/genealogy.yml` (`prusimska-katarzyna`: died,
+died_source), `reference/people_bios.yml`, `/people/prusimska-katarzyna/`.
+
+**Confidence.** High on the party and the year; the 30 May date is the
+sitting's opening day from the heading on leaf 638 (the editor's transcription),
+and the day of this entry within the sitting is unknown. Her being alive at the
+sitting is implied by her acting as party.
+
+**Status.** Candidate.
+
+#### f125 (weaker) — The Pyzdry customs house and the potash road to Gdańsk: a local witness of the forest potash trade
+
+**Finding.** The decree describes the 1761 potash sent by Prusimska's burners,
+seized by Chełmski near Pyzdry, an arrest laid "apud notarium Thelonei" (with
+the notary of the customs post), and the burners, helped by the noblemen
+Wawrowski and Gotartowski, carrying it on to Gdańsk. It is the edition's only
+document naming a customs post at Pyzdry and its notary, and its only one
+naming Gdańsk as the destination of goods. Against the literature, Rusiński
+(1947) says the burning of tar and potash "had no great significance in the
+Olęder settlements"; Breyer (1938) ties the name Majdany to potash burners. The
+1763 decree is a dated instance of an estate's own potash and its burners
+sending a load to Gdańsk; the Pyzdry gazetteer entry says nothing of a customs
+house.
+
+**Documents.** `app536045-001` (units/app536045/corpus.txt line 5: "cineatores
+disposuisse, eosdemque Gedanum discedentes ... arestum super eosdem cineres
+apud notarium Thelonei imposuisse ... Gedanum duxisse"; translation;
+unit.yml "teloneum the customs house"). `literature/rusinski1947/english.md`
+(quoted); `literature/breyer1938/english.md` (Majdany); `reference/gazetteer/pyzdry.yml`.
+
+**Belongs to.** a note in `literature/rusinski1947/notes.md` or the
+`prusimski-boundary` essay; the Pyzdry place page/gazetteer if the editor wants
+the customs post noted. Not a connection.
+
+**Confidence.** High on the words. That the burners were Olęder settlers, or
+that the wood came from the felling of 1754/1775 (f056), is stated by no
+document and not claimed; the decree itself says the time of preparation "non
+constat".
+
+**Status.** Candidate.
+
+### From `app536036` (Konin Gr.36, the two default judgments of 1644)
+
+#### f126 — The other half of the 6 June 1644 sitting: the widow and four sons of Gr.36 obtained on the same day a default against the Biskupice heirs, and those 41 blazes and 8 mounds are the "Cygany" mounds of 1775
+
+**Finding.** On the same Konin land-court day as the two Gr.36 defaults against
+Jerzy Chełmski's suit — Monday after the octave of Corpus Christi 1644 — the
+same widow Anna of Słończyce and her four sons Marcin, Wojciech, Władysław and
+Andrzej, with Maciej Dybrzyński, "heirs and possessors of the villages of
+Trąbczyn", obtained a default decree against Zofia Kożuchowska, her sons
+Andrzej and Jan, and Łukasz Biskupski, heirs of Biskupice and Bystrzyce, over
+armed invasion of Trąbczyn ground, "forty-one blazes made on pine trees" above
+the Lusnia wood and "eight mounds newly and freshly heaped", on the Pyzdry
+manifest and inspection of the Saturday before Holy Trinity 1644. The 1775
+decree recites that decree, the 1645–1646 Piotrków Tribunal decrees and 1647
+Konin decree that followed over the same blazes and mounds, and its survey
+calls the eight mounds "Cygany". This extends f062 and corrects
+`units/app536036/notes.md`.
+
+**Documents.** `app536036-1` (units/app536036/corpus.txt line 4: "Generosos
+Martinum Albertum Vladislaum et Andream fratres germanos Ottow
+Trąmpczyńskich olim Stanislai filiis nec non Annam de Słończyce ... relictam")
+and `app536036-2` (line 9); `app53170koningr145-1` (units/app53170koningr145/corpus.txt
+line 123: "z powództwa ... Anny z Słonczyć ... oraz Marcina Wojciecha
+Władysława i Andrzeja Trąpczynskich także i Macieja Dybrzyńskiego ...
+Kozuchowskich matce i synach oraz Łukaszu Biskupskim dziedzicach wsi Biskupic
+i Bystrzyc ... w poniedziałek po Oktawie Bożego Ciała"; translation; corpus
+line 120: "naciosów czterdzieści jeden"; corpus line 253: "Cygany",
+"naciosy"); `units/app53170koningr145/about.md` ("eight mounds and forty-one
+marked trees").
+
+**Belongs to.** the `prusimski-boundary` era essay (the 1644 sentence); add
+the same-day Biskupice decree and the Cygany strand; `units/app536036/notes.md`
+(corrected) and `about.md`; `units/app53170koningr145/notes.md`;
+`reference/connections.yml` (`app536036-1`/`-2` ↔ `app53170koningr145-1`;
+no connection names app536036 today); optionally the Biskupice place material.
+
+**Confidence.** High on all quoted words. That 1775's "Marcin, Wojciech,
+Władysław, and Andrzej Trąbczyński" and "Anna née Słończyc, remaining widow"
+are Gr.36's defendants is Claude's identification, by identical names, mother
+Anna, court and day; the 1775 recital never mentions Gr.36. Dybrzyński is the
+Maciej Debrzyński of the 1642 regest (project genealogy).
+
+**Status.** Candidate.
+
+#### f127 — The 1775 recital's 1644 date formula corroborates the editor's transcription of the sitting heading (leaf 612) that dates the undated Gr.36 entries to Monday 6 June 1644
+
+**Finding.** The two Gr.36 entries carry no date of their own; the edition
+dates them from the editor's transcription of the sitting heading on leaf 612
+("Actum in Terminis Terrestribus Particularibus Coninensibus feria Secunda post
+Octavas Festi Sacratissimi Corporis Christi proxima Anno Domini Millesimo
+Sexcentesimo Quadragesimo Quarta in Conin Celebratis"), a leaf not among the
+images; independently, the 1775 decree recites the Konin land court's decrees
+of 1644 as dated "w roku tysiąc sześćset czterdziestym czwartym w poniedziałek
+po Oktawie Bożego Ciała w sądach ziemskich konińskich", the same
+feast-and-weekday formula, and names the same four brothers (Rogation
+inspection, 2 May 1644) and the same widow and four sons (Biskupice decree, 6
+June 1644). The later record thus confirms the reading of the heading from
+outside the volume.
+
+**Documents.** `units/app536036/notes.md` (the heading quoted; leaf 612 "not
+among the scans"); `units/app536036/rulings.yml`; `units/app53170koningr145/corpus.txt`
+lines 57, 62, 123; `units/app53170koningr145/intake/translation/doc1.yml`;
+site translation of app53170koningr145.
+
+**Belongs to.** a note in `units/app536036/notes.md` (date corroborated from
+outside the volume); not an era-essay matter or a connection.
+
+**Confidence.** High on the wording; the 1775 record recites decrees of the same
+day but does not name Gr.36's two entries (f062). This is corroboration of the
+heading's reading, not proof of Gr.36 itself. Parallel to f044.
+
+**Status.** Candidate.
+
+#### f128 (weaker) — The wood Gr.36 calls Chełmski's own "of the village of Łukom" against the 1775 commission's finding that the head of the wood (Ostrowce) is "proper Trąbczyn property ... the Łukomia estate and its pine forest does not reach here"
+
+**Finding.** Gr.36 records, in Chełmski's charge adopted in the default, that
+the Trąmpczyńskis' subjects cut eighty notches "in borra eiusdem Actoris
+propria Villae Łukom"; the 1775 commission, surveying the ground where Chełmski
+set his corner mound, finds "this woodland, at the head or beginning of which
+the Honourable Chełmski establishes his corner mound, has from of old been
+called Ostrowce and is proper Trąbczyn property ... and the Łukomia estate and
+its pine forest does not reach here", and cites the 1644 defaults against
+Chełmski as evidence. Each side thus had its 1644 default over wood it called
+the other's, 131 years before the commission's finding.
+
+**Documents.** `app536036-1` (corpus line 4: "in borra eiusdem Actoris propria
+Villae Łukom"); `app53170koningr145-1` (corpus line 207: "las ten ... z dawna
+z dawności zowie się Ostrowce i jest własny Trąbczynski ... ani też tu w tym
+miejscu dziedzina Łukom i bór jego nie dochodzi";
+`units/app53170koningr145/intake/translation/doc1.yml`: "this woodland ... is
+proper Trąbczyn property ... and the Łukomia estate and its pine forest does
+not reach here").
+
+**Belongs to.** the `prusimski-boundary` era essay's 1644 sentence or a note
+in `units/app536036/about.md`; no connection of its own (already joined via
+f126).
+
+**Confidence.** Medium: the 1644 words are a plaintiff's charge adopted in a
+default, not a finding, while the 1775 words are the commission's finding. That
+Gr.36's "woodland of the village of Łukom" is the same wood as 1775's
+"Ostrowce" is nowhere stated; Claude's juxtaposition only.
+
+**Status.** Candidate.
+
+### From `app536040` (Konin Gr.40, the 1728 decree on the stawisko/Trąbczyn)
+
+#### f129 — The 1728 decree was the Chełmskis' own suit, yet the 1775 boundary record lists it among Prusimski's proofs and reads its inquiry against the Chełmskis
+
+**Finding.** The 1728 decree was issued in the Chełmski brothers' own suit
+(they are the plaintiffs: "actores", "instigator judicii praesentis ejusque
+delatores") against Krzysztof Prusimski and his son Antoni; yet the boundary
+commission of 1775 lists it among the proofs Prusimski submitted against the
+Chełmskis' predecessors ("dekret ziemski koniński z Antecessorami urodzonego
+Chełmskiego ... w roku tysiąc siedemset dwudziestym ósmym względem tegoż
+stawiska i wiolencji na nim popełnionych") and reads the inquiry of 1728 into
+its finding that Chełmski and his father sent their people violently onto the
+Trąbczyn forests. The 1775 record calls the 1728 inquiry the work of the Kalisz
+land office, "przez urząd ziemski Kaliski", which matches the decree's own
+styling of the court as "in judicium praesens terrestre Calissiense terminosque
+terrestres particulares districtus Coninensis".
+
+**Documents.** `app536040-001` (units/app536040/corpus.txt line 6: "Generosi
+Franciscus et Josephus Ścibor Chełmscy ... haeredes et possessores actores
+Generosis Christophoro Prusimski parenti principali tum et Antonio Prusimski
+filio ... instituerunt citatis"; "instigator judicii praesentis ejusque
+delatores"; line 10: "in judicium praesens terrestre Calissiense terminosque
+terrestres particulares districtus Coninensis"; translation).
+`app53170koningr145-001` (corpus line 99: "... oraz y dekret ziemski koniński z
+Antecessorami urodzonego Chełmskiego w poniedziałek po niedzieli septuagesime
+w roku tysiąc siedemset dwudziestym ósmym względem tegoż stawiska i wiolencji
+na nim popełnionych"; translation: "the Konin land court decree against the
+predecessors of the Honourable Chełmski on Monday after the Sunday Septuagesime
+in 1728, concerning that same stawisko and the transgressions committed upon
+it"; corpus line 395: the 1728 inquiry "przez urząd ziemski Kaliski"; line 397
+and translation: the finding against Chełmski and his father).
+
+**Belongs to.** the `prusimski-boundary` era essay (its 1728 sentence);
+`reference/connections.yml` (a new link `app536040-1` ↔
+`app53170koningr145-1`; no connection names app536040 today);
+`units/app536040/notes.md` and `units/app53170koningr145/notes.md`.
+
+**Confidence.** High on every quoted word. That the 1775 record's 1728 decree is
+this one is already the holding's own note; what is added is the party reversal
+and the use of the 1728 inquiry in the 1775 finding. What the 1728 inquiry
+itself found is in no document of the edition.
+
+**Status.** Candidate.
+
+#### f130 — A glassworks in use on the Chełmski estate in 1728: before the first mentions of either Huta
+
+**Finding.** Among the 1728 charges is the seizure in the armed invasion of
+"four working oxen kept for the use of the glassworks" (`officina vitriaria`)
+on the plaintiffs' own ground — a glassworks serving the Łukom (Chełmski)
+estate in 1728, a generation before the edition's first named mentions of Huta
+Łukomska (a 1761 Łukom–Drzewce boundary compromise) and Huta Trąbczyńska (a
+1736 marriage record). In 1775 the commission lays to Chełmski and his father
+timber "felled — partly to the glassworks" from the Trąbczyn forests; no
+document names whose Huta that was (f056).
+
+**Documents.** `app536040-001` (units/app536040/corpus.txt line 8: "boves
+quatuor laboratiles pro usu officinae vitriarij conservatos ... in proprio
+actoris fundo"; translation: "four plough-oxen kept for the use of the
+glassworks (officina vitraria) to be seized ... on the plaintiff's own
+estate"). `reference/gazetteer/huta-lukomska.yml` ("Mentioned as Huta in a
+1761 compromise decree from Ląd Abbey"); `reference/gazetteer/huta-trabczynska.yml`
+("First mentioned in a 1736 marriage record ... a glass factory here in the 18th
+and 19th centuries"); `app53170koningr145-001` (corpus line 397: "drzewa
+niemało przez lat kilkanascie to do Huty to na inne potrzeby budynkowe
+nawycinali"; translation: "partly to the glassworks, partly for other building
+needs"); f056.
+
+**Belongs to.** `reference/gazetteer/huta-lukomska.yml` (its 1761 "first"
+mention); `reference/gazetteer/huta-trabczynska.yml`;
+`units/app536040/notes.md`; the `prusimski-boundary` era essay (its 1728
+sentence or the 1775 paragraph beside f056's felling).
+
+**Confidence.** High on "officina vitriaria". That this glassworks is Huta
+Łukomska is Claude's inference only: the decree names no Huta and places the
+seizure on "the plaintiff's own estate". Whether the 1775 "do Huty" is
+Chełmski's own glassworks or Trąbczyn's is not said by any document.
+
+**Status.** Candidate.
+
+#### f131 (weaker) — The 1728 cause's own dates: lodged after Trinity 1727, adjourned from the Monday after St Matthew 1727, field session set for 12 April 1728
+
+**Finding.** The heading of the sitting records the cause falling at the Konin
+particular land court's sitting on the Monday after Trinity 1727 and reaching
+this day "from the adjournment made by that same court on the Monday next after
+the Feast of Saint Matthew ... in the year 1727"; the decree sets the parties to
+bring the commissioner and arbitrators to the ground "on the Monday nearest
+after the Sunday Misericordiae". The about page and timeline give only "1727"
+and January 1728, passing the September 1727 term and the set day of the field
+session (12 April 1728).
+
+**Documents.** `app536040-001` (units/app536040/corpus.txt line 3: "ex
+limitatione feria secunda in crastino Festi Sancti Mathaei Apostoli et
+Evangelistae proxime praeteriti in anno ... millesimo septingentesimo vigesimo
+septimo ... facta"; line 6: "feria secunda post Festum Sanctissimae et
+Individuae Trinitatis proxima anno proxime praeterito 1727"; line 10: "pro feria
+secunda post Dominicam Misericordiae proxima in fundum ex quo orta controversia
+inter haereditates bonorum Łukom et Trąmpczyn situm"; translation).
+`units/app536040/about.md` ("They brought the suit in 1727; the court did not
+reach it until its sitting at Konin in January 1728"); `units/app536040/unit.yml`;
+timeline (26 January 1728 entry only).
+
+**Belongs to.** `units/app536040/about.md` (Contents, "The parties"); the 26
+January 1728 timeline entry; the era essay if its 1728 sentence is revised.
+
+**Confidence.** High on the words. The weekday-to-date conversions of the 1727
+terms were not computed here; 12 April 1728 is the holding's own note.
+
+**Status.** Candidate.
+
+### From `app5321pyzdrygr115` (Pyzdry Gr.115, the parish table of Trąbczyn, 1791–1792)
+
+#### f132 — Chodyła names this table: the 1791 grain levy for the army, 2 korce of rye and 4 of oats per farming hearth — the table's own 1 : 2 : 4
+
+**Finding.** Chodyła (2015), in the edition's own literature, cites "Pyzdry.
+Gr. 115 (1791), fol. 543" as the *Tariff of the grain levy from the self-tilling
+hearths of the districts of Kalisz, Konin and Pyzdry of 1791* (tariff fols.
+534–552), fixed in 1791 "for the needs of the army": "2 korcy żyta i 4 korcy
+owsa" per farming hearth. That rate is exactly the table's unexplained 1 : 2 :
+4 pattern ("gara zyta" = 2 × dymy; "gara owcza" = 4 × dymy, every row but
+Trąbczyn's 21, **22**, 84), it dates the undated sheet to 1791, and it answers
+what the holding's page calls "not certain". The book quotes the Trąbczyn row
+itself ("Hollendry Luźne Stare i Nowe z Hutą" – 31) and "Łazy" – 5.
+
+**Documents.** `literature/chodyla2015/original.md` (note 321: "APP, Pyzdry.
+Gr. 115, k. 534-552 (Taryfa zsypki zbożowej ...)"; "podatkowi zsypki zbożowej
+na wojsko (w ilości 2 korcy żyta i 4 korcy owsa)"; "Zsypka zbożowa z dymów
+samorolnych ustalona została w 1791 r. i służyła potrzebom wojska"; note 44:
+"Pyzdry. Gr. 115 ... k. 543: „Łazy” – 5 dymów"). Holding:
+`units/app5321pyzdrygr115/corpus.txt` ("gara zyta,gara owcza"; "Trąbczyn,Wies
+Trąbczyn,21,22,84"; "Hollendry Luzne Stare i nowe z Hutą,31,62,124");
+`about.md` ("What the two columns measured is not certain"); `notes.md` (undated).
+The edition's files already use the book's name in part:
+`docs/MISSING_SOURCES.md` ("table of the grain levy (1791)"),
+`reference/gazetteer/lazy-trabczyn.yml` ("In 1791 the table of the grain levy
+entered Łazy with 5 farming hearths"), `docs/CHODYLA_ADDITIONS.md`.
+
+**Belongs to.** `units/app5321pyzdrygr115/about.md` and `notes.md`;
+`literature/chodyla2015/notes.md`; the era essay's "Parish" section; the
+Trąbczyn place page. Not a `reference/connections.yml` entry.
+
+**Confidence.** High on the book's words. That the book's tariff is this
+document is Claude's identification (archive, volume, k. 543, verbatim row).
+That the 2 and 4 per hearth explain the columns is Claude's inference from the
+figures. Editor's rulings stand: the transcription is the editor's own and
+correct, columns stand as written, the 22 kept as written and to be resolved
+later — under the book's rate 21 hearths give 42 in the middle column; recorded,
+not corrected. The book's "1791" is the book's date; the document stays
+`no_date`.
+
+**Status.** Candidate.
+
+#### f133 — The 1791–92 count (73 farming hearths) belongs in `two-counts-trabczyn`, and the gap between farming hearths and houses
+
+**Finding.** The connection `two-counts-trabczyn` joins only the 1789
+hearth-tax register and the c.1797 Prussian table; a third count of the same
+villages lies between them — this table. Reading the three with the register's
+own rate note: the 1789 sums are exact multiples of 2 zł 15 gr (80 → 32; 20 →
+8; 12 zł 15 gr → 5; 17 zł 15 gr → 7; 35 → 14), and Trąbczyn's 32 matches the 32
+houses of the c.1797 table, while this table counts 21 dymy rolne for the
+village — the gap between a tax on all chimneys (1789) and a levy on farming
+hearths only. The Olędry run the other way (14 by that rate in 1789; 31 here;
+34 + 2 Huta houses in 1797), which Chodyła explains as the completion of the
+Nowe colony's founding between the counts.
+
+**Documents.** `units/app5321pyzdrygr115/corpus.txt` (21, 4, 5, 6, 5, 1, 31;
+sum 73); `units/app53640kalisztab21/corpus.txt` ("Trąpczyn,80"; "Łazy,12,15";
+"Osiny,17,15"; "Nowa Wies,12,15"; "Olendry Trąbczynskie,35"; "Młyn Drążki,5"),
+`about.md` ("around Konin a multiple of 2 złoty 15 groszy");
+`docs/NEEDS_CONFIRMATION.md` (rate open); `units/agad1169011745/corpus.txt`
+("Trąpczyn.,32,1,51,114,165"; "Haul. dito.,34"; "Maryantow.,4,...9");
+`site/_data/translations/adwl85-001.yml` (the 1791 souls, total 760);
+`reference/connections.yml` (`two-counts-trabczyn`); Chodyła 2015 on the 1789
+"dym" and the 1791 farming hearth.
+
+**Belongs to.** `reference/connections.yml`: extend `two-counts-trabczyn` with
+`app5321pyzdrygr115-1` (optionally `adwl85-001`); the era essay's "Parish"
+section; optionally the 1791 timeline entry.
+
+**Confidence.** High on the printed figures; the divisions by 2 zł 15 gr are
+Claude's arithmetic from the register's rate note (whose rate is open) — no
+document states a number of taxed hearths. "Different things counted" is
+Chodyła's definition, not a ruling.
+
+**Status.** Candidate.
+
+#### f134 — "z Hutą": the Huta of the row is the separate hamlet Stara Huta Trąpcz. (1797: 2 houses, 9 people), not the colonies' smith
+
+**Finding.** The row "Hollendry Luzne Stare i nowe z Hutą" (31) is the only
+pre-1797 count in the edition naming the Huta with the Trąbczyn colonies; the
+c.1797 Prussian table lists *Stara Huta Trąpcz.* as its own village (2 houses,
+9 people) beside the Trąbczyn Hauland ("Haul. dito.", 34 houses, 271), and the
+gazetteer entry Huta Trąbczyńska already cites that row. The table itself gives
+the smithy its own row ("Kuznia Maryantów"), so the Huta is a distinct place,
+counted with the colonies in 1791–92 and separately in 1797.
+
+**Documents.** `units/app5321pyzdrygr115/corpus.txt` lines 9–10;
+`units/agad1169011745/corpus.txt` ("d° d° Trąpcz.,2,—,5,4,9"; "Haul. dito.,34");
+`reference/gazetteer/huta-trabczynska.yml` ("The Prussian register of about
+1797 lists it as Stara Huta Trąpcz., with 2 houses and 9 inhabitants";
+Chodyła's quote "Hollendry Luźne Stare i Nowe z Hutą"); `units/app5321pyzdrygr115/notes.md`
+and `docs/NEEDS_CONFIRMATION.md` (open: whether the Huta is a distinct place of
+the colonies or the colonies' smith); Chodyła 2015.
+
+**Belongs to.** a note in `units/app5321pyzdrygr115/notes.md` (Open) and
+`docs/NEEDS_CONFIRMATION.md`; `reference/gazetteer/huta-trabczynska.yml` (add
+the 1791–92 citation); optionally `two-counts-trabczyn`.
+
+**Confidence.** High on the quoted rows. That the row's Huta is Huta
+Trąbczyńska (not Huta Łukomska, the other Stara Huta) is the project's own
+reading (Chodyła quotes this same row for the Trąbczyn colonies). Whether the 31
+includes the Huta's hearths is not stated.
+
+**Status.** Candidate.
+
+#### f135 — Mariantów: the table's only entry is the smithy, 1 farming hearth, against 40 souls (1791) and 4 houses, 9 people (1797)
+
+**Finding.** The table's only Mariantów entry is "Kuznia Maryantów" (the
+smithy, ruled to be Marianton/Mariantów) with 1 dym rolny; the visitation of
+the same year counts Mariantów as a village of 40 souls (29 Catholics, 11
+Dissidents; the table checks to its 760), and the c.1797 table gives Maryantow
+4 houses, 5 men, 4 women, 9 people. The row is also the earliest witness in the
+edition of a smithy at Mariantów, ten years before Gilly's *Eisenhammer*
+(1802).
+
+**Documents.** `units/app5321pyzdrygr115/corpus.txt` line 9 (",Kuznia
+Maryantów,1,2,4"); `about.md` ("The smithy 'Kuznia Maryantów' is Marianton,
+later Mariantów"); `site/_data/translations/adwl85-001.yml` ("Mariantów | 9 | 8
+| 9 | 3 | 5 | 2 | 4 | —"); `units/agad1169011745/corpus.txt` ("Maryantow.,4,—,5,4,9");
+`reference/gazetteer/mariantow.yml` ("A wrought iron workshop (Ger.
+Eisenhammer) and a watermill were located in the same vicinity on Gilly 1802").
+
+**Belongs to.** `units/app5321pyzdrygr115/notes.md`;
+`reference/gazetteer/mariantow.yml`; `docs/NEEDS_CONFIRMATION.md` or
+`reference/discrepancies.yml` if the editor wants the 40 against 9 flagged.
+
+**Confidence.** High on the quoted figures (the visitation's Mariantów row is
+from the checked table). No explanation offered: a smithy is not an
+"agricultural hearth", and whether the row stands for the smithy alone or the
+village by its smithy is not stated.
+
+**Status.** Candidate.
+
+### From `app536047` (APP 53/6/0/-/47, the Kalisz land court at Konin, October 1783)
+
+#### f136 — The decree dated to 20 October 1783 (the day the sitting opened) recites a Manifest that the Konin register dates 21 October 1783
+
+**Finding.** The Kalisz land court's entry no. 26 has no date of its own, and the
+edition dates it to 20 October 1783, the day the sitting opened; but the decree
+recites Prusimski's Manifest lodged at the Konin municipal court "during the
+sitting of the present courts" (sub celebratione Judiciorum praesentium), and
+the Konin municipal register's copy of that protest (Gr.119-7, the document
+the Gr.119 notes identify with the Manifest the decree cites) stands under the
+heading of Tuesday 21 October 1783. The entry therefore cannot precede 21
+October 1783, and its six-week oath term runs "from now and from the present
+act" from that day or later, not from 20 October.
+
+**Documents.** `app536047-001`: units/app536047/corpus.txt line 10:
+"manifestatione coram Actis Castren[sibus] Coninen[sibus], sub celebratione
+Judiciorum praesentium, cum offerentia praestandae juratoreae evasionis,
+illata ... quatenus Idem JM. Capitaneus ... hinc et ab actu praesenti in sex
+septimanis coram Actis Castren[sibus] Coninen[sibus], evadat in eam rotham";
+site/_data/translations/app536047-001.yml lines 66–72; units/app536047/rulings.yml
+lines 29–30 (16 1783 10 20, basis: "the land court sat at Konin from Monday 20
+October 1783. The entry itself has no date, and is dated by the day the
+sitting opened"); units/app536047/sitting_headings.yml lines 9–12 (the heading
+of 20 October 1783, p. 213). `app53170koningr119-007`:
+units/app53170koningr119/sitting_headings.yml lines 29–32 ("Done at Konin on
+the Tuesday, on the very day of the feast of Saint Ursula ... namely 21 October
+1783"); units/app53170koningr119/rulings.yml line 39 (sitting "7": 21 October
+1783); units/app53170koningr119/corpus.txt line 35 (the protest, offered
+"Emundaturum"); site/_data/translations/app53170koningr119-007.yml lines
+19–23; units/app53170koningr119/notes.md lines 18–20 ("Document 7 is the
+protest the land court's decree of autumn 1783 cites").
+
+**Belongs to.** units/app536047/rulings.yml (the date basis of doc 1) and
+notes.md; units/app53170koningr119/notes.md; the f090 sentence that calls it
+"the Konin land court's decree of 20 October 1783"; the era essay only if the
+Smoleniec cause is told.
+
+**Identifications.** High on the words and on both dates. That the Manifest
+recited is r119-7 is the project's own identification (units/app53170koningr119/notes.md
+lines 18–20; same court, same offer of sworn clearance, same protest). Logical
+caveat: an earlier Manifest of the same tenor lodged on 20 October is not in
+the edition and no document shows one; the edition's own date is expressly the
+sitting's opening day, not the entry's day.
+
+**Status.** Candidate.
+
+#### f137 — Prusimski's proxy Wojciech Żeromski (Latin "Albertum Zeromski") bears the name of Pachoński's buyer of Prusinów (1766), and Walenty Żeromski stands at the 1784 condescensio
+
+**Finding.** Pachoński (1982) says Antoni Prusimski sold his inherited
+Prusinów to W. Żeromski in 1766; the edition's own English names Prusimski's
+proxy before the Kalisz land court at Konin in 1783 as "Wojciech Żeromski" (the
+Latin of the decree, and of the book's held-out entry no. 43, reads "Albertum
+Zeromski"); in the 1784 condescensio at Trąbczyn "Valentino Zeromski" is among
+the noblemen present, while the heirs recite that the Starost sold Prusinowa
+and Wierzbno with Brzezno. If Pachoński's "W." is Wojciech, the buyer of the
+Starost's estate in 1766 was the Starost's attorney before the Kalisz court in
+1783.
+
+**Documents.** `app536047-001`: site/_data/translations/app536047-001.yml line
+6 ("Defendant, [represented] by the Honourable Wojciech Żeromski");
+units/app536047/corpus.txt line 3 ("Citatus per Generosus Albertum Zeromski");
+reference/guide/difficult_lessons.yml lines 409–415 ("Prusimski's proxy is
+Wojciech Żeromski"); units/app536047/intake/entry_43.md line 15 ("Citatum per
+Generosum Albertum Zeromski"). literature/pachonski1982/english.md line 5 ("the
+latter he sold to W. Żeromski in 1766"); original.md line 5 ("ten sprzedał W.
+Żeromskiemu w r. 1766"). `app5320pozgr1181-001`: units/app5320pozgr1181/corpus.txt
+line 10 ("Ignatio Łaszkowski Valentino Zeromski et aliis"); line 47 ("utraque
+per Illustrissimum Prusimski Capitaneum Nieszczeviensem divendita").
+
+**Belongs to.** literature/pachonski1982/notes.md (point 2, or the sale claim)
+and/or a note in reference/people.yml (no Żeromski entry exists); a literature
+link in literature/links.yml only if the editor wants the passage tied to
+app536047-1; the era essay's Succession section if the sale of Prusinowo is
+told.
+
+**Identifications.** The Latin "Albertum" rendered "Wojciech" is the editor's
+own English and the guide's ruling (reference/guide/difficult_lessons.yml
+lines 409–415); whether the clerk's "Albertus" answers to the Polish Wojciech
+(Adalbertus) is explained in no file read. W. Żeromski = Wojciech Żeromski is
+Claude's inference from surname and initial alone; Walenty Żeromski (1784) has
+another given name and no relation is claimed.
+
+**Status.** Candidate.
+
+#### f138 — Smoleniec: the 1783 decree's "deserted" tract of Łukom with a Hollander's house, the 1791 visitation's 45 souls, and Kłonica's declaration for Chełmski
+
+**Finding.** The edition's only dated court witness naming Smoleniec is this
+decree: men of Prusimski's household from Trąbczyn, "having strayed from the
+road", came "to the deserted tract of Smoleniec, pertaining to the more
+principal hereditary estates of Lukom of the Right Honourable Chelmski", where
+the Olęder Jan Kłonica had his house (gasa) and a servant; when Kłonica
+answered that "these very Hollanders belonged to the Right Honourable
+Chelmski", the under-coachman called him a liar and beat him. Yet the 1791
+visitation of Zagórów counts at Smoleniec 24 men, 14 women, 5 boys and 2 girls
+(45 souls) with no dissenters, and the gazetteer notes (NMP) that the name is
+first recorded in 1783–84 and drawn from a 1578 meadow "between Łukom and
+Myszków"; the Smoleniec place page shows no document hits (the register
+reference/places.yml has no Smoleniec entry). The settler's claim to Chełmski in
+1783 is also a local witness that the Olęder allegiance the 1782 Tribunal
+settled for Martin Hunt (f020) was still contested in words on the ground.
+
+**Documents.** `app536047-001`: units/app536047/corpus.txt line 6 ("ad
+desertam Smoleniec ad bona principaliora Łukom Magnifici Chełmski
+haereditaria spectantem ... Laboriosumque Joannem Kłonica Hollandum, cuius sit
+haec villa? ... Hollandos hoscemet ad Magnificum Chełmski pertinere retulisset,
+Subaurigam ... quod mentiretur exprobasse ... ad gasam eiusdem Hollandi ... ad
+Cauponam Tomicensem"); site/_data/translations/app536047-001.yml lines 34–52;
+units/app536047/about.md line 17. `adwl85-002`: units/adwl85/corpus.txt line
+156 ("Smoleniec | 24 | 14 | 5 | 2 | — | — | — | —"), site/_data/translations/adwl85-002.yml
+line 110. reference/gazetteer/smoleniec.yml line 15 ("May have been a place
+where tar was made (Pl. *smolarnia*) ... *Smoliniec* in 1783-84 and *Smoleniec*
+from 1802 ... meadow called *Smolieniecz* 'between Łukom and Myszków' (1578)");
+literature/nmpol/english.md line 25 ("Forms: Smoliniec 1783-84; Smoleniec 1802
+onwards"); literature/szwiec2009/english.md line 147 ("tar-works
+(Smoliniec)"); site/_places/smoleniec.md line 11 ("hits_docs: []"); era essay
+site/eras/prusimski-boundary.md lines 84–85 ("suits and counter-suits followed
+through 1783").
+
+**Belongs to.** the Smoleniec gazetteer entry and place page (a note; the
+editor's text stays as written); possibly reference/places.yml (no Smoleniec
+entry, hence the empty hits_docs); the `prusimski-boundary` essay's 1783
+sentence; a connection `app536047-1` ↔ `adwl85-2` only if the editor wants it.
+f020 is context, not repeated.
+
+**Identifications.** High on the quoted words. "Deserted" (desertam) beside 45
+souls in 1791 is a difference of kind and date of record, not settled here: the
+decree itself has a Hollander's house and a servant at Smoleniec in 1783, and
+whether Kłonica's household is among the visitation's 1791 Catholics (no
+dissenters in the row) is not shown. The dictionary's "Smoliniec 1783-84" is
+not tied to this decree by the dictionary; the decree as its witness is not
+claimed.
+
+**Status.** Candidate.
+
+#### f139 (weaker) — Prusimski is told of the beating on the road the next day and promises to settle it "at home", yet the court finds the inquiry does not show his knowledge or order
+
+**Finding.** The decree's findings report that on the day the beaten servant
+came home a witness complained of the violence to Prusimski himself as he
+travelled along the same road, and that Prusimski promised "at home, to
+facilitate this matter"; the same findings then put the question whether the
+acts were done "with the knowledge or order" of Prusimski and conclude that
+the inquisitions "explained this not at all", while Prusimski's protest of 21
+October 1783 says the violence, if done by those men, "was done without his
+knowledge and without his mandate". The record sets his knowledge of the day
+after beside the court's finding on knowledge or order at the time.
+
+**Documents.** `app536047-001`: site/_data/translations/app536047-001.yml
+lines 47–52 and 60–66; units/app536047/about.md line 17. `app53170koningr119-007`:
+site/_data/translations/app53170koningr119-007.yml lines 13–16;
+units/app53170koningr119/corpus.txt line 35 ("inscio veniente et sine mandato
+Ejus est facta").
+
+**Belongs to.** units/app536047/about.md and notes (an observation for the
+editor); no connection or era essay.
+
+**Identifications.** High on the words; that knowledge after the fact differs
+in law from order before it is Claude's reading, not a project ruling; the
+decree itself dates the complaint the day after and asks of knowledge or order
+at the time.
+
+**Status.** Candidate.
+
+### From `app536046` (APP 53/6/0/-/46, the Kalisz land court at Konin, October 1777)
+
+#### f147 (weaker) — The Konin copy of the boundary decree stands in the 1776 Relationes-oblatae book, yet the Konin office certified on 20 October 1777 that the decree was not in its records
+
+**Finding.** The surviving copy of the 1775 commission's boundary decree
+(Konin Gr.145) is in the Konin municipal court's volume "Relationes-oblatae
+[protocollon] 1776" ("one long entry, leaves 654 to 715, in a book of the
+municipal court of Konin for 1776"), directly after an entry dated at Konin on
+15 November 1776, and the copying is undated ("The entry before ours being
+dated at Konin on 15 November 1776, ours was copied into the book after that
+day. The transcription has no date for the copying": units/app53170koningr145/notes.md
+lines 37–39). Yet on 20 October 1777 the Konin court office certified on
+Chełmski's search that the decree "is not found in the Records" (Gr.116-012).
+So the copy must have been entered into the 1776 book after that day — the
+volume's title cannot date it — which bears out the edition's own inference
+that the 1777 land court's order to enter the decree at Konin "within the space
+of four weeks from the present act" (`app536046-001`) is why the copy is
+there (units/app536046/about.md line 7; notes.md lines 13–14).
+
+**Documents.** `app536046-001` (units/app536046/corpus.txt line 6: "Decretum
+superius specificatum in spatio quatuor septimanarum ab actu praesenti ad acta
+Castren[sia] Coninen[sia] sub paena banitionis in casu contraventionis coram
+Iisdem actis publicanda per oblatam porrigat"; site/_data/translations/app536046-001.yml
+lines 41–44: "shall submit the Decree specified above by way of oblata to the
+records of the Konin Municipal Court within the space of four weeks from the
+present act, under penalty of outlawry"). `app53170koningr116-012` (20 October
+1777; units/app53170koningr116/corpus.txt line 71: "Verum Quoniam requisito
+temporis spatio in Actis non reperitur Ideo illud uti Irreperibile extradere
+non valet"; rulings.yml line 52, sitting 20 October 1777).
+units/app53170koningr145/unit.yml lines 33–34 (archive_title "Relationes-oblatae
+[protocollon] 1776"), 50 (date_span 1775-1776), 102–104; notes.md lines 34–39.
+
+**Belongs to.** `units/app536046/about.md` and `about_de.md` beside the "likely
+reason" sentence; `units/app53170koningr145/notes.md` beside "copied into the
+book after that day"; possibly NEEDS_CONFIRMATION under app536046. Extends
+f027/f078; not a new thread.
+
+**Confidence / identifications.** High on the quoted data (all the edition's
+own). The step from the certificate to "entered after 20 October 1777" assumes
+the office's search was not simply a failure; whether the book's leaves run
+strictly by date is untested (only the 15 November 1776 entry before is
+known). Claude's observation, not a project ruling.
+
+**Status.** Candidate.
+
+#### f148 (weaker) — Tracholz's town: the 1777 decree's "Vitkovien[sem]" is matched by the 1768 transfer's own "Incola Witkoviensi"
+
+**Finding.** The 1777 decree names the merchant "Joannem Tracholz mercatorem
+et Incolam Vitkovien[sem]" (units/app536046/corpus.txt line 9; translation
+site/_data/translations/app536046-002.yml lines 10–12: "merchant and inhabitant
+of Witkowo"); the edition files "Witkowo" as Claude's identification of
+"Vitkovien~", and the holding's own script says "no other document of the
+edition names his town" (units/app536046/intake/holding.py lines 55–56;
+docs/NEEDS_CONFIRMATION.md lines 108–109). The 1768 transfer itself, Pyzdry
+Gr.75, calls him "Excellens Joannes Traholtz Mercator et Incola Witkoviensi"
+(units/app5321pyzdrygr75/corpus.txt line 3) — the same place-word, so the
+transfer confirms the 1777 place-word (its notes: "'Witkoviensi' is read
+Witkowo (Claude's identification, as in 53/6/0/-/46)", units/app5321pyzdrygr75/notes.md
+line 108). "Witkowo" as the modern name is still an identification for both
+clerks' spellings.
+
+**Documents.** `app536046-002` (units/app536046/corpus.txt line 9; translation
+lines 4–12; docs/NEEDS_CONFIRMATION.md lines 108–109). `app5321pyzdrygr75-1`
+(units/app5321pyzdrygr75/corpus.txt line 3; notes.md line 108).
+
+**Belongs to.** `units/app536046/notes.md` (intake/holding.py lines 55–56 is now
+stale) and docs/NEEDS_CONFIRMATION.md lines 108–109. Not an era-essay or
+connections matter.
+
+**Confidence.** High on the two words ("Vitkovien[sem]" / "Witkoviensi").
+Claude's observation.
+
+**Status.** Candidate.
+
+### From `app53640kalisztab21` (APP 53/64/0/-/Kalisz Tab.21, the hearth-tax register of 1789)
+
+#### f157 — The register's five parts of Kurowo are the five co-heirs of Kurowo Wielki named in the 1775 boundary decree
+
+**Finding.** In 1789 the register enters Kurowo (third district, leaf 18v, nos.
+94–98) in five parts whose holders are the five co-heirs of Kurowo Wielki named
+as defendants in the boundary decree of 1775: "Kurowo z Częś: Wa: Wardęsk:,"
+5; "z Częś: Woy: Wardęskiego," 7 zł 15 gr; "z Części Krzeczkowskiego," 5;
+"z Częś: Sta: Jaroszewskiego," 5; "z Cześ: Kurowskiego," 5 — that is Walenty
+Wardęski, Wojciech Wardęski, Sebastian Krzyżkowski (here Krzeczkowski),
+Stanisław Jaroszewski and Kasper Kurowski. The decree names exactly these five
+as "wsi Kurowa wielkiego części swoich współdziedzicy, i posesorowie" and adds
+that Kasper Kurowski and his son Benedykt, "heirs of a portion of Kurowo," were
+two of Prusimski's six oath-witnesses at the last corner mound of 1775; the
+register gives their parts fourteen years later.
+
+**Documents.** `app53640kalisztab21-1`: units/app53640kalisztab21/corpus.txt
+lines 264–268 ("94,Kurowo z Częś: Wa: Wardęsk:,5"; "95,z Częś: Woy:
+Wardęskiego,7,15"; "96,z Części Krzeczkowskiego,5"; "97,z Częś: Sta:
+Jaroszewskiego,5"; "98,z Cześ: Kurowskiego,5"); intake/table.csv lines
+246–250; rate and its openness: notes.md lines 75–77 ("a multiple of 2 zł 15 gr
+on leaves 18 to 20"), docs/NEEDS_CONFIRMATION.md lines 1831–1834.
+`app53170koningr145-1`: units/app53170koningr145/corpus.txt line 38 ("wsi
+Kurowa wielkiego części swoich współdziedzicy, i posesorowie"); line 44
+("Walęty Wardęski Stanisław Jaroszewski Wojciech Wardęski Sobestyan Krzyżkowski
+Kasper Kurowski dziedzicy Kurowa wielkiego"); line 385 ("Kacprem ojcem i
+Benedyktem synem jego Kurowskiemi dziedzicami części Kurowa");
+site/_data/translations/app53170koningr145-001.yml lines 509–510, 3036–3037 and
+479.
+
+**Belongs to.** the `prusimski-boundary` era essay's neighbours (it names none
+of the Kurowo co-heirs); a `reference/connections.yml` link `app53170koningr145-1`
+↔ `app53640kalisztab21-1` (neither uid stands in any connection); notes in
+units/app53170koningr145/notes.md and units/app53640kalisztab21/notes.md;
+optionally docs/NEEDS_CONFIRMATION.md line 71 ("Places of the bounds without an
+entry: ... 'Kurowo'") if a place entry is wanted.
+
+**Identifications.** High: five surnames and three forenames agree within the
+same village, the same court and the same district (third, Konin). That the
+register's Kurowo (third district) is the decree's "Kurowo Wielki" is Claude's
+identification on the five names; the register has a second, whole "Kurowo,
+42" in the Kalisz district (corpus.txt line 220, leaf 9v, no. 102).
+"Krzeczkowski" of the register against the decree's "Krzyzkowski/Krzyżkowski"
+is a spelling variant; the same decree calls the nobleman wounded at the inn
+"Krzeczkowski" (corpus.txt line 401).
+
+**Status.** Candidate.
+
+#### f158 — The register's four parts of Szetlewo are the parts of Szetlew's co-heirs of the 1775 boundary decree
+
+**Finding.** In 1789 the register enters Szetlewo (leaf 19v, nos. 168–171) in
+four parts held by the three families of Szetlew's co-heirs named in the 1775
+decree: "Szetlewo z Częś: Jaroszew:," 5; "z Części Jana Jaroszew:," 5; "z
+Części Folwarskiego," 5; "z Części JP. Zakrzewskiey," 27 zł 15 gr — the
+Jaroszewskis (one of them Jan, son of Stanisław Jaroszewski in the decree), the
+widow of Piotr Fulwarski and her children (Fulwarski/Folwarski), and the
+Zakrzewskis of Podbiel and part of Szetlew (f038); the Zakrzewska part is the
+largest. Szetlewek stands beside them as one entry, "Szetlewek, 55" (no. 172),
+as the single village the c.1797 Prussian table counts at 20 houses against
+Szetlew's 11.
+
+**Documents.** `app53640kalisztab21-1`: units/app53640kalisztab21/corpus.txt
+lines 340–344; intake/table.csv lines 320–324. `app53170koningr145-1`:
+units/app53170koningr145/corpus.txt line 38 ("Jan Jaroszewski, niegdy
+urodzonego Stanisława Jaroszewskiego syn ... Urszula z Sławińskich ... Piotra
+Fulwarkiego pozostała małżonka wdowa ... wsi Szetlewa pańskiego części swoich
+współdziedzicy i posesorowie"); site/_data/translations/app53170koningr145-001.yml
+lines 458–461, 511–515, 544–549 ("The other co-heirs of the estates of Szetlew
+and Kurowo declare under oath"). reference/gazetteer/szetlew.yml line 16 ("In
+1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother
+Franciszka ... as holding part of Szetlew and the nearby village of Podbiel").
+`agad1169011745-1`: units/agad1169011745/corpus.txt lines 154–155 ("278,Dorf
+Szetlew.,11,...84"; "279,Szetlewek.,20,...140").
+
+**Belongs to.** a note on reference/gazetteer/szetlew.yml / site/_places/szetlew.md
+(the editor's text stays) or in units/app53640kalisztab21/notes.md; the
+connection `app53170koningr145-1` ↔ `app53640kalisztab21-1` of f157 (one
+connection may hold both villages); optionally the era essay's neighbours.
+
+**Identifications.** High on the four names as written. "Jana Jaroszewa" = Jan
+Jaroszewski of 1775 is Claude's identification (forename given, co-heir of
+Szetlew); "Folwarskiego" = the Fulwarski heirs is Claude's (same rare name,
+same village part; f051's caution stands); "JP. Zakrzewskiey" = the Zakrzewskis'
+part of f038 is Claude's. 17 and 22 hearths are calculations at the rate of
+notes.md lines 75–77; the register gives sums only.
+
+**Status.** Candidate.
+
+#### f159 (weaker) — Chodyła's 8 hearths for the Łomów Olędry from Kalisz Tab.21 fol. 8v against the register's "Bukowa Olędry, 14": 4 hearths, and in the Kalisz district
+
+**Finding.** Chodyła, on the Olęder settlements of Łukom and Łomów founded
+before 1789, cites "APP. Kal. Tab. 21 ... fol. 8v" and puts the Olędry of
+Łomów by estimate at "8 hearths in the years 1789-1793"; the edition reads that
+leaf's entry 44 as "Bukowa Olędry, 14" (14 złoty), which at the register's own
+rate for the Kalisz district (3 zł 15 gr a hearth) is 4 hearths. The entry
+stands in the Powiat Kaliski (leaf 8v, beside "Izbica Holendry, 84" at no. 43),
+while the register's Łukom, Łomów and Myszaków stand two pages later in the
+third (Konin) district (leaf 18v, nos. 106–108) and the 1791 visitation puts
+"Bukowe i Budy" in the parish of Zagórów (74 souls); the register therefore
+records the settlement's existence by 1789 but its 14 złoty does not support
+the book's 8 hearths.
+
+**Documents.** literature/chodyla2015/english.md line 679 (note 115: "APP. Kal.
+Tab. 21: Table of the hearth tax of the voivodeship of Kalisz of 1789, fol.
+8v; ... The Olędry alone had, by estimate, 8 hearths in the years 1789-1793"),
+line 671 (the Łukom and Łomów settlements "Before 1789").
+`app53640kalisztab21-1`: units/app53640kalisztab21/corpus.txt lines 159–160
+("43,Izbica Holendry,84,,,,"; "44,Bukowa Olędry,14,,,,"); line 115 ("Powiat
+Kaliski"); lines 276–278 (Łukom, Lumow, Myszakow). `adwl85-002`:
+units/adwl85/corpus.txt line 164 ("Bukowe i Budy | 24 | 28 | 14 | 8 | 74
+souls"). docs/CHODYLA_ADDITIONS.md lines 127–134; literature/links.yml lines
+2048–2060 (the beside note: the register's sums "cannot be turned into hearths
+by one rate, since the rate is 2 złoty 15 groszy on these pages and 3 złoty 15
+groszy in the register's Pyzdry and Kalisz districts").
+
+**Belongs to.** `literature/links.yml`, a note under `chodyla2015-hearthtax-1789`
+for the Łomów passage (p. 70, note 115; the link lists only passages 32, 83 and
+84 today); units/app53640kalisztab21/notes.md; optionally
+reference/gazetteer/bukowe.yml (note only; the editor's text stays).
+
+**Identifications.** High that Chodyła cites fol. 8v and gives 8 hearths, and
+that the edition's leaf 8v, no. 44 reads "Bukowa Olędry, 14" in the Powiat
+Kaliski; the 4 hearths is Claude's arithmetic at notes.md lines 75–77. Whether
+the book's 8 was taken from this entry is not said (it says "by estimate");
+that the register's Kalisz-district "Bukowa Olędry" is the Łukom estate's
+Bukowe, which the visitation puts in Zagórów parish, is the edition's
+CHODYLA_ADDITIONS' identification, not stated in the register.
+
+**Status.** Candidate.
+
+## insurgency
+
+### From `agad13870t06p09` (AGAD 1/387/0/6/9, Nowakowski's letter from Dresden, 8 June 1800)
+
+#### f096 — The Prusimski family's Dresden thread, 1796–1807: the connection names only 1800 and 1803
+
+**Finding.** The existing connection `prusimski-dresden` puts this letter beside
+Prusimski's 1803 petition as "Prusimski at Dresden, 1800 and 1803", but the
+record runs the family's Dresden residence ten years either side: Michalina
+Prusimska petitioned the Court of Wards from Dresden on 19 December 1796 (and
+wrote in 1798 that at ten she had been entrusted to a lady at Dresden),
+Pachoński (1982) settles her father there from the beginning of 1798, this
+letter shows him in Dresden in June 1800, he petitioned from Dresden in January
+1803, his daughter petitioned the King from Dresden on 22 January 1802, and the
+Governing Commission sat at Dresden on 20–23 July 1807 when it extended
+Napoleon's decree for Wybicki to her and returned the estates.
+
+**Documents.** `agad13870t06p09-1` (units/agad13870t06p09/corpus.txt lines
+18–20: "bo chociaż Ja ztąd dla Interessow własnych ku Granicom Pruskim wyiadę,
+to Prusimski tu będący wszelkie ządania ułatwi, y kommunikacyą ciągłą
+utrzyma"; translation: "Prusimski, who is here, will take care of all requests
+and keep up continuous communication"). `ihagrrep7cnr1413-005` (summary:
+"Michalina Prusimska, from Dresden, 19 December 1796, asks, as an orphaned and
+under-age Prussian subject, that the Court of Wards at Berlin take charge for
+her of the property that came from her parents"; the about page's "living with
+a lady at Dresden"). Pachoński 1982 (the literature: settled at Dresden from
+the beginning of 1798). `ihagrrep7cnr3709-010` (summary: from Dresden, January
+1802, Michalina Prusimska asks King Friedrich Wilhelm III to hasten her case
+against Hohenlohe-Ingelfingen). `ihagrrep7cnr3132-5`, `-7` (the 1803 petition
+from Dresden); `site/eras/insurgency.md` ("On 27 January of that year he and
+Xaver Jezierski ... petitioned the King from Dresden to be allowed home");
+`agad11740273-001`, `-002`, `-003` (units/agad11740273/corpus.txt: "w Dreznie
+dnia 20. Lipca 1807"; "Dresde le 21. Juillet 1807"; summaries: the Governing
+Commission at Dresden, 20–21 July 1807); `reference/connections.yml`
+("Prusimski at Dresden, 1800 and 1803.").
+
+**Belongs to.** `reference/connections.yml`: extend `prusimski-dresden` with
+`ihagrrep7cnr1413-5`, `ihagrrep7cnr3709-10` and `agad11740273-1`/`-2` (or a
+daughter's-Dresden connection beside it); the `insurgency` era essay (it names
+Venice 1796 and Dresden 1803, nothing of Dresden 1798 or 1800); the `prusimski`
+person page.
+
+**Identifications.** High on each quoted fact. That the 1796, 1798, 1800, 1802,
+1803 and 1807 Dresden references form one family residence is Claude's
+synthesis; no document says the family stayed at Dresden throughout (1796:
+father at Venice; the PSB's 1798 settling is literature, not a document).
+
+**Status.** Candidate.
+
+#### f097 (weaker, of the kind of f032) — The letter is the edition's one dated witness of the war of 1800 and of Austrian paper-money distress
+
+**Finding.** Nowakowski's letter of 8 June 1800 is the edition's only document
+that reports the war then being fought: the French advance to Augsburg and the
+"favourable and decisive results" awaited in Italy, the Austrian bank notes
+losing "23 in the hundred", a patent of the end of May 1800 for new 1- and
+2-gulden notes, "a heavy levy of recruits" from "our lands", Austria and
+Muscovy "in complete commotion", the "King at Mitau" ordered to leave Russia,
+and the Emperor Francis II's remark of the year before about General Dąbrowski
+("Ah, that rascal Dąbrowski, he is giving me a terrible diversion"). No other
+edition document names these events (nor the city Augsburg, Mitau or the bank
+notes), and the era essay has no 1800 context; the timeline entry of 8 June
+1800 carries only the Prusimski sentence.
+
+**Documents.** `agad13870t06p09-1` (units/agad13870t06p09/corpus.txt lines
+11–16: "o Awansowaniu Woysk Francuzkich, y Ich szczęściu aż do Czasu wniścia
+do Auszburga ... we Włoszech tylko pomyslnych y decyduiących wyglądamy
+Skutków"; lines 45–51: "Rekrut mocny nakazano z naszych krajów ... Pieniędzy
+nie masz; Bankocetle 23 w tych dniach od sta traciły — Wyszedł znowu na końcu
+miesiąca przeszłego Patent, przez który nowe Bankocetle od 1. y 2. Ryńskich
+wybiiać kazano ... takowy krok będzie pewnie ruiną całego kredytu"; lines 52–55:
+"Ah Ce Coquin Dąbrowski, il me fait une terrible Diversion"; lines 58–64:
+"z Moskwą Austrya w zupełnym iest poruszeniu ... Król Mitawski odebrał rozkaz
+opuszczenia Krajów Rossyiskich"; translation). `site/eras/insurgency.md` (no
+1800 news); the timeline entry of 8 June 1800; `units/agad13870t06p09/notes.md`
+("King at Mitau" as Louis XVIII is Claude's identification). "Mitau"
+elsewhere only in a kneifel1964 correction; "Marengo" only in
+feuerbraende1807 (retrospective, 1807); site/eras has no "Augsburg".
+
+**Belongs to.** the `insurgency` era essay (a paragraph between the 1798 Paris
+letter and the 1803 Dresden petition, on the exiles' news of 1800); optionally
+the note of the timeline's 8 June 1800 entry.
+
+**Identifications.** High on the quoted readings (the editor has not checked
+the transcription; the doubtful words "Zachard" and "Kastunecki" are not in
+these passages). "King at Mitau" = Louis XVIII is Claude's (also in
+`docs/NEEDS_CONFIRMATION.md`); that the news concerns the War of the Second
+Coalition is Claude's chronology, stated in no document.
+
+**Status.** Candidate.
+
+### From `ossol2289` (B. Ossol. rkp. 2289 II, Kościuszko's letter of 3 September 1798)
+
+#### f143 — The winter of 1793/94 in Dresden: Kościuszko receiving the Greater Poland emissaries there, and the 1803 report's allegation that Prusimski met South Prussian noblemen at Dresden that same winter
+
+**Finding.** The Prussian ministers' report of 30 April 1803 says Prusimski "is
+also said to be among those South Prussian noblemen who met at Dresden in the
+winter of 1793/94 on account of the changes in the Polish state" — an
+accusation resting on a "so-called Memoire raisonné" and "not closely
+examined" — while Muszyńska-Zygmańska's history of Greater Poland in the
+Kościuszko rising puts Kościuszko himself at Dresden that winter: after the
+delegation of "the first days of November" to Kościuszko in Italy, "more than
+three months later, the last emissaries from the country returned from
+Kościuszko at Dresden: Prozor, Dmochowski, and Gliszczyński, who had arrived
+with a report from Greater Poland" (p. 24). The same city and winter thus hold
+the future Naczelnik receiving Greater Poland's envoys and the meeting the 1803
+report alleges against Prusimski; the edition's later Dresden documents of the
+era — a correspondent writing "z Dreźna" in August 1798 (`ossol2289-1`),
+Nowakowski's letter of 8 June 1800, Prusimski's petition from Dresden of
+January 1803 — follow it.
+
+**Documents.** `ihagrrep7cnr3132-5` (units/ihagrrep7cnr3132/corpus.txt lines
+172–180: "Er soll auch zu denjenigen SüdPreußischen von Adel gehören welche im
+Winter 1793/94 wegen der Polnischen Staatsveränderungen in Dresden
+zusammengetreten sind. Alle diese Beschuldigungen gründen sich jedoch nur
+gröstentheils in einem sogenannten Memoire raisonne ... und sind nicht genau
+untersucht worden"); `literature/muszynska1947/english.md` lines 189, 191 (p.
+24: "In the first days of November a delegation set out again ... to
+Kościuszko, who was staying in Italy"; "more than three months later, the last
+emissaries from the country returned from Kościuszko at Dresden: Prozor,
+Dmochowski, and Gliszczyński, who had arrived with a report from Greater
+Poland"). `ossol2289-1` (units/ossol2289/corpus.txt lines 6–7: "Odebrałem
+list twóy ... z Dreźna / pod datą 10 Aug. roku bieżącego"). `ihagrrep7cnr3132-7`;
+site/eras/insurgency.md lines 28–30 and 41–44 (Dresden 1798 and 1803 only);
+`reference/connections.yml` `prusimski-dresden` ("Prusimski at Dresden, 1800
+and 1803.").
+
+**Belongs to.** the `insurgency` era essay (its 1794 opening and 1798
+paragraph; neither names Kościuszko's Dresden stay nor the alleged meeting); a
+note on `reference/connections.yml` `prusimski-dresden`;
+`literature/muszynska1947/notes.md`; optionally the `prusimski` person page.
+
+**Identifications.** High on every quotation, checked against the files. That
+Muszyńska's passage is the winter 1793/94 is Claude's reading of her sequence
+(early November 1793, then "more than three months later"); she prints no date.
+That her "Dresden" and the 1803 report's are one meeting is not claimed: the
+report's only witness is the Memoire raisonné, and no document names the "South
+Prussian noblemen".
+
+**Status.** Candidate.
+
+#### f144 — "Kosciusko" (one s) in Cölln's Neue Feuerbrände (1807) and the Materialien (1861): a spelling the person pattern misses, and a dated 1807 notice of Kościuszko in Paris
+
+**Finding.** Cölln's Neue Feuerbrände (1807), Heft 2, p. 77, prints: "Diese in
+der fruchtbarsten Gegend der Woywodschaft Posen belegenen Güter sind zum Theil
+Confiscate und gehörten vorher erblich dem in Pohlens Revolutions-Geschichte
+bekannten Grafen Wybicky, der jetzt bei Kosciusko in Paris lebt" (reprinted in
+the Materialien 1861, p. 156) — a notice of 1807 that Kościuszko was in Paris
+with Count Wybicki, beside the letter's own dateline "z P[aryża]. d. 3 Września
+98". The spelling "Kosciusko" (single s) escapes the edition's Kościuszko
+pattern ('Kościusz\w*|Kosciusz\w*'): the passage stands in Wybicki's "In the
+literature" list (`feuerbraende1807`, Part 2, p. 77) and not in Kościuszko's,
+the Materialien's "Wybycki" misses Wybicki's pattern ('Wybick\w*'), and a
+second Kosciusko hit — Cölln's mock royal proclamation naming "den edelmüthigen
+Kosciusko" for Crown commander (Heft 1, p. 76) — is missed likewise.
+
+**Documents.** literature/feuerbraende1807/original.md line 2299 (Heft 2, p.
+77) and line 795 (Heft 1, p. 76: "Zum Kronfeldherrn erwähle ich aber den Mann,
+dem ihr einst so viel Vertrauen geschenkt, den edelmüthigen Kosciusko").
+literature/materialien1861/original.md line 2113 (p. 156). reference/people.yml
+line 147 ("match: 'Kościusz\w*|Kosciusz\w*'") and line 2956 ("match:
+'Wybick\w*'"). site/_data/literature_mentions.yml (the `kosciuszko` block:
+seven works, no feuerbraende1807, no materialien1861; the `wybicki` block with
+feuerbraende1807 Part 2, p. 77). literature/index.yml lines 323–343 (the
+`kosciuszko` ruling). `ossol2289-1` (corpus.txt line 28: "z P[aryża]. d. 3
+Września 98").
+
+**Belongs to.** `literature/index.yml` `patterns:` (a literature form
+'Kosciusko' for `kosciuszko`, 'Wybycki' for `wybicki`), read and ruled like
+any other, so both works list under the person; the `kosciuszko` person page's
+"In the literature"; optionally reference/people.yml line 147.
+
+**Identifications.** High on the quotations and the miss: a grep for 'Koscius'
+not followed by z gives only feuerbraende1807 lines 795, 2299 and materialien1861
+line 2113. That "jetzt" is 1807 rests on the edition's imprint year (Claude's
+ordinary reading). "Graf Wybicky/Wybycki" = the edition's `wybicki` is Claude's
+identification (the Zastrow–Manieczki identity is the entry's own).
+
+**Status.** Candidate.
+
+#### f145 — The reply's copy dates the Dresden letter 10 August 1798; Pachoński's PSB entry dates the letter that greeted Kościuszko in Paris 13 August
+
+**Finding.** The copy reads "Odebrałem list twóy ... z Dreźna / pod datą 10
+Aug. roku bieżącego do mnie adressowany"; Pachoński's PSB entry on Antoni
+Prusimski, whose source list cites this codex, has Kościuszko arrive in Paris
+in June and "P. greeted him with a letter (13 August)". The three-day
+difference stands between the edition's only witness and the literature built
+on the codex; it is already open in NEEDS_CONFIRMATION and the holding's notes,
+but in no entry of `reference/discrepancies.yml`.
+
+**Documents.** `ossol2289-1` (units/ossol2289/corpus.txt lines 6–7;
+site/_data/translations/ossol2289-001.yml line 13: "from Dresden, dated 10 Aug.
+of the present year"). literature/pachonski1982/english.md line 13 ("When
+Kościuszko came to Paris in June, P. greeted him with a letter (13 August)"),
+source list line 23 ("B. Ossol. (the Ossoliński Library): ms. 2289/II").
+units/ossol2289/notes.md lines 84–89 ("The digit was re-read at 3x ... and
+stands as '10'"); docs/NEEDS_CONFIRMATION.md lines 2287–2291.
+
+**Belongs to.** `reference/discrepancies.yml` (a new entry), or leave it where
+it is; no other page.
+
+**Identifications.** The copy's digit stands "10" (re-read at 3x); the PSB
+prints 13 August. Which is right — a copyist's slip, a PSB misdate, or two
+letters — is not settled by anything the edition holds (NEEDS 2287–2291).
+
+**Status.** Candidate.
+
+#### f146 (weak) — The insurgency era's introduction calls the addressee an "émigré friend", where the letter says Kościuszko would have liked to make his acquaintance in person
+
+**Finding.** `reference/eras.yml`'s insurgency `intro_en` says "In Paris in
+1798 the uprising's commander, Kościuszko, promises an émigré friend to stand
+with every true republican", but the letter has Kościuszko regret that events
+did not let him see the writer in London and "It would have pleased me to make
+Your acquaintance in person" (corpus lines 10–12: "Żałuię bardzo że mi
+zdarzenia / niepozwoliły widzieć się w Londynie. Miłoby mi było / poznać cię
+osobiście"), and the holding's page reads "would have liked to know him in
+person" (about.md line 5); the PSB has him regret that he "does not know him
+personally" but only from his letters (pachonski1982 english line 13). The era
+essay (insurgency.md 41–42) and the blurb (eras.yml 171–174) say "correspondent"
+and "an unnamed émigré"; the German intro has no "friend".
+
+**Documents.** `reference/eras.yml` lines 151–152; `ossol2289-1` (corpus.txt
+lines 10–12, 25: "twoią przyiaźń"); `units/ossol2289/about.md` line 5;
+`literature/pachonski1982/english.md` line 13; `site/eras/insurgency.md` lines
+41–44.
+
+**Belongs to.** `reference/eras.yml` line 152 (intro_en: "friend" →
+"correspondent"); no other page.
+
+**Identifications.** High on the words; the letter's own closing "twoią
+przyiaźń" is the friendship Kościuszko asks to keep, not an earlier
+acquaintance (Claude's reading).
+
+**Status.** Candidate.
+
+## hohenlohe
+
+### From `ihagrrep7cnr3132` (I. HA GR, Rep. 7 C, Nr. 3132, the report on Prusimski's and Jezierski's leave to return, 1803)
+
+#### f092 — The 1803 report's unnamed "Memoire raisonné" is the "Auszug aus dem Memoire raisonné" of 1794 enclosed with Kircheisen's 1817 report
+
+**Finding.** The ministers' report of 30 April 1803 says Prusimski's
+accusations rest "gröstentheils in einem sogenannten Memoire raisonne welches
+aus den Angaben einiger nicht benannten vertrauten Pohlen und Officianten
+angefertiget wurde und sind nicht genau untersucht worden"; the Justice
+Minister's report of 6 September 1817 encloses an "Auszug aus dem Memoire
+raisonné über die Südpreußl. Insurrection im Jahre 1794" giving those
+accusations in detail (Prusimski at Smiłowice on 2 August 1794 with his wife,
+daily noble visitors, eleven named nobles, and on 21 August the "Universalien"
+dictated by Jezierski and the "Cujavische-Confoederations-Acte" drawn up and
+signed). The 1803 "Memoire" and the 1817 extract are one text, the memoir
+being, as Kircheisen says, an extract made by the investigating commission
+from the Generalindagations-Akten and lying "bei den Confiscations-Acten".
+
+**Documents.** `ihagrrep7cnr3132-5` (units/ihagrrep7cnr3132/corpus.txt lines
+163–180: "am 2ten August. 1794 ... nach seinen Smilowicer Gütern ... und bey
+ihm am 21 Aug: die sogenannte Cujavische Insurrection zum Abschluße gediehen,
+die Confoederations Acte entworfen und vollzogen sey"; "nur gröstentheils in
+einem sogenannten Memoire raisonne ... sind nicht genau untersucht worden").
+`iharep74nr4680-5` (units/iharep74nr4680/corpus.txt lines 184–188: "von der
+Untersuchungs-Commission aus jenen Indagations-Acten ein sogenanntes Memoire
+raisonnée ausgezogen worden, von welchem sich ein Extract, den von Prusimski
+betreffend, bei den Confiscations-Acten befindet"; lines 358–362: "Abschrift.
+Auszug aus dem Memoire raisonné über die Südpreußl. Insurrection im Jahre
+1794. fol: 4. & 5. den Starosten v. Prusimski betrffd."; lines 365–368: "kam
+am 2. Aug: mit seiner Gemahlin daselbst an"; lines 396, 405–427: Jezierski
+"der Cujavische Domherr v. Jezierski aus Wraclaweck", the "Universalien" and
+the "Cujavische-Confoederations-Acte aufgesetzt, u. von den Urhebern der
+Insurrection vollzogen"; lines 439–450: "etwa 50. Reuter stark ... nach Brzesc
+auf").
+
+**Belongs to.** a new `reference/connections.yml` connection
+`ihagrrep7cnr3132-5` ↔ `iharep74nr4680-5`; the `insurgency` era essay (it says
+the accusation "was said to have been agreed at his Smiłowice estates" and
+"never closely examined", without naming the memoir or its detail); person
+pages `prusimski` and `jezierski`.
+
+**Identifications.** High on both quotations and the same dates (2 and 21
+August 1794). That the 1803 "Memoire raisonne" and the 1817 "Auszug aus dem
+Memoire raisonné" are one text is Claude's identification, resting on the
+title and identical dates and events; the 1817 "fol: 4. & 5." is not tested
+against the 1803 "6 Voluminibus" of files.
+
+**Status.** Candidate.
+
+#### f093 — The text of the 27 January 1803 petition that Nr. 3132 answers survives only in the 1817 Justice Minister's report
+
+**Finding.** The 1803 file answers an "Immediat-Vorstellung vom 27. Jan: d. J."
+from Dresden (`ihagrrep7cnr3132-7`) but does not itself transcribe the
+petition; Kircheisen's report of 6 September 1817 quotes a French sentence
+from "dem diesfalsigen Pro memoria" of 27 January 1803 — "Nous n'avons fais
+[pencil: fuis] à l'étranger, Sire! qu'au moment, ou la cause du petit nombre
+qui croyoit devoir son sang à la patrie succomba, et par la crainte des peines
+prononcées contre eux dans la dernière revolution" — and notes that illness as
+the cause of travel is not mentioned there at all. It is the only opened
+witness to the wording of the petition answered on 11 May 1803, and its words
+differ from the ministers' 1803 account of Prusimski holding out hope from
+Italy where his wife had to stay for her health.
+
+**Documents.** `ihagrrep7cnr3132-7` (units/ihagrrep7cnr3132/corpus.txt lines
+295–299: "laßen dem Anton v. Prusiemski und dem Xaver von Jezierski auf ihre
+Immediat-Vorstellung vom 27. Jan: d. J. hierdurch bekannt machen daß ihnen die
+gebetene Erlaubniß zur Rückkehr ..."); `ihagrrep7cnr3132-5` (lines 190–195:
+"hat zwar von Italien aus, wo sich damals angeblich seine auch dort
+verstorbene Ehegattin zur Herstellung ihrer Gesundheit, aufhalten mußte, zu
+seiner Rückkehr Hofnung gemacht"). `iharep74nr4680-5`
+(units/iharep74nr4680/corpus.txt lines 215–232: "Er bat nemlich unterm 27.
+Januar 1803. von Dresden aus mit einem gewissen Insurgenten von Jezierski
+gemeinschaftlich Sr. Majestät den König um die Erlaubniß, nach Südpreußen
+zurückkehren zu dürfen ... und in dem diesfalsigen Pro memoria kömmt folgende
+Stelle vor"; the French quotation; "Von einer Krankheit als Ursache zur Reise
+oder vielmehr Flucht ... ist hier nicht aufs entfernteste die Rede"; the
+pencil reading in units/iharep74nr4680/notes.md).
+
+**Belongs to.** `reference/connections.yml`: extend `prusimski-dresden` and/or
+`prusimski-wife-italy` with the 1817 quotation; the `insurgency` era essay;
+the `prusimski` person page.
+
+**Identifications.** High on the quotations. The two "27 January 1803"
+references are one petition: same date, city, Jezierski and grant. The French
+sentence is Kircheisen's own quotation; exactness is not tested against the
+petition (not in the edition).
+
+**Status.** Candidate.
+
+#### f094 — The 1817 report dates the confiscation judgment (31 March 1796) and the 1805 cabinet order limiting it, which the 1803 report and the grant leave undated
+
+**Finding.** The 1803 report says only that the confiscation sentence was drawn
+up and, "nachdem es die Rechtskraft beschritten hatte", the estates were given
+to Hohenlohe, Sanitz and Bischofswerder (the grant dated 9 August 1796); the
+1817 Justice Minister's report names the dates: the "Erkenntniß vom 31. März
+1796" already final, the summons terms of 9 November 1795 and 25 February 1796,
+three personal summonses of 19 June, 28 July and 13 November 1795 served on his
+estates, the agent von Kramplitz's submission of 26 August 1795, the patents
+and recall orders of 23 April, 16 May, 24 September and 10 December 1794 and of
+10 February 1795, and the cabinet order of 3 January 1805 limiting the
+confiscation to property already seized and renouncing later inheritances. The
+`hohenlohe` essay's "a court at Toruń declared his estates forfeit" and the
+timeline's 1796 entries give no date for the judgment.
+
+**Documents.** `ihagrrep7cnr3132-5` (units/ihagrrep7cnr3132/corpus.txt lines
+195–203: "da er indeßen doch nicht erschien; so wurde das Confiscations Urtel
+abgefaßt, und nachdem es die Rechtskraft beschritten hatte, wurden ... seine
+Trampczyner Güter dem Herrn Fürsten von Hohenlohe ... geschenkt").
+`iharep74nr4680-5` (units/iharep74nr4680/corpus.txt lines 245–270: "das schon
+rechtskräftig gewordene Erkenntniß vom 31. März 1796"; "Terminen vom 9.
+November 1795. und 25. Februar 1796."; "Patente und Avocatorien vom 23. April
+und 16. May, vom 24. September und 10. Dezember 1794., besonders das Patent vom
+10. Februar 1795."; "3. Vorladungen vom 19. Juny, 28. July und 13. November
+1795."; lines 306–308: "Cabinetsordre vom 3. Januar 1805").
+site/eras/hohenlohe.md ("a court at Toruń declared his estates forfeit to the
+Treasury"); units/oe1bu14525/about.md (the judgment given at Toruń); the
+timeline's 1796/1803 entries.
+
+**Belongs to.** the `hohenlohe` or `insurgency` era essay and a timeline entry
+(31 March 1796, confiscation judgment) if the editor wants it;
+`units/iharep74nr4680/about.md`; the `prusimski` person page; optionally the
+connection of f092.
+
+**Identifications.** High on all quotations. That the "Erkenntniß vom 31. März
+1796" is the Toruń confiscation judgment is Claude's identification from
+Kircheisen's context and the `hohenlohe` essay's Toruń court; the date occurs
+nowhere else searched.
+
+**Status.** Candidate.
+
+#### f095 — The memoir extract places Prusimski's wife at Smiłowice on 2 and 21 August 1794, and a doctor's attestation of 20 November 1796 says her illness began only at Venice
+
+**Finding.** The 1803 report has the wife in Italy for her health and dying
+there; the 1817 memoir extract has "der Starost v. Prusimski ... kam am 2. Aug:
+mit seiner Gemahlin daselbst an" and on 21 August "bei den v. Prusimskischen
+Eheleuten" at the midday table, while Kircheisen cites "das Attest des Dr.
+Franz Agliotti vom 20. November 1796", which shows not that the mother came
+ill to Venice but "daß sich dort ihre Krankheit erst angefangen habe". These two
+dated witnesses oppose the account of a journey to Italy made only for the
+wife's health.
+
+**Documents.** `iharep74nr4680-5` (units/iharep74nr4680/corpus.txt lines
+365–368, 412–415; lines 236–239: "denn das Attest des Dr. Franz Agliotti vom
+20. November 1796. bekundet nicht, daß die Mutter der Supplikantin krank nach
+Venedig gekommen: sondern vielmehr, daß sich dort ihre Krankheit erst
+angefangen habe"); against `ihagrrep7cnr3132-5` (lines 190–195: "angeblich ...
+zur Herstellung ihrer Gesundheit") and `iharep74nr4680-7` (summary: "her
+parents went to Italy in 1795 for her mother's illness"). The connection
+`prusimski-wife-italy` uses `ihagrrep7cnr3132-5`, `iharep74nr4680-7`,
+`ihagrrep7cnr1413-13`, `ihagrrep7cnr1414-2`, `iiihamdaiiinr12366-1`, not
+`iharep74nr4680-5`.
+
+**Belongs to.** extend `prusimski-wife-italy` with `iharep74nr4680-5` and this
+sentence; the `insurgency` era essay; the `prusimski` person page; possibly
+`docs/NEEDS_CONFIRMATION.md` beside the "Where Prusimski was in 1794" point.
+
+**Identifications.** High on the quoted words. The Agliotti attestation is
+known only from Kircheisen's citation (not in the edition); that "seine
+Gemahlin" is Marianna née Dąmbska is the edition's identification; her
+illness's beginning in Venice is the attestation's sense as Kircheisen reports
+it.
+
+**Status.** Candidate.
+
+### From `ihagrrep7cnr1414` (I. HA GR, Rep. 7 C, Nr. 1414, Anton Prusimski at Venice, 1796–1797)
+
+#### f106 — The certificate of 14 December 1796 is Dr Franz Agliotti's medical attest of 20 November 1796, legalised by a notary and Cattaneo, still lying at Posen in 1798
+
+**Finding.** The `attestat` that Cattaneo, the Prussian resident at Venice,
+reported on 14 December 1796 is a physician's certificate already three weeks
+old: "das Attest des Dr. Franz Agliotti vom 20. November 1796" (Kircheisen, 6
+September 1817), attested by a public notary and by Cattaneo (Michalina's
+petition of 18 June 1817) and still lying with the Regency of Posen on 17
+February 1798 ("Ces Certificats ... sont[?] encore déposés dans la regence de
+Posen"). The dispatch is the resident's covering report of the paper that the
+1818 claim calls a certificate of "la maladie et de la mort de sa femme"; the
+differing descriptions of "the certificate" — Prusimski's own health, his
+wife's illness and death, doctors' certificates — describe one paper and the
+resident's report of it.
+
+**Documents.** `ihagrrep7cnr1414-2` (14 December 1796, Venice): "Le
+Gentilhomme Polonois, Antoine Prusimski, s'étant présenté chez moi dans un
+état vraiment délabré de santé, et affecté presqu'à la stupidité pour la mort
+de son epouse, me demandant un attestat de sa triste situation, et de
+l'impossibilité dont il étoit pour le présent et dans cette saison de pouvoir
+se mettre en voyage, je n'ai pas crû pouvoir le lui refuser"
+(units/ihagrrep7cnr1414/corpus.txt lines 37–45); presented 2 January 1797
+(lines 47–48: "Praesentl: d. 2ten Jan: 1797. / vide Journal A. No. 10.").
+`iharep74nr4680-5` (Kircheisen, 6 September 1817): "denn das Attest des Dr.
+Franz Agliotti vom 20. November 1796. bekundet nicht, daß die Mutter der
+Supplikantin krank nach Venedig gekommen: sondern vielmehr, daß sich dort ihre
+Krankheit erst angefangen habe" (units/iharep74nr4680/corpus.txt lines
+236–239). `iharep74nr4680-7` (Michalina, 18 June 1817): "fügte sofort das sub
+C. in beglaubter Abschrift accludirte ärztliche von einem öffentlichen Notar
+und dem Königl Preuß. Minister Residenten bei der Republik Venedig Grafen v.
+Cattaneo beglaubigte Attest bei" (lines 740–744); "da ihn eine Krankheit, von
+der auch er in Venedig heimgesucht worden war, an der augenblicklichen
+Rükreise verhinderte" (lines 747–750); "wurde unter Vormundschaft gesetzt,
+und das von meinem Vater aus Venedig eingesandte amtliche Attest zu den
+Pupillen Akten gebracht" (lines 768–769). `ihagrrep7cnr1413-13` (17 February
+1798, French): "Ce fait est constaté par des certificats signés des Medecins,
+visés par le gouvernement de Venise / et par l'ambassadeur de Sa Majesté dans
+cette ville. Ces Certificats arrivés trop tard par la négligeance de postes
+pour avoir produit un effet favorable sont[?] / encore déposés dans la regence
+de Posen" (units/ihagrrep7cnr1413/corpus.txt lines 894–899).
+`iiihamdaiiinr12366-1` (1818): "maladie et de la mort de sa femme, légalisé
+par le Comte Cathane, Conseiller de légation Prussienne près la république de
+Venise" (units/iiihamdaiiinr12366/corpus.txt lines 26–28). A contrary reading
+of the same attest by Zerboni (28 June 1817): "Nach diesem litt die Ehegattin
+des Starosten in Venedig schon im Frühjahr 1795. an einer Leberkrankheit, die
+ihr gegen das Ende desselben Jahres in Padua den Tod zuzog"
+(units/iharep74nr4680/corpus.txt lines 583–587).
+
+**Belongs to.** `reference/connections.yml`: extend `prusimski-wife-italy`
+(which links 1414-2, 1413-13, 4680-7, 12366-1, 3132-5, but not 4680-5 or the
+attest) or a new connection 1414-2 ↔ 4680-5 ↔ -7 ↔ 1413-13 ↔ 12366-1; the
+`hohenlohe` era essay; the `prusimski` person page; `units/ihagrrep7cnr1414/about.md`
+and `notes.md`.
+
+**Identifications.** High on every quoted reading, checked against the files.
+That the 1414-2 `attestat`, 4680-7's "ärztliche ... Attest", 1413-13's
+"certificats signés des Medecins" and 4680-5's "Attest des Dr. Franz Agliotti
+vom 20. November 1796" are one paper is Claude's identification (same city,
+same weeks, same resident, same wife's illness); no document says Cattaneo's
+dispatch enclosed the Agliotti attest, and 4680-7 adds Prusimski's own illness
+at Venice. Zerboni's "end of 1795" against Michalina's "September 1796" is
+already in `reference/discrepancies.yml` (mother-death-year).
+
+**Status.** Candidate.
+
+#### f107 — The foreign department had Prusimski alive at Venice while the justice side treated him as civilly dead and called his wife "verwittw." (widowed)
+
+**Finding.** Goldbeck's order of 10 November 1796 directed that Prusimski be
+regarded "pro civiliter mortuo" and his child placed under guardianship; the
+same Chancery's draft resolution of 5 January 1797 asked what appeared "in den
+Acten" about "das Ableben der verwittw. Prusinska" (his name still alive); on
+19 December 1796 Michalina wrote from Dresden that she had no news "von dem
+Leben oder Tode meines Vaters"; and on 10 February 1797 the Toruń court could
+not get the mother's death certificate because the place of her death was
+unknown. Meanwhile the foreign department had Cattaneo's dispatch of 14
+December 1796 reporting him alive at Venice (received 2 January 1797; sent to
+Hoym, Schrötter and, by a later hand, to Goldbeck on 11 January 1797) — six
+days after Goldbeck's 5 January order.
+
+**Documents.** `ihagrrep7cnr1413-1` (10 November 1796): "Da die Mutter der
+Curandin der Anzeige nach verstorben, ihr Vater aber pro civiliter mortuo zu
+achten und für sein Kind gehörig zu sorgen nicht fähig ist"
+(units/ihagrrep7cnr1413/corpus.txt lines 12, 22–24). `ihagrrep7cnr1413-5` (19
+December 1796): "da ich nach dem Tode meiner Mutter, und bey den gänzlich
+ermangelnden Nachrichten von dem Leben oder Tode meines Vaters" (lines
+226–231). `ihagrrep7cnr1413-6` (5 January 1797): "Auch solle angezeigt werden:
+was von dem Ableben der verwittw. Prusinska und dem Zeitpuncte derselb ad
+Acta constire"; signed "Goldbeck" (lines 204–206, 215–216).
+`ihagrrep7cnr1413-9` (Toruń, 10 February 1797): "sowohl den Todtenschein über
+das Absterben der Mutter ... abzufordern"; Skarbek cannot produce it "da ihm
+der Ort resp: des Absterbens der verehlicht gewesenen v Pruszinska ...
+unbekandt sey" (lines 445, 457–458, 470–473). `ihagrrep7cnr1414-2` (14
+December 1796; corpus.txt lines 37–45, 47); `ihagrrep7cnr1414-1` (11 January
+1797; lines 3–25: Goldbeck added "in simili des H. G[roß]K[anzlers] v.
+Goldbeck Excell.", "d 12. sämmtl. zur Post"); `ihagrrep7cnr1414-3` (29 January
+1797; lines 52–59: "gegenwärtig sich aber zu Venedig aufhaltenden Anton
+Prusimski").
+
+**Belongs to.** `reference/connections.yml` (new connection 1414-2/-1 ↔
+1413-1/-5/-6/-9); a new `reference/discrepancies.yml` entry (Prusimski alive
+or civilly dead, 1796–97); the `hohenlohe` era essay; `units/ihagrrep7cnr1413/about.md`
+and `notes.md`.
+
+**Identifications.** High on the quoted words, checked against the files. That
+"verwittw." follows from the `pro civiliter mortuo` treatment is Claude's
+inference (the orders give no reason). Goldbeck's 5 January order precedes the
+added copy to him of 11 January 1797; no document says the two Berlin offices
+compared their news.
+
+**Status.** Candidate.
+
+#### f108 — Schrötter's 29 January 1797 doubt about which province Prusimski was "settled" in is answered by the 1803 file and by the archive's Südpreußen provenance
+
+**Finding.** On 29 January 1797 Schrötter wrote that it "is not established
+whether Prusimski is settled in New East Prussia or else in South Prussia"; the
+1803 ministers' file on Prusimski's and Jezierski's petition from Dresden is
+titled on the return to South Prussia, reports that his Smiłowice estate lay
+"in dem jetzt zum Departement der Regierung zu Posen gehörigen Districte von
+Cujavien", and quotes his 27 January 1803 petition asking leave to return to
+South Prussia. The 1414 file itself is bound in the archive's "I. HA Geheimer
+Rat, Rep. 7 C Südpreußen" (the 3132 unit's comment names 1414 among its
+siblings).
+
+**Documents.** `ihagrrep7cnr1414-3` (units/ihagrrep7cnr1414/corpus.txt lines
+58–59): "da es nicht constirt, ob der p Prusimski in Neu-Ostpreußen oder aber
+in Südpreußen angesessen ist?". `ihagrrep7cnr1414-1` (lines 14–16:
+"Eingeseßenen der Königl. von der ehemaligen Republik Pohlen acquirirten
+Provinzen"). `ihagrrep7cnr3132-5` (units/ihagrrep7cnr3132/corpus.txt lines
+163–168: "nach seinen Smilowicer Gütern in dem jetzt zum Departement der
+Regierung zu Posen gehörigen Districte von Cujavien");
+`units/ihagrrep7cnr3132/unit.yml` (the archive's label on the cover: "I. HA
+Geheimer Rat, Rep. 7 C Südpreußen", as its siblings Nr. 1414, 3067, 3570,
+3705 and 3709); `units/iharep74nr4680/corpus.txt` lines 215–219 (the 1803
+petition asked to return to South Prussia).
+
+**Belongs to.** `units/ihagrrep7cnr1414/about.md` and
+`reference/people_bios.yml` (Schrötter: "not knowing in which province
+Prusimski's estates lay" — the letter says whether he was *settled*,
+"angesessen"); a new connection 1414-3 ↔ 3132-5; the `hohenlohe` era essay
+only if the province question is told.
+
+**Identifications.** High on the quoted texts; "angesessen" = settled is the
+edition's own English. That the 1803 file "answers" the 1797 doubt is Claude's
+ordinary reading; the archive series name rests on the edition's notes and the
+3132 comment.
+
+**Status.** Candidate.
+
+#### f109 (weaker) — The "gewisser v. Mniewski" who told Prusimski at Venice in November 1796 is probably the Castellan Dionizy Mniewski of the 1794 rising
+
+**Finding.** Michalina's 1817 petition says her father first learned of the
+fiscal suit "im November 1796 in Venedig ... durch einen gewißen v Mniewski"
+(units/iharep74nr4680/corpus.txt lines 728–735); the Memoire raisonné extract
+attached to Kircheisen's report names "der Castellan Dyonisius v. Mniewski"
+among the nobles at the Prusimskis' Smiłowice table on 21 August 1794 (lines
+394–395); Goldbeck's promemoria of 16 February 1797 lists "Mniewski" among the
+chief ringleaders who fled (`ihagrrep7cnr3067-1`, units/ihagrrep7cnr3067/corpus.txt
+line 25, beside "Prudzinski"); and Pachoński has Prusimski work with "kaszt.
+Dionizym Mniewskim, swoim powinowatym" and, at Venice, stand with Mniewski at
+the head of the moderate republicans (literature/pachonski1982/english.md
+line 11). The dispatch of 14 December 1796 is the official witness of
+Prusimski at Venice a month after the November 1796 meeting.
+
+**Belongs to.** `units/iharep74nr4680/notes.md` and
+`units/ihagrrep7cnr3067/notes.md`; the `hohenlohe` era essay only if the
+emigration circle is told.
+
+**Identifications.** Medium: the 4680-7 name has no forename; that it is the
+"Castellan Dyonisius v. Mniewski" of the Memoire raisonné and Pachoński's
+Dionizy Mniewski is Claude's inference from the rare surname, the same rising
+and the same Venetian emigration.
+
+**Status.** Candidate.
+
+### From `app539680801` (APP 53/968/0/-/801, Breyer's copies: power of attorney 1805, consent 1806, Drzewce lease 1806)
+
+#### f118 — The Drzewce lease's exact terms (100 Hufen; 3,000 Rthl a year; 60,000 Rthl at 5 per cent) are already in a letter of 7 December 1804, before the power of attorney
+
+**Finding.** Triebenfeld wrote from Trąbczyn on 7 December 1804: "Ein hundert
+Hufen Grądzyner und Drzewitzer Wald verkaufe ich für paren Zins. Dies beträgt
+3000 rt Zinſen und folglich 60000 rt Capital" — the same 100 Hufen of Drzewce
+forest, the same yearly rent (3,000 Rthl, 30 Rthl the Hufe) and the same
+capital value at 5 per cent (60,000 Rthl) as in the lease engrossed on 21
+March 1806. The letter is fifteen months older than the engrossment and two
+and a half months older than the power of attorney of 19 February 1805 on
+which the lease rests, and it agrees with the lease's own § VI, whose four
+free years run "mit Weynachten dieses Jahres" to Christmas 1808, i.e. from
+1804.
+
+**Documents.** `oe1bu9454-151`: units/oe1bu9454/corpus.txt lines 10884–10886
+(quoted above), date lines 10931–10933 ("Trąbczyn / den 7ten Decbr. / 1804").
+`app539680801-003`: units/app539680801/corpus.txt line 57 (§ I: "von dem zu
+Ihrem Gute Drzewiec gehörigen Walde den Flächen-Inhalt von 100 Hufen"); line
+79 (§ II: "30 rth. ... pro hufe ... mithin für 100 hufen überhaupt 3000 rth.
+... jährlich"); lines 89–91 (§ VI free years "mit Weynachten dieses Jahres
+... bis ... Weynachten Ein Tausend Acht hundert und Acht", first rent
+Midsummer 1809); line 108 (§ XII: half redeemable at 5 per cent, "für jede
+gezahlte Einhundert Reichsthaler ... Fünf Reichsthaler an jährlichem Zinß
+abgeschrieben"); lines 160–161 (engrossed "Mariantów d. 21 Mäerz 1806").
+`app539680801-001`: corpus.txt line 16 (power of attorney "den 19ten Februar
+1805"). units/app539680801/notes.md lines 67–72 (the 1804 clue from § VI);
+docs/NEEDS_CONFIRMATION.md lines 866–869 ("when the contract was made ...
+points to 1804, though it cites the power of attorney of February 1805").
+
+**Belongs to.** the `hohenlohe` era essay's Drzewce paragraph;
+docs/NEEDS_CONFIRMATION.md lines 866–869; a new connection `oe1bu9454-151` ↔
+`app539680801-003`; units/app539680801/notes.md.
+
+**Identifications.** High on the words and the arithmetic (3,000/0.05 =
+60,000; the redeemable half of the lease's 3,000 is 1,500, capitalised
+30,000). That the letter's "100 Hufen Grądzyner und Drzewitzer Wald" is the
+lease's 100 Hufen of "the forest belonging to his estate of Drzewiec" is
+Claude's identification (identical area, yearly rent and capitalisation; the
+letter says "selling", the lease is an hereditary lease with half redeemable;
+no document says they are one tract).
+
+**Status.** Candidate.
+
+#### f119 — The schoolmaster/headman/churchyard land: 13 Morgen in the 1805 punctation (6 + 6 + 1) against 21 Morgen in the 1806 Drzewce lease (15 + 5 + 1)
+
+**Finding.** The punctation of 6 April 1805 gives each new village "dreyzehn
+Morgen" — 6 for the schoolmaster, 6 for the village head and 1 for the
+churchyard — and the `hohenlohe` essay repeats "thirteen free *Morgen* in
+each"; the Drzewce lease of 1806 (§ XIV) gives "in summa 21 Morgen" — 15 for
+the schoolmaster, 5 for the head and 1 for the churchyard. The schoolmaster's
+allotment more than doubles (6 to 15) and the head's falls (6 to 5) between
+the two founding papers of the same colonisation.
+
+**Documents.** `oe1bu14526-015`: units/oe1bu14526/corpus.txt lines 4873–4877
+("1. für den Schulehrer 6 Morgen / 2. für den Schulzen 6 Morgen / 3. zum
+Kirch-Hust 1 Morgen / Mithin für jedes neue Dorf ... dreyzehn Morgen
+Magdeburgisch ohnentgeltlich und Zinsfrey"); date line 4918 ("Trąbczyn d 6ten
+Aprill 1805"). `app539680801-003`: units/app539680801/corpus.txt lines
+112–117 ("1. für den Schullehrer Fünfzehn Morgen — 15 Morgen / 2. Für den
+Schulzen — 5 Morgen / und 3. zum Kirchhofe sage ein Morgen — 1 Morgen / in
+summa 21 Morgen ..."). site/eras/hohenlohe.md lines 182–184 ("with thirteen
+free *Morgen* in each for the schoolmaster, the village head and the
+churchyard"); units/app539680801/about.md line 13 ("21 Morgen free of rent");
+literature/breyer1938/original.md line 243 ("Für den Schullehrer, den Schulzen
+und den Friedhof wurden 21 Morgen zugeteilt.").
+
+**Belongs to.** the `hohenlohe` era essay lines 182–184 (add the lease's 21
+Morgen); `reference/discrepancies.yml` or docs/NEEDS_CONFIRMATION.md if the
+editor wants it flagged; units/app539680801/notes.md and
+units/oe1bu14526/notes.md.
+
+**Identifications.** High on both numbers and their division. Both are the
+edition's own transcriptions; no text reconciles the change. Breyer's 21
+Morgen agrees with the lease, so the discrepancy is between the punctation and
+the lease.
+
+**Status.** Candidate.
+
+#### f120 — The monks' claim to free building wood and firewood in Drzewce and Grądzyń (13 June 1804), with the Fiscus losing again, is the dispute behind condition 4 of the consent of 28 January 1806 (Ląd and Ratyń wood rights)
+
+**Finding.** On 13 June 1804 Triebenfeld wrote: "Mitt Drzewce und Grądzyń muß
+ich der Pfaffen wegen noch lavirn — den diese verlangen frei Bau und Brenn
+holz das Urteil 2ter Instantz wird dieser Tage publizirt werden. Fiscus hat
+wieder verlohren" — the priests demand free building wood and firewood from
+Drzewce and Grądzyń, and the second-instance judgment was about to be
+published. The Chamber's consent of 28 January 1806 then makes the wood rights
+of "dem Kloster und der Probstei Lond" a condition, to be entered in the
+mortgage book on the whole of the forest reserved from the dismemberment, with
+an annual canon for the Fiscus's own wood rights of the royal domain office at
+Ratyń if the reserved forest proves too small. The `hohenlohe` essay's consent
+sentence names neither Ląd nor Ratyń nor the monks.
+
+**Documents.** `oe1bu9454-136`: units/oe1bu9454/corpus.txt lines 9947–9950
+(quoted above), date line 10076 ("d 13t Juny 1804"). `app539680801-002`:
+units/app539680801/corpus.txt line 44 ("die dem Kloster und der Probstei Lond
+zustehende Holzungsrechte auf die Totalitaet der von der Dismembration
+reservierten Forsten im Grund= und Hypotheken=Buch eingetragen ... wogegen wir
+genehmigen, daß wenn in der Folge die ... Forsten für die unserm Fisco in
+Ansehung des Domainen Amts Ratyń zustehenden Holzungsrechte unzulänglich
+befunden werden sollten dafür eine Entschädigung durch einen jährlichen Canon
+ausgemittelt"). site/eras/hohenlohe.md lines 186–190 (the consent paragraph
+names neither Ląd nor Ratyń); units/app539680801/notes.md line 194.
+
+**Belongs to.** the `hohenlohe` era essay lines 186–190 (add the wood-rights
+condition and its earlier dispute); a new connection `oe1bu9454-136` ↔
+`app539680801-002` (and `oe1bu14526-008`); units/app539680801/notes.md.
+
+**Identifications.** High on both quoted texts. That the letter's "Pfaffen"
+are the monastery and provostry of Ląd of condition 4 is Claude's inference:
+the letter names neither Ląd nor Ratyń, only the same two forests (Drzewce and
+Grądzyń), the demand for free building wood and firewood, and the Fiscus. The
+letter does not give the second-instance judgment's result.
+
+**Status.** Candidate.
+
+#### f121 — Two contracts of 18 May 1805: the 1860 summons's sale of 42 Hufen of Trąbczyn forest and marsh to fourteen Trąbczyn Hollanders is not the Drzewce lease of 100 Hufen to eighteen settlers
+
+**Finding.** The summons of 19 October 1860 cites a contract of 18 May 1805
+between Hohenlohe-Ingelfingen and "fourteen Hollanders of the commune of
+Trąbczyn", before his patrimonial court at Zagórów, "a contract of sale of a
+part of the pine forest and marshes ... 42 Hufen of Magdeburg measure", whose
+§ 4 gives free pasture on the Biskupice boundary in the Zarzyński
+(Studzianka) district; Breyer (1938) gives the date 18 May 1805 to the
+Drzewce lease of 100 Hufen to eighteen settlers, whose copy is engrossed at
+Mariantów on 21 March 1806 and names no day of conclusion. Court, place,
+transaction (sale against hereditary lease), area (42 against 100 Hufen) and
+takers (14 against 18) differ, so the two contracts of that day are distinct;
+Seidel's "18 May 1805" follows Breyer, and the timeline entry of 18 May 1805
+calls the summons's contract "a hereditary-lease contract with fourteen German
+colonists for forest land" where the summons has a sale.
+
+**Documents.** `app539680783-001` (summons, 7/19 October 1860):
+units/app539680783/corpus.txt line 17 ("kontrakt pomiędzy Księciem Hohenlohe
+Ingelfingen, a czternastu kolonistami Gminy Trąbczyn, przed Sądem
+Patrimonialnym Księcia Hohenlohe w Zagurowie, dnia 18 Maja 1805 roku
+zawarty"); line 32 ("zawarł kontrakt kupna i przedaży części boru i błót ...
+hub 42 miary Magdeburgskiej. W kontrakcie tym, w § 4 powiedziano").
+`app539680801-003`: units/app539680801/corpus.txt line 57 (100 Hufen of the
+Drzewiec forest), lines 160–161 (Mariantów, 21 March 1806).
+literature/breyer1938/original.md line 235 ("bereits am 18. Mai 1805 ... mit
+achtzehn deutschen Kolonisten einen Erbpachtkontrakt ... von 100 Hufen Forst
+... abgeschlossen hatte"); literature/seidel2018/original.md line 1557;
+literature/links.yml (`breyer1938-lease`, which already pairs the summons's
+fourteen Trąbczyn colonists with Breyer's eighteen takers "the same day");
+site/_data/timeline.yml (18 May 1805 entry); docs/NEEDS_CONFIRMATION.md lines
+1193–1195 ("Not settled either way"); units/app539680783/notes.md line 157.
+
+**Belongs to.** docs/NEEDS_CONFIRMATION.md lines 1193–1195 (two contracts of
+the day); the timeline entry of 18 May 1805 (a sale of 42 Hufen, not a
+hereditary lease; and Breyer's lease as the other contract);
+literature/breyer1938/notes.md; a connection `app539680783-001` ↔
+`app539680801-003`.
+
+**Identifications.** High that the summons's contract and the Drzewce lease
+are different contracts. That Breyer moved the 18 May 1805 date from the
+Trąbczyn sale contract to the Drzewce lease is Claude's inference; the date
+the lease was made cannot be known (its opening is lost; § VI points to 1804,
+f118).
+
+**Status.** Candidate.
+
+### From `ihagrrep7cnr3067` (I. HA GR, Rep. 7 C, Nr. 3067, Goldbeck's promemoria, 1797)
+
+#### f140 — The "größtentheils schon disponirt" of 16 February 1797 was already "sämtliche" for Prusimski on 19 November and listed estate by estate on 10 December 1796
+
+**Finding.** Goldbeck rested his advice to leave the confiscation standing on
+the ground that "über die eingezogenen Güter größtentheils schon disponirt
+ist"; Hoym had written to Goldbeck at Breslau on 19 November 1796 that the
+King had "über sämtliche v. Pruszinskische Güter bereits zum Vorteil
+verschiedener Donatarien ... disponirt", and on 10 December 1796 he listed
+them all — Smiłowice to Bischofswerder, Kamion/Kolno, Trąbczyn, Szetlewek,
+Nowawies, Łazy, Alt- and Neu-Laske, Osiny, Hauland Trąbczyński and Brzyce to
+Hohenlohe, and Bawłowe, Dworów and Beerenbusch to Sanitz. Two dated letters
+therefore show Prusimski's confiscated estates completely disposed of nearly
+three months before the promemoria, and name the three donees and every
+estate.
+
+**Documents.** `ihagrrep7cnr3067-1` (16 February 1797): "über die
+eingezogenen Güter größtentheils schon disponirt ist"
+(units/ihagrrep7cnr3067/corpus.txt line 48). `ihagrrep7cnr1413-2` (Hoym to
+Goldbeck, Breslau, 19 November 1796): "daß Sr Königliche Majestät über
+sämtliche v. Pruszinskische Güter bereits zum Vorteil verschiedener
+Donatarien, z. B. des Herrn General Lieutenants v. Bischofswerder Excellenz,
+des Herrn Fürsten zu Hohenlohe Durchlaucht, und des Herrn Obrist v. Sanitz
+disponirt haben" (units/ihagrrep7cnr1413/corpus.txt lines 92–97; date line
+99). `ihagrrep7cnr1413-4` (Hoym to Goldbeck, 10 December 1796): "Diese sind
+A., die Königlichen Güter Smilowice und Zubehör, welche des Herrn General
+Lieutenants von Bischofswerder Exzellenz erhalten haben. B., die Stadt Kamion
+oder Kemen, der Marcktflecken Kulm, die Dörfer Trąbzyn, Szettlewe, Nowawies,
+Lazy, Alt- und Neu Laske, Oszny, und Hauland Trąbzinski, so wie das Dorf
+Brzyce im Cujavischen, welche der Fürst von Hohenlohe bekommen, C., die
+Dörfer Bawlowe, Dzworow und Beerenbusch welche dem Obristen von Sanitz zu
+Theil worden sind" (lines 160–169). The Hohenlohe list agrees with the 1796
+deed (units/oe1bu14525/corpus.txt: "der Stadt Kamion oder Kemen ... der
+Dörfer Trąbczyn, Szetlewek, Nowa wies, Łazy, Alt- und Neu-Laske, Osziny,
+Hauland Trąbczyński").
+
+**Belongs to.** `reference/connections.yml`: extend
+`goldbeck-confiscated-estates-disposed` with `ihagrrep7cnr1413-2` and `-4`;
+the `hohenlohe` era essay §I; `units/ihagrrep7cnr3067/notes.md`.
+
+**Identifications.** High on every quoted word, checked against the files.
+That Hoym's "sämtliche v. Pruszinskische Güter" and the promemoria's
+"größtentheils" speak of the same disposals is plain; "größtentheils" is of
+all the confiscated estates of the province, not a contradiction for
+Prusimski, who was already fully provided for. "Bawłowe, Dzworow,
+Beerenbusch" = the Pawłowo, Dzwonowo and Beerenbusch of the edition's Sanitz
+bio is the edition's own identification.
+
+**Status.** Candidate.
+
+#### f141 — Goldbeck's refusal of a pardon for Prusimski runs through 1798 as well as 1797 and 1803: "einer der Haupt Urheber der Insurrection"
+
+**Finding.** On 1 March 1798 Goldbeck wrote to the guardianship court at
+Posen, of the girl's wish for her father's pardon, that "Von einer
+Begnadigung des Vaters der Suppl. könne zwar nicht die Rede seyn, da derselbe
+als einer der Haupt Urheber der Insurrection zu einem Antrage darauf sich in
+keinem Falle qualificire", and on 24 April 1798 he told Michalina Prusimska
+that her father's pardon could not be proposed to the King; these 1798 letters
+are the link between Goldbeck's promemoria of 16 February 1797, where he named
+"Prudzinski" among the "Haupträdelsführer" who "haben sich mit der Flucht
+gerettet" and the King refused any reduction, and his report of 30 April 1803
+that the confiscation must stand. The connection `goldbeck-confiscation-stands`
+pairs the 1797 and 1803 documents but has no 1798 step.
+
+**Documents.** `ihagrrep7cnr3067-1`: "Die Haupträdelsführer, Niemoiewski,
+Wybicki, Xaver Dombrowski, Mniewski, Prudzinski, Krupecki, Jetzierski,
+Rokittnicki pp haben sich mit der Flucht gerettet"
+(units/ihagrrep7cnr3067/corpus.txt lines 24–25), and the King's hand "finde
+keinen der Condemnirte[n?] einer minderung der strafen würdig" (lines
+99–101). `ihagrrep7cnr1413-11` (Goldbeck to the Posen Pupillen-Collegium, 1
+March 1798): "Von einer Begnadigung des Vaters der Suppl. könne zwar nicht
+die Rede seyn, da derselbe als einer der Haupt Urheber der Insurrection zu
+einem Antrage darauf sich in keinem Falle qualificire"
+(units/ihagrrep7cnr1413/corpus.txt lines 609–612, 639–643). `ihagrrep7cnr1413-15`
+(Goldbeck to Michalina, 24 April 1798): "Was dagegen die von der Supplicantin
+zugleich gewünschte Begnadigung ihres Vaters betrifft, so befindet sich nach
+den Acten ... die Sache nicht in der Lage, daß deshalb Sr Koeniglichen
+Majestaet ein den Wünschen der Supplicantin gemäßer Antrag gemacht werden
+könnte" (lines 976–983; date line 984). `ihagrrep7cnr3132-5` (30 April 1803):
+"wobey es unabänderlich verbleiben muß" (units/ihagrrep7cnr3132/corpus.txt
+lines 231–232).
+
+**Belongs to.** `reference/connections.yml`: extend
+`goldbeck-confiscation-stands` with `ihagrrep7cnr1413-11` and `-15`, or a new
+connection `ihagrrep7cnr3067-1` ↔ 1413-11/-15; the `prusimski` person page and
+bio, the `insurgency` essay and the `hohenlohe` essay §I.
+
+**Identifications.** High on the quoted words; the 1798 letters' writer is
+Goldbeck by his own signature (corpus.txt line 625). That the 1798 refusal is a
+continuation of the 1797 stand is Claude's reading, resting on the identical
+office, the identical classification of Prusimski, and the same refusal of
+mercy.
+
+**Status.** Candidate.
+
+#### f142 (weaker; a question, not a connection) — Paul von Skorzewski, general of the Kalisz insurgents (list C 19), and the two Skórzewskis of the boundary cause
+
+**Finding.** The list of 31 condemned ends its long terms with "Paul von
+Skorzewski, General der Insurgenten von Kalisch, 6 Jahre, Januar 1796" (C 19),
+and the literature names a Paweł Skórzewski as commander of the armed force
+proclaimed in the Kalisz voivodeship on 22 August 1794; the 1774 act recited in
+the 1775 boundary decree named a "Pawła Skórzewskiego" a commissioner, and
+Chodyła's footnote names Paweł Drogosław Skórzewski, *wojski* of Kalisz, in
+1779. No edition document joins the two names; f063 expressly withholds kinship
+with the Paweł Skórzewski of the 1774 act.
+
+**Documents.** `ihagrrep7cnr3067-1` (units/ihagrrep7cnr3067/corpus.txt line
+147). `app53170koningr145-1` (units/app53170koningr145/corpus.txt line 19,
+"Pawła Skórzewskiego, naznaczamy"). `app53170koningr118-006`
+(units/app53170koningr118/corpus.txt line 27, "Michaelis Drogosław Skorzewski
+Succamerariuu Posnaniensis"). literature/muszynska1947/english.md line 421
+("Paweł Skórzewski became commander of the armed force");
+literature/chodyla2015/english.md (note: "Paweł Drogosław Skórzewski, *wojski*
+of Kalisz, 15 V 1779"); docs/FINDINGS.md f063's caution.
+
+**Belongs to.** `units/ihagrrep7cnr3067/notes.md` and
+`docs/NEEDS_CONFIRMATION.md` (a question for the editor); the essays only if
+the neighbour threads are told.
+
+**Identifications.** Low–medium: the same rare name and the same Kalisz region
+across 1774, 1779, 1794 and 1797, but the 3067 list gives no arms-name, the
+1774 act gives no office, and the 1794 commander is known here only from
+Muszyńska. The caution of f063 stands.
+
+**Status.** Candidate.
+
+### From `ihagrrep7cnr1413` (I. HA GR, Rep. 7 C, Nr. 1413, the guardianship of Michalina Prusimska, 1796–1798)
+
+#### f149 — The "family division of 1784" behind the Brzyce claim is the Dąbski inheritance, between Michalina's mother and Count Caspar von Skarbek's wife (her sister)
+
+**Finding.** The 10 February 1797 report of the Toruń court says the
+"compromissarische Decret vom Jahre 1784" handed in by Count Skarbek is an
+inheritance division (Erbtheilung) between the married von Prusimska and the
+married Countess von Skarbek over the estate of their common parents, Józef
+Count Dąbski, castellan of Kowal, and Barbara née Komerowska: the mother
+received Brzezie cum Dubielewo (140,000 Polish gulden), Jaronowek (24,000) and
+165,079 in all, was to pay the Skarbeks 70,267 gulden and to receive back
+6,826; against the same estates the Mortgage Commission had registered a claim
+of 70,451 gulden 7 groschen by Caspar von Skarbek "für seine minorennen
+Kinder". This document is the whole root of the Brzyce claim that the
+1798–1802 lawsuit and the era essay call simply "her mother's property", and
+it says from a document what the edition's genealogy takes from Pachoński (the
+mother's parents).
+
+**Documents.** `ihagrrep7cnr1413-009` (units/ihagrrep7cnr1413/corpus.txt lines
+500–515: "daß das von dem Grafen von Skarbek übergebene, compromissarische
+Decret vom Jahre 1784. eine Erbtheilung enthält zwischen der verehlichten v
+Pruszinska und der verehlichten Gräfin von Skarbek über den Nachlaß ihrer
+gemeinschaftlichen Eltern, des Joseph Grafen von Dąbski Castellan von Kowal
+und seiner Ehegenoßin der Barbara gebohrnen von Komerowska"; "Brzezie cum
+Dubielewo in einem Werthe von 140000. fl. pohl und Jaronowek in dem Werthe von
+24000. fl. pohl ... ein Erbtheil von 165079. fl. pohl cum onere ... 70267.
+fl: herauszuzahlen, und dagegen von diesen wieder 6826. fl. zu erhalten");
+lines 526–532 (marriage contract Warsaw, 12 November 1783; "ein Dos von
+100000. fl. auf den Gütern des Anton von Pruszinski"); lines 561–562 ("von dem
+Caspar Grafen von Skarbek für seine minorennen Kinder - - - 70451. fl. 7 g[?]
+pohl"); lines 456–457 ("dem Caspar Grafen von Skarbek ... Oncle der
+Curandin"); lines 475–476 (Skarbek proposes "den Michael Grafen von Dombski
+auf Walliszewo"); same in site/_data/translations/ihagrrep7cnr1413-009.yml
+lines 51–56, 94. `ihagrrep7cnr1413-012` (corpus.txt lines 770–771, "auf den
+Grund des compromissorial Decrets von 1784. so fort auf Vindication der Güter
+Brzezie, Dobielewo und Jaranowen"; lines 710–713, guardian Michael v. Dąbski
+"hatte ... sich bis dahin in Dresden aufgehalten"; line 820, "f, des
+Todtenscheins der Barbara v Dąbska"). reference/genealogy.yml lines 110–115
+(mother "Marianna née Dąmbska ... daughter of Józef Wojciech Dąbski, castellan
+of Kowal, and Barbara née Komorowska", source "pachonski1982/584;
+ihagrrep7cnr1414-2"). site/eras/hohenlohe.md lines 139–142 ("Count Caspar von
+Skarbek, claimed her mother's estates for her ... the Brzyce estates, which
+she claimed as her mother's property"); units/ihagrrep7cnr1413/about.md line
+15 ("a family division of 1784 had given her mother").
+
+**Belongs to.** the `hohenlohe` era essay, its paragraph "Hohenlohe-Ingelfingen's
+title was challenged too" (site/eras/hohenlohe.md 139); person pages
+`prusimski` and `prusimska`; `reference/genealogy.yml` (add
+`ihagrrep7cnr1413-9` to the mother's note source);
+units/ihagrrep7cnr1413/about.md ("family division of 1784", now unnamed);
+optionally a `reference/connections.yml` connection `ihagrrep7cnr1413-9` ↔
+`ihagrrep7cnr3709` (the division as the ground of the Brzyce suit).
+
+**Identifications.** High on every quote, checked against the files. That the
+1784 "compromissarische Decret" is the Dąbski division and not the 1784
+condescensio of Poznań Gr.1181 (29 March 1784; the Trąbczyn succession decree
+of f072, f103) is Claude's reading of the parties and estate. That "Barbara v
+Dąbska" (012 line 820) is the maternal grandmother, Barbara née Komerowska,
+the "Mutter der theilenden Erben" by whose death Smiłowice fell vacant in 1782
+(009 lines 519–521), is Claude's identification, not a ruling; so is that Count
+Michael von Dąbski of Walliszewo, the guardian, is of the mother's Dąbski
+family (surname only; reference/people.yml `dabski-michal`, lines 2155–2161,
+gives no identity).
+
+**Status.** Candidate.
+
+#### f150 — Smiłowice was held by both Prusimski spouses under a privilege of 16 January 1783, and in October 1797 the guardianship was allowed its revenues from the mother's death, against Goldbeck's denial of February 1797
+
+**Finding.** The Toruń court reported on 10 February 1797 that the 1784 decree
+shows "beyde v Pruszinskische Eheleute" received a privilege of 16 January
+1783 over Smiłowice, vacated in 1782 by the death of the mother of the
+dividing heirs, so that the ward might have an interest there "wenigstens bis
+zum Todes-Tage ihrer Mutter"; yet Goldbeck wrote on 18 February 1797 that "auf
+Smilowice nebst Zubehör kan die Comtesse Prusinska sowenig aus diesem als aus
+irgend einem andern Fundament Anspruch machen ... da solches Königliche Güter
+sind", and on 22 February that such a claim "auch nur bis zum Todestage der
+Mutter, sich nicht recht gedenken laße". The King's order of 25 October 1797
+(recited in `ihagrrep7cnr1413-012`) then directs that the guardianship's
+claims "auf die Revenüen der Smielowicer Güter ... allerdings erst von dem
+Todes Tage der Mutter der Curandin angerechnet werden können", and asks for
+the "Diplom vom 16ten Januar 1783"; the 1803 ministers' report calls Smiłowice
+simply "his Smiłowice estates", given to Bischofswerder.
+
+**Documents.** `ihagrrep7cnr1413-009` (units/ihagrrep7cnr1413/corpus.txt lines
+516–525; translation site/_data/translations/ihagrrep7cnr1413-009.yml lines
+60–65). `ihagrrep7cnr1413-001` (corpus lines 73–76: "Die eigene Anzeige des
+Grafen Skarbeck, daß seine Frau schon gestorben sey, ist übrigens ein Grund
+mehr, welcher dem von ihm praetendirt Juri communicativo auf Smilowice
+entgegen steht"). `ihagrrep7cnr1413-008` (corpus lines 431–436). `ihagrrep7cnr1413-010`
+(corpus lines 585–590). `ihagrrep7cnr1413-012` (corpus lines 804–808).
+`ihagrrep7cnr3132-005` (translation lines 18 and 38–40: "his Smiłowice estates
+... to Lieutenant General von Bischofswerder. Besides these he held no other
+property in the country"). site/eras/insurgency.md lines 32–35.
+
+**Belongs to.** the `insurgency` era essay (its 1803 paragraph, lines 32–35)
+and/or the `hohenlohe` essay's "Who is who" for Antoni Prusimski; the person
+page `prusimski` (life line); the existing connection
+`prusimski-estates-three-donees` in reference/connections.yml (lines 570–597,
+add 1413-9, -12 and this sentence); the Smiłowice place page.
+
+**Identifications.** High on all six quotations, checked against the files.
+"Diplom vom 16ten Januar 1783" (012) and "Privilegium vom 16n Januar 1783"
+(009) are the same paper by date, estate and grantee; that the estate is one
+(royal) Smiłowice is from the names and Goldbeck's "Königliche Güter" (008).
+That the "claims ... to the revenues of the Smiłowice estates" are the ward's
+right through her mother is the order's own wording.
+
+**Status.** Candidate.
+
+#### f151 — Goldbeck's advice of 2 December 1796 to sue the mother's heirs for confiscation, and the Fiscus's 1799 application to publish the decree against "der Prusimski", shelved by Hoym
+
+**Finding.** Goldbeck wrote on 2 December 1796 that the confiscation judgment
+reached only the father's own property, and that if the King had disposed of
+the mother's estates "so würde nichts übrig bleiben, als daß Fiscus in
+Vertretung seines Donatarii die Confiscations Klage gegen die von Pruszinska
+modo deren Erben noch jetzt anstellen müßte, in so fern Erstere sich einer
+würkl. Theilnahme an den Verbrechen ihres Mannes und eines strafbaren
+Ausbleibens auf die ergangen Patente schuldig gemacht hätte". On 6 March 1799
+Triebenfeld reported that "Fiscus hatt den Minister Hoym angegangen, das
+Confiscations Decret auch gegen der Prusimski publiciren zu laßen. Der
+Minister hatt aber befohlen heimlich Acta zu reponiren, damit dem Mädchen was
+zu gewandt würde", adding that Hoym "erst hatt er doch dem König diese Güter
+als confiscirt angegeben, und für Ewr Durchlaucht in Vorschlag gebracht" —
+which Hoym's own report of 14 July 1796 does, listing Brzyce in Kuyavia among
+"the following estates confiscated from the chief insurgent Anton von
+Prusimski" (`ihagrrep7cnr3570-1`).
+
+**Documents.** `ihagrrep7cnr1413-003` (units/ihagrrep7cnr1413/corpus.txt lines
+116–138; translation site/_data/translations/ihagrrep7cnr1413-003.yml lines
+12–23). `ihagrrep7cnr1413-004` (corpus lines 160–172: the list of estates
+given away, "das Dorf Brzyce im Cujavischen, welche der Fürst von Hohenlohe
+bekommen", and lines 170–171 "Wahrscheinlich wird das Dorf Brzyce ... unter
+jenen 3. Dörfern verstanden seyn"). `oe1bu9454-102` (units/oe1bu9454/corpus.txt
+lines 8029–8046; translation site/_data/translations/oe1bu9454-102.yml lines
+55–61, 99–101; "Wrocław, the 6th of March 1799" at translation line 165).
+`ihagrrep7cnr3570-001` (translation lines 99–126: "the following estates
+confiscated from the chief insurgent Anton von Prusimski ... 3. in Kuyavia the
+village of Brzyce"). `ihagrrep7cnr3132-005` (translation lines 38–40, the 1803
+list of three estates).
+
+**Belongs to.** the `hohenlohe` era essay (after its paragraph at
+site/eras/hohenlohe.md 139–152, "In fact ... still living in 1803", or in Part
+I, "Confiscation"); a new `reference/connections.yml` connection
+`ihagrrep7cnr1413-3` ↔ `oe1bu9454-102` (with 1413-4 and 3570-1);
+units/oe1bu9454/about.md.
+
+**Identifications.** High on the quotations. That the "Confiscations Decret
+... auch gegen der Prusimski" sought in 1799 is the confiscation action against
+the mother that Goldbeck contemplated in 1796 is Claude's reading (same
+Treasury, same legal step; Triebenfeld's "auch gegen" excludes the judgment
+already given against the father). That "diese Güter" in Triebenfeld's letter
+are Brzyce is from the preceding sentences; that the report meant is Hoym's of
+14 July 1796 is Claude's identification (no other report of his to the King on
+these estates is in the edition).
+
+**Status.** Candidate.
+
+#### f152 (weaker) — The 1803 report says Prusimski "held no other property in the country" than Trąbczyn, Pawłów and Smiłowice, where the 1796 grant's list (Hoym's report) has a fourth estate, Brzyce, the estate in suit against Hohenlohe
+
+**Finding.** The ministers' report of 30 April 1803 gives Prusimski's estates
+as "his Trąbczyn estates ... to the Prince of Hohenlohe, his Pawłów estates
+... to ... Sanitz, and his Smiłowice estates to ... Bischofswerder. Besides
+these he held no other property in the country"; but the King's grant of 9
+August 1796, on Hoym's report of 14 July 1796, gave Hohenlohe, besides
+Kamionna, Kolno and the Trąbczyn villages, "in Kuyavia the village of Brzyce",
+listed among "the estates confiscated from the chief insurgent Anton von
+Prusimski" — the estate Michalina's guardians sued Hohenlohe for from March
+1798 (`ihagrrep7cnr1413-012`) and that the 1799 Triebenfeld calls the one over
+which "wir ... in Posen" had "viel Lerm".
+
+**Documents.** `ihagrrep7cnr3132-005` (translation lines 17–18, 38–40).
+`ihagrrep7cnr3570-001` (translation lines 99–126). `ihagrrep7cnr1413-004`
+(corpus lines 158–171). `ihagrrep7cnr1413-012` (corpus lines 735–744: the
+action "gegen den Fürsten von Hohenlohe Ingelfingen als Besitzer dieser
+Güter"). `oe1bu9454-102` (corpus lines 8029–8032: "Nur wegen Brzyze habe ich
+viel Lerm in Posen gehabt"). site/eras/hohenlohe.md lines 78–83, 139–142.
+
+**Belongs to.** the `hohenlohe` era essay (its account of the 1803 report, if
+quoted there) or the `insurgency` essay's 1803 paragraph (site/eras/insurgency.md
+31–36); the Brzyce place page; units/ihagrrep7cnr3132/notes.md (a note for the
+editor).
+
+**Identifications.** High on the words. Whether the 1803 phrase means that
+Brzyce was counted within "seine Trampczyner Güter" (the deed lists it as a
+separate item 3) or that the ministers omitted the estate is not said; recorded
+as an observation of a witness's list against another's.
+
+**Status.** Candidate.
+
+### From `app5371057` (APP 53/71/0/-/57, Erbet's hereditary lease of 1806 and the costs pursued at the Konin peace court, 1811)
+
+#### f153 — The 1811 bill of costs is the 1806 patrimonial court's own fee notes item for item, and the 9 Tal. 18 dgl is the sum the court ordered Erbet to pay in 1806 "binnen 8 Tagen"
+
+**Finding.** The Polish bill of costs filed with the Konin peace court in 1811
+(Likwidacya, "No 480") repeats the 1806 court's charges to the groschen: its
+item 2, "za Cop[ia]: vid[imata]: Plenepotencyi -. 8 -. 18 -. 2", is the fee
+note on the certified copy of the power of attorney p. 21 ("Taxe 8 gg / Stempel
+18 gg / Mund. 2 gg", 31 March 1806), and its items 3–6 repeat, in the same
+three columns (Taxa / Stempel / Wydatki), the four marginal fee notes of 23 May
+1806 on the court's papers Nro 1730–1733 ("Taxe 1 rt[?] 8 gg Stempel 1 — 10 gg
+Mund. — 6." / "Taxe 1 rt[?] 8 gg Stempel — 6. Mund. — 6." / "Taxe 8 gg Stempel
+6. Mund. 2. pro ins: 2." / "Taxe 8 gg Stempel 6. Mund. 2."). The total, 9 Tal.
+18 dgl., is the sum the court's covering note to Erbet (Nro 1733, 23 May 1806)
+already ordered paid — "die unstehend verzeichneten Posten mit 9 rt. 18 g.
+binnen 8 Tagen bei Vermeidung der Execution anhero einzuzahlen" — and in 1811
+Hawich asks the peace court to recover it from Erbet by execution ("aby tę od
+Krysztofa Erberta przez Exekucyą wciągnione zostały"), adding that 9 Tal. "są
+moią należytością" and 18 dgl the stamp due the public treasury; the letter is
+submitted "podług Rozkazu Przes Trybunału" (by order of the Tribunal).
+
+**Documents.** `app5371057-1`, units/app5371057/corpus.txt: p. 13 lines
+308–320 (letter of 28 March 1811, quoted); p. 14 lines 337–356 (items 2–6); p.
+21 lines 468–475 (copy certificate and fee) and 535–542 (Nro 1733, the 9 rt.
+18 g. order); p. 22 lines 520–522 and p. 23 line 546 (fee notes). English:
+site/_data/translations/app5371057-001.yml lines 254–268, 299–333, 503–509,
+607–621. office_notes.yml lines 3–15 (the notes belong to Nro 1730–1733);
+intake/changes.yml lines 16–20. Context: `oe1bu9454-212` (Swiątniki, 1 January
+1811) units/oe1bu9454/corpus.txt lines 14996–15000 ("es schweben jezt desfals
+31 Prozeße ... Hawich aus Drzewce geworfen werden"), date lines 15078–15080;
+`oe1bu9454-213` (27 January 1811) lines 15113, 15153. site/eras/hohenlohe.md
+lines 203–209 (the Erbet sentence: "Five years later Erbet still owed the
+costs"), 339–344 (thirty-one lawsuits).
+
+**Belongs to.** site/eras/hohenlohe.md lines 203–209 (name the sum and that it
+is the 1806 court's fee, ordered in 1806 and pursued "by order of the Tribunal"
+in 1811) and/or the "VI. Lawsuits" paragraph (lines 311–345);
+units/app5371057/notes.md. Not a new connection (one uid only).
+
+**Identifications.** High on each row, word for word against the 1806 note
+(8/18/2; 1.8/1.10/.6; 1.8/.6/.6; .8/.6/.4 with the "pro ins: 2" standing as
+the fourth groschen; .8/.6/.2). That the 1811 bill is thus the 1806 fees, and
+the peace-court file the execution of the 1806 order, is Claude's
+identification. No sum is computed here beyond the page's own totals.
+
+**Status.** Candidate.
+
+#### f154 — Hawich signs at the Konin peace court in March 1811, three months after Triebenfeld wrote he was to be thrown out of Drzewce; the letters show him a Duchy of Warsaw notary
+
+**Finding.** The 1811 letter is written "z Drzewiec dnia 28 Marca 1811" and
+signed "Haw[ich]" as the estate's "nayniższy Sługa", handing Erbet's file to
+the peace court on the Tribunal's order; on 1 January 1811 Triebenfeld wrote
+that "Hawich aus Drzewce geworfen werden" should be thrown out, and in his
+letter of 7 March 1809 he named the same man "Justiz Bürgermeister Hawich aus
+Zagorowo der als würklicher Herzoglich Warschauer Notarius publ. angestellt
+ist". The Hawich bio says only that Triebenfeld wrote in 1811 that he was to
+be dismissed; the 1811 letter is a dated act of his still acting for the
+estate in a Duchy of Warsaw court, and the bio does not mention his Duchy
+notarial office.
+
+**Documents.** `app5371057-1` corpus.txt lines 300–303 (No 480; "Sądu Pokoiu
+Powiatu Konińskiego z Drzewiec dnia 28 Marca 1811"), 311 ("podług Rozkazu
+Przes Trybunału"), 323–324 ("nayniższy Sługa / Haw[ich]"); translation lines
+254–268. `oe1bu9454-212` lines 14996–15000, date lines 15078–15080. `oe1bu9454-48`
+lines 3662–3663 (quoted), date lines 3722–3723 ("Kontop / den 7ten Marz 1809").
+reference/people_bios.yml lines 145–147 (`hawich`: "in 1811 wrote that he was
+to be dismissed"); site/eras/hohenlohe.md lines 284–287, 485–487.
+
+**Belongs to.** reference/people_bios.yml `hawich` (/people/hawich/) and the
+era essay's "People" paragraph; optionally section V (lines 305–308), beside
+the estate court's acts after the 1807 handover.
+
+**Identifications.** High on each quotation. That the "Haw[ich]" of the 1811
+letter is the letters' Hawich is Claude's identification (surname, Drzewce —
+where Triebenfeld's January 1811 letter puts him — and the estate's business).
+
+**Status.** Candidate.
+
+#### f155 — The different certification dates of the two copies of the power of attorney (31 March 1806; 21 March 1806) are separate certifications, one per lease file, and a third copy is dated 27 October 1806
+
+**Finding.** The copy of the Prince's general power of attorney filed with
+Erbet's contract is certified "Marianton d 31t Maerz 1806" — the day of the
+contract, "Actum Marianton den Ein und dreystigsten Maerz" — while Breyer's
+copy of the same power (`app539680801-1`) is certified "Marianten den 21.
+Maerz 1806", the day the same court made out the Drzewce lease
+(`app539680801-3`, "Mariantów d. 21 Mäerz 1806"); a third file, Christian
+Friedenberger's (`oe1bu14526-8`, lease of 25 March 1806), has its copies of
+the power and the consent certified "Marianton den 27. Octbr. 1806" by Hawich,
+and its lease made out "Peysern den 13. August 1807", also by Hawich. The
+ten-day difference between the two copies (left "as the page has it" in the
+scan check) is therefore no contradiction: the court certified a fresh copy for
+a lease file when it was wanted.
+
+**Documents.** `app5371057-1` corpus.txt lines 468–472 (certificate), 12–14
+(contract's date). `app539680801-1`: units/app539680801/corpus.txt lines 26–29
+("Marianten den 21. Maerz 1806"); `app539680801-3` lines 159–162 ("Mariantów
+d. 21 Mäerz 1806"); units/app539680801/rulings.yml line 47 (the project's note:
+certified "on 21 March 1806, the day it engrossed the contract").
+`oe1bu14526-8`: units/oe1bu14526/corpus.txt line 1793 ("Actum Trąbczyn den
+25ten Martz 1806"), lines 2493–2506 ("Marianton den 27. Octbr. 1806", Hawich),
+2507–2512 ("Peysern den 13. August 1807", Hawich). units/app5371057/notes.md
+lines 141–144 (the difference, kept as the page has it).
+
+**Belongs to.** units/app5371057/notes.md (the scan-check note) and
+units/app539680801/notes.md; optionally reference/discrepancies.yml if the
+editor wants the copy difference listed (none is today). Not a connection.
+
+**Identifications.** High on the dates as transcribed. That the difference is
+explained by per-file certification is Claude's inference: the tie of the 21
+March date to the Drzewce engrossment is already the project's note (801
+rulings line 47); the tie of the 31 March date to the Erbet contract, and the
+Friedenberger certificates, are new here.
+
+**Status.** Candidate.
+
+#### f156 (weaker) — The 23 May 1806 confirmation was required "nach einem ergangenen Generaln Rescript", and no confirmation of any spring-1806 forest lease is in the edition
+
+**Finding.** The court's order on p. 12 (23 May 1806) directs the contract to
+be made out "in duplo" and communicated to both parties "daß die Confirmation
+deßelben bey E. Hochlöbl. Reg. in Kalische nachgesucht werden müße", and the
+covering note to Triebenfeld (Nro 1732) says that "nach einem ergangenen
+Generaln Rescript die Confirmation dieses Contracts bei Einer König. Hochlöbl.
+Regierung zu Kalisch nachgesucht werden muß". A grep of the corpus texts
+finds that general rescript named nowhere else, and the edition holds no
+confirmation of Erbet's lease (nor of the other spring-1806 Trąbczyn forest
+leases); the dated 1806 consent the edition has is the Chamber's of 28 January
+1806 to the parcelling.
+
+**Documents.** `app5371057-1` corpus.txt lines 290–296 (order), 498–503 and
+510–527 (Nro 1732, the general rescript); translation lines 216–236, 567–577.
+`app539680801-2` corpus.txt lines 32–44 (consent of 28 January 1806).
+site/eras/hohenlohe.md lines 186–190 (the consent paragraph).
+
+**Belongs to.** site/eras/hohenlohe.md lines 192–209 (a sentence on the
+confirmation required) if the editor wants it; docs/NEEDS_CONFIRMATION.md
+(under hohenlohe: was the contract ever confirmed?);
+units/app5371057/notes.md.
+
+**Identifications.** High on the words. Weak because it is a negative: the
+absence is from a grep of transmitted texts, not a statement that no
+confirmation ever issued.
+
+**Status.** Candidate.
+
+### From `agad1169011745` (AGAD 1/169/0/1/1745, the Prussian table of the villages around Konin, c.1797)
+
+#### f160 — The 1791 visitation counts more people than the c.1797 table at nine of the eleven villages that can be matched
+
+**Finding.** Set beside the 1791 soul lists of the two visitations, the table's
+Christian counts are lower in almost every place that can be matched: Trąbczyn
+222 against 165, Mariantów 40 against 9, Łukom 201 against 149, Łomów 150
+against 105, Skokum 182 against 163, Osiny 71 against 55, Nowa Wieś 65 against
+49, Łazy 48 against 42, the Trąbczyn Olędry 275 against 271; only Oleśnica
+(201 against 202) and Myszaków (82 against 82) agree. Both count persons by sex
+(the visitation adds boys and girls; the table only "männlichen Geschlechts,
+weiblichen Geschlechts", e.g. 51 men and 114 women at Trąpczyn), and no
+document explains the fall; the visitation itself says its figures are those
+of "the listing of the parishioners" at the Easter confession.
+
+**Documents.** `adwl85-001` (site/_data/translations/adwl85-001.yml line 55
+"Trąbczyn | 83 | 106 | 18 | 10 | 2 | 1 | 2 | —"; line 58 "Mariantów | 9 | 8 |
+9 | 3 | 5 | 2 | 4 | —"; line 67 "Olendry | 24 | 20 | 18 | 24 | 56 | 57 | 34 |
+42"; line 70 "Łazy | 13 | 11 | 12 | 12"; line 73 "Osiny | 17 | 20 | 18 | 16";
+line 76 "Nowawies | 12 | 15 | 14 | 24"; line 79 "Grand total: 760").
+`adwl85-002` (site/_data/translations/adwl85-002.yml line 82 "Oleśnica | 86 |
+83 | 16 | 16"; line 85 "Skokum | 77 | 73 | 16 | 16"; line 97 "Łukom | 79 | 76
+| 22 | 24"; line 100 "Łomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2"; line 103
+"Myszakow | 39 | 31 | 6 | 6"; lines 61–62 "at the time of the Easter confession
+and the listing of the parishioners, 2,734 souls in all were counted this
+year"). `agad1169011745-1` (units/agad1169011745/intake/table.csv line 158
+"406,291,,Trąpczyn.,32,1,51,114,165"; line 159 "406,292,Haul.,dito.,34,-,137,
+134,271" — the Olędry row; line 57 "402,194,,dito Trąmpczyn.,5,-,21,28,49";
+line 75 "403,211,Dorf,Osiny.,6,-,29,26,55"; line 12 "401,150,Haul.,Lazy.,5,-,
+22,20,42"; line 38 "402,175,,Maryantow.,4,-,5,4,9"; line 34 "402,171,Dorf,
+Łukom.,28,-,83,66,149"; line 28 "401,166,,Łomow.,23,-,53,52,105"; line 67
+"403,203,,Oleśnica.,18,-,101,101,202"; line 124 "405,258,,Skokum.,21,-,88,75,
+163"; line 51 "402,188,Dorf,Myżakow.,13,-,45,37,82").
+
+**Belongs to.** a new `reference/connections.yml` entry `adwl85-1` / `adwl85-2`
+↔ `agad1169011745-1` (or a note on `two-counts-trabczyn`); the `hohenlohe` era
+essay (whose survey paragraph has no figures); units/adwl85/about.md line 35
+(which names the 1797 table without figures); notes on the Trąbczyn, Łukom and
+Osiny place pages.
+
+**Identifications.** High on the readings and the sums (the table's own
+arithmetic holds, notes.md lines 137–143). The matching of each 1797 row to the
+visitation row is by name only. That the two counts are of one kind (persons)
+is Claude's observation; that the visitation counts parishioners (by its own
+words) while the table counts inhabitants is also Claude's reading, not a
+ruling.
+
+**Status.** Candidate.
+
+#### f161 — "Haul. Laski stare y nowe" (entry 157, 34 houses, 142 people) is the "Alt und Neu Laske" of the 9 August 1796 deed
+
+**Finding.** The King's deed of gift of 9 August 1796 lists among the Trąbczyn
+estate villages granted to Hohenlohe-Ingelfingen "Lazy, Alt und Neu Laske,
+Osiny ... Hauland Trabczynski"; the table of about 1797 has beside "Haul.
+Lazy." (5 houses, 42 people) the entry "Haul. Laski stare y nowe", 34 houses
+and 142 people: the estate's "Old and New Laski" as a Hollander settlement, and
+the only figures the edition holds for it. No place entry of the edition
+carries it, and the `hohenlohe` essay names "Old and New Laski" with no
+figure.
+
+**Documents.** `agad1169011745-1` (units/agad1169011745/intake/table.csv line
+19 "401,157,Haul.,Laski stare y nowe,34,-,73,69,142,-,-,-,142,"); notes.md
+lines 167–171. `oe1bu14525-001` (units/oe1bu14525/corpus.txt lines 62–65:
+"die Dörfer Trąbczyn, Szetlewek, Nowa wies, Łazy Alt. und Neu-Laske, Osiny,
+Hauland Trąbczyński Koninschen Kreises, und das dorff Brzyce");
+`ihagrrep7cnr3570-001` (units/ihagrrep7cnr3570/corpus.txt line 37: "Lazy, Alt
+und Neu Laske, Oszny, Haüland Trąbczynski und Brzyce etc[?]"); site/eras/hohenlohe.md
+line 80 ("Lazy, Old and New Laski and Osiny with the Trąbczyn Hauland near
+Konin"); reference/gazetteer/laski.yml (the edition's only Laski: a folwark
+west of Trąbczyn, "Only one map noted this feature (Kozlowski 1861)").
+
+**Belongs to.** `reference/connections.yml` (`oe1bu14525-001` /
+`ihagrrep7cnr3570-001` ↔ `agad1169011745-1`, or an addition to
+`two-counts-trabczyn`); the `hohenlohe` era essay's sentence on the deed;
+reference/gazetteer/laski.yml and its place page (a note), possibly a place
+entry of its own.
+
+**Identifications.** High on the words of both sides. That the deed's German
+"Laske" is the Polish clerk's "Laski" and the same place (same estate list,
+adjacent to Lazy in both, and the only such name in the table) is Claude's
+identification. The deed lists it among "villages", the table as "Haul." (a
+Hollander settlement): recorded, not resolved.
+
+**Status.** Candidate.
+
+#### f162 — "Stara Huta Groi." (entry 282, 5 houses, 31 people) is the Stara Huta of Grodziec; the table has three Stara Hutas
+
+**Finding.** The editor's reading of entry 282, "d° d° Groi." (first reading
+"Grod."), is the same entry Chodyła reads "Stara Huta Grojec - 5 houses (p.
+406)" and takes to be "Stara Huta-Grójeckie Olędry (today Stara Huta) ... in
+the parish and on the noble estate of Grodziec ('Grojec')". Beside it the table
+gives "Stara Huta Lukom." (9 houses, 45) and "Stara Huta Trąpcz." (2 houses,
+9), while the 1791 visitation of Zagórów has only "Huta Nowa" (16, 18, 6, 4)
+and "Huta stara" (21, 15, -, 1), which the gazetteer attaches to Huta Łukomska.
+So the table is the witness that a third Stara Huta, of Grodziec, stood in the
+district, and the `grodziec` place entry's pattern does not match "Groi.".
+
+**Documents.** `agad1169011745-1` (units/agad1169011745/intake/table.csv line
+148 "406,281,,Stara Huta Lukom.,9,-,25,20,45"; line 149 "406,282,,d° d° Groi.,
+5,-,17,14,31"; line 150 "406,283,,d° d° Trąpcz.,2,-,5,4,9"); notes.md line 119
+("| 282 | d° d° Grod. | d° d° Groi. |") and line 166 ("'Stara Huta' has three
+(281 to 283): 'Lukom.', 'Groi.', 'Trąpcz.'"). `adwl85-002`
+(site/_data/translations/adwl85-002.yml line 119 "Huta Nowa | 16 | 18 | 6 | 4";
+line 122 "Huta stara | 21 | 15 | — | 1"); reference/gazetteer/huta-lukomska.yml
+lines 15–16; huta-trabczynska.yml line 17. Literature:
+literature/chodyla2015/english.md line 639 ("Stara Huta-Grójeckie Olędry (today
+Stara Huta) ... in the parish and on the noble estate of Grodziec ('Grojec')"),
+line 645 ("'Stara Huta Grojec' – 5 houses (p. 406)"). Places:
+reference/places.yml lines 167–171 (the `grodziec` entry);
+docs/NEEDS_CONFIRMATION.md lines 1169–1179.
+
+**Belongs to.** docs/NEEDS_CONFIRMATION.md ("The places Grodziec and Rzgów"): a
+document that names Grodziec's settlement; reference/places.yml (a `match_in`
+for "Groi." on this document, if the editor rules it);
+literature/chodyla2015/notes.md; a note on the Huta Lukomska place page (three
+Hutas in 1797).
+
+**Identifications.** High on Chodyła's reading of the same page (he cites p. 406
+and 5 houses) and on the editor's own correction "Grod." → "Groi."; that
+"Groi." is short for "Grojec" rests on the clerk's tailed stroke and Chodyła's
+reading (Claude's join). That the 1797 "Stara Huta Lukom." is the visitation's
+"Huta stara" (37) is the gazetteer's existing pairing, not new here.
+
+**Status.** Candidate.
+
+#### f163 (weaker) — Jews in eight villages around Konin c.1797, the earliest such witness in the edition
+
+**Finding.** The table is the only document of the edition that records Jewish
+inhabitants in the villages around Konin: eight places, never more than four in
+one — Szetlewek 2 men, 2 women (4), Rzgów 1 and 2 (3), Toporów 1 and 3 (4),
+Ruda Wiecz 3 and 1 (4), Leysce 2 and 2 (4), Prusinowa 2 and 2 (4), Robaków 2
+and 2 (4), Siąszyce 1 and 1 (2). Pinkas Hakehillot says only of Zagórów that
+"Jews began to settle there towards the end of the 18th or the beginning of
+the 19th century"; the visitation's soul lists of 1791 give Dissidents at
+several villages and no Jews at all.
+
+**Documents.** `agad1169011745-1` (units/agad1169011745/intake/table.csv line
+146 "406,279,,Szetlewek.,20,-,70,66,136,2,2,4,140"; line 116 "404,251,Dorf,Rzgow.,
+25,1,121,105,226,1,2,3,229"); units/agad1169011745/about.md line 11 ("Jews lived
+in eight of the places, never more than four in one");
+literature/dabrowska1976/original.md line 21 ("Jews began to settle there
+towards the end of the 18th or the beginning of the 19th century"); adwl85-001
+lines 55–76 and adwl85-002 lines 79–149 (columns "Catholics | Dissidents", no
+Jews).
+
+**Belongs to.** the `prusimski-boundary` or `hohenlohe` era essay (not the town
+of Zagórów, which is not on these six pages); the gazetteer entries of
+Szetlewek, Rzgów, Toporów, Ruda, Leysce, Prusinowa, Robaków, Siąszyce (none
+mentions the table); a line in literature/dabrowska1976/notes.md.
+
+**Identifications.** High on the figures. The comparison with Pinkas is about
+the town and the villages beside it; no identification is claimed. Lower
+priority.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -4374,3 +7147,284 @@ recovery and related items; the date arithmetic; the "Trąbczyn Minus" name.
 Not read: scans; German about pages/era essay beyond greps; other holdings
 beyond cited parts and greps; reference files by grep; literature beyond term
 greps; newspapers, maps, photographs.
+
+### prusimski-boundary — the holdings swept in the batch of 2027-01-01
+
+#### `app5320pozgr1181` (swept 2027-01-01)
+
+Poznań Gr.1181: one document (the condescensio of 29 March 1784, 14 pages).
+Read notes, unit.yml, rulings.yml, about.md, corpus and translation whole;
+cross-read Teki Dworzaczka, Minakowska, genealogy, estate tree, Gr.145, Gr.153
+and the era essay. Findings f114–f117. Checked without a finding: the
+Poznań/Gniezno 1740–1784 succession recitals against Gr.118/153 (already
+f054/f072), the burial and church entries, the five sisters' heirs, the
+Tworowicz and Prusimski name forms, the 7-vs-8 October 1782 slip (already the
+holding's note), the sale to the heirs of Prusinowo and Wierzbno. Not read:
+scans; German era essay/about pages; other holdings beyond cited passages and
+greps; reference files beyond greps; maps, photographs, newspapers.
+
+#### `app5321pyzdrygr115` (swept 2027-01-01)
+
+Pyzdry Gr.115: one page (543) of the 1791–1792 Relationes, the parish table of
+Trąbczyn. Read notes, unit.yml, rulings.yml, about.md, corpus and translation;
+cross-read adwl85, the 1789 register (app53640kalisztab21), the c.1797 Prussian
+table (agad1169011745), Chodyła 2015, `two-counts-trabczyn` and the gazetteer.
+Findings f132–f135. Checked without a finding: the 21/22/84 row (22 as written,
+ruled), the 760 souls total, the 1797 house counts, the Łazy row. Not read:
+scans; German pages; other holdings beyond cited passages and greps; reference
+files beyond greps; maps, photographs, newspapers; literature beyond cited
+lines.
+
+#### `app5321pyzdrygr75` (swept 2027-01-01)
+
+Pyzdry Gr.75: one document (Tracholz's transfer, 7 September 1768, leaf 19).
+Read notes, unit.yml, rulings.yml, about.md, corpus, translation, summary,
+intake/holding.py; cross-read the era essay, timeline, Pyzdry page/gazetteer,
+connections, people, NEEDS_CONFIRMATION. Findings f110–f113; f039 not
+repeated. Checked without a finding: the sums and the "6 pfennigs" reading
+(editor's ruling), the process clause (D5/D6 reading), "olim" on the elder
+Antoni, the Konin 1766 decree. Not read: scans; German pages; other holdings
+beyond cited passages and greps; reference files beyond greps.
+
+#### `app534062` (swept 2027-01-01)
+
+Kalisz Gr.62: one document (the 1727 relation of Sebastian Szetlewicz, p. 222).
+Read notes, unit.yml, rulings.yml, about.md, about_de.md, corpus, translation,
+claim check; cross-read app536017, app536040, app5320pozgr1181, Gr.145, the
+Szetlew/Szetlewek gazetteer and place pages. Findings f102–f105. Checked
+without a finding: the 1729/1728 litigation (shared year only), the 1789
+hearth-tax row (already notes), the Kodeks place matching (f013), the messenger
+Matuszkiewicz thread (f088), the Szetlewek descent contracts, formula parallels,
+no other Szetlewicz in the edition. Not read: the scan; German era essay and
+German Szetlew page; other holdings beyond greps; genealogy; maps,
+photographs, newspapers; literature beyond grep hits.
+
+#### `app536017` (swept 2027-01-01)
+
+Konin Gr.17: four documents (the 1589 suits). Read notes, unit.yml,
+rulings.yml, about.md, corpus, translations, summaries; cross-read Gr.145,
+eras, timeline, connections, genealogy, people, gazetteer Drzezgi/Szetlew.
+Findings f098–f101. Checked without a finding: Lake Garmyn = Garmin (settled),
+"minus/maius Sethliewo" (s6_05), the 1589 Szetlew gazetteer error (s6_09), the
+1522 division (ruled a possibility only), `lukomski` only_in (observation),
+notes.md "earliest document" slip. Not read: scans; other holdings beyond greps
+and FINDINGS; the 1775 Polish corpus beyond quoted lines.
+
+#### `app536036` (swept 2027-01-01)
+
+Konin Gr.36: two documents (the default judgments of 1644). Read notes,
+unit.yml, rulings.yml, about.md, corpus, translations and summaries; cross-read
+Gr.145, genealogy, gazetteer, connections. Findings f126–f128; f062 not
+repeated. Checked without a finding: the 1644 sitting heading corroborated by
+the 1775 recital (f127), the wood "Ostrowce" (f128), the four brothers' names,
+the Dybrzyński/Debrzyński identification. Not read: scans; German pages; Gr.145
+beyond cited lines; reference files beyond greps.
+
+#### `app536040` (swept 2027-01-01)
+
+Konin Gr.40: one document (the 1728 decree on the stawisko/Trąbczyn). Read
+notes, unit.yml, rulings.yml, about.md, corpus, translation, summaries;
+cross-read Gr.145, Gr.114, Gr.118, Gr.136, Gr.153, app5314550221, the Huta
+gazetteer, the era essay, timeline, connections, people, genealogy, literature.
+Findings f129–f131; f033–f035, f056, f089 not repeated. Checked without a
+finding: the 1713/1720/1724–25 entries, the 1727 Teki Dworzaczka regest, the
+Boniecki/Żychliński links, the six retainers, Biskupski/Marszyński, the
+fourteen-mark formula, "ab antiquo", the Piotrków mention. Not read: scans;
+German pages; other holdings beyond cited passages; reference files beyond
+greps; literature beyond cited lines.
+
+#### `app536045` (swept 2027-01-01)
+
+Konin Gr.45: one document (the potash decree of 1763). Read notes, unit.yml,
+rulings.yml, about.md, about_de.md, corpus, translation, summaries, sitting
+headings, claim check, changes; cross-read Gr.145, Gr.414, Gr.153, era essay,
+timeline, connections, people, genealogy, gazetteer, literature. Findings
+f122–f125; f054 and f001–f091 not repeated; f075 used only for the death bound.
+Checked without a finding: the 1763 date formula, Puchalski (f054), the
+"potash" absence in later documents (f123), the customs/house and Gdańsk
+witness (f125). Not read: scans; German pages; other holdings beyond cited
+passages and greps; reference files beyond greps.
+
+#### `app536046` (swept 2027-01-01)
+
+Konin Gr.46: two documents of October 1777. Read whole; the holding already
+covered by f023–f029, f049, f058–f059, f075, f078, f091, none repeated.
+Findings f147–f148. Checked without a finding: Krzyżanowski (single mention),
+Ludwik [T?]ański, the unseen Brześć search of 10 October 1777, the fourteen-mark
+penalty formula, the bench (f029), the Kościan search, the transposed summaries
+in `reference/sources/poznan_chronological_document_register.md`, the stale
+"appeared in person" in the doc-2 summaries (observation for the editor). Not
+read: scans; German era essay; other holdings beyond cited passages and greps;
+literature beyond greps; maps.
+
+#### `app536047` (swept 2027-01-01)
+
+Kalisz land court at Konin, October 1783 (53/6/0/-/47): one entry (no. 26).
+Read notes, unit.yml, rulings.yml, about.md, corpus, sitting headings,
+intake/entry_43.md, translation; cross-read Gr.119, Gr.118-26, Gr.120/121
+summaries, adwl85-002, app5320pozgr1181-1, the era essay, the Smoleniec
+gazetteer and place page, Pachoński, Chodyła, Muszyńska. Findings f136–f139;
+f079, f084, f090, f091 not repeated. Checked without a finding: the 1780 Grab
+condemnation, entry no. 43, "ad bona principaliora Łukom" (extends f069),
+"arestum non praevenit", the six-week oath at the Konin municipal records (an
+open pointer), the Tavern of Tomice, Stablewski and Kłonica (single mentions),
+procedure and formulae. Not read: scans; German pages; other holdings beyond
+cited passages and greps; reference files beyond greps; the seven untranscribed
+Gr.119 scans; literature beyond cited lines.
+
+#### `app53640kalisztab21` (swept 2027-01-01)
+
+APP 53/64/0/-/Kalisz Tab.21: the hearth-tax register of 1789 (387 entries on
+13 leaves with a cover). Read notes, unit.yml, rulings.yml, about.md, table.csv
+whole, corpus whole; cross-read adwl85 1 and 2, app5321pyzdrygr115,
+agad1169011745, Gr.145 cited passages, the gazetteer entries. Findings
+f157–f159; the three-count comparison is f132–f135 and not repeated. Checked
+without a finding: "Olędry Lusnie" (f133 checked list), register vs the 1791
+visitation and 1789/1797 against 1754 (earlier sweeps), Chodyła's 1789 hearths
+(links.yml), the Trąbczyn parsonage (no base for the 50 złoty reconcilable),
+Kurówek's parts, Przespolewski (name only), index matching (data note), other
+part-owners (single mentions). Not read: no scan or page image opened; German
+pages; other holdings beyond cited passages, summaries and greps; reference
+files by grep; Chodyła beyond cited lines; newspapers, maps, photographs.
+
+### insurgency — the two holdings swept in the batch of 2027-01-01
+
+#### `agad13870t06p09` (swept 2027-01-01)
+
+AGAD 1/387/0/6/9: one document (Nowakowski's letter from Dresden, 8 June 1800).
+Read whole: notes, unit.yml, rulings.yml, about.md, corpus, translation,
+summary, claim check. Findings f096–f097; no entry of f001–f091 quoted it.
+Checked without a finding: Pachoński's paragraph (already the literature link),
+the June 1800 daughter's suit and Hohenlohe defence (already people bio), the
+archive card/fond discrepancies (on record), names of Poles passing through
+Dresden/Leipzig (single mentions), "on the charity of his brother" (not
+Prusimski), Kniaziewicz's covering letter (not a document), the "Prair: 8."
+dateline (a month). Not read: scans; Kniaziewicz's letter; German era essay and
+about pages; other holdings beyond summaries and greps; literature beyond
+named hits; `reference/discrepancies.yml`; gazetteer, timeline, connections by
+grep.
+
+#### `ossol2289` (swept 2027-01-01)
+
+B. Ossol. rkp. 2289 II: one document (Kościuszko's letter of 3 September 1798,
+codex p. 145). Read notes, unit.yml, rulings.yml, about.md, corpus, translation
+(lines 1–40), summary, era essay, eras, timeline, people, genealogy,
+connections, NEEDS_CONFIRMATION; literature by grep and named passages.
+Findings f143–f146; f096–f097 not repeated; the 1798 addressee ruling not
+reopened. Checked without a finding: the ruled-out Prusimski attribution (on
+record), "w Ameryce"/"z Drezna" readings (on record), the codex's other leaves
+(on record), Pachoński's source list (on record), the genealogy bio's duplicated
+phrase (an editorial slip), the timeline entry and era essay agreeing with the
+dateline, Muszyńska's other hits and Pachoński 1973. Not read: the scan/page;
+German pages; claim check and correspondents.json; scratch sweep log; other
+29 scans; other holdings beyond summaries and greps; reference files beyond
+cited entries; maps.
+
+### hohenlohe — the holdings swept in the batch of 2027-01-01
+
+#### `agad1169011745` (swept 2027-01-01)
+
+AGAD 1/169/0/1/1745: the Prussian table of the villages around Konin, entries
+140–303, 164 places, archive date 1797. Read notes, unit.yml, about.md,
+intake/table.csv; cross-read the 1791 visitation tables (adwl85-1, -2), the
+1791–92 grain table (app5321pyzdrygr115), the 1789 register
+(app53640kalisztab21), `two-counts-trabczyn`, the grant's footprints
+(oe1bu14525, ihagrrep7cnr3570), the era essay, gazetteer entries and Chodyła.
+Findings f160–f163. Checked without a finding: the 1789 register and the
+1791–92 grain table against the table (already noted or connection), "Haul.
+Lazy." (editor's ruling), "Szyman." = Szymanowice, Kurow Koninsk./Ostrow shut
+out, Sławsk/Oleśnica/Świątniki/Święcia (gazetteer), Chodyła's "34 or 36
+hearths", the table's own oddities. Not read: scans; German about page and
+German era essays; the 1789 register's own notes beyond cited lines; the 1791
+visitation corpus (Polish) beyond the English and searches; other holdings
+beyond summaries and greps; reference files by grep; maps, photographs,
+newspapers; literature beyond Chodyła's cited passages and greps.
+
+#### `app5371057` (swept 2027-01-01)
+
+APP 53/71/0/-/57: one document on 23 pages (Erbet's hereditary lease of 1806
+with the court's fee notes; the 1811 bill of costs at the Konin peace court).
+Read notes, unit.yml, rulings.yml, about.md, corpus, translation, summaries,
+office notes, changes; cross-read the era essay, timeline, connections,
+NEEDS_CONFIRMATION, discrepancies, people, people bios, app539680801,
+oe1bu14526 (8, 13, 15), oe1bu9454 (48, 68, 212, 213, 217), app539680783,
+links, gazetteer. Findings f153–f156. Checked without a finding: "One Hufe or
+nine" (editor's ruling), "Trąbczyner hauland" (unit note), Erbet/Erbert, the
+lease terms against 14526-8, -13, -15, the 1805/1806 estate list ("Witów"), the
+Konin peace-court bench of 1810, and 801's candidates 1 and 3 (not repeated).
+Not
+read: scans; German era essay and about_de; the rest of the intake beyond
+changes and office notes; other holdings beyond quoted passages; people,
+genealogy, gazetteer, literature and links beyond term searches; maps,
+photographs, newspapers.
+
+#### `app539680801` (swept 2027-01-01)
+
+APP 53/968/0/-/801: three documents on 16 pages (power of attorney 1805, consent
+1806, Drzewce lease 1806). Read notes, unit.yml, rulings.yml, about.md, corpus,
+claim check, summaries; translations by grep; cross-read oe1bu14526 docs 8, 15,
+16, oe1bu9454 letters 32, 136, 151, 177, app539680783, app5371057,
+ihagrrep7cnr3705, Breyer 1938, Seidel 2018, links, connections, timeline, essay,
+NEEDS_CONFIRMATION, discrepancies. Findings f118–f121; none of f092–f095 names
+this holding. Checked without a finding: the Silesian edict date variant, the
+timeline gap, the consent's B clause (already 3705), Breyer against the lease
+(links.yml), letter 177's colonies on Drzewce (observation), Heinrichs/Honrichs
+and the fee note. Not read: scans; German pages; other holdings beyond cited
+passages; people/genealogy/gazetteer beyond quoted entries; maps,
+photographs, newspapers.
+
+#### `ihagrrep7cnr1413` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 1413: the guardianship file (15 documents, 1796–1798).
+Read the whole corpus, all 15 translations and summaries, notes, unit.yml,
+rulings.yml, about.md; cross-read 3570, 3132, 1414, 3709, 4680, 12765, 9454,
+connections, discrepancies, era essays, genealogy and people. Findings
+f149–f152. Checked without a finding: the "Haupttriebfeder" and "probably"
+Brzyce (discrepancies.yml), age/first marriage, Dresden residence (f096),
+wife's death and certificates (f095, `prusimski-wife-italy`), guardian and suit,
+three donees, Künzel name recurrence (observation), the 1775/1784 decree slip, the
+"minor daughters" translation point, Engeström/Brinckman/Swedish enquiry. Not
+read: scans; German pages; other holdings beyond quoted passages and greps;
+literature by grep; newspapers, maps, photographs.
+
+#### `ihagrrep7cnr1414` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 1414: three documents on four pages (Dec 1796–Jan
+1797). Read notes, unit.yml, rulings.yml, about.md, corpus, translations;
+cross-read iharep74nr4680, ihagrrep7cnr1413, iiihamdaiiinr12366,
+ihagrrep7cnr3132, connections, era essay, genealogy. Findings f106–f109.
+Checked without a finding: Haugwitz's signing (already bio), Goldbeck as
+addressee and "Prudzinski" (already connection), Alvensleben's initial (only
+witness), "Meuser[?]"/"Raumer" signature doubts, "Ad acta 16 Mart 97" beside
+Pachoński's expulsion (coincidence), the confiscation judgment date 24 vs 31
+March 1796 (belongs to 4680). Not read: scans; German pages; 1413 and 4680 in
+full beyond cited ranges; `reference/discrepancies.yml` beyond lines 1–120 and
+greps; gazetteer; maps, photographs, newspapers; literature beyond cited lines.
+
+#### `ihagrrep7cnr3067` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 3067: one document (Goldbeck's promemoria of 16
+February 1797, with the list of 31 condemned). Read notes, unit.yml, rulings,
+about.md, corpus, translation; cross-read 1413, 3132, connections, era essays,
+people, literature (Muszyńska, Chodyła), FINDINGS f063. Findings f140–f142.
+Checked without a finding: the internal cross-references and counts, the 1817
+report's dates (f094), "Prudzinski"/"Jetzierski" rulings, the existing
+connections, Sobolewski/Mielewski/Magnuski/Dombrowski and other names, the
+Włocławek offenders, the 31 names elsewhere (none). Not read: scans; German
+pages; FINDINGS middle lines by grep only; gazetteer, places, genealogy beyond
+cited lines; links.yml by grep; literature beyond cited lines; 4680 lines 1–138,
+319–354, 460–end and 1413 outside cited ranges.
+
+#### `ihagrrep7cnr3132` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 3132: nine documents (the 1803 report on the petition
+from Dresden). Read notes, unit.yml, rulings, about.md, corpus, translations;
+cross-read 4680, 3709, 1413, 1414, oe1bu9454/14525, connections, discrepancies,
+era essays, genealogy. Findings f092–f095; none of f001–f091 quoted it.
+Checked without a finding: Prusimski's death at Dresden (discrepancies.yml),
+Bischofswerder dead (NEEDS_CONFIRMATION), three estates/three donees
+(connection), "Dresden in the winter 1793/94" and the 1800 letter,
+"Neustadt", Jezierski's offices and oath. Not read: scans 0003, 0017, 0018;
+the French original of the petition; Pachoński beyond grep excerpts;
+gazetteer, places, timeline beyond cited ranges; sibling holdings beyond
+summaries, connections and notes.

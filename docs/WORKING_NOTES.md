@@ -8032,3 +8032,21 @@ zagorow.pl English is a source translation shown beside its original.
   findings f001-f091. Cross-holding duplicates were merged (the four Nowa Wieś labourers, Livoy/Siwy,
   entered once as f071; the Kinos thread as f052; Woronowski as f061 and f080). Next:
   `app5320pozgr1181`.
+- The editor asked for the next twenty items as one batch (2027-01-01): twenty sub-agents ran in
+  parallel, one per holding, Claude verified each against the files before entering and checked each
+  candidate against the existing ledger so that nothing already recorded was repeated (the Dresden
+  thread of f096 beside `ossol2289`'s f143; the Agliotti attestation of f095 beside f106;
+  `app5321pyzdrygr115`'s count beside `two-counts-trabczyn` in f133): prusimski-boundary
+  `app5320pozgr1181` f114-f117, `app5321pyzdrygr115`
+  f132-f135, `app5321pyzdrygr75` f110-f113, `app534062` f102-f105, `app536017` f098-f101,
+  `app536036` f126-f128, `app536040` f129-f131, `app536045` f122-f125, `app536046` f147-f148,
+  `app536047` f136-f139, `app53640kalisztab21` f157-f159; insurgency `agad13870t06p09` f096-f097,
+  `ossol2289` f143-f146; hohenlohe `agad1169011745` f160-f163, `app5371057` f153-f156,
+  `app539680801` f118-f121, `ihagrrep7cnr1413` f149-f152, `ihagrrep7cnr1414` f106-f109,
+  `ihagrrep7cnr3067` f140-f142, `ihagrrep7cnr3132` f092-f095. 39 of 64 holdings swept, 163
+  findings f001-f163; the prusimski-boundary and insurgency holdings are complete. Next:
+  `ihagrrep7cnr3570`.
+- A quote in a corpus text wraps at the printed line ends (with ¬ at the break): a one-line
+  substring test misses it and the passage must be read across the lines before it is entered
+  (seen 2027-01-01 verifying the twenty-holding batch; several quotes passed only on the joined
+  text).
