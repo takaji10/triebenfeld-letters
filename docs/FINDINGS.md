@@ -64,7 +64,8 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | hohenlohe | `ihagrrep7cnr1414` | 2027-01-01 | f106–f109 |
 | hohenlohe | `ihagrrep7cnr3067` | 2027-01-01 | f140–f142 |
 | hohenlohe | `ihagrrep7cnr3132` | 2027-01-01 | f092–f095 |
-| hohenlohe | 10 more holdings | — | next |
+| hohenlohe | `ihagrrep7cnr3570` | 2027-01-01 | f164–f168 |
+| hohenlohe | 9 more holdings | — | next |
 | restitution | 8 holdings | — | |
 | wlodzimierz | 4 holdings | — | |
 | twentieth-century | 3 holdings | — | |
@@ -6760,6 +6761,335 @@ priority.
 
 **Status.** Candidate.
 
+### From `ihagrrep7cnr3570` (I. HA GR, Rep. 7 C, Nr. 3570, the donation charters of August 1796)
+
+#### f164 — Held's charge that Hoym bought Goldbeck with the gift to his son: the 1796 file shows the seven charters and Goldbeck's chancery, but not the son's estates
+
+**Finding.** Held (1801, p. 255) ends his book charging that Grand Chancellor
+Goldbeck later pulled Hoym out of the Früson affair because Hoym had seen to it
+that Goldbeck's son was given the estates Russow, Dykallow and Klokinie, one
+mile from Kalisch, which Baron von Seld soon bought from Goldbeck junior for
+62,000 reichsthalers. The edition's file of the donations of July–August 1796
+shows the official machinery of the same round: Grand Chancellor Goldbeck had
+the seven charters of 9 August 1796 made out and sent them to Hoym for
+counter-signature, and none of the seven is for Goldbeck's son; the black
+register enters the son's gift separately in the Kalisch department (3/25:
+Russow, Dyfallow, Klokinie, 28,600 Thlr), dates the Post Director Goldbeck's
+own charter of the same 9 August 1796 round and says better estates were
+"hierauf ... später" sought for the son. The file thus supports the mechanics
+of Held's charge and shows which chancery made the deeds, but holds no charter
+of the son's gift, no document on a quid pro quo, and no deed for the tax
+privilege the Materialien ascribe to the son's charter (the edition's only
+original charter of this round — the Prince's — reserves taxes "gleich andern
+Gütern Unserer Süd-Preußischen Vasallen"); the son's charter is not in the
+edition.
+
+**Documents.** Held's charge: literature/held1801/original.md line 1975 (p.
+255): "weil *Hoym* dafür sorgte, dass dem Sohne des *Goldbeck*, einem elenden
+läppischen völlig verdienstlosen Bengel, die herrlichen eine Meile von Calisch
+gelegenen Güther, *Russow*, *Dykallow* und *Klokinie* geschenkt wurden, die der
+Baron von *Seld*, bald nach der Schenkung, dem *Goldbeck junior* für zwei und
+sechzig tausend Reichthaler abgekauft hat"; English literature/held1801/english.md
+line 1981; the book's closing "Written in the year 1800" (english.md line
+1987); its notes: "what it says of Triebenfeld is Held's charge, to be held
+against the documents" (literature/held1801/notes.md lines 26–27). Same charge
+in the Materialien, citing Held: literature/materialien1861/original.md line
+2152 (and "„Die wahren Jakobiner“ S. 255." at line 2154; Held's defence
+manuscript at lines 2156–2162). The 3570 file's machinery: `ihagrrep7cnr3570-1`
+units/ihagrrep7cnr3570/corpus.txt lines 51–57 (Hoym: "vacante Gratial- und
+confiscirte Insurgenten Güther zum Besten verdienstvoller Officiers in
+Vorschlag zu bringen"), 58–63, 264–278 (Goldbeck to Hoym, Berlin, 9 August
+1796: "habe ich keinen Anstand genommen, die Schenkungs-Urkunden 1.) für den
+Fürsten von Hohenlohe-Ingelfingen; 2.) für den Obristen u. Commandeur v.
+Sanitz; ... 7.) für den General-Major von Larisch ausfertigen zu laßen, und
+gebe mir die Ehre, selbige Ew. Excellenz hierbey nebst dem Begleitungs-Bericht
+an Sr Königl. Majestät zu gefälliger Mitzeichnung und Mitcontrosignatur in den
+Concepten und Reinschriften dienstlich zu übersenden"), 296–300, 432–440 (the
+Prince's draft: "So geschehen Berlin, d. 9. August 1796. Ad contrasignandum
+Hoym Goldbeck"), 466–489 (Hoym to Goldbeck, Breslau, 20 August 1796: "8.
+Munda / 8 Concepte"), 490–516 (fair copy of the covering report, "vollzogen
+und[?]. d. 26. Aug. 1796 Goldbeck"); translation
+site/_data/translations/ihagrrep7cnr3570-001.yml lines 591–618, 694–699,
+911–929, 990–1031, 1079–1116. The register's entries for the Goldbeck gift:
+literature/feuerbraende1807/original.md lines 2323–2339 ("**3/25. Geheime Rath
+von Goldbeck,** Sohn des Groß-Canzlers, der klüglich die Schenkung auf den
+Nahmen des Sohnes schreiben ließ. 1. Russow 2. Dyfallow 3. Klokinie *1–3:
+Kalisch; 28600 Thlr.* ... hat Goldbeck jun. sie an einen Baron von Seld für
+62000 Thaler verkauft ... Russow 64374 Thlr. 8 Gr. — Pf. / Dykalow 56551 ...
+= 120925 Thlr. 18 Gr. 10 Pf. ... und überdies ist Klokinie noch gar nicht
+taxirt"); lines 2601–2611 (the Post Director: "Der Groß-Canzler von Goldbeck
+wollte es eigentlich für seinen Sohn haben ... Für den Sohn des Groß-Canzlers
+wurden hierauf andere und zwar bessere Güter aufgesucht, die er mithin später
+als sein Nahmens-Vetter erhielt. Vid. Nro. 3. im Departement von Kalisch. Die
+Donations-Urkunde ist d. d. Berlin den 9ten August 1796."); parallel
+literature/materialien1861/original.md lines 2135–2152, 2459–2463. The tax
+claim in the Materialien against the charter: line 1562 ("In der
+Schenkungs-Urkunde für den Geheimen-Rath v. Goldbeck, Sohn des Grosskanzlers,
+sind sogar die Steuern noch weit unter 25 Prozent und zwar für immer fixirt");
+the Prince's charter reserves taxes: units/ihagrrep7cnr3570/corpus.txt lines
+396–400 ("jedoch unter dem Vorbehalt, der gleich andern Gütern Unserer
+Süd-Preußischen Vasallen darauf zu legenden Landesherrl. Steuern und andern
+öffentlichen Abgaben"), the 14525 copy at units/oe1bu14525/corpus.txt lines
+92–96. Sale figures in the secondary work: literature/lukasiewicz1997/english.md
+line 735 ("Goldbeck jr | 28 600 | 62 000 (1797)") and line 753 (footnote: the
+sale to "the Saxon nobleman von Seid for no less than 80 000 thalers in 1797";
+"Russow and Dykallow, were sold together for 120 925 thalers (64 374 and 56
+551 thalers)").
+
+**Belongs to.** a new link in `literature/links.yml` pairing `held1801/255`
+(the passage `[p. 255]`) with `ihagrrep7cnr3570-1` and the register entries for
+the son's gift (`materialien1861/157`, `feuerbraende1807/2-78`); the `hohenlohe`
+era essay (its §I or "People" for Hoym and Goldbeck); the Goldbeck bio
+(`reference/people_bios.yml` `goldbeck`); if the editor wishes, a new person
+entry for the son (the register's "Geheime Rath von Goldbeck, Sohn des
+Groß-Canzlers"); `docs/NEEDS_CONFIRMATION.md` (a question: whether to carry the
+charge and name the son's gift in the essay).
+
+**Identifications.** High on every quotation, checked against the files. Held's
+words are a charge by an enemy of both ministers to be held against the
+documents (`literature/held1801/notes.md` lines 26–27). That the register's
+"Sohn des Groß-Canzlers" (3/25) is the "Goldbeck junior" of Held, and the
+"Geheime Rath von Goldbeck" of that entry the same donor, is Claude's
+identification from the register's own words, the three identical estates and
+the same buyer and price. That the son's gift came after/separately from the
+3570 round is the register's own "hierauf ... später" and its separate Kalisch
+entry, dated nowhere; no document in the edition is the son's charter. That
+"Goldbeck" of the 3570 file is Heinrich Julius von Goldbeck is the edition's
+ruling (`reference/people.yml`).
+
+**Status.** Candidate.
+
+#### f165 — The black register's "Hohenlohe" rows are two different royal grants: the Posen row is the church estate of Pszczew (Betsche) of 19 June 1797, not the Prusimski grant of 1796
+
+**Finding.** The black register's Hohenlohe entries give (10, Posen department)
+"Stadt Betsche, Schwiegoszyn, Stocki, Lowin, Gloszewo, Dormowo, Wieniec" at
+77,250 Thlr and (8/30, Kalisch department) "Trobozyn, Nowa-Wies, Oszyni, Lazy,
+Szellewen" at 12,000 Thlr; the Posen row is not the Prusimski grant of 9 August
+1796 but the lordship of Pszczew (Betsche) with its villages and Wieniec, part
+of the sixteen church villages the King granted by a separate charter of 19
+June 1797 (the Titulus possessionis calls it "Herrschaft Pszczew oder Betsche"
+with "Swiechozin, Stoki, Lowin, Głażewo, Dormowo ..."). The 1796 grant's
+Kamionna, Kolno, Brzyce, Alt- und Neu-Laske and the Hauland Trąbczyński appear
+in neither row; so the 89,250 Thlr which the links and Łukasiewicz take for the
+register's official valuation of "the whole gift" joins two grants and omits
+part of the 1796 one, and the Konin 12,000 (the open question of
+NEEDS_CONFIRMATION) is a row of its own, not a slip for the proposal's 120,000.
+
+**Documents.** The 1796 grant's list: `ihagrrep7cnr3570-1`
+units/ihagrrep7cnr3570/corpus.txt lines 114–131 ("die nachfolgenden dem Haupt
+Insurgenti Anton von Prusſiemski, conſiscirten Güther ... 1. im Posenschen
+Creise die Stadt Kamiono oder Klemen und der Markt Fleken Kulm 2.) im
+Koninschen Creise. die Dörfer Trabczyn Szettlewek Nowawies Lazy Alt u[nd] Neu
+Laske Oszyny Hauland Trąbczyński 3. in Cujawien das Dorf Brzyce nebſt Zubehör
+(120000 à 1. pc. —. 1200. rt.)"); same list in the King's order (lines
+224–228) and the Prince's charter (lines 366–374). The 1797 church grant:
+`oe1bu14525-005` units/oe1bu14525/corpus.txt lines 485–490 ("Wir Allerhöchst
+resolvirt haben, Seiner Liebden die nachbenannten ehemals Geistlichen Güter
+nemlich die Dörfer Betschen, Swigoszin, Stoki, Lowin, Gloszewo, Tarmowo,
+Zagorowo, Skokum, Swiątniki, Kopojno, Olesnica, Drzewce, Grądzyń, Wrąbczyn,
+Wienitz und Wolica, nebst allen ihren Zubehörungen"), date line 536 ("Gegeben
+Berlin den 19ten Juny 1797"), signatures line 545 ("Hoym. Reck."). The Pszczew
+lordship and its villages: `oe1bu14525-015` corpus lines 1791–1820 ("Die ...
+adliche Herrschaft Pszczew oder Betsche mit folgenden Attinenzien: dem Dorfe
+Swiechozin, dem Dorfe Stoki, dem Dorfe Lowin, dem Dorfe Głażewo, dem Dorfe
+Dormowo, dem Dorfe Stołuń, dem Dorfe Kuligow, dem Dorfe Szarcz, der Vogtey
+Zielomyśl und Silna ... besage der Verleihungs=Urkunden Königs Friedrich
+Wilhelm des zweiten Majestaet de dato Berlin den 19ten Juny 1797"); the
+edition's own village list: `docs/EDITORIAL_RULES.md` lines 295–296. The
+register's rows: literature/materialien1861/original.md lines 1866–1885 ("**10.
+General-Lieutenant Fürst von Hohenlohe-Ingelfingen.** ... 1. Stadt Betsche 2.
+Swiegoszyn 3. Stoki 4. Löwin 5. Gloszewo 6. Dormowo 7. Winiec } (1–6) Kreis
+Meseritz } (7) Brzesc } (3–7) 77250 Thlr.") and 2196–2205 ("**8/30. ... 1.
+Trombczyn 2. Nowa-Wies 3. Oswiery 4. Lazy 5. Szetlewek } Konin 12000 Thlr.");
+first printing literature/feuerbraende1807/original.md lines 2118–2130,
+2372–2382. The links reading 89,250 as "the whole gift": literature/links.yml
+lines 278–304 and 324–343; `docs/NEEDS_CONFIRMATION.md` lines 1083–1096 ("The
+Konin row's 12,000 ... not decided"); literature/lukasiewicz1997/english.md
+line 482 ("Książę Hohenlohe ... 89 250 | 800 000"), line 548 (footnote t1-2:
+"Prince Hohenlohe: — 77 250, — 12 000"), lines 707–709 (Międzyrzecz 6, Brześć
+1, Konin 5, 12 estates).
+
+**Belongs to.** `docs/NEEDS_CONFIRMATION.md` lines 1083–1096 (the open
+question can now be answered); the notes of `literature/links.yml`
+`register-donations` (correct the statement that the 89,250 is the register's
+valuation of "the whole gift", and the "Posen entry" identification); the
+`hohenlohe` era essay; literature/lukasiewicz1997/notes.md; optionally a new
+connection joining `oe1bu14525-005`/`-015` with the register's Hohenlohe entry
+10 and `ihagrrep7cnr3570-1`.
+
+**Identifications.** High on the register's lists and the 1797 charter and
+titulus. That the Posen row is the 1797 church estate of Pszczew (Betsche) is
+Claude's identification by name: Betsche is the town of the Pszczew lordship,
+and Swiegoszyn (= Swigoszin/Swiechozin), Stoki, Löwin (Lowin/Łowyń), Gloszewo
+(Głażewo), Dormowo and Winiec (Wienitz) are its villages as the 1797 grant and
+the titulus give them; "Dormowo" stands in the Pszczew titulus but the 1797
+grant's list of sixteen has "Tarmowo", so the match is by estate and name, not
+by one list's exact wording. That the register has no other Hohenlohe row is
+from its own cross-references ("Siehe No. 8", "Siehe No. 10") and the
+register's two departments only.
+
+**Status.** Candidate.
+
+#### f166 — Hoym's "cum appertinentia" clause and its fruits in the black register: Blücher's five villages, and more appurtenances than the proposal named in three other grants
+
+**Finding.** On 30 July 1796 Hoym asked that every donation charter include
+the addition "cum appertinentia, oder Zubehör", because South Prussia had no
+mortgage registration, and gave as the example the villages "zu den Duninower
+Güthern ... Duninow, Tolenczna, Szadow, Nowawies, und Krzement"; the black
+register's Blücher entry prints exactly those five villages as his grant
+(28,000 Thlr, "die jährlichen Einkünfte gewiß 6000 Thaler"), where Hoym's
+proposal of 14 July had named only "die ... Gratial Güther Duninow" at 1,500 rt
+yield. The same widening appears in the register's entries for Dolffs (five
+villages at Gostinin against the one vacant "Gratial Guth Strzelec"), Larisch
+(two items, "Lekarzewice" and "Woytostwo Zukowice", against the one "Guth
+Lekarziewice") and Pontanus (four items with "Starostei Sieradz" against three
+estates); the `register-donations` link names only three gifts as having
+register entries (Blücher, Pontanus, Dolffs), where the register has entries
+for five of the six officers besides the Prince — Blücher, Dolffs, Holtzendorff,
+Pontanus, Larisch — and for Hohenlohe (10, 8/30); only Sanitz of the seven has
+no register entry.
+
+**Documents.** `ihagrrep7cnr3570-1` units/ihagrrep7cnr3570/corpus.txt lines
+68–78 ("daß bey den Güthern der Beysatz: cum appertinentia, oder Zubehör, stets
+wird inserirt werden müßen, weil es in Ermangelung alles Hypothequen-Wesens in
+Südpreußen zu schwer hält, schleunige und gründliche Nachrichten von den
+Verhältnissen der zusammengehörenden Güther zu erhalten ... wenn künftig durch
+stricte Bestimmungen der Donations Urkunden ihnen Appertinentien unverreicht
+blieben, welche zu den Haupt-Güthern gehören"), lines 79–85 ("So werden zB. zu
+den Duninower Güthern die Dörfer Duninow, Tolenczna, Szadow, Nowawies, und
+Krzement ... gerechnet, und blos durch den Ausdruck: Duninower Gratial-Güther
+von 1500. rt. am Ertrage; bezeichnet"), lines 162–169 (Blücher: "die im
+Kowallschen Creise liegenden Gratial Güther Duninow vacant worden, welche an
+1500 rthl jährlichen Ertrag liefern: (30000 rt. à 1 pc. 300 rt.)"), lines
+250–255 (Dolffs: "ein Gratial Guth Strzelec zwischen Gostinin u. Kutno
+vacant"), lines 200–207 (Larisch: "dieses Guth Lekarziewice dem General Major
+von Larisch zu conferiren"); translation
+site/_data/translations/ihagrrep7cnr3570-001.yml lines 22–32, 74–80, 245–247,
+250–255, 275–277. Register: literature/feuerbraende1807/original.md lines
+2037–2047 (Blücher: "1. Duninow 2. Tobenczna 3. Szadow 4. Nowa Wies 5.
+Krzement *1–5: Kowal; 28000 Thlr.* Anmerk. Da die jährlichen Einkünfte gewiß
+6000 Thaler betragen ..."), lines 2589–2599 (Dolffs: "1. Strzelice 2. Luvin 3.
+Myslownia 4. Lychota 5. Wyrobky *1–5: Gostinin; 20000 Thlr.*"), lines
+2155–2160 (Larisch: "1. Liekarzewice 2. Woytostwozakowice *1–2: Brzesc; 9000
+Thlr.*"), lines 2434–2443 (Pontanus: "1. Dzigerzew 2. Jacubice 3. Laszkow 4.
+Starostey Siradz *1–4: Siradz, unbekannt.*"); parallel
+literature/materialien1861/original.md lines 1767–1778, 2448–2457, 1916–1920,
+2255–2265. The link's sentence: literature/links.yml lines 772–781 ("three
+gifts proposed in this file, to Blücher, Pontanus and Dolffs, have entries").
+
+**Belongs to.** `literature/links.yml` `register-donations` (extend its list of
+entries from three to five and note the appurtenances; the about notes for
+materialien1861/142, 160, 168 and feuerbraende1807/2-66, 2-87); the `hohenlohe`
+era essay (the sentence on the deed's "cum appertinentia", if told there);
+`units/ihagrrep7cnr3570/notes.md` / `about.md` (Hoym's example).
+
+**Identifications.** High on the quotations, checked against the files; the
+five Blücher names agree letter for letter (except Tolenczna/Tobenczna). That
+the register's extra villages and items are the appurtenances the clause was
+meant to secure is Claude's reading: the register gives no reason; the names in
+Dolffs's, Larisch's and Pontanus's rows are simply more than the proposal
+named. "Woytostwozakowice" read as "Woytostwo Zukowice"
+(literature/materialien1861/original.md line 1919) is the Materialien's own
+division.
+
+**Status.** Candidate.
+
+#### f167 (weaker) — No mortgage system in South Prussia on 30 July 1796, the "cum appertinentia" clause for that reason, and the mortgage books in use by 1799–1802
+
+**Finding.** Hoym's letter of 30 July 1796 justifies the general "cum
+appertinentia" wording of the charters by "der Ermangelung alles
+Hypothequen-Wesens in Südpreußen"; yet by July 1799 and 22 July 1800 the same
+Szetlewek was entered in the Konin district's "hypothequenbuch ... vol. 3. Fol.
+101" and given a "Titulus possessionis" (recognition at Kalisch, 22 July 1800),
+and the Pszczew (Betsche) lordship was entered in "das Hypotheken Buch Vol. VII
+Fol: 1" on 1 May 1802, with Hypothekenscheine issued at Posen; the black
+register, for its part, says Justice Councillor Reinhard "das südpreussische
+Hypothekenwesen organisiren half" and so knew the vacant estates and their
+values. In six years the lack Hoym pleaded was supplied, and the register's
+story rests on the new register's existence.
+
+**Documents.** `ihagrrep7cnr3570-1` units/ihagrrep7cnr3570/corpus.txt lines
+69–73 (quoted above); translation lines 22–27. `oe1bu14525-002`
+units/oe1bu14525/corpus.txt lines 175–183 ("Tituli possessionis von Szetlewek
+... eingetragen im hypothequenbuch Koninschen Districti vol. 3. Fol. 101. laut
+beigehefteter Recognition Kalisch den 22ten July 1800"), lines 199–200
+("Eingetragen ex Decreto vom 2ten Julij. 1799"); `oe1bu14525-015` lines
+1855–1864 ("Herrschaft Pszczew oder Betsche in dem Hypothequen Buche nichts
+eingetragen ... Gegeben Posen d: 1ten May 1802") and the Hypothekenschein
+heading lines 1869–1875; the entry at `oe1bu14525/corpus.txt` lines 2356–2367
+("auf die Herrschaft Pszczew oder Betsche in das Hypotheken Buch Vol. VII Fol:
+1. ... Posen den 1ten May 1802"); literature/materialien1861/original.md line
+1946 ("der Reinhard, der das südpreussische Hypothekenwesen organisiren half,
+mithin von den vakant werdenden Gütern und ihrem Werthe sehr wohl unterrichtet
+war, die zu verschenkenden Güter aussuchte"); the glossary's entry
+`hypothekenbuch` (reference/glossary.yml lines 956–990).
+
+**Belongs to.** the `hohenlohe` era essay (if the construction of the South
+Prussian mortgage system is told) and the glossary/notes;
+`units/ihagrrep7cnr3570/notes.md`; the Pszczew and Szetlewek place pages; not
+a connection.
+
+**Identifications.** High on the dates and words (each from a dated document).
+That the 1796 "Ermangelung alles Hypothequen-Wesens" and the 1799–1802 entries
+are the same system being built is Claude's ordinary inference; the register's
+attribution to Reinhard is a hostile book's statement, not a document. Weak
+because the point is largely administrative and the 1799/1802 records are
+already the theme of `oe1bu14525`.
+
+**Status.** Candidate.
+
+#### f168 (weaker) — Two certified copies of the Prince's 1796 charter leave the Konin villages out of the deed's body (Breslau 1798, 18 February 1802) and only the rubric carries them; the 3570 draft and the other copy have them in the body
+
+**Finding.** The copies of Hohenlohe-Ingelfingen's donation charter certified at
+Breslau in 1798 and on 18 February 1802 give the King's gift in the body as
+only "die Stadt Kamiono, oder Klemen, und den Markt flecken Kulm ... und das
+Dorf Brzyce ... in Cujavien", omitting Trąbczyn, Szetlewek, Nowa Wieś, Łazy,
+both Laski, Osiny and the Hauland Trąbczyński, while both certify the copy as
+"gleichlautend" / "volkommen gleichlautend" with the King's executed charter
+and carry the full list only in the rubric ("Schenkungs-Urkunde für den ...
+Fürsten Hohenlohe ..."). The draft in the 3570 file (the King's voice, 9 August
+1796) and the copy in `oe1bu14525` document 1 include the Konin villages in the
+body; the holding's notes say both copyists wrote it so (it is not a
+transcription slip). This bears on any question whether the grant of 1796
+comprised the Konin villages, and is of a piece with the black register's
+separate Konin row (f165).
+
+**Documents.** `oe1bu14525-003` units/oe1bu14525/corpus.txt lines 297–303
+(body: "Denenselben die nachbenanten zu Unserer Allerhöchsten disposition
+anheim gefallenen Güter, nehmlich: die Stadt Kamiono oder Klemen, und den Markt
+Flecken Kulm, Posenschen Kreises, und das Dorf Brzyce nebst Pertinenzien in
+Cujavien, mit allen ihren Zubehorungen ..."), lines 346–363 (rubric with "der
+Dörfer Trąbczyn, Szetlewek, Nowa wies, Łazy, Alt und Neu-Laske, Osiny, Hauland
+Trąbczyński Koninschen Kreises" and the certificate "Geschehen Breslau den
+__ten ______ 1798. Richter Gouvernements Audit[or]"); `oe1bu14525-004` lines
+391–396 (body, same omission) and 449–464 (rubric with the full list; "Breslau
+den 18ten Februar 1802"); against `ihagrrep7cnr3570-1` corpus lines 364–374
+(body with "die dörfer Trąbczyn, Szettlewell, Nowawies, Lazy Alt- und
+Neu-Laske, Ozny, Hauland Trobczinski, Koninschen Creises; und das dorff
+Brzyce") and `oe1bu14525-001` corpus lines 58–67;
+`units/oe1bu14525/notes.md` lines 150–155 ("the text of the deed names only
+Kamionna, Kolno and Brzyce; Trąbczyn and the other villages of the Konin
+district stand only in the endorsement. Document 1 has the full list. The scans
+... show that both copyists wrote it so; it is not a line lost in
+transcription").
+
+**Belongs to.** `units/oe1bu14525/notes.md` (already there) and
+`units/ihagrrep7cnr3570/notes.md`; optionally `reference/discrepancies.yml` (not
+as a contradiction about a fact but a difference between copies of one charter)
+if the editor wishes; the `hohenlohe` era essay only if the copies' list is
+discussed.
+
+**Identifications.** High on the words and dates. That the omission is a
+copyist's shortening and not a variant text of the grant is the holding's own
+note, resting on both copies; that the 3570 draft is the King's draft of the
+same charter is the edition's ruling (`units/ihagrrep7cnr3570/rulings.yml`
+lines 22–32: doc_type `donation`, date read 9 August 1796, the charter's
+dateline). That it is "meaningful" is Claude's judgment; the 1796
+correspondence and the 1797 act itself name the Konin villages as part of the
+grant.
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -7428,3 +7758,28 @@ Bischofswerder dead (NEEDS_CONFIRMATION), three estates/three donees
 the French original of the petition; Pachoński beyond grep excerpts;
 gazetteer, places, timeline beyond cited ranges; sibling holdings beyond
 summaries, connections and notes.
+
+#### `ihagrrep7cnr3570` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 3570: one document on 22 scans (the file on the donation
+charters of August 1796 to Hohenlohe-Ingelfingen and six officers), with the
+1826 front matter; 12 pages (0013–0024) not transcribed. Read notes, unit.yml,
+rulings, about, office notes, corpus, whole translation; cross-read the 1796
+correspondence holdings and the books as witnesses — `literature/held1801`
+(Held's p. 255 donation charge), the black-register lists in
+`literature/materialien1861` and `literature/feuerbraende1807`,
+`literature/lukasiewicz1997`, and the estate names in the other books. Findings
+f164–f168. Checked without a finding: the confiscation proceedings' conclusion
+by July 1796 (date already f094), "8 Munda / 8 Concepte", Sanitz's 1826
+reclamation and the 1817 decree (already on record), the register's deed dates
+for Dolffs/Holtzendorff/Post Director Goldbeck against 3570 (Lukasiewicz's
+"maj 1797" for Blücher noted as a question), Breyer's compression of the 1797
+church grant into 1796 (a book's slip, not entered), the six officers' register
+figures (already the links' point), the register's Hoym entry (14 September
+1796, outside the file), the "Schul[?]" reading, the persons of the 1796 report
+(Biernacka a name only), "Prusimski" spelling, the respondents' names and the
+"Signatur: Hoym / [Glodk?]" reading. Not read: the scans (the 12 untranscribed
+pages probably the officers' charters); German era essay and about pages; other
+holdings beyond greps and cited passages; Held's middle body (pp. 20–240)
+searched only; the other books beyond cited entries and searches; maps,
+photographs, newspapers.

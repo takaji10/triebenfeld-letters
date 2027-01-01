@@ -8050,3 +8050,19 @@ zagorow.pl English is a source translation shown beside its original.
   substring test misses it and the passage must be read across the lines before it is entered
   (seen 2027-01-01 verifying the twenty-holding batch; several quotes passed only on the joined
   text).
+- Next single holding (2027-01-01): hohenlohe `ihagrrep7cnr3570`, five findings f164-f168 (Held
+  (1801) p. 255's charge about the gift to Goldbeck's son set against the 1796 donation file and
+  the black register; the register's Hohenlohe rows shown to be two grants, the Posen row the
+  1797 Pszczew/Betsche church grant; Hoym's "cum appertinentia" clause and the register's wider
+  lists; the mortgage system's growth 1796-1802; two certified copies omitting the Konin
+  villages from the body). 40 of 64 holdings swept, 168 findings f001-f168. Next
+  `ihagrrep7cnr3705`.
+- **The books' texts are witnesses in the sweep, not only search targets** (the editor,
+  2027-01-01, after the `ihagrrep7cnr3570` sweep: "Are you also checking the text of books? von
+  Held's text would be especially relevant to check against this source"). Read the works that
+  bear on the holding as witnesses beside the documents — Held (1801) whole against the donation
+  file, the black-register lists in the Materialien (1861) and the Feuerbrände (1807),
+  Łukasiewicz (1997) — and record what a book's charge or list supports and what it does not.
+- A sub-agent run that ends on a network error ("Can't reach gw.lunaroute.com") may have written
+  nothing: check for its `scratch/findings/<slug>.md` first; if there is none, relaunch the
+  brief in a fresh session (seen 2027-01-01).
