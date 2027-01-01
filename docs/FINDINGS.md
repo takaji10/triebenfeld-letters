@@ -65,7 +65,8 @@ Sweep begun 2026-12-31 at the head of the reading order (era order in
 | hohenlohe | `ihagrrep7cnr3067` | 2027-01-01 | f140–f142 |
 | hohenlohe | `ihagrrep7cnr3132` | 2027-01-01 | f092–f095 |
 | hohenlohe | `ihagrrep7cnr3570` | 2027-01-01 | f164–f168 |
-| hohenlohe | 9 more holdings | — | next |
+| hohenlohe | `ihagrrep7cnr3705` | 2027-01-01 | f169–f175 |
+| hohenlohe | 8 more holdings | — | next |
 | restitution | 8 holdings | — | |
 | wlodzimierz | 4 holdings | — | |
 | twentieth-century | 3 holdings | — | |
@@ -7090,6 +7091,422 @@ grant.
 
 **Status.** Candidate.
 
+### From `ihagrrep7cnr3705` (I. HA GR, Rep. 7 C, Nr. 3705, Triebenfeld's petition of 18 September 1805 for the sequestration of Oleśnica)
+
+#### f169 — The two refusals of April–May 1805 (the Oleśnica lease and the Pszczew hereditary lease) rest on cabinet orders of April 1805; the Kalisz chamber's consent of 28 January 1806 names Oleśnica and rests on the cabinet orders of 22 October and 7 December 1805
+
+**Finding.** The petition says the Kalisz War and Domains Chamber refused to confirm
+the Oleśnica hereditary lease (concluded on 22 February 1804) under the statutory
+provision "published after the conclusion thereof" in the King's Cabinet Order printed
+in Hoff and Mathies's juristic monthly (vol. II, p. 103), and that the consent he
+repeatedly sought was refused "upon the ground of the more recent statutory ordinance
+in the Cabinet Order of the 10th of April of this year"; Triebenfeld's letter of 4
+March 1805 names the same edict as made known to the building councillor Glenck and
+the district councillor von Blomberg on 23 December 1803 and 24 January 1804. In the
+same April–May 1805 the royal rescript in the King's name from Posen of 18 May 1805
+(subscribed by the South Prussian War and Domains Chamber), returning the
+hereditary-lease contract for the lordship of Pszczew to its town and rural
+inhabitants, refused that consent "upon the ground of the rescript of Our South
+Prussian Finance Department of the 15th of last month issued to Our Chamber in
+conformity with a Most High Cabinet Resolution of the 11th of last month", the first
+ground being that "several landed lordships would venture similar applications, and
+thereby the possessions of the nobility, which is so numerous in this province and
+upon whose conservation regard must be had, would be diminished". On 28 January 1806
+the Kalisz chamber consented to the dismemberment and to letting "das Vorwerk und Dorf
+Olesnica ... das Vorwerk und Dorf Szedlewek" in hereditary lease, "mittelst Cabinets
+Ordres vom 22. October und 7. December vorigen Jahres", and Triebenfeld's letter of 1
+May 1806 still expected the Olesnicer lessees to be cleared out under "a new cabinet
+order" forbidding "Vererbpachtungen Adelicher Güter, an nicht besizigfähige". Read
+together, the petition's refusal, the Pszczew refusal and the 1806 consent are three
+dated faces of the Prussian crown's April 1805 policy on leasing the gift estates and
+its reversal within a year; the Pszczew letter names the cabinet acts by date (11 and
+15 April 1805), which the petition's file leaves only as "the Cabinet Order of the 10th
+of April" and a journal citation.
+
+**Documents.** `ihagrrep7cnr3705-1`: units/ihagrrep7cnr3705/corpus.txt lines 117–128
+("in Gemäßheit der nach deßen Abschluß in Ew. Königl. Majestæt allerhöchsteignen
+Cabinets-Ordre vom /: in v Hoff und Mathies jurist: Monatschrift St. II. S. 103. /
+publicirten gesetzlichen Bestimmung schlechterdings nicht statt finden könne"), lines
+422–428 ("auf den Grund der neuern gesetzlichen Verordnung in der Cabinets Ordre vom
+10ten April c. abgeschlagen worden"); English
+site/_data/translations/ihagrrep7cnr3705-001.yml lines 144–147, 330–331.
+`oe1bu9454-164` (Kalisz, 4 March 1805): units/oe1bu9454/corpus.txt lines 11657–11668
+("ein Edict vorhanden, nach welchem 1. keinen Bauer oder unadeliche ohne besondern
+Königl. Consens ein adelig Gut in Erbpacht überlaßen werden darf"; "Schon unterm 23 ten
+Decembr 1803 hat die hiesige Cammer dem Herrn Bau Rath Glenck, und dem Landrath v.
+Blomberg dies bekannt gemacht"), lines 11685–11689 ("die beiden Cammer Verfügungen oder
+Resolutionen vom 23ten Decbr 1803 und 24ten Januar 1804"). `oe1bu14526-23` (Posen, 18
+May 1805): units/oe1bu14526/corpus.txt lines 7638–7653 ("auf den Grund des in
+Gemäßheit einer Allerhöchsten Cabinets-Resolution vom 11ten v. M. an Unsere Cammer
+ergangenen Rescripts Unsers SüdPreußl. Finanz Departement vom 15ten v. M. ... daß die
+in Rede stehende Vererbpachtung ganz unzuläßig befunden worden ist, und Ewr. Liebden
+der dazu nachgesuchte Consens nicht ertheilt werden kann"), lines 7655–7661 ("mehrere
+Grundherrschaften ähnliche Anträge wagen, und dadurch die Besitzungen des in hiesiger
+Provinz so zahlreichen Adels auf deßen Conservation Bedacht genommen werden muß,
+vermindert und demselben die Gelegenheiten zu Güter Acquisitionen benommen werden"),
+line 7687 ("Posen den 18ten May 1805"). `app539680801-2` (consent, Kalisz, 28 January
+1806): units/app539680801/corpus.txt line 35 ("B. das Vorwerk und Dorf Oleśnica in
+gleichen das Vorwerk und Dorf Szedlewek vererbpachten und"), line 38 ("mittelst
+Cabinets Ordres vom 22. October und 7. Dezember vorigen Jahres"), line 46 ("Kalisch den
+28. Januar 1806"); the other copy `oe1bu14526-8` units/oe1bu14526/corpus.txt lines
+2360–2363, 2383–2385, 2481. `oe1bu9454-179` (Berlin, 1 May 1806):
+units/oe1bu9454/corpus.txt lines 12830–12835 ("Es ist dies nach einer neuen Cabinets
+Ordre durchaus verboten und zieht den Verlust des Incolats nach sich. selbst
+Vererbpachtungen Adelicher Güter, an nicht besizigfähige sind durchaus untersagt ...
+Für die Olesnicer Erbpächter ist mir diese Cabinets Verfügung und die daraus
+publicirten Edicte sehr heilsam, den durch diese allein müßen die Buben räumen").
+Earlier printed policy (book statement): literature/materialien1861/original.md lines
+2553–2607 (Hoym's rescript, Breslau, 19 December 1796; the circular rescript, Berlin,
+24 February 1800, "Voss. Goldbeck. Alvensleben."; the Posen chamber's Erlass, 27
+January 1801: "ob die verschenkten südpreussischen Güter ... an diese in Erbpacht
+gegeben werden können? ... dass eine solche Vererbpachtung ebenfalls unerlaubt sein
+soll"). Context in the essay: site/eras/hohenlohe.md lines 163–169 (Pszczew, the
+refusal of May 1805), 186–190 (the consent of 28 January 1806), 211–216 (the Oleśnica
+petition).
+
+**Belongs to.** site/eras/hohenlohe.md section III (lines 163–169 and 186–190, beside
+the Pszczew refusal and the consent) and lines 211–216 (the Oleśnica sentence);
+units/ihagrrep7cnr3705/notes.md or about.md; units/oe1bu14526/notes.md (doc 23);
+optionally a `reference/connections.yml` connection joining `ihagrrep7cnr3705-1`,
+`oe1bu14526-23` and `app539680801-2` (`oe1bu14526-8`) through the 1805 refusals and
+the 1806 consent; optionally a new link in `literature/links.yml` for
+`materialien1861` pp. 172–174 (the printed rescripts).
+
+**Identifications.** High on the quotations and dates, checked against the files. The
+Pszczew letter's "11ten v. M." and "15ten v. M." are April 1805 by its own date line
+("Posen den 18ten May 1805"). That the petition's "Cabinets Ordre vom 10ten April c."
+and the Pszczew letter's "Cabinets-Resolution vom 11ten v. M." are two acts of the same
+policy is Claude's observation: they are two dates a day apart, and the petition's
+order is known only from its citation of Hoff and Mathies, which the edition does not
+hold (not read). That the 28 January 1806 consent's clause B is a consent to the same
+estate is the edition's own about sentence for this holding
+(units/ihagrrep7cnr3705/about.md line 16); the consent does not name Giese, Bagans or
+Gietzinger. That the "new cabinet order" of letter 179 is later than the 10 April 1805
+order is Claude's inference from the word "neuen"; the letter gives no date. The
+Materialien's rescripts are the book's text, not the edition's ruling, and concern sale
+and hereditary lease to natives of former Poland, not the leasing of noble estates to
+commoners.
+
+**Status.** Candidate.
+
+#### f170 — The Kalisz mortgage book had provisionally noted the lessees' lease rights on Zagórów (decree of 18 December 1804), where the petition of September 1805 says no title of possession is entered for them and can never be entered
+
+**Finding.** The petition argues that the lessees are not possessors in the legal sense
+because "no Titulus possessionis is entered in the mortgage book for them, and because
+their contract remains void it can never be entered" (p. 14; p. 7: "although no title
+of possession has been entered for them"); yet the Kalisz government's own mortgage
+certificate for the town of Zagórów, issued to the Invalids' Fund on 13 March 1805,
+lists under its perpetual charges "A protestation for Johann Giese, Johann Bagans and
+Friedrich Gietzinger, on account of the right stipulated to them in the hereditary-lease
+contract concluded with the owner under the 22nd of February 1804 concerning the estate
+of Olesnica, to enjoy free gathered and fallen wood and yearly 4 days' free digging of
+pine stumps in the Zagórów forests; and that, should the lordship find it necessary to
+assign a certain district for this, this district may not be under 330 Morgen, and that
+those hereditary lessees shall be entitled to pasture their sheep in this district",
+"provisionally noted on the application of those named at the beginning, by virtue of a
+decree of the 18th of December 1804" (the same entry stands in Dierschlag's extract
+from the mortgage register). Triebenfeld knew of the protests and wrote of them in the
+same months: on 2 February 1805, "the fellows have had protests entered against the
+estate and protest against the dismemberment of the forests because they were to have
+free firewood ... inasmuch as they are assigned only to a district of 330 Morgen", and
+on 1 March 1805 that they had "already nine months ago lodged protests here". The
+protestation is not a titulus possessionis, and it touches the parent town's mortgage
+book rather than an entry on Oleśnica itself; but the register on which the petition
+founds its "no entry" claim itself records a provisional note for the lessees on their
+own application, six months before the petition.
+
+**Documents.** `ihagrrep7cnr3705-1`: units/ihagrrep7cnr3705/corpus.txt lines 560–573
+("ich begreife es nicht, wie Jemand, für den kein Titulus possessionis im Hypothekenbuche
+berichtiget ist, und deshalb weil sein Contract nichtig bleibt, nie berichtiget werden
+kann, ein Guthsbesitzer im rechtlichen Sinne sey"), lines 271–281 ("obgleich kein
+Titulus possessionis für sie berichtiget, hauptsächlich auch kein Kauf- und
+Erbstands-Geld aus eigenen Mitteln von ihnen bezahlt worden"); English
+site/_data/translations/ihagrrep7cnr3705-001.yml lines 406–413, 252–256.
+`iharep162nr295-3` (mortgage certificate for the town of Zagórów, 13 March 1805):
+units/iharep162nr295/corpus.txt lines 222–238 (the protestation, "vermege Decrets vom
+18. December 1804. vorläufig notirt worden"), date line 296 ("Gegeben Kalisch den 13.
+Mart. 1805"), lines 250–264 (the 250,000 rt for Triebenfeld entered on Zagorowo,
+Kopojno, Swiątniki, Skokum, Drzewce, Olesnica, Wrąbczyn, Grądzyn by decree of 5 June
+1804). `oe1bu14525-21` (Dierschlag's official extract from the Kalisch mortgage
+register): units/oe1bu14525/corpus.txt lines 2432–2439 (heading, "Stadt Zagorowo"),
+2476–2496 (the same protestation, "auf den Antrag der Eingangs genannten vermöge
+Decreti vom 18ten December 1804. vorläufig notirt worden"). `oe1bu9454-160` (Berlin, 2
+February 1805): units/oe1bu9454/corpus.txt lines 11380–11386 ("die Kerls haben
+Protestationen auf das Gut eintragen laßen und protestiren gegen die Desmembrirung der
+Wälder weil sie frey Brennholz hätten. Ob dies gleich leicht zu be sorgen iſt, indem sie
+nur auf einen Bezirk von 330 Morgen angewiesen sind"). `oe1bu9454-163` (Kalisz, 1 March
+1805): corpus lines 11515–11518 ("schon vor 9 Monate hier protestationen eingelegt").
+
+**Belongs to.** units/ihagrrep7cnr3705/notes.md and about.md; `reference/discrepancies.yml`
+if the editor wishes to list it; the Giese, Bagans and Gietzinger bios
+(`reference/people_bios.yml` lines 441–443, 675–680); optionally a connection
+`ihagrrep7cnr3705-1` ↔ `iharep162nr295-3` (and `oe1bu14525-21`).
+
+**Identifications.** High on the words and dates; the German and English of both the
+petition and the certificate are the edition's own. That a "Protestation ... vorläufig
+notirt" is not a "Titulus possessionis" is Claude's legal reading of the two terms; the
+petition's "berichtiget" is about the mortgage book, and the protestation stands on the
+town of Zagórów, not on Oleśnica. That Triebenfeld's letters of February and March 1805
+refer to this protestation is Claude's identification (same lessees, same forests, same
+330 Morgen); the letters do not give the date of the register's decree. Triebenfeld's
+"schon vor 9 Monate" (1 March 1805) points to about June 1804 for the application,
+earlier than the decree's 18 December 1804, but the term "protestationen eingelegt" may
+cover acts before the register's note; not asserted as a contradiction.
+
+**Status.** Candidate.
+
+#### f171 — The Oleśnica lease outlived the petition: the judgment of 11 August 1806, the arrears from 19,000 to 39,270 rt (1808–1811), the plan to re-let, and the three lessees a smith, a linen-weaver's journeyman and a village innkeeper
+
+**Finding.** The petition of 18 September 1805 asks for the sequestration of Oleśnica
+("no reply is known", units/ihagrrep7cnr3705/about.md line 9); Triebenfeld's letters
+show the lease still running six years on. On 12 August 1806 he wrote from Trąbczyn
+that "yesterday the judgement came down upon the fellows: 1. the Prince may not evict
+the fellows 2. he is to discharge the debts encumbering Oleśnica 3. he is to apply for
+the consent. 4. When that is given, to have the hereditary lease entered in the
+mortgage book, 6. but Giese[?] is dismissed, in that the Prince may not hand over the
+estates to him until the consent has been issued." In the same year the revenue survey
+of 28 March 1806 still entered "1. von Olesnica = 2000 rt." among the hereditary-lease
+canons (f172). On 3 April 1808 Triebenfeld listed "Olesnica, where there are now some
+19,000 Rthl of arrears, according to the hereditary lease contract 2,000 Rthl"; on 7
+March 1809 he gave a power to compel "the Olesnica hereditary leaseholders to pay the
+entry-moneys outstanding, the canon included, amounting to 23,000 Rthl, or else to be
+evicted with their dependants"; in 1810 he reckoned "16,000 Rthl canon; further, in
+dues laid out for them, 8,270 Rthl; the remainder of the entry money, 10,000 Rthl; to
+this the interest and costs with at least 5,000 Rthl; total 39,270 Rthl", while
+"several Polish peasants from Olesnica have declared themselves willing to enter into
+the contract and to pay the 10,000 Rthl of entry money", and on 30 September 1810 the
+managers Hecker and Honrichs wrote that the leaseholders "ask for 12 Hufen of land in
+hereditary lease at a moderate canon, and you are then again in full possession of
+Olesnica"; on 27 January 1811 the debt was "about 33,000 Rthl" and the Polish peasants
+were ready "to step into the contract, pay 10,000 Rthl. entry-money and the yearly rent
+of 2,000 Rthl"; by 21 September 1811 "the three fellows ... owe 35,000 Rthl — from
+these 3 creatures you will, most gracious Lord, never receive a Groschen, for what can a
+smith, a journeyman linen-weaver and a village innkeeper have?", and the two suits
+"with Olesnica and Wrąbczyn" were still to be won "before the giving over of the
+Zagórów estates". The 1804 lease, refused consent in 1805, thus ran through the 1807
+change of regime into the Duchy of Warsaw's courts and remained unpaid in 1811, the
+three townsmen being by then described as a smith, a journeyman weaver and a village
+innkeeper.
+
+**Documents.** `ihagrrep7cnr3705-1`: units/ihagrrep7cnr3705/corpus.txt lines 45–78
+(the lease terms), 102–116 (the arrears); about.md line 9. `oe1bu9454-192` (Trąbczyn,
+12 August 1806): units/oe1bu9454/corpus.txt lines 13969–13971 (date), 13977–13983
+("Gestern ist das Urteil an die Kerls gekommen / 1. der Fürst darf die Kerls nicht
+exmittiren / 2. er soll die auf Olesnice haftende Schulden löschen / 3. soll er den
+Consens nachſuchen. / 4. Wann der gegeben ist die Erbverpachtung im Hypothequen Buch
+eintragen laßen, / 6. aber ist der Giese[?] abgewiesen daß ihm der Fürst nicht ehender
+bis der Consens erfolgt ist die Güter übergeben darf"). `oe1bu9454-32` (Berlin, 3 April
+1808): corpus line 2209 ("3.) Olesnica, wo jezt an 19,000 rthl reste sind laut
+Erbpachts Cont. 2000 rt"). `oe1bu9454-47` (undated in the file, beside letter 48):
+corpus lines 3573–3578 ("Was der Meyer von dem Giese et Consorten spricht ... schwebt
+wegen 25000 rt. so die buben restiren der Prozeß ... die Sache steht wie vorgesagt
+schon seit 4 Jahren in Prozeß"). `oe1bu9454-48` (Kontop, 7 March 1809): corpus lines
+3694–3696 ("Neuntens: Ist eine Vollmacht ausgestellt die Olesnicer Erbpächter zu
+zwingen, daß sie die inclusive des Canons rükständigen Einstands Gelder mit 23000 rt
+bezahlen oder mit ihren Anhang exmittirt werden sollen"). `oe1bu9454-210` (Kalisz, 13
+November 1810): corpus lines 14886–14902 ("Die 2t Sache ist mit die Olesnicer Buben. ...
+16000 rt Canon ... 8270 rt ... 10000 rt ... 5000 rt / Summa 39270 rt ... etliche
+Pohlnische Bauern aus Olesnice erklärt haben in den Contract zu treten und die 10000 rt
+Einstands Geld zu bezahlen, auch die 2000 rt. Zinsen alljährlich Anticipando zu
+bezahlen"). `oe1bu9454-207` (Kalisz, 30 September 1810, signed Hecker and Honrichs):
+corpus lines 14760–14763 ("Mit dem Erbpachtern von Olesnica wäre es am besten, wann wir
+uns vergleichen dürften, sie verlangen 12 Hufen Land im Erbpacht mit billigen Canon,
+und Sr Durchl sind den wieder in völligen Besiz von Olesnica"). `oe1bu9454-213`
+(Świątniki, 27 January 1811): corpus lines 15119–15122 ("3. Mitt die 3. Olesnicer Buben
+um circa 33000 rt ... wan sie nur heraus zu bringen sein den treten die Pohl[nischen].
+Bauern in den Contract, zahlen 10000 Rthl. Einstands Geld und den jährl. Zins mit 2000
+r."). `oe1bu9454-218` (Blizanów, 21 September 1811): corpus lines 15803–15816 ("die
+beiden Prozeße mit Olesnica und Wrąbczyn zu gewinnen ... die drey Kerls ... sind 35000
+rt. schuldig — von diese 3 Wesen erhalten Sie gnädigster Herr nie einen Groschen den was
+kan ein Schmiede, Leineweber Geſell und Dorf Kretschmer haben"). Earlier plan to re-let:
+`oe1bu9454-169` (Kalisz, 10 March 1805), corpus lines 12027–12036 ("Olesnica dan aufs
+neue nach den Sinn der Kammer Vererbpachte noch wieder 8 bis 10000 rt nehmen und dan
+den Canon festsezzen — dies sind dan schon zusammen 44000 rt"). Essay context:
+site/eras/hohenlohe.md lines 211–216, 339–344.
+
+**Belongs to.** site/eras/hohenlohe.md lines 211–216 (add what followed the petition:
+the 1806 judgment, the arrears and the trades) and lines 339–344; units/ihagrrep7cnr3705/notes.md
+or about.md; the Giese, Bagans and Gietzinger bios (`reference/people_bios.yml`);
+the timeline, if the editor wants an event for the 1806 judgment or the 1811 suit (the
+old event "the Oleśnica court administration" was dropped at the 2026-11-07 rebuild);
+optionally a connection joining `ihagrrep7cnr3705-1` with `oe1bu9454-192`, `-48`,
+`-210`, `-213`, `-218`.
+
+**Identifications.** High on each quotation and date as read, checked against the files.
+"Yesterday" in the letter of 12 August 1806 gives 11 August 1806 for the judgment
+(Claude's arithmetic); the letter's "Giese[?]" is its own mark of doubt. That the
+"Olesnicer" of the letters of 1806–1811 are the Giese, Bagans and Gietzinger of the 1804
+lease is Claude's identification from the subject (the estate of Olesnica), the three
+men ("die 3 Olesnicer Buben"), the same contract and the 25,000/33,000/35,000 rt
+arrears; the later letters name only Giese (once, with a query mark) and otherwise say
+"die 3 Olesnicer Buben" or "die drei Kerls". The letter's later description of them (a
+smith, a journeyman weaver and a village innkeeper) is the letter's own; which of the
+three was which it does not say. Letter 47 has no date line in the corpus; it is placed
+in the series before letter 48 (7 March 1809) and refers to four years of suit, which
+fits 1809. The Polish peasants' offer (1810–1811) and the 30 September 1810 managers'
+proposal are not shown to have been accepted.
+
+**Status.** Candidate.
+
+#### f172 (weaker) — The chamber-certified revenue survey of 28 March 1806 counted 2,000 rt yearly hereditary canon from Oleśnica among the 40,260 rt net revenue although the tenant had paid nothing
+
+**Finding.** The King's revenue survey for the two lordships, sent to
+Hohenlohe-Ingelfingen with Triebenfeld's letter of 1 May 1806 and certified at Kalisz
+on 28 March 1806, lists under "Tit. II. An Erbpachts Canon. 1. von Olesnica = 2000 rt."
+and ends "Summa 40260 Rthl 14 g. 11 d" as an "unabänderliche reine Revenue"; the era
+essay quotes the 40,260 rt as what the survey "put the two lordships of Trąbczyn and
+Zagórów at". Yet the petition says that in the second year the lessees paid neither
+rent nor taxes (units/ihagrrep7cnr3705/corpus.txt lines 110–112), and Triebenfeld's
+letter of 3 April 1808 puts the arrears at 19,000 rt with the 2,000 rt canon still the
+contract figure, and in 1810 he charges 16,000 rt of canon. The survey's 2,000 rt from
+Oleśnica is thus a canon written into the certified net revenue that was not being
+received.
+
+**Documents.** `oe1bu9454-179a` (the survey, Kalisz, 28 March 1806):
+units/oe1bu9454/corpus.txt lines 12900–12907 ("Summarische Übersicht ... Tit. II. An
+Erbpachts Canon. 1. von Olesnica = 2000 rt."), line 12918 ("Summa 40260 Rthl 14 g. 11
+d"), line 12921 ("unabänderliche reine Revenue v. 40260 rthl 14 g 11 d."), line 12926
+("Kalisz d 28ten Merz 1806"). `ihagrrep7cnr3705-1` corpus lines 108–116; `oe1bu9454-32`
+corpus line 2209; `oe1bu9454-210` corpus lines 14886–14888. site/eras/hohenlohe.md
+lines 218–222.
+
+**Belongs to.** site/eras/hohenlohe.md lines 218–222 (a clause, if the editor wants it)
+or units/ihagrrep7cnr3705/notes.md; no connection (the survey is another uid).
+
+**Identifications.** High on the figures and words; the survey is the edition's own
+text. Weak because the survey is a valuation (the chamber's ascertainment of a "reine
+Revenue") rather than a statement of receipts, and it may have counted the canon as the
+legal yield whatever the arrears; that it "counted an unpaid canon" is Claude's reading.
+
+**Status.** Candidate.
+
+#### f173 (weaker) — Before the petition: the 10,000 rt due at Christmas 1804 was partly arrested by Lichnowski (some 6,000 rt to be received), and the Oleśnica "loss" was put at 48,000 rt (2 December 1804)
+
+**Finding.** The petition says the lessees "paid me the first half of the entry money
+with 10,000 Rthl" out of the 11,089 rt 8 gg they had raised from the sub-lessees. On 7
+December 1804 Triebenfeld wrote from Trąbczyn: "Lichnowski has laid an arrest upon a
+part of the ten thousand Rthl which the Olesnica people are to pay at Christmas, so
+that only some 6,000 Rthl will thereby be received", and on 2 February 1805 that "the
+lads themselves have not given a farthing; rather the later purchasers have paid the
+10,000 Rthl, and these people undertake to pay the other 10,000 Rthl forthwith". On 2
+December 1804 he put "der Olesnicer Verlust mit 48000 rt gegen den jezigen Verkauf"
+into his comparison of the estates' yield. These are the same payment and the same
+lease seen from before the petition; the arrest and the buyers' undertaking add to the
+petition's bare "paid me 10,000 Rthl".
+
+**Documents.** `oe1bu9454-151` (Trąbczyn, 7 December 1804): units/oe1bu9454/corpus.txt
+lines 10902–10904 ("Lichnowski hatt einen Theil von die Zehn Tausend Rthl welche die
+Olesnicer auf Weinachten zahlen sollen mit arrest belegt, so daß man daher nur etwan
+6000 rt zu erhalten haben wird"). `oe1bu9454-148` (Trąbczyn, 2 December 1804): corpus
+lines 10773–10776 ("Wann hierzu der Olesnicer Verlust mit 48000 rt gegen den jezigen
+Verkauf genommen wird so verlieren Ewr Durchlaucht an diesen beide, Güter Netto 95340
+rthl"). `oe1bu9454-160` (Berlin, 2 February 1805): corpus lines 11387–11390 ("die Buben
+selbst haben keinen Heller gegeben, sondern die dortigen Nachkäufer haben die 10000 rt
+bezahlt, und diese Leute verpflichten sich die andern 10000 rt so fort zu bezahlen").
+`ihagrrep7cnr3705-1`: corpus lines 102–116, 458–474 ("die Summe der 11089 rt. 8. gg.").
+
+**Belongs to.** units/ihagrrep7cnr3705/notes.md (a note on the payment) or the essay's
+Oleśnica paragraph (lines 211–216) if the loss is told; no connection (one uid).
+
+**Identifications.** High on the quotations and dates. Weak as a discrepancy: the
+petition says the payment was made (and itself gives the source, the sub-lessees'
+money, 11,089 rt 8 gg), while the December letter speaks of what would be received
+after Lichnowski's arrest; whether the arrest reduced the sum the lessees are credited
+with paying is not stated. The 48,000 rt "Verlust" is a valuation figure of Triebenfeld's
+own (against a sale) and its basis is not given in the letter.
+
+**Status.** Candidate.
+
+#### f174 (weaker) — The petition rests on the sworn surveyor's attestation for the 3,338 Morgen, while in March 1805 Triebenfeld wrote that no maps or survey registers existed and the surveyors' fees were still being sued for
+
+**Finding.** The lessees' exception was that they had not received the contractual
+"Morgenzahl des Flächen-Innhalts von 3338. Morgen 14. Ruthen"; the petition answers
+that "ich habe schon die Richtigkeit des Flächen-Inhalts durch Atteste des vereydeten
+Conducteurs, der sie vermessen hat, dargethan", the surveyors being "Winitzki,
+Chwalowski und Cabanis". On 10 March 1805, from Kalisz, Triebenfeld wrote: "Schon habe
+die Menschen große Summen erhalten, und demohngeachtet ist nichts reelles an Charten
+oder Vermeßungs Register vorhanden, sondern es muß alles auf Neue vermeßen und
+eingetheilt werden", adding "Chwalowski verlangt 850 rt", "die Winnickischen Erben
+dermalen wieder 1300 Rthl vermeßungs Kosten" and "der Chwalowski wird sich mit der
+Hälfte begnügen müßen". The Chwalowski bio already records the 850 rt demand; the
+absence of any map or survey register and the Winnicki heirs' 1,300 rt claim stand
+against the petition's reliance on the surveyor's attestation.
+
+**Documents.** `ihagrrep7cnr3705-1`: corpus lines 406–420 (the exception and answer),
+lines 90–95 (the three surveyors and the area). `oe1bu9454-169` (Kalisz, 10 March
+1805): units/oe1bu9454/corpus.txt lines 11927–11941 ("die Winnickischen Erben dermalen
+wieder 1300 Rthl vermeßungs Kosten eingeklagt. Chwalowski verlangt 850 rt ... nichts
+reelles an Charten oder Vermeßungs Register vorhanden, sondern es muß alles auf Neue
+vermeßen und eingetheilt werden ... der Chwalowski wird sich mit der Hälfte begnügen
+müßen"). reference/people_bios.yml lines 594–596 (`chwalowski`), 814–816 (`winitzki`),
+167–169 (`cabanis`).
+
+**Belongs to.** units/ihagrrep7cnr3705/notes.md; the Chwalowski, Winitzki and Cabanis
+bios if the editor wants it; not a connection.
+
+**Identifications.** High on the words. Weak: the letter's "nichts reelles an Charten
+oder Vermeßungs Register" may refer to the estate administration's papers generally
+(the same letter deals with many surveyors' fees), not to Oleśnica alone; and a
+surveyor's attestation could exist without a map or register. That the sentence bears
+on the Oleśnica area's measurement is Claude's reading from the same letter's naming of
+Chwalowski and the survey fees; the letter does not name Oleśnica in that paragraph.
+
+**Status.** Candidate.
+
+#### f175 (weaker) — The books: the black register's printed rescripts (1796–1801) against sale and hereditary lease of the gift estates to natives; Breyer and Wasicki put Oleśnica in the 1796 grant; none of the books mentions the Oleśnica lease of 1804
+
+**Finding.** The books bear on this holding only at its edges, and as book statements.
+(1) The Materialien (1861) prints three orders on the gifted South Prussian estates
+(pp. 172–174): Hoym's rescript, Breslau, 19 December 1796, that the estates donated in
+South Prussia are not to be sold "to no native of former Poland, but exclusively to a
+person qualified to possess from Our old provinces, or to a foreigner"; the circular
+rescript, Berlin, 24 February 1800 (Voss, Goldbeck, Alvensleben), extending that to
+"the second or subsequent possessors"; and the Posen chamber's Erlass, 27 January 1801,
+that hereditary leasing to natives of South Prussia "shall likewise be impermissible",
+since "it is, as to effect, wholly immaterial whether estates of this kind pass into the
+hands of a native of former Poland under the title of a sale or of a hereditary lease".
+These are the book's text of the earlier policy on the gift estates; the refusals of
+1805 (f169) rest on cabinet acts of April 1805 and the consent of 1806 on the cabinet
+orders of October and December 1805, not on these rescripts. (2) Breyer (1938) and
+Wasicki (1953) both put the Zagórów and Trąbczyn estates, Oleśnica among them, in the
+grant of 1796 ("Im Jahre 1796 erhielt der Gouverneur ... der Fürst zu Hohenlohe-Ingelfingen
+... als Gratialgut die geistlichen Güter der Herrschaft Zagórowo und die starosteilichen
+der Herrschaft Trombczyn"; "The Prince of Hohenlohe-Ingelfingen likewise received in
+1796 the Zagórów and Trąbczyn estates ... and the villages of Oleśnica and Szetlewek"),
+compressing the two grants of 1796 and 1797: the 1797 charter lists Olesnica among the
+sixteen former church villages and not Szetlewek, which was in the 1796 grant (f165).
+Breyer's compression was noted by the 3570 sweep as a book slip; Wasicki's same
+compression is noted here only as an observation. (3) No book in `literature/` mentions
+the Oleśnica hereditary lease of 1804, Giese, Bagans or Gietzinger (grep over the works
+of the list: the only Gieses are Breyer's 1818 list of the landowners of Święcia-Schwenz,
+where "Johann Giese" (600 rt, no. 2), Heinrich, Christian and Friedrich Giese and a
+"Friedrich Jetzingera" (400 rt, no. 36) stand — name recurrences only, no
+identification). (4) Held (1801) says of Triebenfeld only his earlier Krotoszyn role and
+the Früson affair, nothing of Oleśnica.
+
+**Documents.** literature/materialien1861/original.md lines 2553–2607 ("Einige
+Rescripte und Erlasse betreffend den Verkauf und die Verpachtung dieser verschenkten
+Güter an eingeborene Polen"; "Breslau, 19. Dezember 1796."; "Berlin, 24. Februar 1800.
+Voss. Goldbeck. Alvensleben."; "dass eine solche Vererbpachtung ebenfalls unerlaubt
+sein soll; ... Posen, 27. Januar 1801."). literature/breyer1938/original.md line 235,
+lines 594–609 (line 594 "Heinrich Giese | 700", line 595 "Johann Giese | 600", line 597
+"Christian Giese | 500", line 602 "Friedrich Giese | 350", line 609 "Friedrich
+Jetzingera"). literature/wasicki1953/english.md line 736; original.md line 736.
+literature/held1801/notes.md lines 26–27; original.md by grep. f165 (the 1797 grant).
+
+**Belongs to.** `literature/links.yml` (a link for `materialien1861` pp. 172–174 if the
+editor wants the rescripts shown beside the essay's Pszczew/Oleśnica paragraphs);
+`literature/materialien1861/notes.md` and `literature/breyer1938/notes.md` (Wasicki's
+1796 compression; the 1818 Święcia list); not a finding of the ledger.
+
+**Identifications.** The rescripts are the book's text, its footnotes 133–135 not
+checked against the printed pages (none opened); the comparison with the 1805 refusals
+is Claude's. The name recurrences in Breyer's 1818 list are observations only: nothing
+joins the Święcia landowners of 1818 to the Oleśnica lessees of 1804. The 1796/1797
+compression in Breyer and Wasicki is measured against the edition's 1797 charter (f165).
+
+**Status.** Candidate.
+
 ## Holdings swept
 
 ### medieval — `kdw` (swept 2026-12-31)
@@ -7783,3 +8200,26 @@ pages probably the officers' charters); German era essay and about pages; other
 holdings beyond greps and cited passages; Held's middle body (pp. 20–240)
 searched only; the other books beyond cited entries and searches; maps,
 photographs, newspapers.
+
+#### `ihagrrep7cnr3705` (swept 2027-01-01)
+
+I. HA GR, Rep. 7 C, Nr. 3705 (GStA PK): one document on 17 scans (Triebenfeld's
+petition of 18 September 1805 for the sequestration of Oleśnica), with the
+file's title page. Read notes, unit.yml, rulings, about, office notes,
+correspondents, corpus, whole translation; cross-read `oe1bu9454` (the
+Olesnica letters), `iharep162nr295` (the mortgage certificate),
+`oe1bu14525` (the Dierschlag extract), `oe1bu14526` (the Pszczew refusal),
+`app539680801` (the 1806 consent's B clause), the other hohenlohe holdings by
+grep, and the books as witnesses (`materialien1861` rescripts, Breyer,
+Wasicki, Held). Findings f169–f175. Checked without a finding: who concluded
+the lease and why refused (`olesnica-lease-who-made-it`, published),
+the consent's B clause and Silesian edict date variant (already 3705/801),
+Oleśnica's place in the 1797 grant (f165) and the 1791/1797 counts (f160),
+Mondro (already on record), the three surveyors and the lease terms, the
+file's name forms ("Hohenlohe Oehringen", "Oleszinia"), Breyer's 18 May 1805
+(f121), the later Olesnica commune, the legal citations, the office marks.
+Not read: scans and the intake files; German era essay and about pages;
+other holdings beyond cited passages and greps; `oe1bu9454` only in cited
+letters and translations; `materialien1861` rescripts not checked against
+the printed pages; Held pp. 20–240 by grep only; maps, photographs,
+newspapers.

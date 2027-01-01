@@ -8066,3 +8066,12 @@ zagorow.pl English is a source translation shown beside its original.
 - A sub-agent run that ends on a network error ("Can't reach gw.lunaroute.com") may have written
   nothing: check for its `scratch/findings/<slug>.md` first; if there is none, relaunch the
   brief in a fresh session (seen 2027-01-01).
+- Single holding (2027-01-01): hohenlohe `ihagrrep7cnr3705`, seven findings f169-f175 (the April
+  1805 refusals of the Oleśnica and Pszczew leases against the 28 January 1806 consent and its
+  cabinet orders of 22 October and 7 December 1805; the Kalisz mortgage book's provisional
+  protestation for Giese, Bagans and Gietzinger of 18 December 1804 against the petition's "no
+  titulus possessionis"; the lease's afterlife to 1811 and the three lessees' trades; the 1806
+  revenue survey's unpaid 2,000 rt canon among 40,260 rt; the arrested Christmas 1804 instalment
+  and the 48,000 rt "Olesnicer Verlust"; the surveyor's attestation against "nichts rechtes an
+  Charten oder Vermeßungs Register"; the books' rescripts and Breyer's/Wasicki's 1796 compression).
+  41 of 64 holdings swept, 175 findings f001-f175. Next `ihagrrep7cnr3709`.
