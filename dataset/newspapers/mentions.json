@@ -231,6 +231,17 @@
   "context": "wke. 14. Karol Bellermann. 15. Wojciech Zelwer. 16. Ignacy Fili¬"
  },
  {
+  "kind": "person",
+  "entity": "prusimska",
+  "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+  "surface": "Miączyńskiej",
+  "work": "dziennikurzgubkaliskiej1839n45",
+  "cite": "Dziennik Urzedowy Gubernii Kaliskiej (1839)",
+  "passage": "item",
+  "line": 170,
+  "context": "bu Hr. Miączyńskiej dłużniczce, oraz Piotrowi Pawłowi Trzebuchowskie¬"
+ },
+ {
   "kind": "place",
   "entity": "kalisz",
   "display": "Kalisz (Kalisch)",
@@ -724,6 +735,17 @@
   "passage": "item",
   "line": 99,
   "context": "rol Bellermann, 15. Wojciech Zelwer, 16. Ignacy Filipowski."
+ },
+ {
+  "kind": "person",
+  "entity": "prusimska",
+  "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+  "surface": "Miączyńskiej",
+  "work": "dziennikurzgubkaliskiej1840n5",
+  "cite": "Dziennik Urzedowy Gubernii Kaliskiej (1840)",
+  "passage": "item",
+  "line": 125,
+  "context": "Trąbczyn i Szetlewek, Michalinie z Prusińskich ostatniego ślubu Hr. Miączyńskiej"
  },
  {
   "kind": "place",
@@ -1527,6 +1549,28 @@
   "passage": "item",
   "line": 6,
   "context": "nazwy niemieckie, np. Emilienhain, Lud¬"
+ },
+ {
+  "kind": "person",
+  "entity": "prusimska",
+  "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+  "surface": "Miączyńskiej",
+  "work": "kurjerwarszawski1851n37",
+  "cite": "Kurjer Warszawski (1851)",
+  "passage": "item",
+  "line": 4,
+  "context": "Dambskiej, powtórnego Hr: Miączyńskiej, która po 73-"
+ },
+ {
+  "kind": "person",
+  "entity": "miaczynski",
+  "display": "Stanisław Miączyński",
+  "surface": "Miączyńskim",
+  "work": "kurjerwarszawski1851n37",
+  "cite": "Kurjer Warszawski (1851)",
+  "passage": "item",
+  "line": 17,
+  "context": "Stanisławem Hr: Miączyńskim, niegdy Pułkownikiem"
  },
  {
   "kind": "place",

@@ -24,7 +24,7 @@ hits_docs_count: 19
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})), *Ossiny* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59]
+Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})), *Ossiny* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59] Osiny stands in the 1820 notice of the Kalisz Mortgage Commission (with Trąbczyn, Szetlewek and Nowa Wieś, for 7 October 1820), among the villages of the Trąbczyn estate in the 1839 and 1840 sale notices, and in the 1842 register of liquidation certificates at 346 złoty.[^60]
 
 [^56]: [Parish of Trąbczyn, marriages 1597–1775, p. 8 (image 342).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
@@ -33,6 +33,8 @@ Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn 
 [^58]: [*Nazwy miejscowe Polski*, 8:178.]({% endraw %}{{ '/literature/nmpol/#p-c20' | relative_url }}{% raw %})
 
 [^59]: [APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754.]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
+
+[^60]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

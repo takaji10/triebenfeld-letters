@@ -13,7 +13,8 @@ location:
   lat: 52.11667
   lon: 18.0
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Szetlewek, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^73] Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^74] *Szetlewka* (von Pfau 1770); *Szelkowek* (Trąbczyn 1790); *Szedlewek* (Gilly 1802). The Słownik geograficzny records the settlement.[^80]
+text_en: "Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^73] Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^74] *Szetlewka* (von Pfau 1770); *Szelkowek* (Trąbczyn 1790); *Szedlewek* (Gilly 1802). The Słownik geograficzny records the settlement.[^80] The Mortgage Commission of the Kalisz Voivodeship set 7 October 1820 for the regulation of the mortgage of the Trąbczyn and Szetlewek estates; in 1839 Marcin Radoński of Jarantów had them attached for 950,000 złoty (the 1840 notice repeating the attachment for 250,000 złoty, with a bid of 124,687 złoty for Szetlewek at the auction of 5/17 January 1840), and the register of 1842 entered the Szetlewek farm at 1,736 złoty and the village at 604, with a separate row for Szetlew village at 1,164.[^81]"
+additions_de: " Die Hypothekenkommission der Woiwodschaft Kalisz setzte den 7. Oktober 1820 für die Regelung der Hypothek der Güter Trąbczyn und Szetlewek fest; 1839 ließ Marcin Radoński von Jarantów sie wegen 950.000 Złoty beschlagnahmen (die Ankündigung von 1840 wiederholt die Beschlagnahme für 250.000 Złoty, mit einem Gebot von 124.687 Złoty für Szetlewek in der Versteigerung vom 5./17. Januar 1840), und das Verzeichnis von 1842 führte den Hof Szetlewek mit 1.736 Złoty und das Dorf mit 604 auf, mit einer eigenen Zeile für das Dorf Szetlew mit 1.164."
 names:
 - form: Szetlewek
   year: null
@@ -191,4 +192,24 @@ footnotes:
     locator: t. XI, p. 911
     status: missing
   note: null
+- n: 81
+  text: Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21
+  refs:
+  - source: dziennikurzwojwagustowskiego1820n38
+    locator: pp. 323-324
+    link: /newspapers/dziennikurzwojwagustowskiego1820n38/
+    status: linked
+  - source: dziennikurzgubkaliskiej1839n45
+    locator: pp. 943-948
+    link: /newspapers/dziennikurzgubkaliskiej1839n45/
+    status: linked
+  - source: dziennikurzgubkaliskiej1840n5
+    locator: pp. 65-69
+    link: /newspapers/dziennikurzgubkaliskiej1840n5/
+    status: linked
+  - source: dziennikurzgubkaliskiej1842d26
+    locator: pp. 19-21
+    link: /newspapers/dziennikurzgubkaliskiej1842d26/
+    status: linked
+  note: Claude's addition (t1032)
 review: []

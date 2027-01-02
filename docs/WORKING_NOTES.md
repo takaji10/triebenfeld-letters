@@ -8147,3 +8147,31 @@ zagorow.pl English is a source translation shown beside its original.
   quote is reported missing (seen 2027-01-01).
 - The ledger's entries for the batch now carry the merged wording of the original candidate
   files in scratch/findings/, which are not committed; the ledger is the record.
+
+
+## The 2027-01-01 newspaper items and Mucha and Olczak: supplementary sweep and t1032 (2027-01-02)
+
+- The editor asked for the supplementary sweep and t1032. Five sub-agents swept the remaining
+  items (przewodnikpolski1829n104, gazetawarszawska1833n283, kurjerwarszawski1851n37,
+  dziennikurzgubkaliskiej1842d26, muchaolczak1976); Claude checked every quote by script and
+  entered f284-f296 in docs/FINDINGS.md (the ledger now has 296 findings f001-f296). The section
+  "The 2027-01-01 newspaper items and Mucha and Olczak (supplementary sweep, 2027-01-02)" holds
+  them; t948's done note now gives the total.
+- t1032 page work: the gazetteer prose and footnotes of Trąbczyn, Szetlewek, Osiny, Mariantów,
+  Nowawieś and Michalinów Olędry now cite the 1820, 1839, 1840 and 1842 official gazettes, and
+  those of Bukowe and Huta Trąbczyńska cite Mucha and Olczak (1976). The gazetteer checker
+  (pipeline/gazetteer/gazetteer.py) now knows a /newspapers/<slug>/ link; the source keys
+  (muchaolczak1976 and the four newspaper items) were added to reference/gazetteer_sources.yml.
+  person pages: the biographies of `prusimska`, `miaczynski-wlodzimierz` and `zelmer` carry the
+  new mentions (reference/people_bios.yml, English and German), and references.yml was rebuilt
+  so the "In the newspapers" lists show the new items.
+- **The register's patterns take the nominative only**: "Miączyńska"/"Miączyński" missed the
+  1851 obituary's "Miączyńskiej" (Michalina) and "Miączyńskim" (Stanisław), so no index rule
+  existed and the obituary did not show on their person pages. Press-only patterns were added
+  under newspapers/index.yml `patterns.person` (prusimska: "Miączyńskiej"; miaczynski:
+  "Miączyńskim") with the rulings under `people:`, and newspapers_index.py was rerun (now also
+  indexes the 1839 and 1840 notices' "Miączyńskiej" to Michalina). The 1851 obituary notes'
+  claim about index rules was true only after this.
+- Rebuilt in order: newspapers_index.py --check, gazetteer.py --check, build_site_data.py,
+  references_site.py, person_pages.py, place_pages.py, search_indexes.py; Jekyll build and
+  verify_site.py passed (721 documents; 324 place pages; 0 broken links); check_rules passed.

@@ -13,7 +13,8 @@ location:
   lat: 52.14177
   lon: 17.93662
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Nowa Wieś, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54]
+text_en: "Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54] The notice of the Kalisz Mortgage Commission of 1820 lists Nowawieś with Trąbczyn, Osiny and Szetlewek for 7 October 1820 (there called Nowawieś zarobna Trąbczynek); the sale notices of 1839 and 1840 name the farm and working village of Nowa Wieś, and the 1842 register of liquidation certificates enters the farm in the gmina of Trąbczyn at 1,352 złoty, the village of Nowawieś Trąbcz. at 423, and the Nowawieś, Szetlewek and Trąbczyn manors at 21.[^55]"
+additions_de: " Die Bekanntmachung der Hypothekenkommission von Kalisz von 1820 führt Nowawieś mit Trąbczyn, Osiny und Szetlewek für den 7. Oktober 1820 auf (dort Nowawieś zarobna Trąbczynek genannt); die Verkaufsanzeigen von 1839 und 1840 nennen den Hof und das Arbeitsdorf Nowa Wieś, und das Verzeichnis der Liquidationsnachweise von 1842 setzt den Hof in der Gmina Trąbczyn mit 1.352 Złoty an, das Dorf Nowawieś Trąbcz. mit 423 und die Vorwerke Nowawieś, Szetlewek und Trąbczyn mit 21."
 names:
 - form: Nowa Wieś
   year: null
@@ -125,4 +126,24 @@ footnotes:
     link: /documents/app53170koningr145/1/#p4
     status: linked
   note: “Trąbczynkiem małym, czyli nowa Wsią nazwaną”
+- n: 55
+  text: Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21
+  refs:
+  - source: dziennikurzwojwagustowskiego1820n38
+    locator: pp. 323-324
+    link: /newspapers/dziennikurzwojwagustowskiego1820n38/
+    status: linked
+  - source: dziennikurzgubkaliskiej1839n45
+    locator: pp. 943-948
+    link: /newspapers/dziennikurzgubkaliskiej1839n45/
+    status: linked
+  - source: dziennikurzgubkaliskiej1840n5
+    locator: pp. 65-69
+    link: /newspapers/dziennikurzgubkaliskiej1840n5/
+    status: linked
+  - source: dziennikurzgubkaliskiej1842d26
+    locator: pp. 19-21
+    link: /newspapers/dziennikurzgubkaliskiej1842d26/
+    status: linked
+  note: Claude's addition (t1032)
 review: []

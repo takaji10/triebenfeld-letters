@@ -22672,7 +22672,7 @@ person:
         why_de: Auszug aus den Fürstlich Hohenloheschen Liquidationsprotokollen mit 142 Kapitalforderungen,
           zusammen 17,874 Rthl Gold und 1,414,377 Rthl 7 g 11 d Courant.
   miaczynski:
-    total: 15
+    total: 16
     groups:
     - key: letter
       en: Letters
@@ -22796,13 +22796,20 @@ person:
     - key: newspapers
       en: Newspapers
       de: Zeitungen
-      n: 2
+      n: 3
       items:
       - links:
         - url: /newspapers/dziennikpoznanski18791220/
           url_de: /de/zeitungen/dziennikpoznanski18791220/
           en: Dziennik Poznański (1879), Death notice of Count Włodzimierz Miączyński
           de: Dziennik Poznański (1879), Todesanzeige des Grafen Włodzimierz Miączyński
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerwarszawski1851n37/
+          url_de: /de/zeitungen/kurjerwarszawski1851n37/
+          en: Kurjer Warszawski (1851), Obituary of Michalina Miączyńska
+          de: Kurjer Warszawski (1851), Nachruf auf Michalina Miączyńska
         why_en: ''
         why_de: ''
       - links:
@@ -22813,7 +22820,7 @@ person:
         why_en: ''
         why_de: ''
   miaczynski-wlodzimierz:
-    total: 5
+    total: 7
     groups:
     - key: petition
       en: Petitions
@@ -22874,8 +22881,24 @@ person:
     - key: newspapers
       en: Newspapers
       de: Zeitungen
-      n: 1
+      n: 3
       items:
+      - links:
+        - url: /newspapers/dziennikwarszawski1868n63/
+          url_de: /de/zeitungen/dziennikwarszawski1868n63/
+          en: Dziennik Warszawski (1868), The Liquidation Commission in the Kingdom of Poland
+          de: Dziennik Warszawski (1868), Die Liquidationskommission im Königreich Polen
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerwarszawski1858n265/
+          url_de: /de/zeitungen/kurjerwarszawski1858n265/
+          en: Kurjer Warszawski (1858), Return of Włodzimierz Miączyński and Piotr Falkiewicz to civil
+            rights
+          de: Kurjer Warszawski (1858), Rückgabe der bürgerlichen Rechte an Włodzimierz Miączyński und
+            Piotr Falkiewicz
+        why_en: ''
+        why_de: ''
       - links:
         - url: /newspapers/twojaslupca20150706/
           url_de: /de/zeitungen/twojaslupca20150706/
@@ -26042,7 +26065,7 @@ person:
         why_en: ''
         why_de: ''
   prusimska:
-    total: 100
+    total: 105
     groups:
     - key: letter
       en: Letters
@@ -26914,6 +26937,50 @@ person:
             arms Nałęcz (ID: 4.285.619), Marriages, children, grandchildren and great-grandchildren'
           de: 'Minakowska (2026, Antoni Prusimski), Antoni Michał Kazimierz Ostroróg-Prusimski z Kolna
             h. Nałęcz (ID: 4.285.619), Ehen, Kinder, Enkel und Urenkel'
+        why_en: ''
+        why_de: ''
+    - key: newspapers
+      en: Newspapers
+      de: Zeitungen
+      n: 5
+      items:
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1839n45/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1839n45/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1839), The first announcement of the sale of the Trąbczyn
+            and Szetlewek estates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1839), Die erste Bekanntmachung des Verkaufs der Güter
+            Trąbczyn und Szetlewek
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1840n5/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1840n5/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1840), The auction of the Trąbczyn and Szetlewek estates
+            (1840)
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1840), Die Versteigerung der Güter Trąbczyn und Szetlewek
+            (1840)
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/gazetawarszawska1833n283/
+          url_de: /de/zeitungen/gazetawarszawska1833n283/
+          en: Gazeta Warszawska (1833), Arrivals in Warsaw
+          de: Gazeta Warszawska (1833), In Warschau angekommen
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerwarszawski1851n37/
+          url_de: /de/zeitungen/kurjerwarszawski1851n37/
+          en: Kurjer Warszawski (1851), Obituary of Michalina Miączyńska
+          de: Kurjer Warszawski (1851), Nachruf auf Michalina Miączyńska
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/przewodnikpolski1829n104/
+          url_de: /de/zeitungen/przewodnikpolski1829n104/
+          en: Przewodnik Polski (1829), Arrivals in Warsaw
+          de: Przewodnik Polski (1829), In Warschau angekommen
         why_en: ''
         why_de: ''
   prusimski:
@@ -41053,7 +41120,7 @@ person:
         why_en: ''
         why_de: ''
   zelmer:
-    total: 12
+    total: 14
     groups:
     - key: register
       en: Registers
@@ -41192,6 +41259,29 @@ person:
           url_de: /de/literatur/kneifel1937/#p-256
           en: p. 256
           de: S. 256
+        why_en: ''
+        why_de: ''
+    - key: newspapers
+      en: Newspapers
+      de: Zeitungen
+      n: 2
+      items:
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1839n45/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1839n45/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1839), The first announcement of the sale of the Trąbczyn
+            and Szetlewek estates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1839), Die erste Bekanntmachung des Verkaufs der Güter
+            Trąbczyn und Szetlewek
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1840n5/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1840n5/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1840), The auction of the Trąbczyn and Szetlewek estates
+            (1840)
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1840), Die Versteigerung der Güter Trąbczyn und Szetlewek
+            (1840)
         why_en: ''
         why_de: ''
   zerboni:
@@ -41772,7 +41862,7 @@ person:
           33 bis 46 des Bandes; Blatt 36 recto ist nicht fotografiert).
 place:
   trabczyn:
-    total: 362
+    total: 371
     groups:
     - key: letter
       en: Letters
@@ -44776,7 +44866,7 @@ place:
     - key: newspapers
       en: Newspapers
       de: Zeitungen
-      n: 6
+      n: 15
       items:
       - links:
         - url: /newspapers/dziennikpoznanski18791220/
@@ -44786,10 +44876,71 @@ place:
         why_en: ''
         why_de: ''
       - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1839n45/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1839n45/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1839), The first announcement of the sale of the Trąbczyn
+            and Szetlewek estates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1839), Die erste Bekanntmachung des Verkaufs der Güter
+            Trąbczyn und Szetlewek
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1840n5/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1840n5/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1840), The auction of the Trąbczyn and Szetlewek estates
+            (1840)
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1840), Die Versteigerung der Güter Trąbczyn und Szetlewek
+            (1840)
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1842d26/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1842d26/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1842), Register of liquidation certificates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1842), Verzeichnis der Liquidationsnachweise
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzwojwagustowskiego1820n38/
+          url_de: /de/zeitungen/dziennikurzwojwagustowskiego1820n38/
+          en: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Mortgage Commission of the Kalisz Voivodeship
+          de: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Hypothekenkommission der Woiwodschaft
+            Kalisz
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikwarszawski1868n63/
+          url_de: /de/zeitungen/dziennikwarszawski1868n63/
+          en: Dziennik Warszawski (1868), The Liquidation Commission in the Kingdom of Poland
+          de: Dziennik Warszawski (1868), Die Liquidationskommission im Königreich Polen
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/gazetawarszawska1833n283/
+          url_de: /de/zeitungen/gazetawarszawska1833n283/
+          en: Gazeta Warszawska (1833), Arrivals in Warsaw
+          de: Gazeta Warszawska (1833), In Warschau angekommen
+        why_en: ''
+        why_de: ''
+      - links:
         - url: /newspapers/kurjerpoznanski19330712/
           url_de: /de/zeitungen/kurjerpoznanski19330712/
           en: Kurjer Poznański (1933), Hitlerized colonists
           de: Kurjer Poznański (1933), Hitlerisierte Kolonisten
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerwarszawski1851n37/
+          url_de: /de/zeitungen/kurjerwarszawski1851n37/
+          en: Kurjer Warszawski (1851), Obituary of Michalina Miączyńska
+          de: Kurjer Warszawski (1851), Nachruf auf Michalina Miączyńska
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerwarszawski1863n282/
+          url_de: /de/zeitungen/kurjerwarszawski1863n282/
+          en: Kurjer Warszawski (1863), From the Konin district
+          de: Kurjer Warszawski (1863), Aus dem Koniner Kreis
         why_en: ''
         why_de: ''
       - links:
@@ -44804,6 +44955,13 @@ place:
           url_de: /de/zeitungen/ostdeutscherbeobachter19420197/
           en: Ostdeutscher Beobachter (1942), A 225-year-old German settlement in the Wartheland
           de: Ostdeutscher Beobachter (1942), 225 Jahre alte deutsche Siedlung im Wartheland
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/przewodnikpolski1829n104/
+          url_de: /de/zeitungen/przewodnikpolski1829n104/
+          en: Przewodnik Polski (1829), Arrivals in Warsaw
+          de: Przewodnik Polski (1829), In Warschau angekommen
         why_en: ''
         why_de: ''
       - links:
@@ -50274,7 +50432,7 @@ place:
         why_de: Der Bericht über die Visitation der Pfarrei Trąbczyn im Dekanat Konin, auf Polnisch, von
           1790 und 1791 (Blatt 23 Rückseite bis 33 des Bandes).
   zagorowo:
-    total: 265
+    total: 267
     groups:
     - key: letter
       en: Letters
@@ -51416,7 +51574,7 @@ place:
     - key: literature
       en: Literature
       de: Literatur
-      n: 144
+      n: 146
       items:
       - links:
         - url: /literature/slownik/#p-c01
@@ -51761,6 +51919,17 @@ place:
           url_de: /de/literatur/kneifel1964/#p-257
           en: p. 257
           de: S. 257
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/muchaolczak1976/#p-279
+          url_de: /de/literatur/muchaolczak1976/#p-279
+          en: Mucha and Olczak (1976), Bukowe, commune of Zagórów, Konin voivodeship. Site I, p. 279
+          de: Mucha and Olczak (1976), Bukowe, gm. Zagórów, woj. konińskie. Stanowisko I, S. 279
+        - url: /literature/muchaolczak1976/#p-280
+          url_de: /de/literatur/muchaolczak1976/#p-280
+          en: p. 280
+          de: S. 280
         why_en: ''
         why_de: ''
       - links:
@@ -58635,7 +58804,7 @@ place:
         why_en: ''
         why_de: ''
   lukom:
-    total: 72
+    total: 73
     groups:
     - key: report
       en: Reports
@@ -59283,7 +59452,7 @@ place:
     - key: literature
       en: Literature
       de: Literatur
-      n: 10
+      n: 11
       items:
       - links:
         - url: /literature/slownik/#p-c06
@@ -59304,6 +59473,13 @@ place:
           url_de: /de/literatur/slownik/#p-c33
           en: Łukom [Słownik geograficzny, t. XVI, p. 282]
           de: Łukom [Słownik geograficzny, t. XVI, p. 282]
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/muchaolczak1976/#p-280
+          url_de: /de/literatur/muchaolczak1976/#p-280
+          en: Mucha and Olczak (1976), Bukowe, commune of Zagórów, Konin voivodeship. Site I, p. 280
+          de: Mucha and Olczak (1976), Bukowe, gm. Zagórów, woj. konińskie. Stanowisko I, S. 280
         why_en: ''
         why_de: ''
       - links:
@@ -61378,7 +61554,7 @@ place:
         why_en: ''
         why_de: ''
   szetlewek:
-    total: 53
+    total: 57
     groups:
     - key: letter
       en: Letters
@@ -61908,6 +62084,44 @@ place:
           url_de: /de/literatur/wasicki1953/#p-174
           en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 174
           de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 174
+        why_en: ''
+        why_de: ''
+    - key: newspapers
+      en: Newspapers
+      de: Zeitungen
+      n: 4
+      items:
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1839n45/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1839n45/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1839), The first announcement of the sale of the Trąbczyn
+            and Szetlewek estates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1839), Die erste Bekanntmachung des Verkaufs der Güter
+            Trąbczyn und Szetlewek
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1840n5/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1840n5/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1840), The auction of the Trąbczyn and Szetlewek estates
+            (1840)
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1840), Die Versteigerung der Güter Trąbczyn und Szetlewek
+            (1840)
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1842d26/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1842d26/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1842), Register of liquidation certificates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1842), Verzeichnis der Liquidationsnachweise
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzwojwagustowskiego1820n38/
+          url_de: /de/zeitungen/dziennikurzwojwagustowskiego1820n38/
+          en: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Mortgage Commission of the Kalisz Voivodeship
+          de: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Hypothekenkommission der Woiwodschaft
+            Kalisz
         why_en: ''
         why_de: ''
   drzewce:
@@ -69697,7 +69911,7 @@ place:
           zu Hohenlohe-Ingelfingen, die Güter Kolno und Kamionna für 142000 Rthl an den Bankrendanten
           George Conrad Leixner in Frankfurt an der Oder verkauft, und ist unter dem Siegel …
   osiny:
-    total: 24
+    total: 28
     groups:
     - key: decree
       en: Decrees
@@ -69963,6 +70177,44 @@ place:
           url_de: /de/literatur/tekidworzaczka/#p-c10
           en: Nr. 1176 (1720)
           de: Nr. 1176 (1720)
+        why_en: ''
+        why_de: ''
+    - key: newspapers
+      en: Newspapers
+      de: Zeitungen
+      n: 4
+      items:
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1839n45/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1839n45/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1839), The first announcement of the sale of the Trąbczyn
+            and Szetlewek estates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1839), Die erste Bekanntmachung des Verkaufs der Güter
+            Trąbczyn und Szetlewek
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1840n5/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1840n5/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1840), The auction of the Trąbczyn and Szetlewek estates
+            (1840)
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1840), Die Versteigerung der Güter Trąbczyn und Szetlewek
+            (1840)
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzgubkaliskiej1842d26/
+          url_de: /de/zeitungen/dziennikurzgubkaliskiej1842d26/
+          en: Dziennik Urzedowy Gubernii Kaliskiej (1842), Register of liquidation certificates
+          de: Dziennik Urzedowy Gubernii Kaliskiej (1842), Verzeichnis der Liquidationsnachweise
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/dziennikurzwojwagustowskiego1820n38/
+          url_de: /de/zeitungen/dziennikurzwojwagustowskiego1820n38/
+          en: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Mortgage Commission of the Kalisz Voivodeship
+          de: Dziennik Urzedowy Wojewodztwa Augustowskiego (1820), Hypothekenkommission der Woiwodschaft
+            Kalisz
         why_en: ''
         why_de: ''
   brzyce:

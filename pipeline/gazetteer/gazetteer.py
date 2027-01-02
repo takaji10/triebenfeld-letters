@@ -89,6 +89,11 @@ def check():
             if not os.path.isdir(os.path.join(ROOT, 'literature', m.group(1))):
                 err(slug, 'link %s: no such work folder' % link)
             return
+        m = re.match(r'^/newspapers/([^/]+)/$', link)
+        if m:
+            if not os.path.isdir(os.path.join(ROOT, 'newspapers', m.group(1))):
+                err(slug, 'link %s: no such newspaper item' % link)
+            return
         m = re.match(r'^/glossary/#(.+)$', link)
         if m:
             if m.group(1) not in gl_ids:

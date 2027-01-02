@@ -24,9 +24,11 @@ hits_docs_count: 16
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Łazy. A wrought iron workshop (Ger. *Eisenhammer*) and a watermill were located in the same vicinity on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}). Nazwy miejscowe Polski records it as *Marjantów* in 1877, *Maryantów* in 1885, *Marjantów* in 1921 and *Mariantów* in 1981.[^1]
+Village east of Łazy. A wrought iron workshop (Ger. *Eisenhammer*) and a watermill were located in the same vicinity on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}). Nazwy miejscowe Polski records it as *Marjantów* in 1877, *Maryantów* in 1885, *Marjantów* in 1921 and *Mariantów* in 1981.[^1] The sale notices of the Trąbczyn estate of 1839 and 1840 list the working village of Maryantów among the estate's villages.[^2]
 
 [^1]: [*Nazwy miejscowe Polski*, 6:523.]({% endraw %}{{ '/literature/nmpol/#p-c17' | relative_url }}{% raw %})
+
+[^2]: [Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69.]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

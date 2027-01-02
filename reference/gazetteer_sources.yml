@@ -474,3 +474,27 @@ sources:
     wanted: the entries cited (vols 1-6 from the clean transcription; 7-18 from RCIN)
     short: "*Nazwy miejscowe Polski*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
     loc: dict
+
+  muchaolczak1976:
+    cite: "Maria Mucha and Jerzy Olczak, \"Bukowe, gm. Zagórów, woj. konińskie. Stanowisko I\", Informator Archeologiczny 9 (1976), pp. 279-280"
+    kind: article
+    resolve: literature
+    work: muchaolczak1976
+    short: "Mucha and Olczak, \u201cBukowe\u201d"
+    loc: lit
+  dziennikurzgubkaliskiej1839n45:
+    cite: "Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45"
+    kind: newspaper
+    resolve: np
+  dziennikurzgubkaliskiej1840n5:
+    cite: "Dziennik Urzędowy Guberni Kaliskiej, 1840 nr 5, Dodatek 1szy"
+    kind: newspaper
+    resolve: np
+  dziennikurzgubkaliskiej1842d26:
+    cite: "Dziennik Urzędowy Guberni Kaliskiej, 1842, Dodatek do nr 26"
+    kind: newspaper
+    resolve: np
+  dziennikurzwojwagustowskiego1820n38:
+    cite: "Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38"
+    kind: newspaper
+    resolve: np

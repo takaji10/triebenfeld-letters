@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 5 decision, 2 task, 16 claude, 8 waiting.
+30 open: 5 decision, 2 task, 15 claude, 8 waiting.
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -284,14 +284,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Słowiński (2023): the number "twenty-five" photographs; whether the 1718 date is the Ostdeutscher Beobachter's or the annex's; and Jacek Kin's share of the translations.
       - Gulke's first name, and the Erdmann dates the book gives.
       Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/), [Żychliński (1885)](/literature/zychlinski1885/), [Chodyła (2015)](/literature/chodyla2015/), [Łukasiewicz (1997)](/literature/lukasiewicz1997/), [Paciorkowski (1776)](/literature/paciorkowski1776/), [Karwowski (1900)](/literature/karwowski1900/)
-
-- [ ] **Integrate the 2027-01-01 newspaper items into the place and person pages, and into the t948 findings sweep** (`t1032-newspaper-batch-integration`, claude). The ten newspaper items and the Mucha and Olczak work added on 2027-01-01 name places,
-      people and events that the site pages and the t948 cross-corpus findings sweep
-      have not yet taken up. Read them against the place pages, person biographies, era
-      pages and docs/FINDINGS.md; add the connections and page mentions the index does
-      not give, and include these items in the t948 sweep. No answer is needed from you.
-      - Place pages: Bukowe and Huta Trąbczyńska (Mucha and Olczak), and Trąbczyn, Szetlewek, Osiny, Mariantów, Nowawieś and Michalinów Olędry (the 1839, 1840, 1842 and 1820 items) — check the "In the literature" and "In the newspapers" boxes and the page prose.
-      - Person pages: Włodzimierz Miączyński (the 1858 return to civil rights and the 1868 Szatumek payment), Michalina Miączyńska (the 1829 and 1833 arrival lists; the 1851 obituary), the Zelmer family (the 1839 and 1840 colonist lists).
-      - t948 sweep: done 2027-01-01 (the sweep is complete, f001-f283): the 1839 and 1840 sale notices and the colony figures (f263), the 1820 mortgage notice and "Lary"/Łazy (f247), the 1858 resolution and the 1868 liquidation entry (f270), the 1863 report read and dropped, the 1842 Wykaz seen; the place and person page points above remain open.
-      - The open readings from this batch are in docs/NEEDS_CONFIRMATION.md, "The newspaper items of 2027-01-01 (the Trąbczyn Research batch)".
-      Concerns: [Dziennik Urzędowy Gubernii Kaliskiej 1839 nr 45](/newspapers/dziennikurzgubkaliskiej1839n45/), [Dziennik Urzędowy Gubernii Kaliskiej 1840 nr 5](/newspapers/dziennikurzgubkaliskiej1840n5/), [Dziennik Urzędowy Gubernii Kaliskiej 1842 Dodatek 26](/newspapers/dziennikurzgubkaliskiej1842d26/), [Dziennik Urzędowy Województwa Augustowskiego 1820 nr 38](/newspapers/dziennikurzwojwagustowskiego1820n38/), [Dziennik Warszawski 1868 nr 63](/newspapers/dziennikwarszawski1868n63/), [Przewodnik Polski 1829 nr 104](/newspapers/przewodnikpolski1829n104/), [Gazeta Warszawska 1833 nr 283](/newspapers/gazetawarszawska1833n283/), [Kurjer Warszawski 1851 nr 37](/newspapers/kurjerwarszawski1851n37/), [Kurjer Warszawski 1858 nr 265](/newspapers/kurjerwarszawski1858n265/), [Kurjer Warszawski 1863 nr 282](/newspapers/kurjerwarszawski1863n282/), [Mucha and Olczak (1976), Bukowe](/literature/muchaolczak1976/), [Bukowe](/places/bukowe/), [Huta Trąbczyńska](/places/huta-trabczynska/), [Trąbczyn](/places/trabczyn/), [Szetlewek](/places/szetlewek/), [Michalinów Olędry](/places/michalinow-oledry/)

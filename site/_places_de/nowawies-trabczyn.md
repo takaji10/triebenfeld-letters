@@ -24,11 +24,13 @@ hits_docs_count: 25
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54]
+Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54] The notice of the Kalisz Mortgage Commission of 1820 lists Nowawieś with Trąbczyn, Osiny and Szetlewek for 7 October 1820 (there called Nowawieś zarobna Trąbczynek); the sale notices of 1839 and 1840 name the farm and working village of Nowa Wieś, and the 1842 register of liquidation certificates enters the farm in the gmina of Trąbczyn at 1,352 złoty, the village of Nowawieś Trąbcz. at 423, and the Nowawieś, Szetlewek and Trąbczyn manors at 21.[^55]
 
 [^53]: [Parish of Trąbczyn, marriages 1597–1775, p. 1 (image 334).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^54]: [“Trąbczynkiem małym, czyli nowa Wsią nazwaną” (“Relationes-oblatae [protocollon],” 1776, 656).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %})
+
+[^55]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

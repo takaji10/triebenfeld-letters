@@ -22,6 +22,12 @@ person:
     - key: item
       en: The item
       de: Das Stück
+  - slug: kurjerwarszawski1851n37
+    cite: Kurjer Warszawski (1851)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
   - slug: twojaslupca20150706
     cite: TwojaSłupca (2015)
     pages:
@@ -55,8 +61,26 @@ person:
       en: The item
       de: Das Stück
   prusimska:
+  - slug: dziennikurzgubkaliskiej1839n45
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1839)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: dziennikurzgubkaliskiej1840n5
+    cite: Dziennik Urzedowy Gubernii Kaliskiej (1840)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
   - slug: gazetawarszawska1833n283
     cite: Gazeta Warszawska (1833)
+    pages:
+    - key: item
+      en: The item
+      de: Das Stück
+  - slug: kurjerwarszawski1851n37
+    cite: Kurjer Warszawski (1851)
     pages:
     - key: item
       en: The item

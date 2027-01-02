@@ -13,8 +13,8 @@ location:
   lat: 52.12586
   lon: 17.93077
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Osiny, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59]
-additions_de: Eine gerichtliche Besichtigung der Wälder von Trąbczyn am 9. Juli 1754 stellte fest, dass hinter Łazy und Osiny, bei Huta, wo das schönste Holz gestanden hatte, dieses geschlagen worden war und nur die schlechten Bäume zurückgeblieben waren; auch von den Eichen standen nur noch die schlechten, da die Hauländer das bessere Holz in den ihnen vor langer Zeit zugeteilten Hufen (*huby*) genommen hatten.
+text_en: "Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59] Osiny stands in the 1820 notice of the Kalisz Mortgage Commission (with Trąbczyn, Szetlewek and Nowa Wieś, for 7 October 1820), among the villages of the Trąbczyn estate in the 1839 and 1840 sale notices, and in the 1842 register of liquidation certificates at 346 złoty.[^60]"
+additions_de: "Eine gerichtliche Besichtigung der Wälder von Trąbczyn am 9. Juli 1754 stellte fest, dass hinter Łazy und Osiny, bei Huta, wo das schönste Holz gestanden hatte, dieses geschlagen worden war und nur die schlechten Bäume zurückgeblieben waren; auch von den Eichen standen nur noch die schlechten, da die Hauländer das bessere Holz in den ihnen vor langer Zeit zugeteilten Hufen (*huby*) genommen hatten. Osiny steht in der Bekanntmachung der Hypothekenkommission von Kalisz von 1820 (mit Trąbczyn, Szetlewek und Nowa Wieś, für den 7. Oktober 1820), unter den Dörfern des Gutes Trąbczyn in den Verkaufsanzeigen von 1839 und 1840 und im Verzeichnis der Liquidationsnachweise von 1842 mit 346 Złoty."
 names:
 - form: Osiny
   year: null
@@ -138,5 +138,25 @@ footnotes:
     link: /documents/app53170koningr136/1/#p4
     status: linked
   note: Claude's addition
+- n: 60
+  text: Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21
+  refs:
+  - source: dziennikurzwojwagustowskiego1820n38
+    locator: pp. 323-324
+    link: /newspapers/dziennikurzwojwagustowskiego1820n38/
+    status: linked
+  - source: dziennikurzgubkaliskiej1839n45
+    locator: pp. 943-948
+    link: /newspapers/dziennikurzgubkaliskiej1839n45/
+    status: linked
+  - source: dziennikurzgubkaliskiej1840n5
+    locator: pp. 65-69
+    link: /newspapers/dziennikurzgubkaliskiej1840n5/
+    status: linked
+  - source: dziennikurzgubkaliskiej1842d26
+    locator: pp. 19-21
+    link: /newspapers/dziennikurzgubkaliskiej1842d26/
+    status: linked
+  note: Claude's addition (t1032)
 review:
 - 'maps: more than one italic form in the clause of Perthées 1798 (Oszin; Ossiny)'

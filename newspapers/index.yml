@@ -16,6 +16,10 @@
 # `patterns:`).
 patterns:
   person:
+    # The 1851 obituary: "Hr: Miączyńskiej" (Michalina, the genitive of the
+    # entry's pattern) and "Stanisławem Hr: Miączyńskim" (her husband).
+    miaczynski: 'Miączyńskim'
+    prusimska: 'Miączyńskiej'
     # The 2015 report: "czy Aleksander i Włodzimierz Miączyński" - the Count of
     # the register (the editor, 2026-11-27).
     miaczynski-wlodzimierz: '(?<=Aleksander i Włodzimierz )Miączyński'
@@ -40,6 +44,7 @@ people:
                           # context (an heir of Trąbczyn of the name) against
                           # the register's man.
   miaczynski:
+    "Miączyńskim": true     # the 1851 obituary: "Stanisławem Hr: Miączyńskim"
     # The 2015 report's heirs-list names "Stanisław hrabia Miączyński, czy
     # Aleksander i Włodzimierz Miączyński". The editor (2026-11-27): all three
     # are the edition's - Stanisław is Michalina's husband (this entry);
@@ -89,6 +94,7 @@ people:
   neumann:
     "Neumann": "no: Walenty Neumann and Karol Neumann, colonist tenants of the Łazińsk and Michalinowo colonies in the 1839 and 1840 notices; the register's Neumann is not identified with them"
   prusimska:
+    "Miączyńskiej": true     # the 1851 obituary: "powtórnego Hr: Miączyńskiej"
     # The 1829 and 1833 arrival lists: "Miączyńska Michalina Hrabina/Hr: z
     # Trąbczyna" — the entry's own Michalina, the feminine form its pattern
     # takes.
