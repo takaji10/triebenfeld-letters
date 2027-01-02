@@ -8211,13 +8211,17 @@ zagorow.pl English is a source translation shown beside its original.
 
 - **Map features and name variants in prose (pilot, Szetlewek, 2027-01-02)**: the
   last two paragraphs of a brief history are prose summaries: the paragraph
-  before last gives the place's appearances and marked features on the maps in
-  prose (feature words link to the glossary, map `cited_as` forms are turned into
-  map links by `link_maps` in `history_lines`), and the last gives the variations
-  of the place's name in the documents and on the maps. The trial is
-  `reference/place_history/szetlewek.yml` (names and features from
-  `site/_data/place_maps.yml` and the gazetteer's `names`); the other pages do
-  not have these two paragraphs yet.
+  before last gives the place's first appearance on the maps and the features
+  marked there in prose, calling out only maps with something to say (not every
+  map the place is shown on), with feature words linked to the glossary and the
+  map `cited_as` forms turned into map links by `link_maps` in `history_lines`;
+  the last gives the variations of the place's name in the documents and on the
+  maps. The trial is `reference/place_history/szetlewek.yml` (names and features
+  from `site/_data/place_maps.yml` and the gazetteer's `names`); the other pages
+  do not have these two paragraphs yet. **The editor, 2027-01-02**: do not list
+  every map a place is shown on (they did not survey all maps and the list is
+  repetitive); call out a map only for its first mention or when there is
+  something to say about it (a feature, a variant form).
 
 - **All local pages combined (second pass, 2027-01-02)**: every one of the 140
   gazetteer entries and the four register-only local places (`kalisz`, `konin`,
