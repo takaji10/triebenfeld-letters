@@ -8236,6 +8236,16 @@ zagorow.pl English is a source translation shown beside its original.
   `Biskupice`, `Kapelusz` are ordinary words and were not matched without a
   distinctive phrase. The register entries stand without a pattern; their
   pages have no document references until a source names them.
+- **The indexes need their new pairs ruled before the deploy**: after a new
+  `places.yml` pattern, `check_rules.py --fast` passes but `--ci` (the workflow's
+  gate) runs `literature_index.py --check`, `newspapers_index.py --check` and
+  `places_index.py --check`, which fail on every unruled spelling. Rule each new
+  pair in `literature/index.yml`, `newspapers/index.yml`, `places/index.yml`
+  (true/yes or `"no: <reason>"`), rerun the three indexes (without `--check` to
+  rewrite mentions), then `references_site.py`, `person_pages.py`, `place_pages.py`,
+  `search_indexes.py`, Jekyll, and run `check_rules.py --ci` (not only `--fast`)
+  before pushing. The t072 rulings are appended at the end of the `places:` maps
+  of those three files (23 + 5 + 3 slugs; false pairs ruled no with reasons).
 - **Rebuilds after changing `places.yml`**: `python pipeline/build/build_site_data.py`
   (rewrites `places_named.yml`, `places.yml`, `places_index.yml`, ratings and
   search data), then `pipeline/build/references_site.py`,

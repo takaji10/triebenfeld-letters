@@ -118,3 +118,10 @@ places:
     # "Zagórów to miasto...", "Zagórów ma mieć wszystkie prawa..." etc. - the
     # town; literature/index.yml rules "Zagórów": yes.
     "Zagórów": true
+  kosciolkow:
+    "Kościołkowa": true
+  myszakow:
+    "Myszakowem": true
+  warta:
+    "Warty": true
+    "Wartą": true

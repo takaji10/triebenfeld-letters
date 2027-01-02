@@ -40,6 +40,19 @@
  },
  {
   "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 8,
+  "context": "Zagórów to miasto położone blisko rzeki Warty w powiecie słupeckim województwa wielkopolskiego. Zajmuje powierzchnię 3,44 km2 i liczy 2985 mieszkańców. Jest stolicą gminy miejsko-wiejskiej o łącznym obszarze 159,71 km2 i 9079 mieszkańców."
+ },
+ {
+  "kind": "place",
   "entity": "zagorowo",
   "display": "Zagórów (Zagorowo)",
   "surface": "Zagórów",
@@ -56,6 +69,19 @@
   "entity": "konin",
   "display": "Konin",
   "surface": "Konina",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 10,
+  "context": "Układ urbanistyczny Zagórowa jest wydłużony, równoległy do Warty. Czytelne są w nim pozostałości pierwotnej osady w kształcie owalnicy o wymiarach ok. 105×450 m, rozciągniętej wzdłuż dawnego traktu z Pyzdr do Konina. Zabudowa miasta, wokół Dużego Rynku, w dużej mierze jest parterowa, z niektórymi domami jeszcze z 2 poł. XIX w. Cechą charakterystyczną są indywidualnie wykonywane solidne drzwi wejściowe do nich."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
   "place": "zagorowo",
   "source": "zagorowpl20220614",
   "work": "zagorowo",
@@ -508,6 +534,19 @@
  },
  {
   "kind": "place",
+  "entity": "myszakow",
+  "display": "Myszaków",
+  "surface": "Myszakowem",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 51,
+  "context": "W okresie powstania styczniowego w okolicy aktywne były oddziały partyzanckie, a jedna z potyczek z wojskiem carskim rozegrała się 26 lutego 1863 r. pod pobliskim Myszakowem (upamiętniono ją pomnikiem). W wyniku represji popowstaniowych władze zaborcze w 1869 r. pozbawiły Zagórów praw miejskich. Na początku XX w. liczył on ok. 2300 mieszkańców, ale nie miał większych perspektyw rozwojowych. Pracował tu młyn motorowy i kilkanaście warsztatów rzemieślniczych, podstawą zaś utrzymania mieszkańców było w zasadzie rolnictwo."
+ },
+ {
+  "kind": "place",
   "entity": "zagorowo",
   "display": "Zagórów (Zagorowo)",
   "surface": "Zagórów",
@@ -625,6 +664,19 @@
  },
  {
   "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Wartą",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 61,
+  "context": "Okolice Zagórowa są interesujące i warte odwiedzenia. Czekają tu na turystów urozmaicone krajobrazy, czyste wody i lasy obfitujące w grzyby. Droga prowadząca do Zagórowa od strony Lądu nad Wartą urzeka o każdej porze roku. Wiosną - zielenią łąk i drzew ciągnących się wzdłuż trasy, latem - spacerującymi blisko bocianami, jesienią – bogactwem kolorów przeobrażającej się przyrody. Atutem Zagórowa i okolic są piękne, prawdziwie malarskie, trasy spacerowe."
+ },
+ {
+  "kind": "place",
   "entity": "zagorowo",
   "display": "Zagórów (Zagorowo)",
   "surface": "Zagórowa",
@@ -729,6 +781,32 @@
  },
  {
   "kind": "place",
+  "entity": "kosciolkow",
+  "display": "Kościołków",
+  "surface": "Kościołkowa",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 67,
+  "context": "Tereny wiejskie gminy są równinne, o różnicach wysokości dochodzących do 25 m, opadające ku dolinie Warty, a urozmaicenie wprowadzają wydmy porośnięte lasem. Gleby są tu na ogół piaszczyste. Wśród 11 257 ha użytków rolnych grunty orne zajmują 7299 ha, łąki i pastwiska – 3896 ha, a sady – 62 ha. Nawet w granicach miasta znajduje się 220 ha użytków rolnych. Lesistość gminy wynosi 22,3% – o połowę więcej niż w powiecie słupeckim. Nowe osiedla domków jednorodzinnych rozrastają się w kierunku Wrąbczyna, Imielna, Kościołkowa i Drzewiec. Mieszkańcy korzystają z komfortu bliskości miejskich ośrodków usługowych a jednocześnie z otaczającej ich przyrody."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 67,
+  "context": "Tereny wiejskie gminy są równinne, o różnicach wysokości dochodzących do 25 m, opadające ku dolinie Warty, a urozmaicenie wprowadzają wydmy porośnięte lasem. Gleby są tu na ogół piaszczyste. Wśród 11 257 ha użytków rolnych grunty orne zajmują 7299 ha, łąki i pastwiska – 3896 ha, a sady – 62 ha. Nawet w granicach miasta znajduje się 220 ha użytków rolnych. Lesistość gminy wynosi 22,3% – o połowę więcej niż w powiecie słupeckim. Nowe osiedla domków jednorodzinnych rozrastają się w kierunku Wrąbczyna, Imielna, Kościołkowa i Drzewiec. Mieszkańcy korzystają z komfortu bliskości miejskich ośrodków usługowych a jednocześnie z otaczającej ich przyrody."
+ },
+ {
+  "kind": "place",
   "entity": "wrabczyn",
   "display": "Wrąbczyn",
   "surface": "Wrąbczyna",
@@ -752,6 +830,45 @@
   "passage": "source",
   "line": 70,
   "context": "Atrakcją turystyczną okolicy jest utworzony Rozporządzeniem Wojewody Konińskiego nr 60 z dnia 19 października 1995 r. Nadwarciański Park Krajobrazowy. Park powołano w celu ochrony środowiska przyrodniczego, swoistych cech krajobrazu, zachowania ze względów przyrodniczych, naukowych i dydaktycznych miejsc lęgowych ptaków - zwłaszcza wodnych i błotnych oraz ochrony ptaków przelotnych, a także zabezpieczenia wartości historycznych tego regionu."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 74,
+  "context": "Dolina środkowej Warty uznana jest w społeczności międzynarodowej za dobro ogólnoeuropejskie. Zgodnie z kryteriami przyjętymi przez międzynarodową organizację \"BirdLife International\" Dolina środkowej Warty, w tym jej ornitologiczny \"punkt ciężkości\" jakim jest Nadwarciański Park Krajobrazowy, została uznana za ostoję ptaków o randze światowej (\"Globally Important Bird Area\"). Na terenie Parku gniazduje obecnie 147 gatunków ptaków, to jest ok. 65 % gatunków dotąd lęgowych w Polsce . Łącznie z ptakami przelotnymi zaobserwowano tu 232 gatunki. Do największych osobliwości należą lęgowe: bąk, rożeniec, płaskonos, błotniak łąkowy, sieweczka obrożna, batalion, dubelt, rybitwa białoskrzydła. Wśród ptaków przelotnych także zanotowano szereg rzadkości, np.: czapla nadobna, kazarka, cyranka modroskrzydła, gadożer, czajka towarzyska Równie bogata i różnorodna jest szata roślinna. W Nadwarciańskim PK stwierdzono ok. 1000 gatunków roślin naczyniowych tworzących ok. 230 zbiorowisk roślinnych. Wśród roślin są takie rzadkości jak: goździk pyszny, goryczka wąskolistna, mieczyk dachówkowaty, kosaciec syberyjski, groszek błotny, storczyk błotny i fiołek mokradłowy."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 74,
+  "context": "Dolina środkowej Warty uznana jest w społeczności międzynarodowej za dobro ogólnoeuropejskie. Zgodnie z kryteriami przyjętymi przez międzynarodową organizację \"BirdLife International\" Dolina środkowej Warty, w tym jej ornitologiczny \"punkt ciężkości\" jakim jest Nadwarciański Park Krajobrazowy, została uznana za ostoję ptaków o randze światowej (\"Globally Important Bird Area\"). Na terenie Parku gniazduje obecnie 147 gatunków ptaków, to jest ok. 65 % gatunków dotąd lęgowych w Polsce . Łącznie z ptakami przelotnymi zaobserwowano tu 232 gatunki. Do największych osobliwości należą lęgowe: bąk, rożeniec, płaskonos, błotniak łąkowy, sieweczka obrożna, batalion, dubelt, rybitwa białoskrzydła. Wśród ptaków przelotnych także zanotowano szereg rzadkości, np.: czapla nadobna, kazarka, cyranka modroskrzydła, gadożer, czajka towarzyska Równie bogata i różnorodna jest szata roślinna. W Nadwarciańskim PK stwierdzono ok. 1000 gatunków roślin naczyniowych tworzących ok. 230 zbiorowisk roślinnych. Wśród roślin są takie rzadkości jak: goździk pyszny, goryczka wąskolistna, mieczyk dachówkowaty, kosaciec syberyjski, groszek błotny, storczyk błotny i fiołek mokradłowy."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 78,
+  "context": "Warunki przyrodnicze doliny determinowane są reżimem wód Warty. W zależności od odległości od jej koryta i co za tym idzie natężenia oddziaływania wód powodziowych rozwinęły się charakterystyczne strefy, obecnie modyfikowane działalnością człowieka. W warunkach naturalnych terasę zalewową pokrywały lasy, głównie łęgi wierzbowe. Natomiast przy skraju doliny i w obniżeniach terenu dominowały olsy porzeczkowe. Dominującym zbiorowiskiem skarpy doliny był łęg zboczowy. Duże starorzecza porastała roślinność wodna i błotna. Poza doliną w zależności od warunków siedliskowych rozwijały się bory sosnowe, grądy i dąbrowy. Działalność człowieka wywarła duży wpływ na fizjonomię krajobrazu, choć w porównaniu z otoczeniem przyroda Parku zachowała w wielu miejscach naturalny lub półnaturalny charakter. Przede wszystkim na skutek oddziaływania rolnictwa znacząco ograniczone zostały powierzchnie lasów na korzyść zbiorowisk łąkowych i pastwiskowych - dzisiaj stanowiących wizytówkę tego terenu."
  },
  {
   "kind": "place",
@@ -794,6 +911,19 @@
  },
  {
   "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 81,
+  "context": "Gmina Zagórów leży na lewym brzegu Warty, w obrębie Kotliny Konińskiej (fragmentu Pradoliny Warszawsko-Berlińskiej) i przylegającej do niej części Równiny Rychwalskiej. Jest jednostką administracyjną stopnia podstawowego: zajmuje 600. miejsce w Polsce pod względem powierzchni i 949. jeśli chodzi o liczbę ludności. Znajduje się nieco na uboczu, ale w miejscu dogodnym pod względem komunikacyjnym – w odległości kilkunastu kilometrów od węzła autostrady A2 w Słupcy, W promieniu 40-60 km położone są większe miasta: Poznań, Kalisz, Konin, Jarocin, Pleszew, Września."
+ },
+ {
+  "kind": "place",
   "entity": "zagorowo",
   "display": "Zagórów (Zagorowo)",
   "surface": "Zagórów",
@@ -804,6 +934,19 @@
   "passage": "source",
   "line": 81,
   "context": "Gmina Zagórów leży na lewym brzegu Warty, w obrębie Kotliny Konińskiej (fragmentu Pradoliny Warszawsko-Berlińskiej) i przylegającej do niej części Równiny Rychwalskiej. Jest jednostką administracyjną stopnia podstawowego: zajmuje 600. miejsce w Polsce pod względem powierzchni i 949. jeśli chodzi o liczbę ludności. Znajduje się nieco na uboczu, ale w miejscu dogodnym pod względem komunikacyjnym – w odległości kilkunastu kilometrów od węzła autostrady A2 w Słupcy, W promieniu 40-60 km położone są większe miasta: Poznań, Kalisz, Konin, Jarocin, Pleszew, Września."
+ },
+ {
+  "kind": "place",
+  "entity": "warta",
+  "display": "Warta River",
+  "surface": "Warty",
+  "place": "zagorowo",
+  "source": "zagorowpl20220614",
+  "work": "zagorowo",
+  "cite": "zagorow.pl (2022)",
+  "passage": "source",
+  "line": 83,
+  "context": "Miasto stanowi dziś lokalny ośrodek gospodarczy i pełni rolę zaplecza handlowo-usługowego dla najbliższej okolicy. Stanowi także ważny węzeł drogowy dla terenów leżących na lewym brzegu Warty. Szczególną atrakcją są targi, odbywające się na Dużym Rynku w każdą środę i sobotę. Przyjeżdżają na nie kupcy i kupujący nawet z dalszych okolic. Kultywowana jest też tradycja zagórowskich jarmarków odbywających się w pierwszą środę danego miesiąca. Nawiązuje to do przywileju króla Stanisława Augusta z 1778 r., zezwalającego na jeden jarmark w miesiącu."
  },
  {
   "kind": "place",
