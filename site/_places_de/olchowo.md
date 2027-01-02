@@ -33,6 +33,10 @@ Originally named *Kolonia Sophienthal* and founded as a German Olęder colony by
 
 The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 35 houses and 348 inhabitants at the time of the Słownik.[^2] Nazwy miejscowe Polski records the modern form from 1921, from *olcha* 'alder' with the suffix -owo.[^3]
 
+Olchowo is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}). Later maps mark features at Olchowo: a cemetery ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}); [Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Kol. [Kolonia] Sofiethal* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), *Кол. [Колонія] Софіенталь* (Kol. [Koloniya] Sofiental, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Kol. [Kolonia] Sofienthal* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})), *К. [Колонія] Софіенталь.* (K. [Koloniya] Sofiental., [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})) and *Kol. [Kolonia] Sophienthal* ([Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 16:405.]({% endraw %}{{ '/literature/slownik/#p-c35' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 11:8.]({% endraw %}{{ '/literature/slownik/#p-c20' | relative_url }}{% raw %})

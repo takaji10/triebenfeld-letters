@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Mentioned as the location of the corner mounds between the estates of Trąbczyn, Łukom, and Biskupice in a 1775 border commission report detailing a dispute between the owners of the Trąbczyn and Łukom estates.[^1] *Studzienka* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})).
 
+Studzianka is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %}). Later maps mark features at Studzianka: a [tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Olędry Studzinska* ([Pambo 1803]({% endraw %}{{ '/maps/pambo1803/' | relative_url }}{% raw %})), *Holendry Studzianka* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Hol. [Holendry] Studzienka* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Студенка* (Studenka, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Studenka* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})).
+
 [^1]: [APP, Konin Gr.145, fol. 693.]({% endraw %}{{ '/documents/app53170koningr145/1/#p78' | relative_url }}{% raw %})
 
 </div>

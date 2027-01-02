@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 First appeared on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
 
+Małgorzatów is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Małgorsatów* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Małgorzatow* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})), *Ф. [Фольварокъ] Малгожата* (F. [Folvarok] Malgozhata, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Malgożata* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})), *Малгожа-товъ.* (Malgozha-tov., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})), *Fw. Małgorzatów* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})), *Vw Małgorzatów* ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})) and *Folwark Małgorzatów* ([Army Map Service 1962]({% endraw %}{{ '/maps/ams1962/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

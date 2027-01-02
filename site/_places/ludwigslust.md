@@ -33,6 +33,10 @@ Hamlet south of and belonging to Olchowo. The German colony *Kolonia Ludwigslust
 
 The settlement map found in the Lutheran church in Zagórów included a list of settlers, along with the text: “These are the names of the families who lived here as the last generation. The numbers are randomly assigned and are not identical to the official house numbers.” The Słownik geograficzny records it as a colony, powiat słupecki, called *Ludwigslust* until 1891.[^1]
 
+Mały Las is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Kol. [Kolonia] Ludwigslust* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Кол. [Колонія] Людвигслюстъ* (Kol. [Koloniya] Lyudvigslyust, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Ко. [Колонія] Людвигслустъ.* (Ko. [Koloniya] Lyudvigslust., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})) and *Mł. Las* ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 16:298.]({% endraw %}{{ '/literature/slownik/#p-c34' | relative_url }}{% raw %})
 
 </div>

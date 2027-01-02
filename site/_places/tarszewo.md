@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Originally named *Kolonia Friedrichsfeld* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Tarszewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a folwark, powiat słupecki, called *Friedrichsfeld* until 1891.[^1]
 
+Tarszewo is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}). Later maps mark features at Tarszewo: a cemetery ([Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}) as *Кл. [Кладбище] (Kl. [Kladbishche])*; [Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %}) as *Fr. [Friedhof]*; [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}); [Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Kol. [Kolonia] Frydrychsfeld* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Кол. [Колонія] Фридрихсфельдъ* (Kol. [Koloniya] Fridrikhsfeld, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Kol. [Kolonia] Fridrichsfeld* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Kol. [Kolonia] Friedrichsfeld* ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 16:653.]({% endraw %}{{ '/literature/slownik/#p-c37' | relative_url }}{% raw %})
 
 </div>

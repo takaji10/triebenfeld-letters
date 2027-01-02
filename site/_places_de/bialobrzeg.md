@@ -33,6 +33,10 @@ Village on the Warta River, 10 kilometres west of Zagórów, today in the gmina 
 
 The Słownik geograficzny records Białobrzeg Pietrzykowski as a village and Białobrzeg Ratajski as a settlement on the Warta, gmina Dłusk, parish of Zagórów, powiat słupecki, the first with 6 houses and 112 inhabitants, the second with 1 house and 5 inhabitants.[^3]
 
+Białobrzeg is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}). Later maps mark features at Białobrzeg: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) as *Fol.*).
+
+The name varies: the maps have *Bialobrzeg* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})), *Białobrżeg* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), *Бялобржегъ* (Byalobrzheg, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Białobrzely* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})).
+
 [^1]: [*Nazwy miejscowe Polski*, 1:192.]({% endraw %}{{ '/literature/nmpol/#p-c24' | relative_url }}{% raw %})
 
 [^2]: [HZAN, Oe 1 Bü 14526, doc. 25.]({% endraw %}{{ '/documents/oe1bu14526/24/' | relative_url }}{% raw %})

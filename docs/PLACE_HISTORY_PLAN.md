@@ -30,12 +30,13 @@ section (`site/_includes/place-references.html`), the whole list collapsed behin
 "Show". The 108 gazetteer places not yet in the register still have no document
 index (t072), so their pages rest on the gazetteer's own text for now.
 
-**Later the same day (pilot paragraph trial).** At the editor's word the brief
-history's closing paragraphs take in two prose summaries instead of lists: the
-paragraph before last describes the place's appearance and features on the maps,
-in prose (with the map names linked to their pages), and the last paragraph
-describes the variations of the place's name in documents and on the maps. The
-trial page is `szetlewek`.
+**Later the same day (map features and name variants, all local pages).** Every
+local page whose sources allow it now closes its brief history with two prose
+paragraphs: the paragraph before last gives the first map mention (only where
+not already given) and the features marked on the maps, calling out only maps
+with something to say; the last gives the variations of the place's name in
+documents and on the maps, with every Russian (Cyrillic) form romanized in
+parentheses. `szetlewek` was the pilot.
 
 Nothing here is built yet. The plan uses only the edition's corpus (holdings,
 literature, newspapers, maps, photographs, cemetery survey, place sources, era

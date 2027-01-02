@@ -33,6 +33,10 @@ Nowa Wieś is mentioned as early as 1597 in Catholic metrical records from Trąb
 
 In 1796 the village passed with Trąbczyn to Prince Hohenlohe-Ingelfingen,[^8] and in the preliminary lease agreement of 6 April 1805 its lands were among the 270 Hufen made over out of Trąbczyn, Łazy, Osiny, Nowa Wieś and Przybysław to hereditary lessees.[^9] The notice of the Kalisz Mortgage Commission of 1820 lists Nowawieś with Trąbczyn, Osiny and Szetlewek for 7 October 1820 (there called Nowawieś zarobna Trąbczynek); the sale notices of 1839 and 1840 name the farm and working village of Nowa Wieś, and the 1842 register of liquidation certificates enters the farm in the gmina of Trąbczyn at 1,352 złoty, the village of Nowawieś Trąbcz. at 423, and the Nowawieś, Szetlewek and Trąbczyn manors at 21.[^10] In May 1865 the peasants of Nowawies petitioned in the liquidation, and in August 1865 Count Włodzimierz Miączyński petitioned the Kalisz Commission against the return of six farmsteads in the village to the peasants who had held them.[^11]
 
+Nowa Wieś is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Nowa Wieś: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %}); [Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %}) as *Vw.*).
+
+The name varies: the maps have *Ф. [Фольварокъ] Нова Вѣсь* (F. [Folvarok] Nova Ves, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Нова вѣсь.* (Nova ves., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})) and *Nw. Wieś* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, marriages 1597–1775, p. 1 (image 334).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^2]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})

@@ -33,6 +33,10 @@ Originally named *Emilienheim* and founded as a German Olęder colony by Friedri
 
 Albert Breyer copied the order into his notebook in Russian, “Калишск. губ. присутствiе переименов. 29 сент. 1892 Эмилейнхаймъ на мѣстное назв. Михалинова” (the Kalisz governorate board renamed, 29 September 1892, Emilienheim to the local name Michalinów), and added in German, “Eingeschrieben jedoch i. April 1892” (entered, however, in April 1892).[^1] *Hol. [Holendry] Emilienhain* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, powiat słupecki.[^2]
 
+Michalinów Oleśnicki is first shown on the maps of the area on [Colberg 1827]({% endraw %}{{ '/de/karten/colberg1827/' | relative_url }}{% raw %}). Later maps mark features at Michalinów Oleśnicki: a cemetery ([Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %}) as *Кл. [Кладбище] (Kl. [Kladbishche])*; [Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}) as *Fr. [Friedhof]*; [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Kol. [Kolonia] Emilienhain* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), *Эмильенгеимъ* (Emilengeim, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Емиліенхаинъ.* (Emilienkhain., [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [Breyer, extract on Emilienheim.]({% endraw %}{{ '/documents/app539680716/3/' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 15:471.]({% endraw %}{{ '/literature/slownik/#p-c29' | relative_url }}{% raw %})

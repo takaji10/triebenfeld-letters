@@ -31,7 +31,11 @@ hits_docs_count: 23
 
 The name means the village of the *sanctuarii*, the people who served a church; the Kodeks editors take the *sanctuarii* granted with Rzgów to the abbey of Ląd in 1261 and again in 1280 to be Świątniki.[^1][^2] A former church village, it was one of the sixteen the King granted to Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, in 1797, with Zagórów, Skokum, Kopojno and Oleśnica.[^3] The table of the villages around Konin of about 1797 counts 21 houses and 133 people, 61 men and 72 women.[^4]
 
-The list of the places of the lordships of Zagórów and Trąbczyn enclosed with a letter of 1806 names it a rent-paying village (*Zins Dorf*),[^5] and in 1811 Triebenfeld wrote two of his letters to the Prince from Świątniki, one of them dated 27 January.[^6] *Свентники* ([Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+The list of the places of the lordships of Zagórów and Trąbczyn enclosed with a letter of 1806 names it a rent-paying village (*Zins Dorf*),[^5] and in 1811 Triebenfeld wrote two of his letters to the Prince from Świątniki, one of them dated 27 January.[^6] *Свентники* (Sventniki; [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
+Świątniki is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Swiątniki* (1797) and *Swiątnik* (1806); the maps have *Swontniki* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})), *Swiętniki* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})), *Swiontniki* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})), *Swiatniki* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})), *Свіонтники* (Sviontniki, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Swątniki* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})).
 
 [^1]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
 

@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Named after Stanisław Miączyński (1780-1845), whose wife Michalina Prusimska (1778-1851) was owner of the Trąbczyn estate. Appeared as a folwark ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})); *Stanisławów* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records *Stanisławowo* (1847).[^1]
 
+Stanisławów is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ф. [Фольварокъ] Станиславовъ* (F. [Folvarok] Stanislavov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*Nazwy miejscowe Polski*, 15:139.]({% endraw %}{{ '/literature/nmpol/#p-c07' | relative_url }}{% raw %})
 
 </div>

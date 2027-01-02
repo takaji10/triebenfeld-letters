@@ -35,6 +35,10 @@ Władysław I Łokietek, noting “the excessive devastation and destruction we 
 
 The Słownik geograficzny records it as a village and folwark in gmina Emilienheim, parish of Zagórów, with the 16th-century forms *Wronczyno major* and *Wronczyno minor*.[^12] One of its farms was also called *Jarmuszewek* or *Wójtowstwo Jarmużówka*: the Słownik geograficzny records "Jarmuszewek or Wrąbczyn" as a folwark, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca, with 3 houses and 46 inhabitants,[^13] and in 1886 the farm Wójtowstwo Jarmużówka had 171 Morgen, with 7 brick and 3 wooden buildings.[^14]
 
+Wrąbczyn is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Wrąbczyn: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}); [Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %}) as *M.H. [Meierhof]*; [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}) as *Fw.*).
+
+The name varies: the maps have *Вромочинъ* (Vromochin, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Wrabczyn* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})), *Вромбчинъ* (Vrombchin, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})), *Wrombczyn* ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})) and *Vw.* ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^2]: [*KDW*, vol. 1, no. 228.]({% endraw %}{{ '/documents/kdw/22/' | relative_url }}{% raw %})

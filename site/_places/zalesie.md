@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Originally named *Kolonia Adolfsberg* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Zalesie in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a colony, gmina Oleśnica, powiat słupecki, with 5 houses and 59 inhabitants, called *Adolfberg* until 1891.[^1]
 
+Zalesie is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Adolpsberg* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Kol. [Kolonia] Adolfsberg* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Адолфсбергъ.* (Adolfsberg., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 16:711, sub 1.]({% endraw %}{{ '/literature/slownik/#p-c38' | relative_url }}{% raw %})
 
 </div>

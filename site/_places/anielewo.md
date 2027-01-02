@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Originally named *Kolonia Ingelfingen* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after his family name. Renamed to Anielewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. Nazwy miejscowe Polski records *Ingelfingen* (1900).[^1]
 
+Anielewo is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}). Later maps mark features at Anielewo: a cemetery ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Engelfingen* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Kol. [Kolonia] Jngelfingen* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Ингельфенгенъ* (Ingelfengen, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Jngelfęgen* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Ко. [Колонія] Ингелфингенъ* (Ko. [Koloniya] Ingelfingen, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [*Nazwy miejscowe Polski*, 1:66.]({% endraw %}{{ '/literature/nmpol/#p-c04' | relative_url }}{% raw %})
 
 </div>

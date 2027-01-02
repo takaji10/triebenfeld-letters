@@ -33,6 +33,10 @@ Originally named *Kolonia Adelhof* and founded as a German colony by Friedrich L
 
 Nazwy miejscowe Polski records it as *Adelhof* in 1802 and *Chruściki* from 1900; the German name was from Adela, a daughter of the Prince of Hohenlohe-Ingelfingen, and the Polish name was introduced officially in 1891.[^2]
 
+Chruściki is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Crosczino* (1386), *Chrosczyn* (1518), *Adellzof* (1802) and *Chruścill* (1827); the maps have *Adelow* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Kol. [Kolonia] Adelów* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Адельховъ* (Adelkhov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 15:328.]({% endraw %}{{ '/literature/slownik/#p-c28' | relative_url }}{% raw %})
 
 [^2]: [*Nazwy miejscowe Polski*, 2:92.]({% endraw %}{{ '/literature/nmpol/#p-c12' | relative_url }}{% raw %})

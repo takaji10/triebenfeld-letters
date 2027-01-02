@@ -33,6 +33,10 @@ First mentioned as *Chemelino* in a 1243 document where Przemysł I, Duke of Gre
 
 This appears likely as [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}) showed this place as *Dezerta Jemielno* (*dezerta* is Polish for an abandoned place). *Iemielna* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village and folwark, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 17 versts from Słupca, the village with 4 houses and the folwark, part of the Łukom estate, with 2 houses and 42 inhabitants.[^5] Nazwy miejscowe Polski records it as *Gemelne* in 1461-82 and *Imielno Łukomskich* in 1559-61, as *Imielna* in 1859 and *Imielno* from 1877.[^6] In 1791 Imielno had 63 inhabitants: 21 Catholics and 42 dissenters.[^7] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^8]
 
+Imielno is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}). Later maps mark features at Imielno: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %}); [Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}) as *M.H. [Meierhof]*).
+
+The name varies: the maps have *Jemielna* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})), *Jmielna* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})), *Имельно* (Imelno, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Jmelno* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 238.]({% endraw %}{{ '/documents/kdw/3/' | relative_url }}{% raw %})
 
 [^2]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})

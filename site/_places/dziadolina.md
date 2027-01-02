@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^1] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^2]. Shown as *G. [Gehöft] Diadolina* on the German print of the three-verst sheet ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and as *Ус. [усадьба] Дядолина* on the Russian one (Trójwiorstówki, Library of Congress copy). *Dziadowy* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); as a forest called *Dziadulina* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})).
+First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^1] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^2]. Shown as *G. [Gehöft] Diadolina* on the German print of the three-verst sheet ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and as *Ус. [усадьба] Дядолина* (Us. [usadba] Dyadolina) on the Russian one (Trójwiorstówki, Library of Congress copy). *Dziadowy* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); as a forest called *Dziadulina* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})).
 
 [^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 

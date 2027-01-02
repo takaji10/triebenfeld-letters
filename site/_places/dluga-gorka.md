@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Possibly appeared as *Siodmagorka* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Osada Dlugagórka* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). Nazwy miejscowe Polski derives the name from the descriptive phrase *długa górka* 'long hill'.[^1]
 
+Długa Górka is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Dluga góra* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})) and *Длугогорка* (Dlugogorka, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*Nazwy miejscowe Polski*, 2:347.]({% endraw %}{{ '/literature/nmpol/#p-c10' | relative_url }}{% raw %})
 
 </div>

@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). Possibly *Kol. [Kolonia] Imielno* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})).
 
+Imielanka is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Jemielanka* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})), *Jmielanka* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})), *Ус. [усадьба] Имельно* (Us. [usadba] Imelno, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})), *G. [Gehöft] Jmelno* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})), *Imielano* ([Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})) and *Kolonja Imielno* ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

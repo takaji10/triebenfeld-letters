@@ -33,6 +33,10 @@ First mentioned in a privilege document from Ląd Abbey in 1362.[^1] Drzewce (*D
 
 The document stated that Drzewce had been purchased by Yelonouicz from the monastery’s previous abbot Heinrich.[^3] Breyer noted that the estate was parceled around 1900 and that German settlers claimed some of the land.[^4] *Drziwza* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Drzewycza* by 1418 and as *Drzewce*, unchanged, since 1881.[^5]
 
+Drzewce is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Drzewce: a [manor house]({% endraw %}{{ '/glossary/#dwor' | relative_url }}{% raw %}) ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) as *D.*; [Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}) as *H.H. [Herrenhaus]*).
+
+The name varies: the documents have *Drzewcze* (1445); the maps have *Држевце* (Drzhevtse, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Дрэжевице* (Drezhevitse, [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [APP, 53/1455/0/2/21, pp. 25–26.]({% endraw %}{{ '/documents/app5314550221/4/#p1' | relative_url }}{% raw %})
 
 [^2]: [*KDW*, vol. 5, no. 191.]({% endraw %}{{ '/documents/kdw/15/' | relative_url }}{% raw %})

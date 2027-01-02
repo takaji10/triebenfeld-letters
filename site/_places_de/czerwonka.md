@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 The Geographical Dictionary of the Kingdom of Poland in 1892 listed Grabina and Czerwonka as the same place (pl. “*Grabina al[bo] Czerwonka*”),[^1] though the two places are in separate locations on modern-day maps. Appeared as a folwark ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
 
+Czerwonka is first shown on the maps of the area on [Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Червонка* (Chervonka, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Czerwaka* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})).
+
 [^1]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
 </div>

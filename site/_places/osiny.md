@@ -35,6 +35,10 @@ At the inspection of the Trąbczyn estates on the same day Osiny numbered one fu
 
 In 1796 Osiny passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, and about 1797 the Prussian survey counted 6 houses and 55 inhabitants.[^10][^11] On 18 July 1806 the Prince's agent Peter Friedrich von Triebenfeld let the farmer Blazy Kukulski one Hufe at Osiny in perpetual hereditary lease for a hundred Reichsthaler entry money and thirty a year, free of labour services.[^12] Osiny stands in the 1820 notice of the Kalisz Mortgage Commission (with Trąbczyn, Szetlewek and Nowa Wieś, for 7 October 1820), among the villages of the Trąbczyn estate in the 1839 and 1840 sale notices, and in the 1842 register of liquidation certificates at 346 złoty;[^13] in September and November 1869 the peasants of Osiny petitioned in the liquidation of the Trąbczyn estate.[^14]
 
+Osiny is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Ossini* (1579); the maps have *Осины* (Osiny, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, marriages 1597-1775, p. 8 (image 342).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^2]: [*Nazwy miejscowe Polski*, 8:178.]({% endraw %}{{ '/literature/nmpol/#p-c20' | relative_url }}{% raw %})

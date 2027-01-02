@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 *Budy do Huty* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})); *Budy Łukomskie* ([Hollring 1804]({% endraw %}{{ '/maps/hollring1804/' | relative_url }}{% raw %})); *Lukamske Budy* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); as part of Huta Łukomska ([Słupca 1957]({% endraw %}{{ '/maps/slupca1957/' | relative_url }}{% raw %})).
 
+Budy is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Lukomskie budy* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})) and *Лукомскіе будыъ* (Lukomskie budy, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

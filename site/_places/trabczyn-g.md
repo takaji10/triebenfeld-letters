@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Only one map noted this feature ([Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %})).
 
+Trąbczyn G is first shown on the maps of the area on [Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Тромбчинъ Г* (Trombchin G, [Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

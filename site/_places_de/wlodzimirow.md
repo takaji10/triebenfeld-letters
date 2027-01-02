@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Named after Count Włodzimierz Miączyński (1811-1879), owner of the Trąbczyn estate. According to Breyer, Włodzimirów was established on German-owned land.[^1] First mentioned in an 1826 Trąbczyn Catholic parish metrical record.[^2] Appeared as a folwark ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Kolonia Włodzimirów* ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a folwark, parish of Trąbczyn, powiat słupecki, with 1 house and 17 inhabitants at the time of the Słownik.[^3]
 
+Włodzimirów is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ф. [Фольварокъ] Владимірово* (F. [Folvarok] Vladimirovo, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})), *MH. Władimirowo* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Vw. Włodzimirów* ([Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %})).
+
 [^1]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 
 [^2]: [Parish of Trąbczyn, births, marriages and deaths 1826, no. 49, p. 23 (image 872).](https://www.familysearch.org/search/film/008022890?cat=186250)

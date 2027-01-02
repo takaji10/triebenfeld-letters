@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Labelled *Kol. Białobrzeg* ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %}); [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})) and *Kolonja Białobrzeg* ([Army Map Service 1962]({% endraw %}{{ '/maps/ams1962/' | relative_url }}{% raw %})).
 
+Kolonia Białobrzeg is first shown on the maps of the area on [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ус. [усадьба] Бялобржег* (Us. [usadba] Byalobrzheg, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *G. [Gehöft] Białobrzski* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Kol. [Kolonia] Białobrzeg* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

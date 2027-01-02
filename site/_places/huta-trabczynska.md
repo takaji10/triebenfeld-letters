@@ -28,6 +28,10 @@ First mentioned in a 1736 marriage record from Trąbczyn Catholic parish metrica
 
 The Słownik geograficzny records it as a colony, parish of Trąbczyn, powiat słupecki, with 7 houses and 136 inhabitants at the time of the Słownik.[^2] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^3] The Prussian register of about 1797 lists it as *Stara Huta Trąpcz.*, with 2 houses and 9 inhabitants.[^4] A surface survey of eastern Wielkopolska in 1974 listed Trąbczyńska Huta among seven glassmaking sites, with Bukowe, Huta, Huta Stara (two sites), Królików and Łukom.[^5]
 
+Huta Trąbczyńska is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %}). Later maps mark features at Huta Trąbczyńska: a cemetery.
+
+The name varies: the documents have *Stara Huta Olędry*; the maps have *Хута* (Khuta, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Kol: Huta* ([Trąbczyn 1886]({% endraw %}{{ '/maps/trabczyn1886/' | relative_url }}{% raw %})), *Стара Хута.* (Stara Khuta., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})) and *Trąbczyńska-Huta* ([Słupca 1957]({% endraw %}{{ '/maps/slupca1957/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, marriages 1597–1775, p. 101 (image 422).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^2]: [*Słownik geograficzny*, 12:449.]({% endraw %}{{ '/literature/slownik/#p-c23' | relative_url }}{% raw %})

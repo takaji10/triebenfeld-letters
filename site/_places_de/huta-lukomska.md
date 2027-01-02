@@ -33,6 +33,10 @@ Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the b
 
 Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Stara Huta* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Huta Lakomska* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})). In 1791 Stara Huta had 37 inhabitants, all Catholics; the Prussian register of about 1797 lists *Stara Huta Lukom.* with 9 houses and 45 inhabitants.[^3]
 
+Huta Łukomska is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Stara Huta Olędry*; the maps have *Kuzoi* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})), *St. Huta* ([Colberg 1827]({% endraw %}{{ '/de/karten/colberg1827/' | relative_url }}{% raw %})), *Ф. [Фольварокъ] Гута* (F. [Folvarok] Guta, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Guta* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})), *Lukomska Huta* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})) and *Łukomska Huta* ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})).
+
 [^1]: [APP, 53/1455/0/2/21, p. 66.]({% endraw %}{{ '/documents/app5314550221/6/#p1' | relative_url }}{% raw %})
 
 [^2]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})

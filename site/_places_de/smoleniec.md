@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 May have been a place where tar was made (Pl. *smolarnia*).[^1] *Smoliniec* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Smoliniec* in 1783-84 and *Smoleniec* from 1802; the name was taken over from a meadow called *Smolieniecz* "between Łukom and Myszków" (1578), from *smolany*, tarry, and probably first named a forest of which the meadow remained.[^2]
 
+Smoleniec is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Łukomiem a Myszkowem* (1578) and *ńca* (1982); the maps have *Jmoleniec* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})) and *Смоленецъ* (Smolenets, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [Szwiec, *Katalog*, 11.]({% endraw %}{{ '/literature/szwiec2009/#p-11' | relative_url }}{% raw %})
 
 [^2]: [*Nazwy miejscowe Polski*, 14:176.]({% endraw %}{{ '/literature/nmpol/#p-c06' | relative_url }}{% raw %})

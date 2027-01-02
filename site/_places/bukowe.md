@@ -35,6 +35,10 @@ The name of Bukowe is an adjective for beech trees (*Buk*). According to Chodył
 
 An early modern glassworks of the second half of the seventeenth century was excavated here in 1975, the site about 0.3 km south of the edge of the village's buildings, west of the Bukowe-Łomów road and south of the Bartosz stream; a survey of eastern Wielkopolska in 1974 had listed seven glassmaking sites: Bukowe, Huta, Huta Stara (two sites), Królików, Łukom and Trąbczyńska Huta.[^6]
 
+Bukowe is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}). Later maps mark features at Bukowe: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}); [Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %}) as *M.H. [Meierhof]*; [Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %}) as *Vw.*).
+
+The name varies: the maps have *Буковъ* (Bukov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Букове.* (Bukove., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
 [^2]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})

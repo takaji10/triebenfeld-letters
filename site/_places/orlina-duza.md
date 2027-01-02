@@ -33,6 +33,10 @@ Its Evangelical cemetery is the largest of the cemeteries of the area, surrounde
 
 Twenty settlers came, most with Polish and some with German names, Catholics and Lutherans; eighteen held a whole huba and two half a huba, on 'the hubas beyond Otnie in the place called Orla' and the Królików wood Orlina.[^1] A chapel beside the school still stands, and the cemetery's wall is of bog iron ore.[^2] The Słownik geograficzny records it under *Orliny* as a colony on the Biała stream, in gmina Rzgów, parish of Królików, powiat koniński, 24 versts from Konin, with 54 houses and 546 inhabitants.[^3]
 
+Orlina Duża is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}). Later maps mark features at Orlina Duża: a cemetery ([Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}) as *Кл. [Кладбище] (Kl. [Kladbishche])*; [Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %}) as *Fr. [Friedhof]*; [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}); [Army Map Service 1962]({% endraw %}{{ '/maps/ams1962/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Kol. [Kolonia] Orliny* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Орлины Дуже* (Orliny Duzhe, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Orliny Duże* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Orlin Duża* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
 [^1]: [Chodyła 65, 84; APP, SAB 732.]({% endraw %}{{ '/literature/chodyla2015/#p-65' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-84' | relative_url }}{% raw %}))
 
 [^2]: [Chodyła, *Zarys*, 137–138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))

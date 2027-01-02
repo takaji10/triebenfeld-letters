@@ -33,6 +33,10 @@ First mentioned as *Kopanino* in a 1240 document where Archbishop Fulco of Gniez
 
 The Słownik geograficzny records it as a village, powiat słupecki.[^4] Nazwy miejscowe Polski records the name as *Kopanino* by 1240, later as *Kopoyno* (1827).[^5]
 
+Kopojno is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Kopojno: a [manor house]({% endraw %}{{ '/glossary/#dwor' | relative_url }}{% raw %}) ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) as *D.*; [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %}) as *Госп. д. [Господскій домъ] (Gosp. d. [Gospodskiy dom])*; [Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}) as *H.H. [Herrenhaus]*; [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})); a [distillery]({% endraw %}{{ '/glossary/#gorzelnia' | relative_url }}{% raw %}) ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})); a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}) as *Fw.*).
+
+The name varies: the documents have *Copagnin* (1241) and *Copayno* (1291); the maps have *Kopoino* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})) and *Копойно* (Kopoyno, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^2]: [*KDW*, vol. 2, no. 678.]({% endraw %}{{ '/documents/kdw/7/' | relative_url }}{% raw %})

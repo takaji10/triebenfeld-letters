@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 River flowing into the Warta River and running approximately from north of Zagórów, east to Chruściki, and then south alongside Mariantów, Stanisławów, Szetlewek, and continuing south to Grodziec. A hammer mill (Ger. *Frischfeuer*) existed along the Czarna Struga river south of Mariantów and was depicted on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}). The Słownik geograficzny calls the stream at Trąbczyn, Maryantów and Szetlewek the *Biały*;[^1][^2][^3] today it is named *Bawół* on OpenStreetMap.[^4]
 
+Czarna Struga is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Р. Чарна Струга* (R. Charna Struga, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *F. Czarna struga* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 12:448.]({% endraw %}{{ '/literature/slownik/#p-c22' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 6:153.]({% endraw %}{{ '/literature/slownik/#p-c46' | relative_url }}{% raw %})

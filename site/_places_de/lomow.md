@@ -33,6 +33,10 @@ First mentioned as *Łomowo* in a document of 1461 (the copy-book of the abbey�
 
 The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^2] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^3] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^4]
 
+Łomów is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Łamowu* (1658) and *Łomy* (1724); the maps have *Łumowo* ([Colberg 1827]({% endraw %}{{ '/de/karten/colberg1827/' | relative_url }}{% raw %})) and *Ломовъ* (Lomov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 5:697.]({% endraw %}{{ '/literature/slownik/#p-c12' | relative_url }}{% raw %})

@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Only one map noted this feature ([Pełzucki 1896]({% endraw %}{{ '/maps/pelzucki1896/' | relative_url }}{% raw %})).
 
+Glinianki is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Hlinenki* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Glinjanki* ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

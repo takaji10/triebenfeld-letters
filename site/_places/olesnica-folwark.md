@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Likely the site of a previous folwark. Likely appeared in the later half of the 20th century (not present on [Słupca 1957]({% endraw %}{{ '/maps/slupca1957/' | relative_url }}{% raw %})).
 
+Oleśnica-Folwark is first shown on the maps of the area on [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *M.H. [Meierhof]* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Vw.* ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

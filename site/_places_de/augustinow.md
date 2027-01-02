@@ -33,6 +33,10 @@ Originally named *Kolonia Augustinhof* and founded as a German colony by Friedri
 
 Renamed to Augustynów in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Augustinow* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 358 inhabitants at the time of the Słownik.[^2] Nazwy miejscowe Polski records the name as *Augustynowo* by 1827, later as *Augustynów* (1839).[^3]
 
+Augustynów is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Kol. [Kolonia] Augustinow* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), *Августыновъ* (Avgustynov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Августиновъ.* (Avgustinov., [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [“[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie,” 7-16.]({% endraw %}{{ '/documents/app539680801/3/' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 15:51, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c30' | relative_url }}{% raw %})

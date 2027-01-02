@@ -33,6 +33,10 @@ According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*)
 
 *Lase* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Lasy* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^6]
 
+Łazy is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Łazy: a mill ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %}) as *Vw.*).
+
+The name varies: the maps have *Lazy* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})) and *Лазы* (Lazy, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [Breyer, “Deutsche Gaue,” 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
 
 [^2]: [Parish of Trąbczyn, marriages 1597–1775, p. 1 (image 334).](https://www.familysearch.org/search/film/008019975?cat=1051867)

@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Labelled *Kar. Białobrzeg* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Kar. Białobr.* ([Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %}), as the editor typed it).
 
+Karczma Białobrzeg is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Kar. [Karczma] Białobrzeg* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Кар. Бялобр.* (Kar. Byalobr., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 Likely named after the Rościszewski family. Around 1740, Jakub Rościszewski married Helena Zielonacka who was the owner of the Łukom estate after the death of her spouse Józef Ścibor-Chełmski.[^1] *Rosciszew* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Rostrziczewo* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); as part of the Łukom estate ([Królików 1800]({% endraw %}{{ '/de/karten/krolikow1800/' | relative_url }}{% raw %})); *Vorwerk Rosciszew* ([Pambo 1803]({% endraw %}{{ '/de/karten/pambo1803/' | relative_url }}{% raw %})); *Roscisewo* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
+Rosciszewo is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Pustkowie Rosciszewo* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})) and *Rościszewo* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})).
+
 [^1]: [Minakowska, “Helena Zielonacka”.]({% endraw %}{{ '/literature/minakowska2026zielonacka/' | relative_url }}{% raw %})
 
 </div>

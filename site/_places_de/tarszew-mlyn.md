@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 First mentioned in a 1742 birth record from Trąbczyn Catholic parish metrical records.[^1] *Kolonia Friedrichsfeld* took the name Tarszewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. First appeared on [Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %}); *Tarszew M.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Osada Tarszew Ml. [Młyn]* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
+Tarszew is first shown on the maps of the area on [Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Mł. Tarszewo* ([Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %})), *Mlyn Tarszew* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})) and *Tarszewo Młyn* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, births 1691–1784, p. 134 (image 199).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>

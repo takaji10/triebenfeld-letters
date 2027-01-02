@@ -35,6 +35,10 @@ Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land 
 
 In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^5] A chapel built beside the school still stands, as do the remains of the cemetery.[^6]
 
+Wrąbczynkowskie Holendry is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Wrąbczynkowskie Holendry: a cemetery ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})); a school ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Holl.* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})), *Holendry Wrąbczynkowskie* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Hol. [Holendry] Wrąbczynskie* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Хол. [Холендры] Вромбчинске* (Khol. [Kholendry] Vrombchinske, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *Hol. [Holendry] Wrąbczynske* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})), *Хол. [Холендры] Вромбчинскіе* (Khol. [Kholendry] Vrombchinskie, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})) and *Kol. [Kolonia] Wrombczyn* ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})).
+
 [^1]: [Chodyła, *Zarys*, 49.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
 
 [^2]: [“Pietrzyków,” *Słownik geograficzny*, 8:119.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119)

@@ -31,6 +31,8 @@ hits_docs_count: 0
 
 Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^1] Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Hol. [Holendry] Koszelewska Ląka* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Kozialąka* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^2]
 
+Later maps mark features at Koszelewska Łąka: a cemetery ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
+
 [^1]: [Słowiński and Połom, *Zerwane ogniwo*, 62.]({% endraw %}{{ '/literature/slowinskipolom2024/' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 4:484.]({% endraw %}{{ '/literature/slownik/#p-c08' | relative_url }}{% raw %})

@@ -33,6 +33,10 @@ First mentioned as *Szetlevo* in a 1240 document where Archbishop Fulco of Gniez
 
 In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding part of Szetlew and the nearby village of Podbiel.[^4] *Szetlewo* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})).
 
+Szetlew is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Szelkow* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})), *Szedlew* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})), *Szetliwo* ([Colberg 1827]({% endraw %}{{ '/maps/colberg1827/' | relative_url }}{% raw %})), *Szetlewek* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Шетлевъ* (Shetlev, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^2]: [*KDW*, vol. 6, no. 27.]({% endraw %}{{ '/documents/kdw/6/' | relative_url }}{% raw %})

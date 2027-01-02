@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 *Stary Przewoz Wymysław* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})) (may have been an old river crossing point); as a tavern *Wimislaw* ([Zagorowo 1799]({% endraw %}{{ '/de/karten/zagorowo1799/' | relative_url }}{% raw %})); with a tavern and folwark ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a settlement on the Warta River, gmina and parish of Zagórów, powiat słupecki, 12 versts from Słupca, with 3 houses and 23 inhabitants (2 houses and 13 inhabitants in 1827).[^1]
 
+Wymysłów is first shown on the maps of the area on [Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Wymysłow* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})) and *Вымысловъ* (Vymyslov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*Słownik geograficzny*, 14:98.]({% endraw %}{{ '/literature/slownik/#p-c03' | relative_url }}{% raw %})
 
 </div>

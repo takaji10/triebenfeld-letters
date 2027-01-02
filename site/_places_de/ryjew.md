@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 *Ryiewo* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})).
 
+Ryjew is first shown on the maps of the area on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ryjewo* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

@@ -31,6 +31,10 @@ hits_docs_count: 3
 
 First mentioned in an 1813 birth record from Trąbczyn Catholic parish metrical records.[^1] Appeared as a folwark on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}); similarly on [Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %}).
 
+Przybysław is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ф. [Фольварокъ] Прибыславъ* (F. [Folvarok] Pribyslav, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})), *M.H. [Meierhof] Pribysław* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) and *Пржыбы-славъ.* (Przhyby-slav., [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, births 1808–1825, 1813, no. 39, p. 142 (image 324).](https://www.familysearch.org/search/film/008022890?cat=186250)
 
 </div>

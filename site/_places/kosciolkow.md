@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 *Koscialkowo* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Kosciółki* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})); *Kościołków* ([Zagórów 1841]({% endraw %}{{ '/maps/zagorow1841/' | relative_url }}{% raw %})).
 
+Kościołków is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Kosciolkow* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Kociołki* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})), *Косціолковъ* (Kostsiolkov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Косцюлковъ* (Kostsyulkov, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

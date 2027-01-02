@@ -30,6 +30,10 @@ While the farms had originally been part of Trąbczyńskie Stare Olędry, over t
 
 The mark could instead show part of Trąbczyńskie Stare Olędry, from which the farms came. The map is not very precise and its two *Holl.* marks lie quite far apart, so linking the lower one to Lusnie Olędry is an assumption based on what is known.
 
+Lusnie Olędry is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Hollendry* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})).
+
 [^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
 [^2]: [APP, Konin Gr.145, fol. 679v.]({% endraw %}{{ '/documents/app53170koningr145/1/#p51' | relative_url }}{% raw %})

@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 Czarnybród was once an Olęder settlement which likely belonged to the Biskupice estate. Notes on the Grodziec Catholic parish taken by geographer Karól Perthées mentioned a possible alternative name of Czarnybród as *Stary Młyn*.[^1] *Czarnybrod Hol.* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Kol. [Kolonia] Czarnybrod* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Czarny Brod* in 1802 and *Czarnybród* (genitive *Czarnegobrodu*) in 1980.[^2]
 
+Czarnybród is first shown on the maps of the area on [Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Czarny Bród* (1921) and *Czarnybród Czarnegobrodu* (1980); the maps have *Holendry Czarnybrod* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})) and *Чарны Бродъ* (Charny Brod, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
 
 [^2]: [*Nazwy miejscowe Polski*, 2:196.]({% endraw %}{{ '/literature/nmpol/#p-c09' | relative_url }}{% raw %})

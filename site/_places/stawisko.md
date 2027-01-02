@@ -33,6 +33,10 @@ A significant swamp crossing existed west from here called *Brod Kaliski* and wa
 
 The Słownik geograficzny records it as a village and forestry settlement, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 21 versts from Słupca, with 6 houses, and 381 inhabitants together with the villages of Bukowa and Imielno; the village, of 7 holdings and 64 Morgen, belonged to the Łukom estate.[^2] Nazwy miejscowe Polski records it as *Stawisko* from 1834 ("na Stawisku"), a folwark in 1839.[^3] In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^4]
 
+Stawisko is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Стависко* (Stavisko, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [Arct, “Stawisko,” 774.]({% endraw %}{{ '/glossary/#stawisko' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 11:295, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c19' | relative_url }}{% raw %})

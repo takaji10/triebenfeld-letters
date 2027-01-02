@@ -33,6 +33,10 @@ Trąbczyńskie Stare Olędry was established as the first Olęder settlement on 
 
 The visitation of the parish of Trąbczyn in 1791 entered the Olędry with 86 Catholics and 189 dissidents,[^2] and the hearth-tax register of 1789 put the Hollander settlement of Trąbczyn at 35 złoty.[^3] The royal deed of 9 August 1796 named Hauland Trąbczyński among the villages granted to Prince Hohenlohe-Ingelfingen.[^4] On 14 March 1820 the village board of the old Olęder colony on the Trąbczyn estate engaged Samuel Adolph of Borwiezer Holland as teacher of its school.[^5] In October 1860 Count Włodzimierz Miączyński counterclaimed before the civil tribunal at Kalisz against 97 colonists, 80 of the Staro-Łazińska and 17 of the Nowo-Łazińska colony, over their rights in his forest.[^6] The colonists petitioned the peasant-reform committee in December 1867 and August 1868 for their old forest rights,[^7] and under the ukase of 2 March 1864 91 farmsteads of the Łazińsk colony passed into full peasant ownership.[^8] In 1892 the colony gave up its forest and pasture servitudes for land, and after the survey of 1896 its whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^9]
 
+Trąbczyńskie Stare Olędry is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Holendry Lusnia Stara z Hutą* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})).
+
 [^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
 [^2]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})

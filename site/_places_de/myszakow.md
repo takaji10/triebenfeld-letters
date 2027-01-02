@@ -33,6 +33,10 @@ According to Chodyła, Myszaków and Myszakówek were simultaneously established
 
 Nazwy miejscowe Polski records the name as *Misszakowo* by 1413, later as *Myszaków* (1827).[^3] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^4]
 
+Myszaków is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}). Later maps mark features at Myszaków: a [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) ([Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %}); [Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}) as *M.H. [Meierhof]*).
+
+The name varies: the documents have *Myszacowo* (1429), *Missakow* (1565) and *Myssakow* (1579); the maps have *Myszakow* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})) and *Мышаковъ* (Myshakov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
 [^2]: [*Słownik geograficzny*, 6:838.]({% endraw %}{{ '/literature/slownik/#p-c15' | relative_url }}{% raw %})

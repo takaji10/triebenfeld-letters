@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 First appeared on [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}).
 
+Kirchol is first shown on the maps of the area on [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Kirhol* ([Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

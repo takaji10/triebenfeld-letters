@@ -33,6 +33,10 @@ Mentioned as early as 1232 when the army of Duke Henry I the Bearded entered Gre
 
 The Słownik geograficzny records it as a town on the Warta, powiat słupecki, gmina and parish of Pyzdry, with 232 houses and 3151 inhabitants at the time of the Słownik.[^2] A Słownik supplement adds that Mieszko of Poland stayed here in 1186 and issued an act for Ląd Abbey from Pyzdry, and that the town received German law early.[^3]
 
+Pyzdry is first shown on the maps of the area on [Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *P. Pisdri/G. Peisern* ([Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %})), *Peisern* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})), *Пыздрыгъ* (Pyzdryg, [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})) and *Peisern (Pyzdry)* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 2, no. 1204.](https://www.wbc.poznan.pl/dlibra/doccontent?id=20067)
 
 [^2]: [*Słownik geograficzny*, 9:332.]({% endraw %}{{ '/literature/slownik/#p-c09' | relative_url }}{% raw %})

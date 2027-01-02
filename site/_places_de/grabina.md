@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 The Geographical Dictionary of the Kingdom of Poland in 1892 listed Grabina and Czerwonka as the same place (pl. “*Grabina al[bo] Czerwonka*”),[^1] though the two places are in separate locations on modern-day maps. *Osada Grabina* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
+Grabina is first shown on the maps of the area on [Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %}). Later maps mark features at Grabina: a [tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})); a school ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Трабина* (Trabina, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Грабина.* (Grabina., [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
 </div>

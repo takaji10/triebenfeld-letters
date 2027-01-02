@@ -31,6 +31,10 @@ hits_docs_count: 16
 
 A wrought iron workshop (Ger. *Eisenhammer*) and a watermill were located in the same vicinity on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}). Nazwy miejscowe Polski records it as *Marjantów* in 1877, *Maryantów* in 1885, *Marjantów* in 1921 and *Mariantów* in 1981.[^1] The sale notices of the Trąbczyn estate of 1839 and 1840 list the working village of Maryantów among the estate's villages.[^2]
 
+Mariantów is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Marjantów tów* (1921); the maps have *Mariantow* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})), *Maryantow* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})), *Маріантовъ* (Mariantov, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Марянтовъ* (Maryantov, [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [*Nazwy miejscowe Polski*, 6:523.]({% endraw %}{{ '/literature/nmpol/#p-c17' | relative_url }}{% raw %})
 
 [^2]: [Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69.]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %}))

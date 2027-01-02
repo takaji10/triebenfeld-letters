@@ -33,6 +33,10 @@ Mentioned as *Pustkowie Grądziem* in a 1461 privilege document from Ląd Abbey,
 
 *Grązien* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})); *Pustkowie Grądzin* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})); *Grondzyn* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Haulanderei Grądzyn* as part of the Kopojno estate ([Hollring 1804]({% endraw %}{{ '/maps/hollring1804/' | relative_url }}{% raw %})); with a customs office as *Grazin* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); *Hol. [Holendry] Grądzeń* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 10 houses and 80 inhabitants in 1827.[^3] Nazwy miejscowe Polski records the name as *Grzandzen* by 1365, later as *Grądzeń* (1827).[^4]
 
+Grądzeń is first shown on the maps of the area on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %}). Later maps mark features at Grądzeń: a [forester's house]({% endraw %}{{ '/glossary/#gajowka' | relative_url }}{% raw %}) ([Hollring 1804]({% endraw %}{{ '/maps/hollring1804/' | relative_url }}{% raw %}) as *Förster Haus*).
+
+The name varies: the documents have *Hermenau* (1787); the maps have *Grądzen* ([Colberg 1827]({% endraw %}{{ '/maps/colberg1827/' | relative_url }}{% raw %})) and *Gradzin* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
+
 [^1]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
 [^2]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})

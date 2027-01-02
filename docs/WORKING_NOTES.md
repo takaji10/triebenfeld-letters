@@ -8216,12 +8216,27 @@ zagorow.pl English is a source translation shown beside its original.
   map the place is shown on), with feature words linked to the glossary and the
   map `cited_as` forms turned into map links by `link_maps` in `history_lines`;
   the last gives the variations of the place's name in the documents and on the
-  maps. The trial is `reference/place_history/szetlewek.yml` (names and features
-  from `site/_data/place_maps.yml` and the gazetteer's `names`); the other pages
-  do not have these two paragraphs yet. **The editor, 2027-01-02**: do not list
+  maps. The pilot is `reference/place_history/szetlewek.yml` (names and features
+  from `site/_data/place_maps.yml` and the gazetteer's `names`). **The editor, 2027-01-02**: do not list
   every map a place is shown on (they did not survey all maps and the list is
   repetitive); call out a map only for its first mention or when there is
   something to say about it (a feature, a variant form).
+- **Applied to every local place (2027-01-02)**: a script added the two closing
+  paragraphs to every local place history that has map appearances or name
+  variants (122 files changed; 17 had neither and keep their text; many have only
+  the map paragraph or only the name paragraph). The map paragraph is the first
+  map mention (skipped where the earlier text already gives that map) plus the
+  features marked on maps, grouped by feature; the name paragraph lists document
+  forms (from the gazetteer `names`, excluding heading and cross-references) and
+  distinct map forms (earliest map per form), skipping forms already in the
+  earlier text. **Every Cyrillic form (place names on Russian maps and in the
+  documents) is followed by its romanization in parentheses** (the editor's
+  rule of 2027-01-02): e.g. `*Шетлевекъ* (Shetlevek)`. Transliteration table:
+  standard Russian with old letters (`ѣ` e, `ъ`/`ь` dropped, `і` i, `ѳ` f, `ѵ` i).
+  The same romanization was added to the earlier text of the seven files that
+  already carried Cyrillic (dziadolina, kolonia-wrabczyn, kopczyk,
+  stanislawow-foresters-house, swiatniki, szetlewek; michalinow-olesnicki's
+  Cyrillic quotation already has its English translation).
 
 - **All local pages combined (second pass, 2027-01-02)**: every one of the 140
   gazetteer entries and the four register-only local places (`kalisz`, `konin`,

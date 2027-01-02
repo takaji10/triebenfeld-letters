@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 Today part of the southwest outskirts of Zagórów. Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})).
 
+Jeziorko is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Ф. [Фольварокъ] Езіорко* (F. [Folvarok] Eziorko, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

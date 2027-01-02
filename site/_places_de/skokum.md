@@ -31,6 +31,10 @@ hits_docs_count: 20
 
 First mentioned as *Skokome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Mentioned in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages including Skokum.[^2] The Słownik geograficzny records it as a peasant village on the Czarna Struga, in gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 50 houses and 404 inhabitants at the time of the Słownik (21 and 244 in 1827), part of the Kopojno estate; the poll-tax register of the powiat of Koniń for 1579, when it belonged to Ląd Abbey, credits it with 9½ łany, 2 landless zagrodnicy, 2 landless komornicy and 2 craftsmen.[^3]
 
+Skokum is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Szkokom* and *Skokomie* (1565); the maps have *Скокомъ* (Skokom, [Trójwiorstówki (LoC)]({% endraw %}{{ '/de/karten/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Скокумъ* (Skokum, [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^2]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})

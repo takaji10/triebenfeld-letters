@@ -33,6 +33,10 @@ First mentioned as *Nadamirza* in a 1377 document where Palatine Przecław of Ka
 
 Known in metrical records as *Yadomierzh’ (Ядомиржъ)* during the Russian period (ca. 1868-1915). Nazwy miejscowe Polski traces the name from the medieval *Nedamirz* through *Nadomyrz*, *Niedamierz* and *Jadamyerz* to the modern form.[^3] The Słownik geograficzny records it as a folwark, in gmina Trąbczyn, powiat słupecki, with 1 house and 7 inhabitants at the time of the Słownik.[^4]
 
+Adamierz is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Jadamierz Hol.* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})) and *Ф. [Фольварокъ] Адаміържсъ* (F. [Folvarok] Adamirzhs, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 3, no. 1739.]({% endraw %}{{ '/documents/kdw/11/' | relative_url }}{% raw %})
 
 [^2]: *KDW*, vol. 10, nos. [1520]({% endraw %}{{ '/documents/kdw/20/' | relative_url }}{% raw %}) and [1532]({% endraw %}{{ '/documents/kdw/21/' | relative_url }}{% raw %}).

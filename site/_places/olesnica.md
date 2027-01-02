@@ -33,6 +33,10 @@ Oleśnica is first mentioned as *Oleszyno* in a 1261 document where Prince Boles
 
 In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^3] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^4] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^5] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^6] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^7] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^8] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^9]
 
+Oleśnica is first shown on the maps of the area on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}). Later maps mark features at Oleśnica: a [manor house]({% endraw %}{{ '/glossary/#dwor' | relative_url }}{% raw %}).
+
+The name varies: the documents have *Olesnicza* (1579); the maps have *Olisniza* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})), *Olesnica* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})), *Олесница* (Olesnitsa, [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %})) and *Erlenbruch (Olesnica)* ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})).
+
 [^1]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
 
 [^2]: [*Nazwy miejscowe Polski*, 8:83.]({% endraw %}{{ '/literature/nmpol/#p-c22' | relative_url }}{% raw %})

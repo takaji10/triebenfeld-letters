@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 First mentioned in a 1630 marriage record from Trąbczyn Catholic parish metrical records.[^1] Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})).
 
+Drzęzgi is first shown on the maps of the area on [Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Dręzgi* ([Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, marriages 1597–1775, p. 25 (image 357).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>

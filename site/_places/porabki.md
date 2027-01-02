@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 First mentioned in a 1776 birth record from Trąbczyn Catholic parish metrical records.[^1] The Słownik geograficzny records the settlement.[^2]
 
+Porąbki is first shown on the maps of the area on [Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Porabki* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, births 1691–1784, p. 241 (image 273).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^2]: [*Słownik geograficzny*, 8:815, sub 1.]({% endraw %}{{ '/literature/slownik/#p-c17' | relative_url }}{% raw %})

@@ -31,6 +31,10 @@ hits_docs_count: 0
 
 An *Oberförsterei*, a [forester's]({% endraw %}{{ '/glossary/#gajowka' | relative_url }}{% raw %}) district office, about 1.2 km west of Adamierz. The only map in the project that names it is the Konin district map of 1942 (Hohensalza), which letters it *Oberförsterei Zdżary* at this spot.
 
+Zdżary is first shown on the maps of the area on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}). Later maps mark features at Zdżary: a [forester's house]({% endraw %}{{ '/glossary/#gajowka' | relative_url }}{% raw %}) ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})).
+
+The name varies: the maps have *Zdzary* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})), *Жджарыъ* (Zhdzhary, [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})) and *Nadl. Zdżary* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>

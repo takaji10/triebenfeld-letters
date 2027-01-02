@@ -33,6 +33,10 @@ Possibly established by Antoni Prusimski after the dispute with Stanisław Cheł
 
 First mentioned as *Nowe Olędry* in Trąbczyn Catholic parish metrical records in 1776.[^1] The dispute with Chełmski was still open in 1776, so the first mention does not mark its end. Trąbczyńskie Nowe Olędry was merged with Trąbczyńskie Stare Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. *Neue [Trombczyner Holendry]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
 
+Trąbczyńskie Nowe Olędry is first shown on the maps of the area on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Новые Голендры* (Novye Golendry, [Pełzucki 1896]({% endraw %}{{ '/maps/pelzucki1896/' | relative_url }}{% raw %})).
+
 [^1]: [Parish of Trąbczyn, births 1691–1784, p. 241 (image 273).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>

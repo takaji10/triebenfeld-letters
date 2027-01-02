@@ -29,7 +29,11 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-A [forester's house]({% endraw %}{{ '/glossary/#gajowka' | relative_url }}{% raw %}) in the forest about 0.8 km southwest of the [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) Stanisławów. It has no name on the maps that show it, which name it by what it is. The Russian sheet of the three-verst map (Trójwiorstówki, Library of Congress copy) letters it *Гаіовы*, from *gajowy*, the forester's; the German print of the same sheet ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) letters it *J.H.* [Jägerhaus], a [hunter's lodge]({% endraw %}{{ '/glossary/#jagerhaus' | relative_url }}{% raw %}). The two maps call the one place by two different words.
+A [forester's house]({% endraw %}{{ '/glossary/#gajowka' | relative_url }}{% raw %}) in the forest about 0.8 km southwest of the [folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) Stanisławów. It has no name on the maps that show it, which name it by what it is. The Russian sheet of the three-verst map (Trójwiorstówki, Library of Congress copy) letters it *Гаіовы* (Gaiovy), from *gajowy*, the forester's; the German print of the same sheet ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})) letters it *J.H.* [Jägerhaus], a [hunter's lodge]({% endraw %}{{ '/glossary/#jagerhaus' | relative_url }}{% raw %}). The two maps call the one place by two different words.
+
+Forester's house southwest of Stanisławów is first shown on the maps of the area on [Trójwiorstówki (LoC)]({% endraw %}{{ '/maps/trojwiorstowkiloc/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *J.H. [Jägerhaus]* ([Trójwiorstówki 1880]({% endraw %}{{ '/maps/trojwiorstowki1880/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

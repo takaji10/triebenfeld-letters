@@ -26,6 +26,10 @@ hits_docs_count: 0
 
 Area of the Trąbczyn estate lettered F on the collective plan of 1886, where a table of the estate's surface assigns it to the folwark of Szetlewek. It was created from land that belonged to the folwark of Szetlewek before the peasant reform. Also lettered on the plan of 1901 ([Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %})).
 
+Trąbczyn F is first shown on the maps of the area on [Trąbczyn 1886]({% endraw %}{{ '/maps/trabczyn1886/' | relative_url }}{% raw %}).
+
+The name varies: the maps have *Тромбчинъ Ф* (Trombchin F, [Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %})).
+
 </div>
 {% endraw %}
 </section>
