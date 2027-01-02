@@ -1,12 +1,15 @@
-# Plan: history and major events on the place pages (2027-01-02)
+# Plan: the brief history on the place pages (2027-01-02, revised after the editor's rulings)
 
-Status: **proposed**, waiting for the editor's word. The editor asked (2027-01-02):
+Status: **ruled** by the editor, 2027-01-02. The editor asked (2027-01-02):
 "use the entire site corpus to build up the place pages, such as history and major
 events. Could you make a plan for how to enhance these pages, citing in the usual
 fashion whatever you include? We should make exceptions for Trąbczyn and the main
 Trąbczyn Oleder settlement since these are the main focus of the site, but a
 condensed history following a similar length as other place pages would be a good
-idea."
+idea." The same day they added: "Combine the history and make events into a single
+section and use paragraphs where necessary. Remember writing styles for prose. Label
+the section 'brief history' since it's not exhaustive", and answered the seven
+decisions of section 8.
 
 Nothing here is built yet. The plan uses only the edition's corpus (holdings,
 literature, newspapers, maps, photographs, cemetery survey, place sources, era
@@ -60,58 +63,62 @@ How much the documents give, by number of documents that name the place
 Of the 144 places of the Trąbczyn/Zagórów area (140 gazetteer entries plus the
 register's `area: trabczyn-zagorow` places), only 30 have documents indexed so
 far, because the 108 gazetteer places new to the register are not yet matched in
-the documents: that is step 7 of `docs/GAZETTEER_PLAN.md` (to-do t072), waiting on
-the editor's word. Their pages therefore rest only on the gazetteer's own text,
-footnotes and map appearances (and on the literature and newspapers where those
-reach them). A history built from the whole corpus for those places needs that
-index first, or a manual search of every name form in the corpus.
+the documents: that is step 7 of `docs/GAZETTEER_PLAN.md` (to-do t072), for which
+the editor gave the word for the local area on 2027-01-02. Their pages therefore
+rest only on the gazetteer's own text, footnotes and map appearances (and on the
+literature and newspapers where those reach them). A brief history built from the
+whole corpus for those places needs that index first, or a manual search of every
+name form in the corpus.
 
 ---
 
 ## 2. The shape of an enhanced place page
 
-The existing sections stay where they are and are not rewritten. Two new sections
-are inserted after the gazetteer description and before the photographs, cemetery,
-maps and "References (n)":
+The existing sections stay where they are and are not rewritten. **One** new
+section is inserted after the gazetteer description and before the photographs,
+cemetery, maps and "References (n)":
 
-1. **History** (on the pages that have enough to say; see section 3).
-   One to four paragraphs, in date order, telling what happened to the place: the
-   first mention, the oldest name, the ownership and the estate it belonged to, the
-   church, parish, school, inn, mill, the Olęder settlement or its absence, the
-   changes of regime and owner (Prusimski, Hohenlohe-Ingelfingen, Miączyński,
-   the 1864 reform, the twentieth century), and what became of it. Ordinary pages
-   aim at **120–250 words**; a page with little in the corpus gets one short
-   paragraph or none, never filler. Written under `docs/HOUSE_STYLE.md`: plain
-   statements, who and what named in every sentence, no method talk on the
-   reader's page, standard names from `reference/people.yml` and
-   `reference/places.yml`, units as the glossary heads them with the glossary link,
-   and links to the pages of persons, other places, glossary terms and era essays
-   at first mention.
-2. **Major events** (on the pages with dated events; see section 4).
-   A chronological list, one dated line an event, each with its source link(s):
-   typically 3–10 lines, fewer where little is known. A line that is also a
-   timeline event carries the link to `/timeline/#<id>`; the site timeline keeps
-   its own rule (an event belongs there only if directly related to Trąbczyn or
-   Zagórów) and is not enlarged by this plan.
+**Brief history** (the label the editor chose: the account is not exhaustive).
 
-Below them the page continues as now: the photographs, the cemetery section, the
-maps, "References (n)" and any place sources. Nothing is removed from the
-references; the history's footnotes are an addition, not a replacement.
+- It is **prose, in paragraphs**, in date order: one to four paragraphs, aimed at
+  **120–250 words**. The dated events are woven into the narrative where they fall
+  — a separate "Major events" section, and a list of dates, are not made. Point
+  form is used only where a list is truly unavoidable (a succession of owners, a
+  series of figures); otherwise paragraphs.
+- It tells what happened to the place: the first mention and the oldest name, the
+  estate and the changes of owner, the church, parish, school, inn, mill, the
+  Olęder settlement or its absence, the courts, the 1775 boundary, the 1807
+  restitution, the debts and sales, the 1864 reform and the liquidation tables, the
+  twentieth century, and what became of the place. A page with little in the corpus
+  gets one short paragraph or none, never filler.
+- Written under `docs/HOUSE_STYLE.md`: plain statements, who and what named in
+  every sentence, no method talk on the reader's page, standard names from
+  `reference/people.yml` and `reference/places.yml`, units as the glossary heads
+  them with the glossary link, and links to the pages of persons, other places,
+  glossary terms and era essays at first mention. Where a fact is an event of
+  `site/_data/timeline.yml`, the sentence links to `/timeline/#<id>`.
+- Every date, name and figure carries its footnote citation in the place pages'
+  usual form. The existing gazetteer text keeps its own footnotes; the brief
+  history's footnotes follow them in one numbering on the page.
 
-*Example of the intended citation form (a fact already on the Osiny page):*
+Below the brief history the page continues as now: the photographs, the cemetery
+section, the maps, "References (n)" and any place sources. Nothing is removed from
+the references; the brief history's footnotes are an addition, not a replacement.
 
-> On 9 July 1754 a judicial inspection of the Trąbczyn forests found that past
-> Łazy and Osiny, by Huta, the finest timber had been cut and only the poor trees
-> left.[^59]
+*Example of the intended form (a sentence already in the Osiny gazetteer text):*
+
+> A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past
+> Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and
+> only the poor trees were left.[^59]
 
 with the footnote, as the place pages already make them: APP 53/17/0/-/Konin
 Gr.136, inspection entered 12 July 1754, linked to
-`/documents/app53170koningr136/1/#p4` (the gazetteer's footnote 59, written by
-`pipeline/gazetteer/short_note.py`, where the text stands without it).
+`/documents/app53170koningr136/1/#p4` (the gazetteer's footnote 59, written out
+by `pipeline/gazetteer/short_note.py`, where the text stands without it).
 
 ---
 
-## 3. What the History says, and where its facts come from
+## 3. What the brief history says, and where its facts come from
 
 **The documents first, and nothing made up.** For each place the author works from
 what the edition actually holds:
@@ -122,13 +129,17 @@ what the edition actually holds:
   (`site/_data/summaries.yml`) as a guide to which documents matter, and the
   documents themselves for every word used;
 - the gazetteer entry's own text and footnotes (the editor's facts stay the first
-  facts of the page);
+  facts of the page, and the brief history does not repeat what the description
+  already says);
 - the literature passages that name it (`literature_mentions.yml`, the works
   themselves for any quotation) and the newspaper items;
 - the maps that show it (`maps/<map>/labels.yml`, the gazetteer's map list) and the
   place's photographs and cemetery section where they record a fact;
 - the site's overviews: the era essays (`site/eras/*.md`), the timeline events
   resting on its documents, the connections (`reference/connections.yml`);
+- the documents' own population figures (t091: the visitation of 1791, the
+  Prussian register of about 1797, the 1789 hearth-tax roll), each cited to the
+  document alone where they belong to the place's story;
 - `docs/FINDINGS.md` is a **lead list, not a source**: a finding that points to the
   place is a pointer to the documents, which are then opened and checked as the
   rule "the documents first" demands. An unresolved candidate is not printed as a
@@ -139,50 +150,32 @@ what the edition actually holds:
   from the documents beats a book's and the difference is flagged; nothing is
   filled in from context or memory.
 
-**What goes in.** The history is a narrative, not a list of every mention: the
-first record of the place and its names; the estate it belonged to and the
-changes of owner; the settlement's founding or first mention, its charter or
-privilege; church and parish, school, cemetery; the courts and the 1775 boundary,
-the 1807 restitution, the debts and the sales; the 1864 enfranchisement and the
-liquidation tables; the twentieth century (wars, occupation, resettlement, the
-schools, the modern village). It may end with what the place is today and the
-demolished or renamed features where the corpus says so.
+**What goes in.** The narrative, not a list of every mention: the first record of
+the place and its names; the estate and the changes of owner; a charter, privilege
+or royal grant; a court decree or judgment touching the place; the founding of a
+church, parish, school, cemetery or colony; a fire, epidemic or war injury in the
+documents; a division or renaming; the 1864 reform and the liquidation table; the
+twentieth century. No figure or mention is promoted to an event without a date the
+document gives.
 
 **What is left out.** Routine mentions that add no fact; a long retelling of what
 an era essay already tells (link it instead, "see the Hohenlohe years"); a general
 history of Poland or Prussia that the edition's documents do not carry; and any
-statement about a place which the corpus does not support. A remote place (Berlin,
-Paris, Dresden) gets no civic history written from the edition; where the corpus
-does say things about it that matter (Vienna in 1815, Dresden 1807, Petersburg
-1815) a short "as the edition sees it" paragraph may be offered, or nothing.
+statement about a place which the corpus does not support. The other register
+places (Berlin, Paris, Dresden, Vienna and the rest) are not touched by this plan:
+it covers the 144 places of the Trąbczyn/Zagórów area only.
 
 ---
 
-## 4. What the Major events are
-
-One dated line per event, in date order, each a title and (where useful) one
-sentence, each with its source link(s), in the same form as the timeline's event
-sources (`text`, `url`, `text_de`). An event belongs where the corpus has it: a
-first mention or first dated use of the name, a charter, privilege or royal grant,
-a change of owner or possession, a court decree or judgment touching the place, the
-founding of a church, parish, school, cemetery or colony, a fire, epidemic or war
-injury in the documents, a division or renaming, the 1864 reform and the
-liquidation table, and the like. No figure or mention is promoted to an event
-without a date the document gives. Where an event is already in
-`site/_data/timeline.yml`, the line links to it; the plan does not add every
-place-level event to the site timeline.
-
----
-
-## 5. The two exceptions: Trąbczyn and the main Trąbczyn Olęder settlement
+## 4. The two exceptions: Trąbczyn and the main Trąbczyn Olęder settlement
 
 The site's long accounts of these two places stay in their own places (the era
 essays, the timeline, the Trąbczyn photographs and cemetery pages, the holdings,
 the owners' genealogy and tree; for Łazińsk the Łazińsk settlement pages, the
 Breyer notebooks APP 53/968/0/-/669 and -/716, the cemetery and the liquidation
 tables). Their place pages therefore get the **same condensed shape** as every
-other page — a History of the standard length (120–250 words) and a short list of
-major events (at most about eight) — and **no second full essay**: each ends with
+other page — one Brief history of the standard length (120–250 words, in
+paragraphs; the editor's ruling) — and **no second full essay**: each ends with
 links to the pages that carry the full account.
 
 The site has several pages for the Trąbczyn Olęder settlement: the first colony
@@ -190,30 +183,31 @@ The site has several pages for the Trąbczyn Olęder settlement: the first colon
 (at Łazińsk Drugi), the amalgamated settlement `lazinskie-oledry` (Łazińskie
 Olędry, first named 1822) and the modern villages `lazinsk-pierwszy` and
 `lazinsk-drugi`; the neighbouring colonies (Michalinów Olędry, Huta Trąbczyńska,
-Anielewo and the rest) are ordinary pages. The plan asks the editor to name the
-slug meant by "the main Trąbczyn Olęder settlement"; the default is the Łazińsk
-group (`trabczynskie-stare-oledry`, `lazinskie-oledry`, with their village pages)
-treated together as the exception.
+Anielewo and the rest) are ordinary pages. The editor's ruling (question 1): the
+exception is **the Łazińsk group** — `trabczynskie-stare-oledry`, `lazinskie-oledry`
+and their village pages — treated together.
 
 ---
 
-## 6. The data: one new authored directory
+## 5. The data: one new authored directory
 
-The history is authored data, kept apart from the editor's gazetteer text and
+The brief history is authored data, kept apart from the editor's gazetteer text and
 from the generated site data:
 
 ```
-reference/place_history/<slug>.yml    one place's history and events
+reference/place_history/<slug>.yml    one place's brief history
 ```
 
 - The **slug** is the place-page slug (the same in `reference/places.yml` and
   `reference/gazetteer/`). A history file for no place fails the check.
 - The file is never generated; it is edited by hand (or by the batch script) and
   committed with its batch.
-- It is rendered by `pipeline/places/place_pages.py` into the place page in both
-  languages (`/places/<slug>/`, `/de/orte/<slug>/`). The German text is written
-  with the English; where a place has only English at first, the German is a
-  recorded gap, as on the rest of the site.
+- It is rendered by `pipeline/places/place_pages.py` into the place page. The
+  English comes first; the German is **saved for later** (the editor's ruling): a
+  `text_de` may stand empty until written, and until then the German place page
+  shows the English text as the German pages already do for the gazetteer text.
+  When the German is written it goes in the same file (`text_de`, with its own
+  footnotes) and the German page shows it.
 - `reference/gazetteer/<slug>.yml` is not rewritten: the editor's text and its
   existing footnotes stay as they are.
 
@@ -222,36 +216,25 @@ Shape of the file:
 ```yaml
 slug: osiny
 status: draft            # draft | checked
-history_en: |
+text_en: |
   Paragraph one, in date order.[^1] A second sentence.[^2]
 
-  A second paragraph.
-history_de: |
-  Der deutsche Text, Absatz für Absatz.
+  A second paragraph, with the later history and the place as it stands.
+text_de: ''              # the German later (the editor: saved for later)
 footnotes:
 - n: 1
-  text_en: "APP, Konin Gr.136, p. 4 (12 July 1754)."
-  text_de: "APP, Konin Gr. 136, Bl. 4 (12. Juli 1754)."
+  text_en: "APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754."
   refs:
   - source: konin-gr136
-    locator: p. 4
+    locator: inspection entered 12 July 1754
     link: /documents/app53170koningr136/1/#p4
     status: linked
-events:
-- date: '1754-07-09'
-  when_en: 9 July 1754
-  when_de: 9. Juli 1754
-  title_en: The forests inspected
-  title_de: Die Wälder besichtigt
-  note_en: One sentence on what happened.       # optional
-  note_de: Ein Satz dazu.
-  era: prusimski-boundary                          # optional
-  timeline: 1754-the-forests-inspected            # optional, an id in site/_data/timeline.yml
-  sources:
-  - text: APP, Konin Gr.136
-    text_de: APP, Konin Gr. 136
-    url: /documents/app53170koningr136/1/#p4
 ```
+
+The dated events live as sentences inside `text_en`, with the sentences' footnotes
+(no separate event list: the editor: "combine ... into a single section and use
+paragraphs where necessary"). A sentence that is an event of
+`site/_data/timeline.yml` carries the link to `/timeline/#<id>` in its own text.
 
 **The citations** follow `docs/CITATION_STYLE.md` and the place pages' existing
 footnote form (`pipeline/gazetteer/short_note.py`), with the source keys and
@@ -260,9 +243,9 @@ footnotes: documents, literature, newspapers, place sources, maps):
 
 - **A document**: archive short form, fonds and signature, the leaf, page, letter
   or document, with the date where it helps, linked to
-  `/documents/<slug>/<docn>/#p<page>`; e.g. `APP, Konin Gr.136, p. 4 (12 July
-  1754)`; a letter `HZAN, Oe 1 Bü 9454, letter 24`; a copy cites the date of its
-  contents and the copy's date.
+  `/documents/<slug>/<docn>/#p<page>`; e.g. `APP 53/17/0/-/Konin Gr.136,
+  inspection entered 12 July 1754`; a letter `HZAN, Oe 1 Bü 9454, letter 24`; a
+  copy cites the date of its contents and the copy's date.
 - **A work of the literature**: short title and page, linked to
   `/literature/<work>/#p-<page>`; e.g. `Chodyła, Zarys, 70`, `Kneifel,
   Geschichte, 41`.
@@ -270,111 +253,117 @@ footnotes: documents, literature, newspapers, place sources, maps):
   `/newspapers/<slug>/`.
 - **A map**: maker, short title, year, linked to `/maps/<slug>/`.
 - **A place source**: linked to `/places/<slug>/#s-<source>`.
-- The German notes use the German small words of CITATION_STYLE §2 (S., Bl., Dok.,
-  Nr.); `short_note.py` gains the two-language form, or each footnote carries its
-  own `text_en` and `text_de`.
+- The German notes, when the German text is written later, use the German small
+  words of CITATION_STYLE §2 (S., Bl., Dok., Nr.); each footnote then carries its
+  `text_de` beside its `text_en`.
 - For a source key not yet in `reference/gazetteer_sources.yml`, the key is added
   there (cite, kind, short, locator style) from the unit's `unit.yml` and
   `reference/repositories.yml` by script, not typed by hand.
 
-**The timeline.** After the pilot, timeline events may carry an optional
-`places: [slug, ...]` list in `site/_data/timeline.yml` (the authored file), so a
-place page can link its events to the timeline and the timeline to the place; the
-place's own `events:` list remains the place-specific list.
+**The timeline.** The editor allowed (question 6) timeline events to carry an
+optional `places: [slug, ...]` list in `site/_data/timeline.yml` (the authored
+file): the timeline event then links to the place pages it names, and the place's
+brief history links its sentence to `/timeline/#<id>`. The site timeline keeps its
+own rule (an event belongs there only if directly related to Trąbczyn or
+Zagórów) and is not enlarged by this plan.
 
 ---
 
-## 7. How the work is done (sub-agents first, one batch at a time)
+## 6. How the work is done (sub-agents first, one batch at a time)
 
-1. **Pilot (to the editor's look first).** A small set across the kinds of page:
+The editor's rulings set the scope and order (section 8): **only the 144 local
+places**, the **local gazetteer index first**, **English first**, the **Łazińsk
+group as the exception**, **t091 taken up**.
+
+1. **The local gazetteer index first (t072, local area).** The 108 gazetteer places
+   new to the register are matched in the documents (`reference/places.yml` match
+   patterns from the gazetteer's names and aliases, each pattern's hits counted
+   and a sample line read before keeping it, the index scripts rerun), so that
+   every local place's page lists the documents that name it and its brief
+   history can draw on them. The outstanding sources of `docs/MISSING_SOURCES.md`
+   stay outside it.
+2. **Pilot (to the editor's look first).** A small set across the kinds of page:
    a village with several documents (Osiny), a church village (Grodziec or
    Zagórów), an estate or folwark (Oleśnica or Szetlewek), an Olęder colony
    (Nowa Wieś or Michalinów Olędry), a place with little in the corpus (Bukowe or
    Huta Trąbczyńska), and the two exceptions (Trąbczyn and the Łazińsk group).
    The editor sees the rendered pages and the files before the sweep proceeds.
-2. **The local pages.** The 144 places of the Trąbczyn/Zagórów area first, in
-   batches by kind and by how much the corpus gives (the big places one to a
-   sub-agent; the tiny ones grouped). For each place one sub-agent reads the
-   place's documents (transcriptions and translations), the literature, the
-   newspapers, the timeline, connections and era essays, and writes a candidate
-   `scratch/place_history/<slug>.md` (history, events, citations). Claude opens
-   every quoted passage, settles the identifications, writes the final English and
-   German file, runs a claim check on the text against the files, rebuilds the
-   place pages, verifies and commits the batch.
-3. **The other places.** The register's places outside the area (Kalisz, Konin,
-   Pyzdry, Warsaw, Berlin, Dresden, Vienna, Petersburg, the estates in focus and
-   the rest) get a short history and events only where the corpus has something of
-   their own to say; the rest are left as they are (their "References" list already
-   shows what names them).
-4. **What must come first.** For the 108 gazetteer places not yet in the register
-   (section 1), the document index (GAZETTEER_PLAN step 7, t072) has to run, or
-   each place has to be searched by hand in the corpus, because no document is
-   indexed to it yet. The plan recommends running that index first for the local
-   area; the population figures of t091 are taken up in the histories and events
-   of the places they name (each cited to the visitation, register or hearth-tax
-   roll).
-5. **One batch, one commit.** As the findings sweep was done: the files, the
+3. **The local pages.** The 144 places of the Trąbczyn/Zagórów area, in batches
+   by kind and by how much the corpus gives (the big places one to a sub-agent;
+   the tiny ones grouped). For each place one sub-agent reads the place's
+   documents (transcriptions and translations), the literature, the newspapers,
+   the timeline, connections and era essays, and writes a candidate
+   `scratch/place_history/<slug>.md` (the brief history, in prose, with its
+   citations). Claude opens every quoted passage, settles the identifications,
+   writes the final file, runs a claim check on the text against the files,
+   rebuilds the place pages, verifies and commits the batch. The German is written
+   later, in its own pass.
+4. **One batch, one commit.** As the findings sweep was done: the files, the
    rebuilt pages, the verification and `docs/CHANGELOG.md` in one commit per batch;
    the place's notes record what was read and what was not.
 
-Rough size: 324 pages, 144 of them local; the local pages are 2–3 batches for the
-places with many documents and 4–6 for the small and sparse ones, the others fewer;
-the pilot decides the exact pace.
+Rough size: 144 local pages; 2–3 batches for the places with many documents and
+4–6 for the small and sparse ones; the pilot decides the exact pace.
 
 ---
 
-## 8. Plumbing and checks
+## 7. Plumbing and checks
 
 - `pipeline/places/place_pages.py`: read `reference/place_history/<slug>.yml`,
-  render the **History** and **Major events** sections (English on the English
-  page, German on the German page), append the history's footnotes after the
-  gazetteer's in one numbering (the page's footnote numbers are made unique across
-  both texts), pass the links through the same glossary and map link rewriting as
-  the gazetteer text, and add the "Read more" links for the two exceptions.
-- `pipeline/gazetteer/short_note.py`: the two-language short note and the source
-  kinds of section 6. `pipeline/gazetteer/gazetteer.py`: its link check gains
-  `/maps/<slug>/` and `/places/<slug>/#s-...` if the footnotes cite them.
+  render the **Brief history** section (the label in the page's strings, German
+  later; the English text stands on both pages until `text_de` exists), append the
+  history's footnotes after the gazetteer's in one numbering (the page's footnote
+  numbers are made unique across both texts), pass the links through the same
+  glossary and map link rewriting as the gazetteer text, and add the "Read more"
+  links for the two exceptions.
+- `pipeline/gazetteer/short_note.py`: the source kinds of section 5 (German notes
+  when `text_de` is written). `pipeline/gazetteer/gazetteer.py`: its link check
+  gains `/maps/<slug>/`, `/places/<slug>/#s-...` and `/timeline/#...` if the
+  footnotes or prose cite them.
 - New `pipeline/places/place_history.py --check` (and `--missing`): every history
-  file's slug is a place; `history_en` and `history_de` both stand; every footnote
-  marker has one note and back; every note's `refs` name a source key and a link
-  the checker knows; every event has a date, Title in both languages and at least
-  one source; `timeline` ids exist; the place's stage is tracked in
-  `reference/todo.yml` (t1033); no history file for a slug that is not a place.
+  file's slug is a place; `text_en` stands (and `text_de` is a string, empty
+  until written); every footnote marker has one note and back; every note's `refs`
+  name a source key and a link the checker knows; a `/timeline/#<id>` link names an
+  existing event of `site/_data/timeline.yml`; every timeline `places:` entry names
+  a place page; the work is tracked in `reference/todo.yml` (t1034); no history
+  file for a slug that is not a place.
 - `pipeline/verify_site.py`: every place page with a history file renders its
-  History and Major events; the citations' links resolve (the general internal-link
-  check already holds); `pipeline/check_rules.py` runs the new check as a gate.
+  Brief history; the citations' links resolve (the general internal-link check
+  already holds); `pipeline/check_rules.py` runs the new check as a gate.
 - `pipeline/review/quote_check.py` (or a claim-check file per batch): every
-  quotation in a history is found in the file it cites.
+  quotation in a brief history is found in the file it cites.
 - The existing `gazetteer.py --check` stays as it is for the editor's text and
   footnotes; the existing `references_site.py` block is unchanged.
 
 ---
 
-## 9. Decisions for the editor
+## 8. The editor's rulings (2027-01-02)
 
-1. **The main Trąbczyn Olęder settlement**: which page is the exception — the
-   Łazińsk group (`trabczynskie-stare-oledry`, `lazinskie-oledry`, the two village
-   pages), `trabczynskie-stare-oledry` alone, or another?
-2. **Scope**: the 144 local pages first, and the other registers' places only
-   where the corpus has something of their own (the recommended default), or every
-   place page?
-3. **Length**: 120–250 words and 3–10 events a page (the default); a shorter or
-   longer target?
-4. **German**: written with the English in the same batch (the default), or
-   English first and German later?
-5. **The gazetteer index**: run t072 (GAZETTEER_PLAN step 7) for the local area
-   first (the default), or write the histories now only for the places the
-   documents already name?
-6. **The timeline**: may timeline events carry a `places:` list, and the place
-   events link to `/timeline/#id` (the default)?
-7. **t091**: the documents' population figures go into the histories and events
-   (the default); t091 is then closed by that work.
+1. **The main Trąbczyn Olęder settlement**: **yes** — the Łazińsk group
+   (`trabczynskie-stare-oledry`, `lazinskie-oledry`, the two village pages) is the
+   exception.
+2. **Scope**: **only the local Trąbczyn/Zagórów places** (the 144); the other
+   register places are not touched.
+3. **Length**: **yes** — 120–250 words a page, the dated events woven in (3–10
+   events' worth within that length), not a separate list.
+4. **German**: **saved for later** — the English is written first; the German
+   text is added later in a pass of its own.
+5. **The gazetteer index**: **the local area** — t072 runs for the 144 places
+   first.
+6. **The timeline**: **yes** — timeline events may carry a `places:` list, and the
+   place's brief history links to `/timeline/#<id>`; the section is **prose, not
+   point form**.
+7. **t091**: **yes** — the documents' own population figures go into the brief
+   histories of the places they name, each cited to the document, and t091 closes
+   when that work is done.
+8. **The section**: **one** section, labelled **Brief history**, in paragraphs.
 
 ---
 
-## 10. Not in this plan
+## 9. Not in this plan
 
 Rewriting the editor's gazetteer text or their index; adding new sources from
-outside the corpus; changing the Places page's list, kinds, maps or photographs;
-adding every place event to the site timeline; publishing the findings ledger;
+outside the corpus; the register places outside the Trąbczyn/Zagórów area; changing
+the Places page's list, kinds, maps or photographs; adding every place event to the
+site timeline; publishing the findings ledger; the German text now (saved for later);
 any paid model run.

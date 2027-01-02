@@ -76,12 +76,9 @@ items:
   audit_note: ''
 - id: t072-index-new-gazetteer-places
   group: 'The gazetteer: the editor''s index of places (2026-10-23)'
-  title: Index new gazetteer places in the documents (waiting on your word)
-  kind: waiting
-  text: Step 7 of the gazetteer plan is to index the places new to the register in the documents and then
-    run the enhancement pass that adds a sentence for each place. It starts only at your word, once the
-    outstanding sources are in. docs/MISSING_SOURCES.md still lists sources you have not yet supplied.
-    Nothing to do until you give the word.
+  title: Index the local gazetteer places in the documents
+  kind: claude
+  text: 'Step 7 of the gazetteer plan: the editor gave the word for the local Trąbczyn/Zagórów area only (2027-01-02): match the 108 gazetteer places new to the register in the documents (reference/places.yml match patterns from the gazetteer''s names and aliases, each pattern''s hits counted and a sample line read before keeping it), then rebuild the indexes and the place pages so the brief histories (t1034) can draw on the corpus. The outstanding sources of docs/MISSING_SOURCES.md stay outside it.'
   options: []
   links: []
   nc: ''
@@ -123,15 +120,9 @@ items:
   audit_note: ''
 - id: t091-add-the-documents-own
   group: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
-  title: Add the documents' own population figures to place pages (later)
-  kind: waiting
-  text: 'You said the documents'' own figures for places should be looked into "at a later point". They
-    are: the visitation of 1791 (ADWł 85) with the people of every place of the parishes of Trąbczyn (Osiny
-    71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and Zagórów (24 places, e.g. Łukom 201, Łomów 150,
-    Myszaków 82, Grądzeń 48, Kopojno 232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman
-    aged 110"); the Prussian register of about 1797 (houses and people for entries 140-303); and the 1789
-    hearth-tax sums (Kalisz Tab.21). A sentence per place citing the document alone would be written as
-    the gazetteer''s enhancement pass (step 7). Waiting for your word.'
+  title: Add the documents' own population figures to place pages
+  kind: claude
+  text: 'The editor agreed (2027-01-02) that the documents'' own figures for places go into the brief histories (t1034) of the places they name; the item closes when that work is done. They are: the visitation of 1791 (ADWł 85) with the people of every place of the parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and Zagórów (24 places, e.g. Łukom 201, Łomów 150, Myszaków 82, Grądzeń 48, Kopojno 232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman aged 110"); the Prussian register of about 1797 (houses and people for entries 140-303); and the 1789 hearth-tax sums (Kalisz Tab.21). Each figure is cited to its document alone.'
   options: []
   links:
   - type: unit
@@ -614,23 +605,12 @@ items:
       slug: karwowski1900
       label: Karwowski (1900)
   nc: ''
-- id: t1033-place-histories-plan
-  group: 'The place pages: history and major events (2027-01-02)'
-  title: Decide the plan for histories and major events on the place pages
-  kind: question
-  text: 'The plan in docs/PLACE_HISTORY_PLAN.md sets out how the whole site corpus would give each place page a short History and a dated list of Major events with citations (document, literature, newspaper, map), kept in reference/place_history/<slug>.yml and rendered by place_pages.py. Trąbczyn and the main Trąbczyn Olęder settlement get the same condensed shape, with links to the fuller pages. Seven decisions are asked in its section 9; nothing is built until you give the word.'
-  points:
-    - 'The exception: the Łazińsk group (trabczynskie-stare-oledry, lazinskie-oledry and the two village pages) as default?'
-    - 'Scope: the 144 local places first, and the register places outside the area only where the corpus has something of their own?'
-    - 'Length: 120-250 words and 3-10 events a page?'
-    - 'German written with the English in the same batch?'
-    - 'Run the gazetteer index (t072, GAZETTEER_PLAN step 7) for the local area first?'
-    - 'May timeline events carry a places list, the place events linking to /timeline/#id?'
-    - 'Are the population figures of t091 taken up and t091 closed by this work?'
-  options:
-    - 'Proceed as planned: local pages first, 120-250 words and 3-10 events, German with English, running t072 first'
-    - 'Pilot first, and nothing more until I have seen the rendered pages'
-    - 'Write the histories now without t072, searching each place by hand'
+- id: t1034-brief-history-local-places
+  group: 'The place pages: brief history (2027-01-02)'
+  title: Build the Brief history section on the local place pages
+  kind: claude
+  text: 'The editor approved the plan in docs/PLACE_HISTORY_PLAN.md (2027-01-02): one Brief history section, in prose paragraphs and 120-250 words, on each of the 144 local Trąbczyn/Zagórów place pages, cited to the documents, literature and newspapers, English first and the German later. The work begins with the local gazetteer index (t072), then a pilot for the editor''s look, then batches. Trąbczyn and the Łazińsk group (trabczynskie-stare-oledry, lazinskie-oledry and the village pages) get the same condensed shape with links to their fuller pages, and the population figures of t091 are taken up and t091 closes with this work.'
+  options: []
   links:
     - type: place
       slug: trabczyn
@@ -646,6 +626,10 @@ items:
       label: Osiny
   nc: ''
 done:
+- id: t1033-place-histories-plan
+  title: Decide the plan for histories and major events on the place pages
+  date: '2027-01-02'
+  how: 'Answered 2027-01-02: one section only, labelled "Brief history", in prose paragraphs (history and events combined), English first and the German later; the Łazińsk group is the exception; only the 144 local Trąbczyn/Zagórów places; 120-250 words a page; the local gazetteer index (t072) first; a places list on timeline events allowed; t091 taken up. Plan revised in docs/PLACE_HISTORY_PLAN.md; the work is t1034.'
 - id: t1032-newspaper-batch-integration
   title: Integrate the 2027-01-01 newspaper items into the place and person pages, and into the t948 findings sweep
   date: '2027-01-02'

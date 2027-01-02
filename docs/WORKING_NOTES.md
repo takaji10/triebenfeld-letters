@@ -8176,11 +8176,15 @@ zagorow.pl English is a source translation shown beside its original.
   references_site.py, person_pages.py, place_pages.py, search_indexes.py; Jekyll build and
   verify_site.py passed (721 documents; 324 place pages; 0 broken links); check_rules passed.
 
-## The place pages: what the corpus gives and the history plan (2027-01-02, t1033)
+## The place pages: what the corpus gives and the brief-history plan (2027-01-02, t1033, t1034)
 
 - The editor asked for a plan to build the place pages up from the whole corpus with
-  history and major events. The plan is `docs/PLACE_HISTORY_PLAN.md`; nothing is
-  built yet and t1033 (a question) asks seven decisions.
+  history and major events. The plan is `docs/PLACE_HISTORY_PLAN.md`, ruled by the
+  editor the same day: one section, "Brief history", in prose paragraphs (the
+  events woven in, not a list); the 144 local Trąbczyn/Zagórów places only; 120-250
+  words; English first, the German saved for later; the Łazińsk group as the
+  exception; the local gazetteer index (t072) first; timeline events may carry a
+  `places:` list; t091's figures taken up. The work is t1034; t1033 is closed.
 - The counts a future session needs, measured 2027-01-02: 324 place pages
   (`site/_data/places_pages.yml`): 216 register places (`reference/places.yml`),
   140 gazetteer entries (`reference/gazetteer/`), 32 in both; the local area
@@ -8194,8 +8198,9 @@ zagorow.pl English is a source translation shown beside its original.
   has 19 connections over 58 documents (156 links between document pages); the
   literature mentions cover 35 places
   (`literature_mentions.yml`), the newspapers 7 (`newspapers_mentions.yml`).
-- The plan's proposed data is authored at `reference/place_history/<slug>.yml`
-  (history_en/de with footnotes, events with sources), rendered by
+- The plan's data is authored at `reference/place_history/<slug>.yml` (`text_en`
+  with footnotes; `text_de` empty until written later; the dated events are
+  sentences inside the text, not a list), rendered by
   `pipeline/places/place_pages.py`; the gazetteer's own text is not rewritten.
-  Trąbczyn and the Łazińsk Olęder group get the same condensed shape with links to
-  their full pages.
+  Trąbczyn and the Łazińsk group get the same condensed shape with links to their
+  full pages.

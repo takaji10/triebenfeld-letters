@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 1 question, 5 decision, 2 task, 15 claude, 8 waiting.
+31 open: 5 decision, 2 task, 18 claude, 6 waiting.
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -40,11 +40,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       the 112 places, offered on the site. This is Claude's work and needs no answer
       from you.
 
-- [ ] **Index new gazetteer places in the documents (waiting on your word)** (`t072-index-new-gazetteer-places`, waiting). Step 7 of the gazetteer plan is to index the places new to the register in the documents
-      and then run the enhancement pass that adds a sentence for each place. It starts
-      only at your word, once the outstanding sources are in. docs/MISSING_SOURCES.md
-      still lists sources you have not yet supplied. Nothing to do until you give the
-      word.
+- [ ] **Index the local gazetteer places in the documents** (`t072-index-new-gazetteer-places`, claude). Step 7 of the gazetteer plan: the editor gave the word for the local Trąbczyn/Zagórów
+      area only (2027-01-02): match the 108 gazetteer places new to the register in the
+      documents (reference/places.yml match patterns from the gazetteer's names and
+      aliases, each pattern's hits counted and a sample line read before keeping it),
+      then rebuild the indexes and the place pages so the brief histories (t1034) can
+      draw on the corpus. The outstanding sources of docs/MISSING_SOURCES.md stay
+      outside it.
 
 - [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
       in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
@@ -60,15 +62,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       This is Claude's work.
       Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
 
-- [ ] **Add the documents' own population figures to place pages (later)** (`t091-add-the-documents-own`, waiting). You said the documents' own figures for places should be looked into "at a later point".
-      They are: the visitation of 1791 (ADWł 85) with the people of every place of the
-      parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and
-      Zagórów (24 places, e.g. Łukom 201, Łomów 150, Myszaków 82, Grądzeń 48, Kopojno
-      232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman aged 110");
-      the Prussian register of about 1797 (houses and people for entries 140-303); and
-      the 1789 hearth-tax sums (Kalisz Tab.21). A sentence per place citing the document
-      alone would be written as the gazetteer's enhancement pass (step 7). Waiting for
-      your word.
+- [ ] **Add the documents' own population figures to place pages** (`t091-add-the-documents-own`, claude). The editor agreed (2027-01-02) that the documents' own figures for places go into the
+      brief histories (t1034) of the places they name; the item closes when that work is
+      done. They are: the visitation of 1791 (ADWł 85) with the people of every place of
+      the parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...)
+      and Zagórów (24 places, e.g. Łukom 201, Łomów 150, Myszaków 82, Grądzeń 48,
+      Kopojno 232, Drzewce 116, Oleśnica 201, Wrąbczyn 223; at Myszakówek "a woman aged
+      110"); the Prussian register of about 1797 (houses and people for entries
+      140-303); and the 1789 hearth-tax sums (Kalisz Tab.21). Each figure is cited to
+      its document alone.
       Concerns: [ADWł 85](/sources/adwl85/), [AGAD 1/169/0/1/1745](/sources/agad1169011745/), [Kalisz Tab.21](/sources/app53640kalisztab21/)
 
 - [ ] **Find where Wąsicki gives Lisewo's 1804 figures** (`t092-find-where-wasicki-gives`, claude). Chodyła cites Wąsicki (1953) p. 165 for Kolonia Lisewo in 1804 (20 families, 99 people),
@@ -285,18 +287,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Gulke's first name, and the Erdmann dates the book gives.
       Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/), [Żychliński (1885)](/literature/zychlinski1885/), [Chodyła (2015)](/literature/chodyla2015/), [Łukasiewicz (1997)](/literature/lukasiewicz1997/), [Paciorkowski (1776)](/literature/paciorkowski1776/), [Karwowski (1900)](/literature/karwowski1900/)
 
-- [ ] **Decide the plan for histories and major events on the place pages** (`t1033-place-histories-plan`, question). The plan in docs/PLACE_HISTORY_PLAN.md sets out how the whole site corpus would give
-      each place page a short History and a dated list of Major events with citations
-      (document, literature, newspaper, map), kept in reference/place_history/<slug>.yml
-      and rendered by place_pages.py. Trąbczyn and the main Trąbczyn Olęder settlement
-      get the same condensed shape, with links to the fuller pages. Seven decisions are
-      asked in its section 9; nothing is built until you give the word.
-      - The exception: the Łazińsk group (trabczynskie-stare-oledry, lazinskie-oledry and the two village pages) as default?
-      - Scope: the 144 local places first, and the register places outside the area only where the corpus has something of their own?
-      - Length: 120-250 words and 3-10 events a page?
-      - German written with the English in the same batch?
-      - Run the gazetteer index (t072, GAZETTEER_PLAN step 7) for the local area first?
-      - May timeline events carry a places list, the place events linking to /timeline/#id?
-      - Are the population figures of t091 taken up and t091 closed by this work?
-      Options: Proceed as planned: local pages first, 120-250 words and 3-10 events, German with English, running t072 first / Pilot first, and nothing more until I have seen the rendered pages / Write the histories now without t072, searching each place by hand
+- [ ] **Build the Brief history section on the local place pages** (`t1034-brief-history-local-places`, claude). The editor approved the plan in docs/PLACE_HISTORY_PLAN.md (2027-01-02): one Brief
+      history section, in prose paragraphs and 120-250 words, on each of the 144 local
+      Trąbczyn/Zagórów place pages, cited to the documents, literature and newspapers,
+      English first and the German later. The work begins with the local gazetteer index
+      (t072), then a pilot for the editor's look, then batches. Trąbczyn and the Łazińsk
+      group (trabczynskie-stare-oledry, lazinskie-oledry and the village pages) get the
+      same condensed shape with links to their fuller pages, and the population figures
+      of t091 are taken up and t091 closes with this work.
       Concerns: [Trąbczyn](/places/trabczyn/), [Łazińskie Olędry](/places/lazinskie-oledry/), [Trąbczyńskie Stare Olędry](/places/trabczynskie-stare-oledry/), [Osiny](/places/osiny/)
