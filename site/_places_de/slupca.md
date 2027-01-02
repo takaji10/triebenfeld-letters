@@ -23,8 +23,27 @@ hits_docs_count: 12
 
 </section>
 
-{% include place-maps.html %}
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+Słupca gave its name to the district in which Trąbczyn and Zagórów lay in the Russian period. On 13 February 1815 Peter Friedrich von Triebenfeld reported from the Congress of Vienna that the Polish border over Słupca near Pyzdry, the Warta and the Prosna had been accepted.[^1] The liquidation table of the Łazińsk colony was dated at Słupca on 29 June 1868,[^2] and after the survey of 1896 the colony's peasant allotment was entered as lying in the Słupca district.[^3]
+
+[^1]: [HZAN, Oe 1 Bü 9454, letter 271, p. 1 (Vienna, 13 February 1815).]({% endraw %}{{ '/documents/oe1bu9454/271/#p1' | relative_url }}{% raw %})
+
+[^2]: [APP 53/968/0/-/716, document 4, p. 1 (Słupca, 29 June 1868).]({% endraw %}{{ '/documents/app539680716/4/#p1' | relative_url }}{% raw %})
+
+[^3]: [APŁ 39/98/0/-/6603, document 6, p. 1 (after the survey of 1896).]({% endraw %}{{ '/documents/apl399806603/6/#p1' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
+{% include place-plans.html %}
+
+{% include place-references.html %}
+
+<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

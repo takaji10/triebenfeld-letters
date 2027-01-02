@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Water mill which existed south of Maryantów. First mentioned in a 1630 marriage record from Trąbczyn Catholic parish metrical records.[^16] Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
+First mentioned in a 1630 marriage record from Trąbczyn Catholic parish metrical records.[^1] Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
 
-[^16]: [Parish of Trąbczyn, marriages 1597–1775, p. 25 (image 357).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^1]: [Parish of Trąbczyn, marriages 1597–1775, p. 25 (image 357).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

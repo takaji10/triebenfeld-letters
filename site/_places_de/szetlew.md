@@ -21,28 +21,33 @@ hits_docs_count: 7
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.131595&amp;mlon=17.99908#map=15/52.131595/17.99908" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southeast of Łazy. First mentioned as *Szetlevo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^70] Mentioned in a 1261 document as “*Szethowo cum cocis”* (Latin for “Szetlewo with cooks,” also mentioned as such in 1280[^71]) where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages.[^72] In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding part of Szetlew and the nearby village of Podbiel.[^75] *Szetlewo* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})).
+First mentioned as *Szetlevo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Mentioned in a 1261 document as “*Szethowo cum cocis”* (Latin for “Szetlewo with cooks,” also mentioned as such in 1280[^2]) where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages.[^3]
 
-[^70]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding part of Szetlew and the nearby village of Podbiel.[^4] *Szetlewo* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})).
 
-[^71]: [*KDW*, vol. 6, no. 27.]({% endraw %}{{ '/documents/kdw/6/' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^72]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
+[^2]: [*KDW*, vol. 6, no. 27.]({% endraw %}{{ '/documents/kdw/6/' | relative_url }}{% raw %})
 
-[^75]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
+[^3]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
+
+[^4]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

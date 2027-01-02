@@ -21,14 +21,18 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=51.918236&amp;mlon=18.111541#map=15/51.918236/18.111541" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Town south of Zagórów. Its Evangelical cemetery appears to have continued to be used after World War II, with some recent burials recorded there; the survey of the cemeteries records three Zelmer graves in it.
+Its Evangelical cemetery appears to have continued to be used after World War II, with some recent burials recorded there; the survey of the cemeteries records three Zelmer graves in it.
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -65,8 +69,7 @@ Town south of Zagórów. Its Evangelical cemetery appears to have continued to b
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

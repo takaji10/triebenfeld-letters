@@ -1,0 +1,74 @@
+slug: wrabczynkowskie-holendry
+status: draft
+merges_gazetteer: true
+text_en: |-
+  Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^1] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^2]
+
+  *Holendry Wrąbczyneckie* (Perthées 1798). In 1791 its 99 inhabitants were all dissenters.[^3] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^4] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest.
+
+  In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^5] A chapel built beside the school still stands, as do the remains of the cemetery.[^6]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Ibid
+  refs:
+  - source: chodyla2015
+    locator: p. 49
+    link: /literature/chodyla2015/#p-49
+    status: linked
+- n: 2
+  text_en: “Pietrzyków” 119
+  refs:
+  - source: slownik
+    locator: '"Pietrzyków", p. 119'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119
+    status: linked
+- n: 3
+  text_en: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)
+  refs:
+  - source: adwl85
+    locator: leaf 34a
+    link: /documents/adwl85/2/
+    status: linked
+- n: 4
+  text_en: Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v
+  refs:
+  - source: chodyla2015
+    locator: p. 52
+    link: /literature/chodyla2015/#p-52
+    status: linked
+  - source: chodyla2015
+    locator: p. 82
+    link: /literature/chodyla2015/#p-82
+    status: linked
+  - source: pyzdry-gr110
+    locator: leaves 200-209v
+    status: missing
+- n: 5
+  text_en: Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22
+  refs:
+  - source: chodyla2015
+    locator: p. 82
+    link: /literature/chodyla2015/#p-82
+    status: linked
+  - source: chodyla2015
+    locator: p. 127
+    link: /literature/chodyla2015/#p-127
+    status: linked
+  - source: pyzdry-gr110
+    locator: leaves 200-203
+    status: missing
+  - source: agad-ask-xlvi-116
+    locator: p. 22
+    status: missing
+- n: 6
+  text_en: Chodyła 137-138
+  refs:
+  - source: chodyla2015
+    locator: p. 137
+    link: /literature/chodyla2015/#p-137
+    status: linked
+  - source: chodyla2015
+    locator: p. 138
+    link: /literature/chodyla2015/#p-138
+    status: linked

@@ -1,0 +1,33 @@
+slug: myszakowek
+status: draft
+merges_gazetteer: true
+text_en: According to Chodyła, Myszakówek was established as an Olędry[^1] before 1789 (however, it does not appear on Łukom 1766) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and *Zagórowskie Olędry*.[^2] First appeared on Perthées 1798; as *Myszakowko* (Gilly 1802). Nazwy miejscowe Polski records *Myszakówek* (1859).[^3] In 1791 its 16 inhabitants were all dissenters.[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Ibid 78
+  refs:
+  - source: chodyla2015
+    locator: p. 78
+    link: /literature/chodyla2015/#p-78
+    status: linked
+- n: 2
+  text_en: Ibid 70
+  refs:
+  - source: chodyla2015
+    locator: p. 70
+    link: /literature/chodyla2015/#p-70
+    status: linked
+- n: 3
+  text_en: Nazwy miejscowe Polski, t. 7, p. 309
+  refs:
+  - source: nmpol
+    locator: t. 7, p. 309
+    status: missing
+- n: 4
+  text_en: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)
+  refs:
+  - source: adwl85
+    locator: leaf 34a
+    link: /documents/adwl85/2/
+    status: linked

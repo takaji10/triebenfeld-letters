@@ -1,36 +1,50 @@
 slug: bukowe
 status: draft
-text_en: |
-  Bukowe was laid out as an Olęder settlement of the Łukom estate before 1789, on land cleared or converted from an older village.[^1] About 1790 Karol Perthées marked it as an Olęder settlement on his sketch of the parish of Zagórów.[^2] In 1791 the visitation of the parish entered Bukowe with Budy at 74 inhabitants, all Catholics.[^3] A glassworks of the second half of the seventeenth century, excavated in 1975 south of the village, shows an earlier working of the site.[^4]
+merges_gazetteer: true
+text_en: |-
+  The name of Bukowe is an adjective for beech trees (*Buk*). According to Chodyła, *Bukowo*/*Bukowe* (which may have existed previously as a medieval-era village) or *Olędry Łomowskie* was established on the initiative of the owner of the Łukom/Łomów estates before 1789,[^1] either through a change in its legal status or by clearing land which had been long-since abandoned.[^2] It is illustrated as an Olęder settlement on a sketch of Zagórów parish from circa 1790 by Karol Perthées (Fig. 74).[^3]
+
+  *Bukower Hol.* (Gilly 1802). *Nazwy miejscowe Polski* records it as *Bukowe* in 1802, with the form *Bukowo* alongside it (1827, 1880, 1921); the name is from *buk*, beech.[^4] In 1791 Bukowe, entered with Budy, had 74 inhabitants, all Catholics.[^5]
+
+  An early modern glassworks of the second half of the seventeenth century was excavated here in 1975, the site about 0.3 km south of the edge of the village's buildings, west of the Bukowe-Łomów road and south of the Bartosz stream; a survey of eastern Wielkopolska in 1974 had listed seven glassmaking sites: Bukowe, Huta, Huta Stara (two sites), Królików, Łukom and Trąbczyńska Huta.[^6]
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "Zbigniew Chodyła, Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746-1793 (2015), 70, 78."
+  text_en: Chodyła 70
   refs:
   - source: chodyla2015
     locator: p. 70
     link: /literature/chodyla2015/#p-70
     status: linked
+- n: 2
+  text_en: Ibid 78
+  refs:
   - source: chodyla2015
     locator: p. 78
     link: /literature/chodyla2015/#p-78
     status: linked
-- n: 2
-  text_en: "Karol Perthées, \"Geograficzno statystyczne opisanie parafiów Królestwa Polskiego w roku 1796,\" 125 (image 251)."
+- n: 3
+  text_en: Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251)
   refs:
   - source: perthees1796
     locator: p. 125 (image 251)
     link: https://irbis-nbuv.gov.ua/dlib/item/0003565
     status: linked
-- n: 3
-  text_en: "ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)."
+- n: 4
+  text_en: Nazwy miejscowe Polski, t. 1, p. 491
+  refs:
+  - source: nmpol
+    locator: t. 1, p. 491
+    status: missing
+- n: 5
+  text_en: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)
   refs:
   - source: adwl85
     locator: leaf 34a
-    link: /documents/adwl85/2/#p5
+    link: /documents/adwl85/2/
     status: linked
-- n: 4
-  text_en: "Mucha and Olczak, \"Bukowe,\" pp. 279-280."
+- n: 6
+  text_en: Mucha and Olczak, Bukowe, pp. 279-280
   refs:
   - source: muchaolczak1976
     locator: pp. 279-280

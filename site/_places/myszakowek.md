@@ -21,28 +21,31 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.138934&amp;mlon=17.785575#map=15/52.138934/17.785575" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Łukom. According to Chodyła, Myszakówek was established as an Olędry[^50] before 1789 (however, it does not appear on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and *Zagórowskie Olędry*.[^51] First appeared on [Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %}); as *Myszakowko* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records *Myszakówek* (1859).[^52] In 1791 its 16 inhabitants were all dissenters.[^53]
+According to Chodyła, Myszakówek was established as an Olędry[^1] before 1789 (however, it does not appear on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and *Zagórowskie Olędry*.[^2] First appeared on [Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %}); as *Myszakowko* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records *Myszakówek* (1859).[^3] In 1791 its 16 inhabitants were all dissenters.[^4]
 
-[^50]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
+[^1]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
 
-[^51]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^2]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
-[^52]: [*Nazwy miejscowe Polski*, 7:309.]({% endraw %}{{ '/literature/nmpol/#p-c18' | relative_url }}{% raw %})
+[^3]: [*Nazwy miejscowe Polski*, 7:309.]({% endraw %}{{ '/literature/nmpol/#p-c18' | relative_url }}{% raw %})
 
-[^53]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+[^4]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

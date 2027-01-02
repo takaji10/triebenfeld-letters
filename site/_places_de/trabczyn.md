@@ -21,41 +21,6 @@ hits_docs_count: 277
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.14318&amp;mlon=17.95845#map=15/52.14318/17.95845" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^81] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir.[^82] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284.[^83] Trąbczyn was owned by the brothers Johannis and Przedpełk, and Andreas in 1346.[^84] The village was also mentioned in 1399 (as *Trambczyno*) when the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn were to be given to Ląd Abbey, instead of to the village’s rector Johannes.[^85] The Geographical Dictionary of the Kingdom of Poland in 1892 stated that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill.[^86] In the early 20th century, Trąbczyn was surrounded by a folwark with the same name as the town ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). Renamed to *Drommin* during Nazi Germany occupation ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})) and was part of *Amtsbezirk (District) Drommin*.[^87] *Trąmbczino* ([Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %})); *Trompzin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Trąpczin* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill and chapel/church ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
-The maps of the estate label several of its pastures only by a description of the land, and none has an entry of its own: *Trzcianne* (reed-grown ground), north of Osiny on Kozłowski's plan of 1861; *Błota* (marshes); *Błonie* (a level common meadow used for grazing); *Moczydło* or *Moczyła* (wet ground); *Stawki* (small ponds); *Garbin* (below); and a place called *Zimne błotko* ("the cold little marsh").[^89]
-*Garbin* is west of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^88] Only one map noted this feature, as a field ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
-Two [folwarks]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) of the estate stand on Kozłowski's plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.
-The estate's forests were divided into precincts (*obręb*), each of three numbered districts (*okręg*), and the maps label them as features of Trąbczyn. East of Włodzimirów lies the Włodzimirów precinct, with the districts of Osiny (I), Grabina (II) and Garbinek, spelled *Garbinck* on Kozłowski's plan of 1861 (III); southwest of Łazińsk Pierwszy lies the Wielki-Bór precinct, with Wypalanki (I), Studzienka (II) and Noga (III). The numbers are those of the plan of 1886 ([Trąbczyn 1886]({% endraw %}{{ '/de/karten/trabczyn1886/' | relative_url }}{% raw %})).
-*Noga*, northwest and southeast of Huta, is listed in the Geographical Dictionary of the Kingdom of Poland in 1881 as a forest settlement (*osada leśna*) with one house and five inhabitants.[^90] A plan of 1896 ([Wypalanki 1896]({% endraw %}{{ '/de/karten/wypalanki1896/' | relative_url }}{% raw %})) shows a plot of land with the forest *Wypalanki*, a forest of the estate. The Kalisz and Augustów official gazettes record the regulation of the estate's mortgage in 1820 (the term set for 7 October 1820), the attachment of the Trąbczyn and Szetlewek estates at the suit of Marcin Radoński of Jarantów in September 1839 for 950,000 złoty (announced again in 1840 for 250,000 złoty, with bids of 495,000 for Trąbczyn and 124,687 for Szetlewek and the provisional adjudication set for 6/18 February 1840), and a register of 1842 of liquidation certificates from the epoch of the Duchy of Warsaw, which entered the Trąbczyn farm at 10,633 złoty, the village at 1,129, the rectory at 643 and the commune at 1,532.[^91]
-
-[^81]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
-
-[^82]: [*KDW*, vol. 1, no. 460.]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %})
-
-[^83]: [*KDW*, vol. 1, no. 535.]({% endraw %}{{ '/documents/kdw/23/' | relative_url }}{% raw %})
-
-[^84]: *KDW*, vol. 2, nos. [1252]({% endraw %}{{ '/documents/kdw/9/' | relative_url }}{% raw %}) and [1253]({% endraw %}{{ '/documents/kdw/10/' | relative_url }}{% raw %}).
-
-[^85]: [*KDW*, vol. 3, no. 2014.]({% endraw %}{{ '/documents/kdw/13/' | relative_url }}{% raw %})
-
-[^86]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
-
-[^87]: [Jehke.](https://www.territorial.de/wart//konin/drommin.htm)
-
-[^88]: [“Garbin,” *Słownik geograficzny*, 2:484.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484)
-
-[^89]: Arct, “Błonie,” “Błoto,” “Stawek,” “Zwierzyniec”.
-
-[^90]: [“Noga,” *Słownik geograficzny*, 7:172.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172)
-
-[^91]: [Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21; Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324.]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}))
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -64,21 +29,35 @@ The estate's forests were divided into precincts (*obręb*), each of three numbe
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Trąbczyn was the village and manor at the centre of the estate of its name. Its tithes went to the Cistercians of Ląd from 1240, and in 1276 Duke Bolesław the Chaste gave the village to Count Mikołaj, treasurer of Ląd.[^92] In 1746 Paweł Prusimski and his wife Katarzyna Rozdrażewska granted the first Olęder charter on its southern woods, and in 1754, after Paweł's death, the estate was inspected at the widow's request.[^93][^94] The boundary dispute with Łukom was settled by a crown commission in 1775; the succession of the childless Prusimski brothers was adjudged on the Trąbczyn grounds on 29 March 1784, and Antoni Prusimski's estates were confiscated in 1794 after he joined the Kościuszko rising.[^95] On 9 August 1796 Friedrich Wilhelm II granted Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, whose agent Peter Friedrich von Triebenfeld let land to settlers from 1805 and parcelled the demesne farms with the King's consent of 1806.[^96] In 1807 the estates were returned to Antoni's daughter Michalina Prusimska, later Countess Miączyńska; she died at Trąbczyn on 19 January 1851.[^97] From 1 April 1940 the German occupation ran the commune as the Amtsbezirk Drommin.[^98]
+Trąbczyn is first mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir;[^2] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284,[^3] and the brothers Johannis and Przedpełk, and Andreas, owned it in 1346.[^4] In 1399 the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn (as *Trambczyno*) was to be given to Ląd Abbey instead of to the village's rector Johannes.[^5]
 
-[^92]: *KDW*, vol. 1, nos. [222]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %}) and [460]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %}).
+In 1746 Paweł Prusimski and his wife Katarzyna Rozdrażewska granted the first Olęder charter on its southern woods, and in 1754, after Paweł's death, the estate was inspected at the widow's request.[^6][^7] The boundary dispute with Łukom was settled by a crown commission in 1775; the succession of the childless Prusimski brothers was adjudged on the Trąbczyn grounds on 29 March 1784, and Antoni Prusimski's estates were confiscated in 1794 after he joined the Kościuszko rising.[^8] On 9 August 1796 Friedrich Wilhelm II granted Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, whose agent Peter Friedrich von Triebenfeld let land to settlers from 1805 and parcelled the demesne farms with the King's consent of 1806.[^9] In 1807 the estates were returned to Antoni's daughter Michalina Prusimska, later Countess Miączyńska; she died at Trąbczyn on 19 January 1851.[^10]
 
-[^93]: [APP, Konin Gr.145, p. 76 (the decree of 1775); Chodyła, *Zarys*, 28.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-28' | relative_url }}{% raw %}))
+The Geographical Dictionary of the Kingdom of Poland stated in 1892 that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill;[^11] in the early 20th century a folwark of the same name surrounded the village ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). From 1 April 1940 the German occupation ran the commune as the Amtsbezirk Drommin.[^12] Maps name it *Trąmbczino* ([Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %})), *Trompzin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})) and *Trąpczin* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})).
 
-[^94]: [APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p1' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^95]: [APP, Konin Gr.145, p. 4 (1775); APP, Poznań Gr.1181, p. 1 (29 March 1784); HZAN, Oe 1 Bü 14525, document 12, p. 1 (1803, reciting the confiscation of 1794).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app5320pozgr1181/1/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/12/#p1' | relative_url }}{% raw %}))
+[^2]: [*KDW*, vol. 1, no. 460.]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %})
 
-[^96]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796); HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805); APP, 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/15/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %}))
+[^3]: [*KDW*, vol. 1, no. 535.]({% endraw %}{{ '/documents/kdw/23/' | relative_url }}{% raw %})
 
-[^97]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815); Żychliński, *Złota księga*, 221.]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/zychlinski1891/#p-221' | relative_url }}{% raw %}))
+[^4]: *KDW*, vol. 2, nos. [1252]({% endraw %}{{ '/documents/kdw/9/' | relative_url }}{% raw %}) and [1253]({% endraw %}{{ '/documents/kdw/10/' | relative_url }}{% raw %}).
 
-[^98]: [Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874-1945, s.v. Amtsbezirk Drommin.](https://www.territorial.de/wart//konin/drommin.htm)
+[^5]: [*KDW*, vol. 3, no. 2014.]({% endraw %}{{ '/documents/kdw/13/' | relative_url }}{% raw %})
+
+[^6]: [APP, Konin Gr.145, p. 76 (the decree of 1775); Chodyła, *Zarys*, 28.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-28' | relative_url }}{% raw %}))
+
+[^7]: [APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p1' | relative_url }}{% raw %})
+
+[^8]: [APP, Konin Gr.145, p. 4 (1775); APP, Poznań Gr.1181, p. 1 (29 March 1784); HZAN, Oe 1 Bü 14525, document 12, p. 1 (1803, reciting the confiscation of 1794).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app5320pozgr1181/1/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/12/#p1' | relative_url }}{% raw %}))
+
+[^9]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796); HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805); APP, 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/15/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %}))
+
+[^10]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815); Żychliński, *Złota księga*, 221.]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/zychlinski1891/#p-221' | relative_url }}{% raw %}))
+
+[^11]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
+
+[^12]: [Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874-1945, s.v. Amtsbezirk Drommin.](https://www.territorial.de/wart//konin/drommin.htm)
 
 </div>
 {% endraw %}
@@ -226,10 +205,9 @@ Trąbczyn was the village and manor at the centre of the estate of its name. Its
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

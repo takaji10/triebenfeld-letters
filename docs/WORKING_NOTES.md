@@ -8209,6 +8209,28 @@ zagorow.pl English is a source translation shown beside its original.
 
 ## The brief history built: the pilot and its rail (2027-01-02, t1034)
 
+- **All local pages combined (second pass, 2027-01-02)**: every one of the 140
+  gazetteer entries and the four register-only local places (`kalisz`, `konin`,
+  `slupca`, `zarobna`) has `reference/place_history/<slug>.yml` with
+  `merges_gazetteer: true`; the authored `grodziec` page got one too (its text
+  moved into the history file, `text_en` and `text_de` copied from place.yml,
+  no footnotes). The 131 remaining gazetteer texts were converted by script
+  from `reference/gazetteer/*.yml`: footnote markers renumbered from 1, the
+  original refs copied, the text split into paragraphs (~45 words or more into
+  2-4 paragraphs), and a first sentence dropped when it only repeated the
+  header standfirst (same kind word, no digit/year/footnote, <= 16 words). The
+  eight other pilot pages were merged by hand from their gazetteer entry and
+  earlier history text, with placeholder footnote remapping. The editor's
+  `place_history.py --missing` now reports 144 of 144.
+- **Map references moved into the main References section**: new
+  `site/_includes/place-references.html` renders the references groups plus a
+  "References on maps" group (the same `place-map-item.html` list with crops,
+  including the features group) inside one `refs-block`, with the whole list in
+  `<details class="refs-all"><summary>Show</summary>` (collapsed by default);
+  the heading counts documents + literature + press + map appearances. The
+  place page no longer emits `{% include place-maps.html %}`; `place-plans.html`
+  is included separately. `verify_site` accepts `class="place-gaz place-history"`
+  as a gazetteer section (authored Grodziec has no outer place-gaz wrapper now).
 - **`merges_gazetteer: true`** (2027-01-02, the editor's look of Osiny): when the
   gazetteer description and the brief history say the same things, the history
   file sets this flag and its `text_en` takes over the gazetteer's facts and

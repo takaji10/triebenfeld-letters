@@ -21,22 +21,25 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.146944&amp;mlon=17.953889#map=15/52.146944/17.953889" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village northwest of Trąbczyn. Originally the location of a manor house. First mentioned in a 1795 birth record from Trąbczyn Catholic parish metrical records as *Trąmbczyn Dwor*.[^92] *[Trąbczyn] Dw. [Dwór]* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
+Originally the location of a manor house. First mentioned in a 1795 birth record from Trąbczyn Catholic parish metrical records as *Trąmbczyn Dwor*.[^1] *[Trąbczyn] Dw. [Dwór]* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
-[^92]: [Parish of Trąbczyn, marriages 1776–1793 and births 1784–1797, p. 97 (image 549).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^1]: [Parish of Trąbczyn, marriages 1776–1793 and births 1784–1797, p. 97 (image 549).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

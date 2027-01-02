@@ -17,6 +17,19 @@ section and use paragraphs where necessary. Remember writing styles for prose. L
 the section 'brief history' since it's not exhaustive", and answered the seven
 decisions of section 8.
 
+**Update, the editor's look of 2027-01-02 (second pass).** The editor asked that
+every place page be like the combined Osiny page, with paragraphs, and that the
+map references be brought into the main references section and collapsed by
+default. All 140 gazetteer places (the 144 local places include the register's
+`kalisz`, `konin`, `slupca`, `zarobna`; the authored `grodziec` was added too)
+now have `reference/place_history/<slug>.yml` with `merges_gazetteer: true` and a
+single **Brief history** in paragraphs; the gazetteer text and its citations are
+kept, with the opening descriptor dropped where it repeats the header standfirst.
+The place pages' map appearances now sit as a group inside the one References
+section (`site/_includes/place-references.html`), the whole list collapsed behind
+"Show". The 108 gazetteer places not yet in the register still have no document
+index (t072), so their pages rest on the gazetteer's own text for now.
+
 Nothing here is built yet. The plan uses only the edition's corpus (holdings,
 literature, newspapers, maps, photographs, cemetery survey, place sources, era
 essays, timeline, connections, working findings): no new source is sought here, and

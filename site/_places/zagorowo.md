@@ -247,19 +247,31 @@ Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia bi
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Zagórów was a village of the abbey of Ląd, and on 19 November 1407 King Władysław Jagiełło allowed the abbey to found a town there under the law of Magdeburg, with a weekly market on Wednesdays.[^1] In 1797 Zagórów passed with fifteen other former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal grant of 19 June 1797.[^2] On 1 September 1827 the banker Carl Gottlieb Weigel of Breslau bought the Zagórów estates, burdened with the Prince's debts, at public auction for 1,000,000 Polish gulden.[^3] The Evangelical congregation of Zagórów, a filial of Grodziec for sixteen years, received its own pastor, Wilhelm Winkler, at Christmas 1856,[^4] and on 8 May 1878 Pastor Erdmann laid the foundation stone of its church.[^5] In July 1940 the German occupation made an open ghetto in Zagórów, where about 630 Jews had lived in 1939, and brought Jews of the Konin district into it, about 2,170 people; in late September 1941 up to 3,000 of them were taken by truck to the forest of Kazimierz Biskupi and murdered by an SS unit.[^6]
+Zagórów is first mentioned as *Zagorovo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey,[^1] and in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages including Zagórów.[^2] In 1407 Władysław II Jagiełło gave permission to Ląd Abbey to establish a city in the town of Zagórów and transfer it from Polish law to Magdeburg/Teutonic law; the city was made exempt from any jurisdiction of existing castellans, judges and other authorities, which was taken over by city authorities, and the right to hold a weekly open market was granted.[^3] The parochial church in Zagórów was absorbed by Ląd Abbey in 1414 in agreement with Paul, the rector of the church; in return the rector was invited to join the monastery and was provided with clothing and a salary.[^4]
 
-[^1]: [*KDW*, vol. 5, no. 117 (19 November 1407).]({% endraw %}{{ '/documents/kdw/14/' | relative_url }}{% raw %})
+In 1797 Zagórów passed with fifteen other former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal grant of 19 June 1797.[^5] On 1 September 1827 the banker Carl Gottlieb Weigel of Breslau bought the Zagórów estates, burdened with the Prince's debts, at public auction for 1,000,000 Polish gulden.[^6] The Evangelical congregation of Zagórów, a filial of Grodziec for sixteen years, received its own pastor, Wilhelm Winkler, at Christmas 1856,[^7] and on 8 May 1878 Pastor Erdmann laid the foundation stone of its church.[^8]
 
-[^2]: [HZAN, Oe 1 Bü 14525, document 5, p. 1 (19 June 1797; copy of 1803).]({% endraw %}{{ '/documents/oe1bu14525/5/#p1' | relative_url }}{% raw %})
+Zagórów appeared with two windmills on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}), with a customs office ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and with four windmills ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), and was renamed *Hinterberg* during the Nazi German occupation ([Hohensalza 1942]({% endraw %}{{ '/maps/hohensalza1942/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a settlement (formerly a town), parish of Zagórów, powiat słupecki.[^9] In July 1940 the German occupation made an open ghetto in Zagórów, where about 630 Jews had lived in 1939, and brought Jews of the Konin district into it, about 2,170 people; in late September 1941 up to 3,000 of them were taken by truck to the forest of Kazimierz Biskupi and murdered by an SS unit.[^10]
 
-[^3]: [Karwowski, “Klasztor pp. cystersek w Ołoboku,” 87.]({% endraw %}{{ '/literature/karwowski1900/#p-87' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^4]: [Kneifel, *Die evangelisch-augsburgischen Gemeinden*, 251.]({% endraw %}{{ '/literature/kneifel1937/#p-251' | relative_url }}{% raw %})
+[^2]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
 
-[^5]: [Kneifel, *Die evangelisch-augsburgischen Gemeinden*, 253.]({% endraw %}{{ '/literature/kneifel1937/#p-253' | relative_url }}{% raw %})
+[^3]: [*KDW*, vol. 5, no. 117.]({% endraw %}{{ '/documents/kdw/14/' | relative_url }}{% raw %})
 
-[^6]: [White et al., *Encyclopedia of Camps and Ghettos*, 120–121.]({% endraw %}{{ '/literature/dean2012warthegau/#p-120' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/dean2012warthegau/#p-121' | relative_url }}{% raw %}))
+[^4]: [*KDW*, vol. 7, no. 733.]({% endraw %}{{ '/documents/kdw/16/' | relative_url }}{% raw %})
+
+[^5]: [HZAN, Oe 1 Bü 14525, document 5, p. 1 (19 June 1797; copy of 1803).]({% endraw %}{{ '/documents/oe1bu14525/5/#p1' | relative_url }}{% raw %})
+
+[^6]: [Karwowski, “Klasztor pp. cystersek w Ołoboku,” 87.]({% endraw %}{{ '/literature/karwowski1900/#p-87' | relative_url }}{% raw %})
+
+[^7]: [Kneifel, *Die evangelisch-augsburgischen Gemeinden*, 251.]({% endraw %}{{ '/literature/kneifel1937/#p-251' | relative_url }}{% raw %})
+
+[^8]: [Kneifel, *Die evangelisch-augsburgischen Gemeinden*, 253.]({% endraw %}{{ '/literature/kneifel1937/#p-253' | relative_url }}{% raw %})
+
+[^9]: [*Słownik geograficzny*, 14:261.]({% endraw %}{{ '/literature/slownik/#p-c27' | relative_url }}{% raw %})
+
+[^10]: [White et al., *Encyclopedia of Camps and Ghettos*, 120–121.]({% endraw %}{{ '/literature/dean2012warthegau/#p-120' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/dean2012warthegau/#p-121' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
@@ -286,8 +298,7 @@ Zagórów was a village of the abbey of Ląd, and on 19 November 1407 King Wład
 <p>Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów, at 52°09'40.3"N 17°53'11.0"E.</p>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

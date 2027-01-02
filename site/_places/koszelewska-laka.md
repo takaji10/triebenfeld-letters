@@ -21,18 +21,22 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.117335&amp;mlon=17.77766#map=15/52.117335/17.77766" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Łukom. Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^34] Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Hol. [Holendry] Koszelewska Ląka* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); *Kozialąka* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^35]
+Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^1] Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Hol. [Holendry] Koszelewska Ląka* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); *Kozialąka* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^2]
 
-[^34]: [Słowiński and Połom, *Zerwane ogniwo*, 62.]({% endraw %}{{ '/literature/slowinskipolom2024/' | relative_url }}{% raw %})
+[^1]: [Słowiński and Połom, *Zerwane ogniwo*, 62.]({% endraw %}{{ '/literature/slowinskipolom2024/' | relative_url }}{% raw %})
 
-[^35]: [*Słownik geograficzny*, 4:484.]({% endraw %}{{ '/literature/slownik/#p-c08' | relative_url }}{% raw %})
+[^2]: [*Słownik geograficzny*, 4:484.]({% endraw %}{{ '/literature/slownik/#p-c08' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -73,10 +77,9 @@ Village southwest of Łukom. Founded between 1794 and 1800 as the last village e
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -21,16 +21,20 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.177447&amp;mlon=18.0195#map=15/52.177447/18.0195" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village northeast of Kopojno. Originally named *Kolonia Friedrichsfeld* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Tarszewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a folwark, powiat słupecki, called *Friedrichsfeld* until 1891.[^1]
+Originally named *Kolonia Friedrichsfeld* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Tarszewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a folwark, powiat słupecki, called *Friedrichsfeld* until 1891.[^1]
 
 [^1]: [*Słownik geograficzny*, 16:653.]({% endraw %}{{ '/literature/slownik/#p-c37' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -70,10 +74,9 @@ Village northeast of Kopojno. Originally named *Kolonia Friedrichsfeld* and foun
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

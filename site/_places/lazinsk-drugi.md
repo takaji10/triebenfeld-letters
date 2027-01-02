@@ -21,18 +21,21 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.101389&amp;mlon=17.95#map=15/52.101389/17.95" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Łazy, the area of the former Trąbczyńskie Nowe Olędry. One of the two villages into which Łazińskie Olędry was separated in the later half of the 20th century, the other being Łazińsk Pierwszy. The AGOFF society's article "Der evangelische Friedhof in Łazińsk Drugi" (Jürgen Frantz, 2016) records the village's Protestant cemetery.
+One of the two villages into which Łazińskie Olędry was separated in the later half of the 20th century, the other being Łazińsk Pierwszy. The AGOFF society's article "Der evangelische Friedhof in Łazińsk Drugi" (Jürgen Frantz, 2016) records the village's Protestant cemetery.
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

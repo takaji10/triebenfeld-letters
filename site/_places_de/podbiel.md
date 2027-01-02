@@ -21,24 +21,27 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.135513&amp;mlon=17.991958#map=15/52.135513/17.991958" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Trąbczyn. In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding Podbiel and part of the nearby village of Szetlew.[^59] Depicted as a folwark on [Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %}). Nazwy miejscowe Polski traces the name through medieval forms *Polyebyele* (1445), *Podbiele* (1579) and *Podbyelye* (1511-23), from the prepositional phrase *podle bieli* 'by the wet marsh'.[^60]
+In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding Podbiel and part of the nearby village of Szetlew.[^1] Depicted as a folwark on [Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %}). Nazwy miejscowe Polski traces the name through medieval forms *Polyebyele* (1445), *Podbiele* (1579) and *Podbyelye* (1511-23), from the prepositional phrase *podle bieli* 'by the wet marsh'.[^2]
 
-[^59]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
+[^1]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
 
-[^60]: [*Nazwy miejscowe Polski*, 9:16.]({% endraw %}{{ '/literature/nmpol/#p-c23' | relative_url }}{% raw %})
+[^2]: [*Nazwy miejscowe Polski*, 9:16.]({% endraw %}{{ '/literature/nmpol/#p-c23' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

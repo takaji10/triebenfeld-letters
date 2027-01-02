@@ -1,0 +1,38 @@
+slug: lomow
+status: draft
+merges_gazetteer: true
+text_en: |-
+  First mentioned as *Łomowo* in a document of 1461 (the copy-book of the abbey’s privileges), in which the brothers who had sold the abbey three *mansi* at Łukom with the forest *Graziem* in 1447 resigned them to Abbot Cornelius; the entry does not say that the abbey received Łomów.[^1] *Lomaw* (Łukom 1766); *Lumowo* (von Pfau 1770); *Lumow* (Perthées 1798); with a windmill (Gilly 1802); *Łamowo* (Reymann 1834).
+
+  The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^2] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^3] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Klasztor cystersów w Lądzie 13-14
+  refs:
+  - source: lad-copybook
+    locator: 13-14
+    link: /documents/app5314550221/2/#p1
+    status: linked
+- n: 2
+  text_en: Słownik geograficzny, t. V, p. 697
+  refs:
+  - source: slownik
+    locator: t. V, p. 697
+    status: missing
+- n: 3
+  text_en: Nazwy miejscowe Polski, t. 6, p. 358
+  refs:
+  - source: nmpol
+    locator: t. 6, p. 358
+    status: missing
+- n: 4
+  text_en: Chodyła 70, note 115; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v
+  refs:
+  - source: chodyla2015
+    locator: p. 70, note 115
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: pyzdry-gr115
+    locator: leaf 543v
+    status: missing

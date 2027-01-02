@@ -1,0 +1,12 @@
+slug: czarna-gora
+status: draft
+merges_gazetteer: true
+text_en: The Słownik geograficzny mentions it in its entry for Wrąbczynek, noting a folwark below Czarna Góra (*folw. pod Czarną górą*).[^1]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Słownik geograficzny, t. XIV, p. 16
+  refs:
+  - source: slownik
+    locator: t. XIV, p. 16
+    status: missing

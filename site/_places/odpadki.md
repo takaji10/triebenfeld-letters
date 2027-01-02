@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) in the gmina of Emilienheim at the time of the Słownik. The Słownik geograficzny records it as a settlement, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca.[^1]
+The Słownik geograficzny records it as a settlement, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca.[^1]
 
 [^1]: [*Słownik geograficzny*, 7:386.]({% endraw %}{{ '/literature/slownik/#p-c39' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

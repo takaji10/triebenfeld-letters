@@ -16,18 +16,21 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Skokum. First appeared on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}). *Skokamskie* *Olędry* did not appear on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) and may have been amalgamated into Kolonia Sophienthal or Kolonia Ludwigslust.
+First appeared on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}). *Skokamskie* *Olędry* did not appear on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) and may have been amalgamated into Kolonia Sophienthal or Kolonia Ludwigslust.
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

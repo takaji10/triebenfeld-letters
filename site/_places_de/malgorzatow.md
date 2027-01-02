@@ -21,18 +21,21 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.139167&amp;mlon=17.8175#map=15/52.139167/17.8175" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet east of and belonging to Myszaków. First appeared on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}).
+First appeared on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}).
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

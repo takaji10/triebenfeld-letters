@@ -1,0 +1,13 @@
+slug: ostrowiec
+status: draft
+merges_gazetteer: true
+text_en: Mentioned in a 1775 border commission report which detailed a boundary dispute between the estates of Trąbczyn and Łukom.[^1]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: “Relationes-oblatae [protocollon],” 1776, 692
+  refs:
+  - source: konin-gr145
+    locator: '692'
+    link: /documents/app53170koningr145/1/#p76
+    status: linked

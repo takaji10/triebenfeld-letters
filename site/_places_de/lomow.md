@@ -21,28 +21,33 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.118009&amp;mlon=17.85095#map=15/52.118009/17.85095" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Łukom. First mentioned as *Łomowo* in a document of 1461 (the copy-book of the abbey’s privileges), in which the brothers who had sold the abbey three *mansi* at Łukom with the forest *Graziem* in 1447 resigned them to Abbot Cornelius; the entry does not say that the abbey received Łomów.[^41] *Lomaw* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Lumowo* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Lumow* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Łamowo* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^42] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^43] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^44]
+First mentioned as *Łomowo* in a document of 1461 (the copy-book of the abbey’s privileges), in which the brothers who had sold the abbey three *mansi* at Łukom with the forest *Graziem* in 1447 resigned them to Abbot Cornelius; the entry does not say that the abbey received Łomów.[^1] *Lomaw* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Lumowo* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Lumow* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Łamowo* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})).
 
-[^41]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
+The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^2] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^3] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^4]
 
-[^42]: [*Słownik geograficzny*, 5:697.]({% endraw %}{{ '/literature/slownik/#p-c12' | relative_url }}{% raw %})
+[^1]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
-[^43]: [*Nazwy miejscowe Polski*, 6:358.]({% endraw %}{{ '/literature/nmpol/#p-c16' | relative_url }}{% raw %})
+[^2]: [*Słownik geograficzny*, 5:697.]({% endraw %}{{ '/literature/slownik/#p-c12' | relative_url }}{% raw %})
 
-[^44]: [Chodyła, *Zarys*, 70, n. 115; APP, Pyzdry Gr.115, fol. 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^3]: [*Nazwy miejscowe Polski*, 6:358.]({% endraw %}{{ '/literature/nmpol/#p-c16' | relative_url }}{% raw %})
+
+[^4]: [Chodyła, *Zarys*, 70, n. 115; APP, Pyzdry Gr.115, fol. 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

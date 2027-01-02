@@ -1,0 +1,13 @@
+slug: przybyslaw
+status: draft
+merges_gazetteer: true
+text_en: First mentioned in an 1813 birth record from Trąbczyn Catholic parish metrical records.[^1] Appeared as a folwark on Richter 1843; similarly on Pełzucki 1901.
+text_de: ''
+footnotes:
+- n: 1
+  text_en: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, 1813/#39 Page 142/Image 324'
+  refs:
+  - source: trabczyn-births-1808-1825
+    locator: 1813/#39 Page 142/Image 324
+    link: https://www.familysearch.org/search/film/008022890?cat=186250
+    status: linked

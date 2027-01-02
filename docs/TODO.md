@@ -288,15 +288,16 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/), [Żychliński (1885)](/literature/zychlinski1885/), [Chodyła (2015)](/literature/chodyla2015/), [Łukasiewicz (1997)](/literature/lukasiewicz1997/), [Paciorkowski (1776)](/literature/paciorkowski1776/), [Karwowski (1900)](/literature/karwowski1900/)
 
 - [ ] **Build the Brief history section on the local place pages** (`t1034-brief-history-local-places`, claude). The editor approved the plan in docs/PLACE_HISTORY_PLAN.md (2027-01-02): one Brief
-      history section, in prose paragraphs and 120-250 words, on each of the 144 local
-      Trąbczyn/Zagórów place pages, cited to the documents, literature and newspapers,
-      English first and the German later. The pilot is built (2027-01-02) on nine pages
-      (osiny, szetlewek, olesnica, nowawies-trabczyn, bukowe, trabczyn, trabczynskie-
-      stare-oledry, lazinskie-oledry, zagorowo) and waits for the editor's look; the
-      local gazetteer index (t072) is next, before the sweep of the remaining 135 local
-      places. Trąbczyn and the Łazińsk group get the same condensed shape with links to
-      their fuller pages, and the population figures of t091 are taken up and t091
-      closes with this work.
-      - Pilot: nine pages in reference/place_history/, English only, the German saved for later; the editor's look before the sweep.
-      - Next: the local gazetteer index (t072) for the 108 gazetteer places new to the register, then batches of the remaining local places.
+      history section, in prose paragraphs with citations, on each local
+      Trąbczyn/Zagórów place page, English first and the German later. The second pass
+      (same day) combined the gazetteer description and the brief history into one
+      section on every local page: all 140 gazetteer entries, the four register-only
+      local places (kalisz, konin, slupca, zarobna) and the authored grodziec have
+      reference/place_history files with merges_gazetteer: true, and the map references
+      were moved into the main References section, collapsed by default. Still open: the
+      local gazetteer index (t072) for the 108 gazetteer places new to the register,
+      which will let their histories draw on the documents; and the population figures
+      of t091 are taken up as the histories are enriched.
+      - Done 2027-01-02: 144 of 144 local places plus grodziec have a Brief history; map references sit in the References section behind Show.
+      - Next: the local gazetteer index (t072) for the 108 unindexed gazetteer places, then the enrichment batches with document facts and t091 figures.
       Concerns: [Trąbczyn](/places/trabczyn/), [Łazińskie Olędry](/places/lazinskie-oledry/), [Trąbczyńskie Stare Olędry](/places/trabczynskie-stare-oledry/), [Osiny](/places/osiny/)

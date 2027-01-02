@@ -21,16 +21,6 @@ hits_docs_count: 15
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.10333&amp;mlon=17.91139#map=15/52.10333/17.91139" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed southwest of Trąbczyn, located at Łazińsk Pierwszy. Established as the first Olęder settlement on the Trąbczyn estate in 1746 by Paweł Prusimski and his wife Katarzyna Rozdrażewska on the forests of Miąsykąt, Dziadulina, and Lusnie in the southwest part of the Trąbczyn estate.[^94] Trąbczyńskie Stare Olędry was merged with Trąbczyńskie Nowe Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. First appeared as an unlabeled *Hollendry* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Holendry Lusnia Stara* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})); *Holendry Stare Trąbczynskie* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})); *Alte Trombczyner Hol[endry]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
-
-[^94]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -39,32 +29,35 @@ hits_docs_count: 15
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-The visitation of the parish of Trąbczyn in 1791 entered the Olędry with 86 Catholics and 189 dissidents,[^95] and the hearth-tax register of 1789 put the Hollander settlement of Trąbczyn at 35 złoty.[^96] The royal deed of 9 August 1796 named Hauland Trąbczyński among the villages granted to Prince Hohenlohe-Ingelfingen.[^97] On 14 March 1820 the village board of the old Olęder colony on the Trąbczyn estate engaged Samuel Adolph of Borwiezer Holland as teacher of its school.[^98] In October 1860 Count Włodzimierz Miączyński counterclaimed before the civil tribunal at Kalisz against 97 colonists, 80 of the Staro-Łazińska and 17 of the Nowo-Łazińska colony, over their rights in his forest.[^99] The colonists petitioned the peasant-reform committee in December 1867 and August 1868 for their old forest rights,[^100] and under the ukase of 2 March 1864 91 farmsteads of the Łazińsk colony passed into full peasant ownership.[^101] In 1892 the colony gave up its forest and pasture servitudes for land, and after the survey of 1896 its whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^102]
+Trąbczyńskie Stare Olędry was established as the first Olęder settlement on the Trąbczyn estate in 1746 by Paweł Prusimski and his wife Katarzyna Rozdrażewska on the forests of Miąsykąt, Dziadulina and Lusnie in the southwest part of the estate.[^1] It was merged with Trąbczyńskie Nowe Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. Maps first show it as an unlabeled *Hollendry* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})), then as *Holendry Lusnia Stara* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})), *Holendry Stare Trąbczynskie* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})) and *Alte Trombczyner Hol[endry]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
 
-[^95]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+The visitation of the parish of Trąbczyn in 1791 entered the Olędry with 86 Catholics and 189 dissidents,[^2] and the hearth-tax register of 1789 put the Hollander settlement of Trąbczyn at 35 złoty.[^3] The royal deed of 9 August 1796 named Hauland Trąbczyński among the villages granted to Prince Hohenlohe-Ingelfingen.[^4] On 14 March 1820 the village board of the old Olęder colony on the Trąbczyn estate engaged Samuel Adolph of Borwiezer Holland as teacher of its school.[^5] In October 1860 Count Włodzimierz Miączyński counterclaimed before the civil tribunal at Kalisz against 97 colonists, 80 of the Staro-Łazińska and 17 of the Nowo-Łazińska colony, over their rights in his forest.[^6] The colonists petitioned the peasant-reform committee in December 1867 and August 1868 for their old forest rights,[^7] and under the ukase of 2 March 1864 91 farmsteads of the Łazińsk colony passed into full peasant ownership.[^8] In 1892 the colony gave up its forest and pasture servitudes for land, and after the survey of 1896 its whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^9]
 
-[^96]: [APP, Kalisz Tab.21, p. 12, entry 183 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
+[^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
-[^97]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
+[^2]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
 
-[^98]: [APP 53/968/0/-/782, p. 1 (14 March 1820).]({% endraw %}{{ '/documents/app539680782/1/#p1' | relative_url }}{% raw %})
+[^3]: [APP, Kalisz Tab.21, p. 12, entry 183 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
 
-[^99]: [APP 53/968/0/-/783, p. 1 (19 October 1860).]({% endraw %}{{ '/documents/app539680783/1/#p1' | relative_url }}{% raw %})
+[^4]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
 
-[^100]: [APŁ 39/98/0/-/1333, document 5, p. 1 (18 December 1867); document 6, p. 4 (22 August 1868).]({% endraw %}{{ '/documents/apl399801333/5/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399801333/6/#p4' | relative_url }}{% raw %}))
+[^5]: [APP 53/968/0/-/782, p. 1 (14 March 1820).]({% endraw %}{{ '/documents/app539680782/1/#p1' | relative_url }}{% raw %})
 
-[^101]: [APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).]({% endraw %}{{ '/documents/apl399806603/1/#p1' | relative_url }}{% raw %})
+[^6]: [APP 53/968/0/-/783, p. 1 (19 October 1860).]({% endraw %}{{ '/documents/app539680783/1/#p1' | relative_url }}{% raw %})
 
-[^102]: [APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897).]({% endraw %}{{ '/documents/apl399806603/4/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399806603/5/#p1' | relative_url }}{% raw %}))
+[^7]: [APŁ 39/98/0/-/1333, document 5, p. 1 (18 December 1867); document 6, p. 4 (22 August 1868).]({% endraw %}{{ '/documents/apl399801333/5/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399801333/6/#p4' | relative_url }}{% raw %}))
+
+[^8]: [APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).]({% endraw %}{{ '/documents/apl399806603/1/#p1' | relative_url }}{% raw %})
+
+[^9]: [APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897).]({% endraw %}{{ '/documents/apl399806603/4/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399806603/5/#p1' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

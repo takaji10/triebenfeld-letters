@@ -1,46 +1,63 @@
 slug: nowawies-trabczyn
 status: draft
-text_en: |
-  In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom at the Konin land court over a pond on the Łukom estate whose waters had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny.[^1] At the inspection of 9 July 1754 Nowa Wieś held fifteen Olęder settlers with the sixteenth plot empty; the settlement had two half-farmers, two cottagers and a lodger, beside its small manor farm.[^2] In 1789 the village paid 12 złoty 15 groszy in hearth tax,[^3] and the visitation of 1791 counted 65 Catholics there.[^4] About 1797 the Prussian survey numbered 5 houses and 49 inhabitants at Nowawies Trąbczyn.[^5] In 1796 the village passed with Trąbczyn to Prince Hohenlohe-Ingelfingen,[^6] and in the preliminary lease agreement of 6 April 1805 its lands were among the 270 Hufen made over out of Trąbczyn, Łazy, Osiny, Nowa Wieś and Przybysław to hereditary lessees.[^7] In May 1865 the peasants of Nowawies petitioned in the liquidation, and in August 1865 Count Włodzimierz Miączyński petitioned the Kalisz Commission against the return of six farmsteads in the village to the peasants who had held them.[^8]
+merges_gazetteer: true
+text_en: |-
+  Nowa Wieś is mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^1] In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom at the Konin land court over a pond on the Łukom estate whose waters had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny.[^2] At the inspection of 9 July 1754 Nowa Wieś held fifteen Olęder settlers with the sixteenth plot empty; the settlement had two half-farmers, two cottagers and a lodger, beside its small manor farm.[^3] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^4] In 1789 the village paid 12 złoty 15 groszy in hearth tax,[^5] and the visitation of 1791 counted 65 Catholics there.[^6] About 1797 the Prussian survey numbered 5 houses and 49 inhabitants at Nowawies Trąbczyn.[^7]
+
+  In 1796 the village passed with Trąbczyn to Prince Hohenlohe-Ingelfingen,[^8] and in the preliminary lease agreement of 6 April 1805 its lands were among the 270 Hufen made over out of Trąbczyn, Łazy, Osiny, Nowa Wieś and Przybysław to hereditary lessees.[^9] The notice of the Kalisz Mortgage Commission of 1820 lists Nowawieś with Trąbczyn, Osiny and Szetlewek for 7 October 1820 (there called Nowawieś zarobna Trąbczynek); the sale notices of 1839 and 1840 name the farm and working village of Nowa Wieś, and the 1842 register of liquidation certificates enters the farm in the gmina of Trąbczyn at 1,352 złoty, the village of Nowawieś Trąbcz. at 423, and the Nowawieś, Szetlewek and Trąbczyn manors at 21.[^10] In May 1865 the peasants of Nowawies petitioned in the liquidation, and in August 1865 Count Włodzimierz Miączyński petitioned the Kalisz Commission against the return of six farmsteads in the village to the peasants who had held them.[^11]
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "APP, 53/6/0/-/17, fol. 1 (12 June 1589)."
+  text_en: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334'
+  refs:
+  - source: trabczyn-marriages-1597-1775
+    locator: Page 1/Image 334
+    link: https://www.familysearch.org/search/film/008019975?cat=1051867
+    status: linked
+- n: 2
+  text_en: APP, 53/6/0/-/17, fol. 1 (12 June 1589).
   refs:
   - source: courtbook-1589
     locator: fol. 1
     link: /documents/app536017/1/#p1
     status: linked
-- n: 2
-  text_en: "APP, Konin Gr.136, p. 4 (inspection of 9 July 1754, entered 12 July 1754)."
+- n: 3
+  text_en: APP, Konin Gr.136, p. 4 (inspection of 9 July 1754, entered 12 July 1754).
   refs:
   - source: konin-gr136
     locator: p. 4
     link: /documents/app53170koningr136/1/#p4
     status: linked
-- n: 3
-  text_en: "APP, Kalisz Tab.21, p. 12, entry 182 (1789)."
+- n: 4
+  text_en: “Trąbczynkiem małym, czyli nowa Wsią nazwaną” (“Relationes-oblatae [protocollon],” 1776, 656)
+  refs:
+  - source: konin-gr145
+    locator: '656'
+    link: /documents/app53170koningr145/1/#p4
+    status: linked
+- n: 5
+  text_en: APP, Kalisz Tab.21, p. 12, entry 182 (1789).
   refs:
   - source: kalisz-tab21
     locator: p. 12, entry 182
     link: /documents/app53640kalisztab21/1/#p12
     status: linked
-- n: 4
-  text_en: "ADWł 85, p. 3 (visitation of 1791)."
+- n: 6
+  text_en: ADWł 85, p. 3 (visitation of 1791).
   refs:
   - source: adwl85
     locator: p. 3
     link: /documents/adwl85/1/#p3
     status: linked
-- n: 5
-  text_en: "AGAD 1/169/0/1/1745, p. 2, entry 194 (about 1797)."
+- n: 7
+  text_en: AGAD 1/169/0/1/1745, p. 2, entry 194 (about 1797).
   refs:
   - source: agad1745
     locator: entry 194
     link: /documents/agad1169011745/1/#p2
     status: linked
-- n: 6
-  text_en: "HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800)."
+- n: 8
+  text_en: HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).
   refs:
   - source: oe1bu14525
     locator: document 1, p. 3
@@ -50,15 +67,34 @@ footnotes:
     locator: document 1, p. 7
     link: /documents/oe1bu14525/1/#p7
     status: linked
-- n: 7
-  text_en: "HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805)."
+- n: 9
+  text_en: HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805).
   refs:
   - source: oe1bu14526
     locator: document 15, p. 1
     link: /documents/oe1bu14526/15/#p1
     status: linked
-- n: 8
-  text_en: "APŁ 39/98/0/-/1333, p. 3, entry 25 (index of the file: petition of the peasants of Nowawies, 21 May/2 June 1865); document 3, p. 1 (10/22 August 1865)."
+- n: 10
+  text_en: Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21
+  refs:
+  - source: dziennikurzwojwagustowskiego1820n38
+    locator: pp. 323-324
+    link: /newspapers/dziennikurzwojwagustowskiego1820n38/
+    status: linked
+  - source: dziennikurzgubkaliskiej1839n45
+    locator: pp. 943-948
+    link: /newspapers/dziennikurzgubkaliskiej1839n45/
+    status: linked
+  - source: dziennikurzgubkaliskiej1840n5
+    locator: pp. 65-69
+    link: /newspapers/dziennikurzgubkaliskiej1840n5/
+    status: linked
+  - source: dziennikurzgubkaliskiej1842d26
+    locator: pp. 19-21
+    link: /newspapers/dziennikurzgubkaliskiej1842d26/
+    status: linked
+- n: 11
+  text_en: 'APŁ 39/98/0/-/1333, p. 3, entry 25 (index of the file: petition of the peasants of Nowawies, 21 May/2 June 1865); document 3, p. 1 (10/22 August 1865).'
   refs:
   - source: apl399801333
     locator: p. 3

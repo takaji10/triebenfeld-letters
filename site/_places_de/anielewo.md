@@ -21,16 +21,20 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.104109&amp;mlon=17.80693#map=15/52.104109/17.80693" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Łukom. Originally named *Kolonia Ingelfingen* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after his family name. Renamed to Anielewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. Nazwy miejscowe Polski records *Ingelfingen* (1900).[^1]
+Originally named *Kolonia Ingelfingen* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after his family name. Renamed to Anielewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. Nazwy miejscowe Polski records *Ingelfingen* (1900).[^1]
 
 [^1]: [*Nazwy miejscowe Polski*, 1:66.]({% endraw %}{{ '/literature/nmpol/#p-c04' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -83,10 +87,9 @@ Village southwest of Łukom. Originally named *Kolonia Ingelfingen* and founded 
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

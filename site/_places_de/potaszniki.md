@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Location unknown. Mentioned in Trąbczyn Catholic parish metrical records in the latter half of the 18th century. In one case, a record from 1768 referred to this place as “Potaszniki v[el] Huta” in Latin (“Potaszniki or Huta” in English).[^62] Possibly named after a local noble(?) family with the same last name (*Potasznicki*) as seen in metrical records.
+Location unknown. Mentioned in Trąbczyn Catholic parish metrical records in the latter half of the 18th century. In one case, a record from 1768 referred to this place as “Potaszniki v[el] Huta” in Latin (“Potaszniki or Huta” in English).[^1] Possibly named after a local noble(?) family with the same last name (*Potasznicki*) as seen in metrical records.
 
-[^62]: [Parish of Trąbczyn, births 1691–1784, p. 214 (image 255).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^1]: [Parish of Trąbczyn, births 1691–1784, p. 214 (image 255).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

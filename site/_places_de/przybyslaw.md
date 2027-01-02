@@ -21,22 +21,25 @@ hits_docs_count: 3
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.131944&amp;mlon=17.9425#map=15/52.131944/17.9425" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of and belonging to Nowa Wieś. First mentioned in an 1813 birth record from Trąbczyn Catholic parish metrical records.[^63] Appeared as a folwark on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}); similarly on [Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %}).
+First mentioned in an 1813 birth record from Trąbczyn Catholic parish metrical records.[^1] Appeared as a folwark on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}); similarly on [Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %}).
 
-[^63]: [Parish of Trąbczyn, births 1808–1825, 1813, no. 39, p. 142 (image 324).](https://www.familysearch.org/search/film/008022890?cat=186250)
+[^1]: [Parish of Trąbczyn, births 1808–1825, 1813, no. 39, p. 142 (image 324).](https://www.familysearch.org/search/film/008022890?cat=186250)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

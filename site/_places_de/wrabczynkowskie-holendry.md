@@ -21,26 +21,34 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.1666667&amp;mlon=17.8#map=15/52.1666667/17.8" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^113] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^114] *Holendry Wrąbczyneckie* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})). In 1791 its 99 inhabitants were all dissenters.[^115] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^116] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^117] A chapel built beside the school still stands, as do the remains of the cemetery.[^118]
+Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^1] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^2]
 
-[^113]: [Chodyła, *Zarys*, 49.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
+*Holendry Wrąbczyneckie* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})). In 1791 its 99 inhabitants were all dissenters.[^3] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^4] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest.
 
-[^114]: [“Pietrzyków,” *Słownik geograficzny*, 8:119.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119)
+In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^5] A chapel built beside the school still stands, as do the remains of the cemetery.[^6]
 
-[^115]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+[^1]: [Chodyła, *Zarys*, 49.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
 
-[^116]: [Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v.]({% endraw %}{{ '/literature/chodyla2015/#p-52' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}))
+[^2]: [“Pietrzyków,” *Słownik geograficzny*, 8:119.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119)
 
-[^117]: [Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22.]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-127' | relative_url }}{% raw %}))
+[^3]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
 
-[^118]: [Chodyła, *Zarys*, 137–138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
+[^4]: [Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v.]({% endraw %}{{ '/literature/chodyla2015/#p-52' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}))
+
+[^5]: [Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22.]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-127' | relative_url }}{% raw %}))
+
+[^6]: [Chodyła, *Zarys*, 137–138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -115,10 +123,9 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

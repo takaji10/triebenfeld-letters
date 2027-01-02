@@ -1,0 +1,89 @@
+slug: wrabczynek
+status: draft
+merges_gazetteer: true
+text_en: |-
+  First mentioned as *Parvum Vronchin* (Latin for “Small Wrąbczyn”) in an 1173 document where Mieszko I granted the village to Ląd Abbey which included “salt, lakes, fishing, hunting, and other uses.”[^1] Wrąbczynek was traded in 1362 by Ląd Abbey to Casimir III the Great in exchange for part of the forest called *Czirnetz* near Kazimierz.[^2] Mentioned as *Wraczina* in a 1440 document where Władysław III bequeathed Stanisław the Black 500 marks from Wrąbczynek and other villages.[^3]
+
+  Re-established as a settlement around 1770 by Szczepan Turno, starost of Pietrzyków.[^4] *Wromsziniek* (von Pfau 1770); with a windmill (Wreschen 1901). In 1791 its 117 inhabitants were all Catholics.[^5] In 1776 a memorandum of the starost's agent I. Gałęski fixed the dues of 'the industrious people of Rąmpczyn', who still owed labour service, on 12 hubas; in 1777 the sworn surveyor Bogusław found only 11, and the commune was to elect a sołtys and two assessors.[^6] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^7] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^8]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Zakrzewski, vol. 1, No. 20
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 20
+    link: /documents/kdw/1/
+    status: linked
+- n: 2
+  text_en: Zakrzewski, vol. 3, No. 1464
+  refs:
+  - source: kdw
+    locator: vol. 3, no. 1464
+    link: /documents/app5314550221/4/#p1
+    status: linked
+- n: 3
+  text_en: Gąsiorowski and Jasiński, vol. 10, Nos. 1520 & 1532
+  refs:
+  - source: kdw
+    locator: vol. 10, no. 1520
+    link: /documents/kdw/20/
+    status: linked
+  - source: kdw
+    locator: vol. 10, no. 1532
+    link: /documents/kdw/21/
+    status: linked
+- n: 4
+  text_en: Chodyła 49
+  refs:
+  - source: chodyla2015
+    locator: p. 49
+    link: /literature/chodyla2015/#p-49
+    status: linked
+- n: 5
+  text_en: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)
+  refs:
+  - source: adwl85
+    locator: leaf 34a
+    link: /documents/adwl85/2/
+    status: linked
+- n: 6
+  text_en: Chodyła 49; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-202
+  refs:
+  - source: chodyla2015
+    locator: p. 49
+    link: /literature/chodyla2015/#p-49
+    status: linked
+  - source: pyzdry-gr110
+    locator: leaves 200-202
+    status: missing
+- n: 7
+  text_en: Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v
+  refs:
+  - source: chodyla2015
+    locator: p. 52
+    link: /literature/chodyla2015/#p-52
+    status: linked
+  - source: chodyla2015
+    locator: p. 82
+    link: /literature/chodyla2015/#p-82
+    status: linked
+  - source: pyzdry-gr110
+    locator: leaves 200-209v
+    status: missing
+- n: 8
+  text_en: Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22
+  refs:
+  - source: chodyla2015
+    locator: p. 82
+    link: /literature/chodyla2015/#p-82
+    status: linked
+  - source: chodyla2015
+    locator: p. 127
+    link: /literature/chodyla2015/#p-127
+    status: linked
+  - source: pyzdry-gr110
+    locator: leaves 200-203
+    status: missing
+  - source: agad-ask-xlvi-116
+    locator: p. 22
+    status: missing

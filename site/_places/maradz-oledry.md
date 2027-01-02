@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed southwest of Stanisławów. First mentioned in a 1808 birth record from Trąbczyn Catholic parish metrical records.[^46]
+First mentioned in a 1808 birth record from Trąbczyn Catholic parish metrical records.[^1]
 
-[^46]: [Parish of Trąbczyn, births 1808–1825, 1808, no. 44, p. 16 (image 249).](https://www.familysearch.org/search/film/008022890?cat=186250)
+[^1]: [Parish of Trąbczyn, births 1808–1825, 1808, no. 44, p. 16 (image 249).](https://www.familysearch.org/search/film/008022890?cat=186250)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -21,26 +21,31 @@ hits_docs_count: 4
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.13698&amp;mlon=17.87681#map=15/52.13698/17.87681" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Zagórów. Originally named *Kolonia Augustinhof* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Augustinhof is linked to the lease of March 21, 1806, in which the Trąbczyn Patrimonial Court issued an agreement between Hohenlohe-Ingelfingen and eighteen German colonists to settle on 100 *Hüfen* (766 ha, or 7.7 km²) of woodland on the Drzewce estate; the lease itself names no colony, so the link to Augustinhof rests on the literature, not on the document.[^3] Renamed to Augustynów in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Augustinow* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 358 inhabitants at the time of the Słownik.[^4] Nazwy miejscowe Polski records the name as *Augustynowo* by 1827, later as *Augustynów* (1839).[^5]
+Originally named *Kolonia Augustinhof* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Augustinhof is linked to the lease of March 21, 1806, in which the Trąbczyn Patrimonial Court issued an agreement between Hohenlohe-Ingelfingen and eighteen German colonists to settle on 100 *Hüfen* (766 ha, or 7.7 km²) of woodland on the Drzewce estate; the lease itself names no colony, so the link to Augustinhof rests on the literature, not on the document.[^1]
 
-[^3]: [“[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie,” 7-16.]({% endraw %}{{ '/documents/app539680801/3/' | relative_url }}{% raw %})
+Renamed to Augustynów in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Augustinow* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 358 inhabitants at the time of the Słownik.[^2] Nazwy miejscowe Polski records the name as *Augustynowo* by 1827, later as *Augustynów* (1839).[^3]
 
-[^4]: [*Słownik geograficzny*, 15:51, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c30' | relative_url }}{% raw %})
+[^1]: [“[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie,” 7-16.]({% endraw %}{{ '/documents/app539680801/3/' | relative_url }}{% raw %})
 
-[^5]: [*Nazwy miejscowe Polski*, 1:84.]({% endraw %}{{ '/literature/nmpol/#p-c05' | relative_url }}{% raw %})
+[^2]: [*Słownik geograficzny*, 15:51, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c30' | relative_url }}{% raw %})
+
+[^3]: [*Nazwy miejscowe Polski*, 1:84.]({% endraw %}{{ '/literature/nmpol/#p-c05' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

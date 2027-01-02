@@ -621,12 +621,11 @@ def main():
             # the documents that name the place (section 8: every page
             # carries them, the authored pages included)
             hit = named.get(slug) or {}
-            # the maps come before the documents (the editor, 2026-11-24)
-            body += ['{% include place-maps.html %}', '']
-            # the references, in the one standard form (references.html;
-            # the editor, 2026-12-05): documents by type, literature, press
-            body += ['{% assign p_refs = site.data.references.place[page.place] %}',
-                     '{% include references.html refs=p_refs heading="h2" %}', '']
+            # the maps and plans, then the references (place-references.html:
+            # the documents, literature, press and the map appearances in one
+            # section, collapsed by default; the editor, 2027-01-02)
+            body += ['{% include place-plans.html %}', '']
+            body += ['{% include place-references.html %}', '']
             if hit.get('letters'):
                 fm = ['---',
                       'layout: place',
@@ -802,13 +801,11 @@ def main():
             body += place_photo_lines(slug, lang)
             body += heimatkarte_lines(slug, lang)
             body += cemetery_lines(slug, g, lang)
-            # the documents that name the place
-            # the maps that show the place, above the documents
-            body += ['{% include place-maps.html %}', '']
-            # the references, in the one standard form (references.html;
-            # the editor, 2026-12-05): documents by type, literature, press
-            body += ['{% assign p_refs = site.data.references.place[page.place] %}',
-                     '{% include references.html refs=p_refs heading="h2" %}', '']
+            # the plans, then the references (place-references.html: the
+            # documents, literature, press and the map appearances in one
+            # section, collapsed by default; the editor, 2027-01-02)
+            body += ['{% include place-plans.html %}', '']
+            body += ['{% include place-references.html %}', '']
             # kramdown puts the footnotes at the end of the page: the
             # heading is the last thing before them
             if fns or has_hist_fn:

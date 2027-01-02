@@ -21,22 +21,25 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.180833&amp;mlon=17.899722#map=15/52.180833/17.899722" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Isolated dwellings north of Zagórów. *Stary Przewoz Wymysław* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})) (may have been an old river crossing point); as a tavern *Wimislaw* ([Zagorowo 1799]({% endraw %}{{ '/maps/zagorowo1799/' | relative_url }}{% raw %})); with a tavern and folwark ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a settlement on the Warta River, gmina and parish of Zagórów, powiat słupecki, 12 versts from Słupca, with 3 houses and 23 inhabitants (2 houses and 13 inhabitants in 1827).[^1]
+*Stary Przewoz Wymysław* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})) (may have been an old river crossing point); as a tavern *Wimislaw* ([Zagorowo 1799]({% endraw %}{{ '/maps/zagorowo1799/' | relative_url }}{% raw %})); with a tavern and folwark ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a settlement on the Warta River, gmina and parish of Zagórów, powiat słupecki, 12 versts from Słupca, with 3 houses and 23 inhabitants (2 houses and 13 inhabitants in 1827).[^1]
 
 [^1]: [*Słownik geograficzny*, 14:98.]({% endraw %}{{ '/literature/slownik/#p-c03' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

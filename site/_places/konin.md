@@ -23,8 +23,29 @@ hits_docs_count: 109
 
 </section>
 
-{% include place-maps.html %}
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+Konin was the seat of the land court where the suits over Trąbczyn and its neighbours were heard, and gave its name to the deanery to which the parish of Trąbczyn belonged. On 14 August 1357 Wyrzbenta, general captain of Poland, attested at Konin an exchange made by Abbot Jan of Ląd.[^1] In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom before the land court at Konin over a pond whose waters had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny.[^2] On 12 July 1754 the court messenger Bartłomiej Szeptycki's report of his inspection of the Trąbczyn estates was entered in the records of the municipal court at Konin,[^3] and in the visitation of 1790 and 1791 the parish of Trąbczyn was inspected as part of the deanery of Konin.[^4]
+
+[^1]: [*KDW*, vol. 3, no. 1363.]({% endraw %}{{ '/documents/kdw/27/' | relative_url }}{% raw %})
+
+[^2]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})
+
+[^3]: [APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p1' | relative_url }}{% raw %})
+
+[^4]: [ADWł 85, p. 2 (visitation of 1790 and 1791).]({% endraw %}{{ '/documents/adwl85/1/#p2' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
+{% include place-plans.html %}
+
+{% include place-references.html %}
+
+<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

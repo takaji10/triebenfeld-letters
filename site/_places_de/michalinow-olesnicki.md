@@ -21,18 +21,24 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.13334&amp;mlon=17.906508#map=15/52.13334/17.906508" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) by an order of the Kalisz Governorate Board of 29 September 1892, as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. Albert Breyer copied the order into his notebook in Russian, “Калишск. губ. присутствiе переименов. 29 сент. 1892 Эмилейнхаймъ на мѣстное назв. Михалинова” (the Kalisz governorate board renamed, 29 September 1892, Emilienheim to the local name Michalinów), and added in German, “Eingeschrieben jedoch i. April 1892” (entered, however, in April 1892).[^2] *Hol. [Holendry] Emilienhain* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, powiat słupecki.[^1]
+Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) by an order of the Kalisz Governorate Board of 29 September 1892, as part of efforts by the Polish authorities to remove traces of previous Prussian occupation.
 
-[^1]: [*Słownik geograficzny*, 15:471.]({% endraw %}{{ '/literature/slownik/#p-c29' | relative_url }}{% raw %})
+Albert Breyer copied the order into his notebook in Russian, “Калишск. губ. присутствiе переименов. 29 сент. 1892 Эмилейнхаймъ на мѣстное назв. Михалинова” (the Kalisz governorate board renamed, 29 September 1892, Emilienheim to the local name Michalinów), and added in German, “Eingeschrieben jedoch i. April 1892” (entered, however, in April 1892).[^1] *Hol. [Holendry] Emilienhain* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, powiat słupecki.[^2]
 
-[^2]: [Breyer, extract on Emilienheim.]({% endraw %}{{ '/documents/app539680716/3/' | relative_url }}{% raw %})
+[^1]: [Breyer, extract on Emilienheim.]({% endraw %}{{ '/documents/app539680716/3/' | relative_url }}{% raw %})
+
+[^2]: [*Słownik geograficzny*, 15:471.]({% endraw %}{{ '/literature/slownik/#p-c29' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -59,10 +65,9 @@ Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a 
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

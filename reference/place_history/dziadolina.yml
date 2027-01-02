@@ -1,0 +1,20 @@
+slug: dziadolina
+status: draft
+merges_gazetteer: true
+text_en: First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^1] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^2]. Shown as *G. [Gehöft] Diadolina* on the German print of the three-verst sheet (Trójwiorstówki 1880) and as *Ус. [усадьба] Дядолина* on the Russian one (Trójwiorstówki, Library of Congress copy). *Dziadowy* (Gilly 1802); as a forest called *Dziadulina* (Kozłowski 1861).
+text_de: ''
+footnotes:
+- n: 1
+  text_en: “Relationes-oblatae [protocollon],” 1776, 692
+  refs:
+  - source: konin-gr145
+    locator: '692'
+    link: /documents/app53170koningr145/1/#p76
+    status: linked
+- n: 2
+  text_en: “Dziadolina” 260
+  refs:
+  - source: slownik
+    locator: '"Dziadolina", p. 260'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260
+    status: linked

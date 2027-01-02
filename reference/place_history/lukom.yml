@@ -1,0 +1,48 @@
+slug: lukom
+status: draft
+merges_gazetteer: true
+text_en: |-
+  First mentioned as *Lukome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Łukom was also an estate owned by the Ścibor-Chełmski family roughly from the 15th to 19th centuries. In 1884 it was 204 *włóka* (5,850 Morgen or 33 km²) in size and included the settlements of Łukom, Łukomska Huta, Bukowe, Imielno, Małgorzatów, Myszaków, and Adamierz.[^2]
+
+  *Lukom* (Łukom 1766); with a chapel and water mill (Gilly 1802); with a tavern (Reymann 1834); with a manor house (Richter 1843). In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^3] Before 1789 the owners of the Łukom and Łomów estates founded the Olęder settlements of Bukowe (Łomowskie Olędry), Imielno, Myszakówek and Stara Huta (Zagórowskie Olędry).[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Zakrzewski, vol. 1, No. 222
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 222
+    link: /documents/kdw/2/
+    status: linked
+- n: 2
+  text_en: “Łukom” 818
+  refs:
+  - source: slownik
+    locator: '"Łukom", p. 818'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818
+    status: linked
+- n: 3
+  text_en: APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767
+  refs:
+  - source: konin-gr114
+    locator: document 1 (22 April 1767)
+    link: /documents/app53170koningr114/1/
+    status: linked
+  - source: konin-gr114
+    locator: document 2 (6 August 1767)
+    link: /documents/app53170koningr114/2/
+    status: linked
+- n: 4
+  text_en: Chodyła 70; APP 53/64/0/-/Kalisz Tab.21, leaf 8v, entry 44; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v
+  refs:
+  - source: chodyla2015
+    locator: p. 70
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: kalisz-tab21
+    locator: leaf 8v, entry 44
+    link: /documents/app53640kalisztab21/1/
+    status: linked
+  - source: pyzdry-gr115
+    locator: leaf 543v
+    status: missing

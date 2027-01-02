@@ -21,18 +21,24 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.119801&amp;mlon=17.932797#map=15/52.119801/17.932797" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Cholędry Michalinowo* in a 1809 birth record from Trąbczyn Catholic parish metrical records.[^48] Possibly named after Michalina Prusimska (1778-1851), who was owner of the Trąbczyn estate in the first half of the 19th century. In the 20th century, Michalinów Olędry became known as Michalinów Trąbczyński. *Michalinowo* ([Colberg 1827]({% endraw %}{{ '/maps/colberg1827/' | relative_url }}{% raw %})); *Hol. [Holendry] Michalinowo* (with its location erroneously switched with Łazińskie Olędry on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}) and [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})); *[Kolonia]* *Michalinow* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})); *Michalinów* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})). The sale notices of the Trąbczyn estate of 1839 and 1840 list the colony as Michalinowskie among the Trąbczyn Olęder colonies, and the 1842 register of liquidation certificates enters Michalinowo holędry at 1,778 złoty.[^49]
+Michalinów Trąbczyński was first mentioned as *Cholędry Michalinowo* in a 1809 birth record from Trąbczyn Catholic parish metrical records.[^1] Possibly named after Michalina Prusimska (1778-1851), who was owner of the Trąbczyn estate in the first half of the 19th century. In the 20th century, Michalinów Olędry became known as Michalinów Trąbczyński. *Michalinowo* ([Colberg 1827]({% endraw %}{{ '/maps/colberg1827/' | relative_url }}{% raw %})); *Hol. [Holendry] Michalinowo* (with its location erroneously switched with Łazińskie Olędry on [Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}) and [Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %})); *[Kolonia]* *Michalinow* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})); *Michalinów* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
 
-[^48]: [Parish of Trąbczyn, births 1808–1825, p. 45 (image 264).](https://www.familysearch.org/search/film/008022890?cat=186250)
+The sale notices of the Trąbczyn estate of 1839 and 1840 list the colony as Michalinowskie among the Trąbczyn Olęder colonies, and the 1842 register of liquidation certificates enters Michalinowo holędry at 1,778 złoty.[^2]
 
-[^49]: [Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
+[^1]: [Parish of Trąbczyn, births 1808–1825, p. 45 (image 264).](https://www.familysearch.org/search/film/008022890?cat=186250)
+
+[^2]: [Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -233,10 +239,9 @@ Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Ch
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

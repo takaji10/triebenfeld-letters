@@ -1,0 +1,41 @@
+slug: kopojno
+status: draft
+merges_gazetteer: true
+text_en: |-
+  First mentioned as *Kopanino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Mentioned in a 1291 privilege document from Ląd Abbey which stated that Count Sendivogius traded Kopojno (*Copaino*) to the abbey in exchange for Główiew, Sławsk, and Chocz.[^2] *Kopaino* (von Pfau 1770); *Kopanie* (Perthées 1798); with a windmill (Gilly 1802); *Kopiec* (Chrzanowski 1859); with a manor house (Wreschen 1901). The Słownik geograficzny records it as a village on the Czarna Struga and a folwark on the Warta, gmina Emilienheim, parish of Zagórów, powiat słupecki, 20 versts from Słupca, the village with 65 houses and 791 inhabitants and the folwark with 9 houses and 102 inhabitants (52 houses and 480 inhabitants in 1827).[^3]
+
+  The Słownik geograficzny records it as a village, powiat słupecki.[^4] Nazwy miejscowe Polski records the name as *Kopanino* by 1240, later as *Kopoyno* (1827).[^5]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Zakrzewski, vol. 1, No. 222
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 222
+    link: /documents/kdw/2/
+    status: linked
+- n: 2
+  text_en: Zakrzewski, vol. 2, No. 678
+  refs:
+  - source: kdw
+    locator: vol. 2, no. 678
+    link: /documents/kdw/7/
+    status: linked
+- n: 3
+  text_en: Słownik geograficzny, t. IV, p. 382
+  refs:
+  - source: slownik
+    locator: t. IV, p. 382
+    status: missing
+- n: 4
+  text_en: Słownik geograficzny, t. XVI, p. 120
+  refs:
+  - source: slownik
+    locator: t. XVI, p. 120
+    status: missing
+- n: 5
+  text_en: Nazwy miejscowe Polski, t. 5, p. 127
+  refs:
+  - source: nmpol
+    locator: t. 5, p. 127
+    status: missing

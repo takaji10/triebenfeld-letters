@@ -21,18 +21,21 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.174881&amp;mlon=17.765519#map=15/52.174881/17.765519" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Colony of Białobrzeg. Labelled *Kol. Białobrzeg* ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %}); [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})) and *Kolonja Białobrzeg* ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
+Labelled *Kol. Białobrzeg* ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %}); [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})) and *Kolonja Białobrzeg* ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

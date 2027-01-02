@@ -21,42 +21,50 @@ hits_docs_count: 48
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.17067&amp;mlon=17.85827#map=15/52.17067/17.85827" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village west of Zagórów. First mentioned as *Wronczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^98] Wrąbczyn came under possession of the abbey in 1241, when Prince Casimir I of Kuyavia traded the village (“which once belonged to the huntsmen”) to Ląd Abbey in exchange for Koszanów (Fig. 78).[^99] In 1287, Wrąbczyn (*Wroncino*) and Bieganin were traded by Wislai, son of Gerlacho, to Woislai, son of Goslai in exchange for the village of Niałek.[^100] In 1291 Przemysł II gave it to Henryk, a citizen of Pyzdry, to be settled under German law, and joined it to the town of Sal.[^101] In 1298 Władysław I Łokietek allowed Count Wojsław to settle his village of Wrąbczyn under German law.[^102] Władysław I Łokietek, noting “the excessive devastation and destruction we brought upon the house of Lendz of the Cistercian Order when we were with our army in Poland,” granted Ląd Abbey a water mill near Pyzdry on the Warta River in 1324 and also confirmed the abbey’s hereditary rights to Wrąbczyn (*Wronchyno*) “with the lake called *Seborowo*” (today a swamp north of Wrąbczyn) and other villages.[^103] The lake Seborowo was also mentioned as *Prziborowo* in a 1377 document, where it was stated as belonging to Wrąbczynek.[^104] In 1357, Ląd Abbey traded the village of Szczonowo to Zemka, spouse of Albert in exchange for one third of Wrąbczyn (*Magnum Wroenschino*).[^105] Parts of the village were also sold on two other occasions to Ląd Abbey, and various heirs recognised the monastery as the rightful owner between 1362-1364.[^106] The ownership of Wrąbczyn was disputed in 1384; judge Nicolaus of Kalisz gave Ląd Abbey the investiture of the village, but left Petrko of Lang and his brother free to bring an action against it at law.[^107] Wrąbczyn and its meadows called Obroczna and Dokolowka were again traded by Ląd Abbey in 1418 to Laurencius Yelonouicz in exchange for Drzewce (*Drzewcza*), although the source expressed uncertainty as to which Drzewce was being referenced.[^108] *Wromszin* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village and folwark in gmina Emilienheim, parish of Zagórów, with the 16th-century forms *Wronczyno major* and *Wronczyno minor*.[^109] One of its farms was also called *Jarmuszewek* or *Wójtowstwo Jarmużówka*: the Słownik geograficzny records "Jarmuszewek or Wrąbczyn" as a folwark, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca, with 3 houses and 46 inhabitants,[^110] and in 1886 the farm Wójtowstwo Jarmużówka had 171 Morgen, with 7 brick and 3 wooden buildings.[^111]
+First mentioned as *Wronczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Wrąbczyn came under possession of the abbey in 1241, when Prince Casimir I of Kuyavia traded the village (“which once belonged to the huntsmen”) to Ląd Abbey in exchange for Koszanów (Fig. 78).[^2] In 1287, Wrąbczyn (*Wroncino*) and Bieganin were traded by Wislai, son of Gerlacho, to Woislai, son of Goslai in exchange for the village of Niałek.[^3] In 1291 Przemysł II gave it to Henryk, a citizen of Pyzdry, to be settled under German law, and joined it to the town of Sal.[^4] In 1298 Władysław I Łokietek allowed Count Wojsław to settle his village of Wrąbczyn under German law.[^5]
 
-[^98]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+Władysław I Łokietek, noting “the excessive devastation and destruction we brought upon the house of Lendz of the Cistercian Order when we were with our army in Poland,” granted Ląd Abbey a water mill near Pyzdry on the Warta River in 1324 and also confirmed the abbey’s hereditary rights to Wrąbczyn (*Wronchyno*) “with the lake called *Seborowo*” (today a swamp north of Wrąbczyn) and other villages.[^6] The lake Seborowo was also mentioned as *Prziborowo* in a 1377 document, where it was stated as belonging to Wrąbczynek.[^7] In 1357, Ląd Abbey traded the village of Szczonowo to Zemka, spouse of Albert in exchange for one third of Wrąbczyn (*Magnum Wroenschino*).[^8] Parts of the village were also sold on two other occasions to Ląd Abbey, and various heirs recognised the monastery as the rightful owner between 1362-1364.[^9] The ownership of Wrąbczyn was disputed in 1384; judge Nicolaus of Kalisz gave Ląd Abbey the investiture of the village, but left Petrko of Lang and his brother free to bring an action against it at law.[^10] Wrąbczyn and its meadows called Obroczna and Dokolowka were again traded by Ląd Abbey in 1418 to Laurencius Yelonouicz in exchange for Drzewce (*Drzewcza*), although the source expressed uncertainty as to which Drzewce was being referenced.[^11] *Wromszin* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})).
 
-[^99]: [*KDW*, vol. 1, no. 228.]({% endraw %}{{ '/documents/kdw/22/' | relative_url }}{% raw %})
+The Słownik geograficzny records it as a village and folwark in gmina Emilienheim, parish of Zagórów, with the 16th-century forms *Wronczyno major* and *Wronczyno minor*.[^12] One of its farms was also called *Jarmuszewek* or *Wójtowstwo Jarmużówka*: the Słownik geograficzny records "Jarmuszewek or Wrąbczyn" as a folwark, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca, with 3 houses and 46 inhabitants,[^13] and in 1886 the farm Wójtowstwo Jarmużówka had 171 Morgen, with 7 brick and 3 wooden buildings.[^14]
 
-[^100]: [*KDW*, vol. 2, no. 685.]({% endraw %}{{ '/documents/kdw/8/' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^101]: [*KDW*, vol. 2, no. 672.]({% endraw %}{{ '/documents/kdw/24/' | relative_url }}{% raw %}) The village of *Sal* is unknown, but the Diplomatic Code of Greater Poland notes that in the area around Zagórów, salt production was common in ancient times.
+[^2]: [*KDW*, vol. 1, no. 228.]({% endraw %}{{ '/documents/kdw/22/' | relative_url }}{% raw %})
 
-[^102]: [*KDW*, vol. 2, no. 795.]({% endraw %}{{ '/documents/kdw/25/' | relative_url }}{% raw %})
+[^3]: [*KDW*, vol. 2, no. 685.]({% endraw %}{{ '/documents/kdw/8/' | relative_url }}{% raw %})
 
-[^103]: [*KDW*, vol. 2, no. 1044.]({% endraw %}{{ '/documents/kdw/26/' | relative_url }}{% raw %})
+[^4]: [*KDW*, vol. 2, no. 672.]({% endraw %}{{ '/documents/kdw/24/' | relative_url }}{% raw %}) The village of *Sal* is unknown, but the Diplomatic Code of Greater Poland notes that in the area around Zagórów, salt production was common in ancient times.
 
-[^104]: [*KDW*, vol. 3, no. 1739.]({% endraw %}{{ '/documents/kdw/11/' | relative_url }}{% raw %})
+[^5]: [*KDW*, vol. 2, no. 795.]({% endraw %}{{ '/documents/kdw/25/' | relative_url }}{% raw %})
 
-[^105]: [*KDW*, vol. 3, no. 1363.]({% endraw %}{{ '/documents/kdw/27/' | relative_url }}{% raw %})
+[^6]: [*KDW*, vol. 2, no. 1044.]({% endraw %}{{ '/documents/kdw/26/' | relative_url }}{% raw %})
 
-[^106]: *KDW*, vol. 3, nos. [1478]({% endraw %}{{ '/documents/kdw/28/' | relative_url }}{% raw %}), [1490]({% endraw %}{{ '/documents/kdw/29/' | relative_url }}{% raw %}), [1491]({% endraw %}{{ '/documents/kdw/30/' | relative_url }}{% raw %}), and [1519]({% endraw %}{{ '/documents/kdw/31/' | relative_url }}{% raw %}).
+[^7]: [*KDW*, vol. 3, no. 1739.]({% endraw %}{{ '/documents/kdw/11/' | relative_url }}{% raw %})
 
-[^107]: [*KDW*, vol. 6, no. 283.]({% endraw %}{{ '/documents/kdw/12/' | relative_url }}{% raw %}) This source states that the place in question may also have been Wrąbczynek.
+[^8]: [*KDW*, vol. 3, no. 1363.]({% endraw %}{{ '/documents/kdw/27/' | relative_url }}{% raw %})
 
-[^108]: [*KDW*, vol. 5, no. 280.]({% endraw %}{{ '/documents/kdw/18/' | relative_url }}{% raw %})
+[^9]: *KDW*, vol. 3, nos. [1478]({% endraw %}{{ '/documents/kdw/28/' | relative_url }}{% raw %}), [1490]({% endraw %}{{ '/documents/kdw/29/' | relative_url }}{% raw %}), [1491]({% endraw %}{{ '/documents/kdw/30/' | relative_url }}{% raw %}), and [1519]({% endraw %}{{ '/documents/kdw/31/' | relative_url }}{% raw %}).
 
-[^109]: [*Słownik geograficzny*, 14:16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
+[^10]: [*KDW*, vol. 6, no. 283.]({% endraw %}{{ '/documents/kdw/12/' | relative_url }}{% raw %}) This source states that the place in question may also have been Wrąbczynek.
 
-[^110]: [*Słownik geograficzny*, 3:451.]({% endraw %}{{ '/literature/slownik/#p-c43' | relative_url }}{% raw %})
+[^11]: [*KDW*, vol. 5, no. 280.]({% endraw %}{{ '/documents/kdw/18/' | relative_url }}{% raw %})
 
-[^111]: [*Słownik geograficzny*, 13:773.]({% endraw %}{{ '/literature/slownik/#p-c44' | relative_url }}{% raw %})
+[^12]: [*Słownik geograficzny*, 14:16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
+
+[^13]: [*Słownik geograficzny*, 3:451.]({% endraw %}{{ '/literature/slownik/#p-c43' | relative_url }}{% raw %})
+
+[^14]: [*Słownik geograficzny*, 13:773.]({% endraw %}{{ '/literature/slownik/#p-c44' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -66,10 +74,9 @@ Village west of Zagórów. First mentioned as *Wronczino* in a 1240 document whe
 </ul>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

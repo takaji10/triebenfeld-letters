@@ -1,0 +1,35 @@
+slug: gradzyn
+status: draft
+merges_gazetteer: true
+text_en: |-
+  Mentioned as *Pustkowie Grądziem* in a 1461 privilege document from Ląd Abbey, which was sold by the German Bochneth family to the monastery for the sum of 400 Cologne marks.[^1] *Pustkowie Grądziem* included three farms in Łukom, the forests of *Grądziem*, *Chmielniki*, and *Łome* (the latter forest which extended up to the road known as *Rosaszewska* that ran from Łukom and Łomow to the inns known as *Karczemne Gory* and *Karczemne Ługi*), the Pyzdry crag/cliff, and the meadow above Imielno.[^2]
+
+  *Grązien* (Łukom 1766); *Pustkowie Grądzin* (Perthées 1798); *Grondzyn* (Gilly 1802); *Haulanderei Grądzyn* as part of the Kopojno estate (Hollring 1804); with a customs office as *Grazin* (Richter 1843); *Hol. [Holendry] Grądzeń* (Chrzanowski 1859). The Słownik geograficzny records it as a village, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 10 houses and 80 inhabitants in 1827.[^3] Nazwy miejscowe Polski records the name as *Grzandzen* by 1365, later as *Grądzeń* (1827).[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Klasztor cystersów w Lądzie 13-14
+  refs:
+  - source: lad-copybook
+    locator: 13-14
+    link: /documents/app5314550221/2/#p1
+    status: linked
+- n: 2
+  text_en: Ibid
+  refs:
+  - source: lad-copybook
+    locator: 13-14
+    link: /documents/app5314550221/2/#p1
+    status: linked
+- n: 3
+  text_en: Słownik geograficzny, t. II, p. 807
+  refs:
+  - source: slownik
+    locator: t. II, p. 807
+    status: missing
+- n: 4
+  text_en: Nazwy miejscowe Polski, t. 3, p. 362
+  refs:
+  - source: nmpol
+    locator: t. 3, p. 362
+    status: missing

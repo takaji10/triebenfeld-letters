@@ -1,0 +1,70 @@
+slug: imielno
+status: draft
+merges_gazetteer: true
+text_en: |-
+  First mentioned as *Chemelino* in a 1243 document where Przemysł I, Duke of Greater Poland donated a hospital (almshouse) in Gniezno to “the rule of the Holy Sepulchre of the house of Miechov.”[^1] The hospital owned several villages, including Imielno. Mentioned in a 1461 privilege document for *Pustkowie Grądziem*.[^2] According to Chodyła, Imielno was re-established as *Imielno Olędry* on the initiative of the owner of the Łukom/Łomów estates before 1789,[^3] either through a change in its legal status or by clearing the land which had been long-abandoned.[^4]
+
+  This appears likely as Łukom 1766 showed this place as *Dezerta Jemielno* (*dezerta* is Polish for an abandoned place). *Iemielna* (Richter 1843). The Słownik geograficzny records it as a village and folwark, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 17 versts from Słupca, the village with 4 houses and the folwark, part of the Łukom estate, with 2 houses and 42 inhabitants.[^5] Nazwy miejscowe Polski records it as *Gemelne* in 1461-82 and *Imielno Łukomskich* in 1559-61, as *Imielna* in 1859 and *Imielno* from 1877.[^6] In 1791 Imielno had 63 inhabitants: 21 Catholics and 42 dissenters.[^7] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^8]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Zakrzewski, vol. 1, No. 238
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 238
+    link: /documents/kdw/3/
+    status: linked
+- n: 2
+  text_en: Klasztor cystersów w Lądzie 13-14
+  refs:
+  - source: lad-copybook
+    locator: 13-14
+    link: /documents/app5314550221/2/#p1
+    status: linked
+- n: 3
+  text_en: Chodyła 70. Also see Poznań State Archives unit 53/67/0/-/1 containing mortgage documents relating to Imielno Olędry.
+  refs:
+  - source: chodyla2015
+    locator: p. 70
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: app536701
+    locator: unit 53/67/0/-/1
+    link: null
+    status: missing
+- n: 4
+  text_en: Ibid 78
+  refs:
+  - source: chodyla2015
+    locator: p. 78
+    link: /literature/chodyla2015/#p-78
+    status: linked
+- n: 5
+  text_en: Słownik geograficzny, t. III, p. 276, sub 3
+  refs:
+  - source: slownik
+    locator: t. III, p. 276, sub 3
+    status: missing
+- n: 6
+  text_en: Nazwy miejscowe Polski, t. 3, p. 529
+  refs:
+  - source: nmpol
+    locator: t. 3, p. 529
+    status: missing
+- n: 7
+  text_en: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)
+  refs:
+  - source: adwl85
+    locator: leaf 34a
+    link: /documents/adwl85/2/
+    status: linked
+- n: 8
+  text_en: Chodyła 70, notes 116-117; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v
+  refs:
+  - source: chodyla2015
+    locator: p. 70, notes 116-117
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: pyzdry-gr115
+    locator: leaf 543v
+    status: missing

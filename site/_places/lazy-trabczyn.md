@@ -21,32 +21,37 @@ hits_docs_count: 6
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.125616&amp;mlon=17.947475#map=15/52.125616/17.947475" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Lasy* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^41]
+According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^1] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^2] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^3] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^4] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^5]
 
-[^36]: [Breyer, “Deutsche Gaue,” 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
+*Lase* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Lasy* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^6]
 
-[^37]: [Parish of Trąbczyn, marriages 1597–1775, p. 1 (image 334).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^1]: [Breyer, “Deutsche Gaue,” 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
 
-[^38]: [ADWł 85, fol. 24v.]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+[^2]: [Parish of Trąbczyn, marriages 1597–1775, p. 1 (image 334).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
-[^39]: [Chodyła, *Zarys*, 32.]({% endraw %}{{ '/literature/chodyla2015/#p-32' | relative_url }}{% raw %})
+[^3]: [ADWł 85, fol. 24v.]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
 
-[^40]: [“Die neuesten topografischen Nachrichten von Südpreussen,” 401.]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %})
+[^4]: [Chodyła, *Zarys*, 32.]({% endraw %}{{ '/literature/chodyla2015/#p-32' | relative_url }}{% raw %})
 
-[^41]: [APP, Pyzdry Gr.115, p. 543; AGAD 1/169/0/1/1745, entry 150.]({% endraw %}{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %}))
+[^5]: [“Die neuesten topografischen Nachrichten von Südpreussen,” 401.]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %})
+
+[^6]: [APP, Pyzdry Gr.115, p. 543; AGAD 1/169/0/1/1745, entry 150.]({% endraw %}{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

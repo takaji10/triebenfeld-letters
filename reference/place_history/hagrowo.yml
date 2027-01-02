@@ -1,0 +1,13 @@
+slug: hagrowo
+status: draft
+merges_gazetteer: true
+text_en: Unknown place. Mentioned in a population table of Zagórów Catholic parish from 1790-91.[^1]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Archiwum Arcybiskupów Gnieźnieńskich 34a
+  refs:
+  - source: visitation-1791
+    locator: 34a
+    link: /documents/adwl85/2/#p1
+    status: linked

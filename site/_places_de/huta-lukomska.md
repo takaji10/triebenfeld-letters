@@ -21,26 +21,31 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.111638&amp;mlon=17.83022#map=15/52.111638/17.83022" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of Łukom. Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the borders between the estates of Łukom and Drzewce.[^25] According to Chodyła, Huta Łukomska (then known as *Stara Huta*) was established as a settlement before 1789 (likely before 1766, as it was included on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included Myszakówek and *Zagórowskie Olędry*.[^26] Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Stara Huta* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Huta Lakomska* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})). In 1791 Stara Huta had 37 inhabitants, all Catholics; the Prussian register of about 1797 lists *Stara Huta Lukom.* with 9 houses and 45 inhabitants.[^27]
+Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the borders between the estates of Łukom and Drzewce.[^1] According to Chodyła, Huta Łukomska (then known as *Stara Huta*) was established as a settlement before 1789 (likely before 1766, as it was included on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included Myszakówek and *Zagórowskie Olędry*.[^2]
 
-[^25]: [APP, 53/1455/0/2/21, p. 66.]({% endraw %}{{ '/documents/app5314550221/6/#p1' | relative_url }}{% raw %})
+Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Stara Huta* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Huta Lakomska* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})). In 1791 Stara Huta had 37 inhabitants, all Catholics; the Prussian register of about 1797 lists *Stara Huta Lukom.* with 9 houses and 45 inhabitants.[^3]
 
-[^26]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^1]: [APP, 53/1455/0/2/21, p. 66.]({% endraw %}{{ '/documents/app5314550221/6/#p1' | relative_url }}{% raw %})
 
-[^27]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791); AGAD 1/169/0/1/1745, entry 281.]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %}))
+[^2]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+
+[^3]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791); AGAD 1/169/0/1/1745, entry 281.]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

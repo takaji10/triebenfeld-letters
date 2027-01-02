@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Eight mounds which existed on the southwest edge of the Trąbczyn estate. The mounds were mentioned in a 1775 court dispute between the owners of the Trąbczyn and Łukom estates as being built illegally and secretly made at night to influence the demarcation of the border between the two estates.[^9] Only one map noted this feature ([Królików 1800]({% endraw %}{{ '/de/karten/krolikow1800/' | relative_url }}{% raw %}), see Fig. 56).
+Eight mounds which existed on the southwest edge of the Trąbczyn estate. The mounds were mentioned in a 1775 court dispute between the owners of the Trąbczyn and Łukom estates as being built illegally and secretly made at night to influence the demarcation of the border between the two estates.[^1] Only one map noted this feature ([Królików 1800]({% endraw %}{{ '/de/karten/krolikow1800/' | relative_url }}{% raw %}), see Fig. 56).
 
-[^9]: [APP, Konin Gr.145, fol. 693.]({% endraw %}{{ '/documents/app53170koningr145/1/#p78' | relative_url }}{% raw %})
+[^1]: [APP, Konin Gr.145, fol. 693.]({% endraw %}{{ '/documents/app53170koningr145/1/#p78' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

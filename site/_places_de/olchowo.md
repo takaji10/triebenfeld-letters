@@ -21,10 +21,17 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.183333&amp;mlon=17.95#map=15/52.183333/17.95" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village northeast of Zagórów. Originally named *Kolonia Sophienthal* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Olchowo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Sophienthal* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The supplement to the Słownik geograficzny confirms that it was called Sophienthal until 1891.[^1] The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 35 houses and 348 inhabitants at the time of the Słownik.[^2] Nazwy miejscowe Polski records the modern form from 1921, from *olcha* 'alder' with the suffix -owo.[^3]
+Originally named *Kolonia Sophienthal* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Olchowo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Sophienthal* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The supplement to the Słownik geograficzny confirms that it was called Sophienthal until 1891.[^1]
+
+The Słownik geograficzny records it as a colony, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 35 houses and 348 inhabitants at the time of the Słownik.[^2] Nazwy miejscowe Polski records the modern form from 1921, from *olcha* 'alder' with the suffix -owo.[^3]
 
 [^1]: [*Słownik geograficzny*, 16:405.]({% endraw %}{{ '/literature/slownik/#p-c35' | relative_url }}{% raw %})
 
@@ -34,7 +41,6 @@ Village northeast of Zagórów. Originally named *Kolonia Sophienthal* and found
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -154,10 +160,9 @@ Village northeast of Zagórów. Originally named *Kolonia Sophienthal* and found
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -21,24 +21,27 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.088254&amp;mlon=17.875948#map=15/52.088254/17.875948" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet southwest of Łazińsk Pierwszy. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^90] Created from land that belonged to the folwark of Przybysław before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns D to this folwark ([Trąbczyn 1886]({% endraw %}{{ '/de/karten/trabczyn1886/' | relative_url }}{% raw %})). Breyer noted that Trąbczyn D was forest land that was initially part of the Trąbczyn estate, which was bought by a Jewish person and then sold to Germans 5-6 years before World War I. Breyer cited the *Bocheński, Kinast, Winterfeld, Retzlaff, Schwarz, Lipelt*, and *Schmechel* families living here around 1936.[^91]
+Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^1] Created from land that belonged to the folwark of Przybysław before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns D to this folwark ([Trąbczyn 1886]({% endraw %}{{ '/de/karten/trabczyn1886/' | relative_url }}{% raw %})). Breyer noted that Trąbczyn D was forest land that was initially part of the Trąbczyn estate, which was bought by a Jewish person and then sold to Germans 5-6 years before World War I. Breyer cited the *Bocheński, Kinast, Winterfeld, Retzlaff, Schwarz, Lipelt*, and *Schmechel* families living here around 1936.[^2]
 
-[^90]: [Evangelical parish of Zagórów, births 1915–1921, 1920, no. 13, p. 135 (image 311).](https://www.familysearch.org/search/film/007949313?cat=190607)
+[^1]: [Evangelical parish of Zagórów, births 1915–1921, 1920, no. 13, p. 135 (image 311).](https://www.familysearch.org/search/film/007949313?cat=190607)
 
-[^91]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
+[^2]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

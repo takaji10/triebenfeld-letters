@@ -1,0 +1,20 @@
+slug: bartosz
+status: draft
+merges_gazetteer: true
+text_en: The same waterway may have been noted in a 1775 court dispute between the owners of the Trąbczyn and Łukom estates, where the flow of water had been blocked by the people of Łukom and had caused flooding on land belonging to Trąbczyn.[^1] Breyer noted a stream running through the Łazińsk settlement which extended to Pyzdry via Łukom and Bukowe, and stated that it was called *Graben* (“stream” in English) by the local people.[^2]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: “Relationes-oblatae [protocollon],” 1776, 668v-669
+  refs:
+  - source: konin-gr145
+    locator: 668v-669
+    link: /documents/app53170koningr145/1/#p29
+    status: linked
+- n: 2
+  text_en: Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]"
+  refs:
+  - source: breyer-grodziec
+    locator: null
+    link: /documents/app539680669/2/
+    status: linked

@@ -1,0 +1,19 @@
+slug: podbiel
+status: draft
+merges_gazetteer: true
+text_en: In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding Podbiel and part of the nearby village of Szetlew.[^1] Depicted as a folwark on Wreschen 1901. Nazwy miejscowe Polski traces the name through medieval forms *Polyebyele* (1445), *Podbiele* (1579) and *Podbyelye* (1511-23), from the prepositional phrase *podle bieli* 'by the wet marsh'.[^2]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Ibid 659
+  refs:
+  - source: konin-gr145
+    locator: '659'
+    link: /documents/app53170koningr145/1/#p10
+    status: linked
+- n: 2
+  text_en: Nazwy miejscowe Polski, t. 9, p. 16
+  refs:
+  - source: nmpol
+    locator: t. 9, p. 16
+    status: missing

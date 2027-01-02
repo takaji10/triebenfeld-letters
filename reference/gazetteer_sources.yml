@@ -299,6 +299,24 @@ sources:
     document: iiihamdaiiinr12765-2
     in_project: "whole (iiihamdaiiinr12765), 24 documents"
 
+  iiihamdaiiinr12367:
+    cite: >-
+      GStA PK, III. HA MdA, III. Nr. 12367, the file on the compensation of
+      the banker Weigel, 1828-1832
+    kind: archive
+    resolve: document
+    document: iiihamdaiiinr12367-7
+    in_project: "whole (iiihamdaiiinr12367), 11 documents"
+
+  app539680716:
+    cite: >-
+      APP 53/968/0/-/716, Albert Breyer's notebook on Łazińsk, Emilienheim
+      and Orliny (with copies of the Russian liquidation tables)
+    kind: archive
+    resolve: document
+    document: app539680716-4
+    in_project: "whole (app539680716)"
+
   ihagrrep7cnr3705:
     cite: >-
       GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, Triebenfeld's petition of
@@ -307,6 +325,15 @@ sources:
     resolve: document
     document: ihagrrep7cnr3705-1
     in_project: "whole (ihagrrep7cnr3705)"
+
+  ihagrrep7cnr421:
+    cite: >-
+      GStA PK, I. HA GR, Rep. 7 C, Nr. 421, the ministry's file of 1799 on
+      Stanisław Chełmski's complaint over the 12,000-ducat loan of June 1794
+    kind: archive
+    resolve: document
+    document: ihagrrep7cnr421-6
+    in_project: "whole (ihagrrep7cnr421)"
 
   app5320pozgr1181:
     cite: >-

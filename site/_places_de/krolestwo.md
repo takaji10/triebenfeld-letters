@@ -21,18 +21,21 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.115278&amp;mlon=17.842778#map=15/52.115278/17.842778" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of and belonging to Łomów. Likely appeared in the later half of the 20th century (not present on [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})).
+Likely appeared in the later half of the 20th century (not present on [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 

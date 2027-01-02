@@ -1,0 +1,38 @@
+slug: myszakow
+status: draft
+merges_gazetteer: true
+text_en: |-
+  According to Chodyła, Myszaków and Myszakówek were simultaneously established before 1789 by the owner of the Łukom estate.[^1] *Miszokowo* (von Pfau 1770); with a windmill (Wreschen 1901). The Słownik geograficzny records it (with Myszakówek) as a village, folwark and mill in gmina Trąbczyn, parish of Zagórów, powiat słupecki — the two villages together 29 houses and 380 inhabitants, the folwark 3 houses and 39, the mill 1 and 2, at the time of the Słownik.[^2]
+
+  Nazwy miejscowe Polski records the name as *Misszakowo* by 1413, later as *Myszaków* (1827).[^3] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Chodyła 70
+  refs:
+  - source: chodyla2015
+    locator: p. 70
+    link: /literature/chodyla2015/#p-70
+    status: linked
+- n: 2
+  text_en: Słownik geograficzny, t. VI, p. 838
+  refs:
+  - source: slownik
+    locator: t. VI, p. 838
+    status: missing
+- n: 3
+  text_en: Nazwy miejscowe Polski, t. 7, p. 309
+  refs:
+  - source: nmpol
+    locator: t. 7, p. 309
+    status: missing
+- n: 4
+  text_en: Chodyła 70, notes 116-117; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v
+  refs:
+  - source: chodyla2015
+    locator: p. 70, notes 116-117
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: pyzdry-gr115
+    locator: leaf 543v
+    status: missing

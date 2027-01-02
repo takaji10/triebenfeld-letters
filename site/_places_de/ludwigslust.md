@@ -21,16 +21,22 @@ hits_docs_count: 2
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.171389&amp;mlon=17.951111#map=15/52.171389/17.951111" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of and belonging to Olchowo. The German colony *Kolonia Ludwigslust* was likely integrated into the smaller Mały Las settlement immediately south in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. A hand-drawn map from the 1990s by descendants/former residents of Olchowo listed them as two separate places (Map 26, Tab. 26). First appeared on [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}). The settlement map found in the Lutheran church in Zagórów included a list of settlers, along with the text: “These are the names of the families who lived here as the last generation. The numbers are randomly assigned and are not identical to the official house numbers.” The Słownik geograficzny records it as a colony, powiat słupecki, called *Ludwigslust* until 1891.[^1]
+Hamlet south of and belonging to Olchowo. The German colony *Kolonia Ludwigslust* was likely integrated into the smaller Mały Las settlement immediately south in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. A hand-drawn map from the 1990s by descendants/former residents of Olchowo listed them as two separate places (Map 26, Tab. 26). First appeared on [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}).
+
+The settlement map found in the Lutheran church in Zagórów included a list of settlers, along with the text: “These are the names of the families who lived here as the last generation. The numbers are randomly assigned and are not identical to the official house numbers.” The Słownik geograficzny records it as a colony, powiat słupecki, called *Ludwigslust* until 1891.[^1]
 
 [^1]: [*Słownik geograficzny*, 16:298.]({% endraw %}{{ '/literature/slownik/#p-c34' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -85,10 +91,9 @@ Hamlet south of and belonging to Olchowo. The German colony *Kolonia Ludwigslust
 </div>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

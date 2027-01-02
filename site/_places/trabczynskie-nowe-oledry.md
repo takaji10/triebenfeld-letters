@@ -21,22 +21,27 @@ hits_docs_count: 3
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.10139&amp;mlon=17.95#map=15/52.10139/17.95" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Czarnybród, located at Łazińsk Drugi. Possibly established by Antoni Prusimski after the dispute with Stanisław Chełmski, the owner of the Łukom estate, concerning Trąbczyn’s southern forests. Chełmski lost the case before the border commission in 1775, but the dispute was not resolved then: the Crown Tribunal confirmed the decree in January 1782, and the western portion of the Trąbczyn estate, including the twelve Olęders who were living there, was handed back to Prusimski in March 1782, all but the farm of Martin Hunt, which followed on 28 November 1782. First mentioned as *Nowe Olędry* in Trąbczyn Catholic parish metrical records in 1776.[^93] The dispute with Chełmski was still open in 1776, so the first mention does not mark its end. Trąbczyńskie Nowe Olędry was merged with Trąbczyńskie Stare Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. *Neue [Trombczyner Holendry]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
+Possibly established by Antoni Prusimski after the dispute with Stanisław Chełmski, the owner of the Łukom estate, concerning Trąbczyn’s southern forests. Chełmski lost the case before the border commission in 1775, but the dispute was not resolved then: the Crown Tribunal confirmed the decree in January 1782, and the western portion of the Trąbczyn estate, including the twelve Olęders who were living there, was handed back to Prusimski in March 1782, all but the farm of Martin Hunt, which followed on 28 November 1782.
 
-[^93]: [Parish of Trąbczyn, births 1691–1784, p. 241 (image 273).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+First mentioned as *Nowe Olędry* in Trąbczyn Catholic parish metrical records in 1776.[^1] The dispute with Chełmski was still open in 1776, so the first mention does not mark its end. Trąbczyńskie Nowe Olędry was merged with Trąbczyńskie Stare Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. *Neue [Trombczyner Holendry]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})).
+
+[^1]: [Parish of Trąbczyn, births 1691–1784, p. 241 (image 273).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

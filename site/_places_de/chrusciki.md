@@ -21,10 +21,17 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.163192&amp;mlon=18.002985#map=15/52.163192/18.002985" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Kopojno. Originally named *Kolonia Adelhof* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Chruściki in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a colony, in gmina Oleśnica, powiat słupecki, with 242 inhabitants at the time of the Słownik.[^1] Nazwy miejscowe Polski records it as *Adelhof* in 1802 and *Chruściki* from 1900; the German name was from Adela, a daughter of the Prince of Hohenlohe-Ingelfingen, and the Polish name was introduced officially in 1891.[^2]
+Originally named *Kolonia Adelhof* and founded as a German colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Chruściki in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. The Słownik geograficzny records it as a colony, in gmina Oleśnica, powiat słupecki, with 242 inhabitants at the time of the Słownik.[^1]
+
+Nazwy miejscowe Polski records it as *Adelhof* in 1802 and *Chruściki* from 1900; the German name was from Adela, a daughter of the Prince of Hohenlohe-Ingelfingen, and the Polish name was introduced officially in 1891.[^2]
 
 [^1]: [*Słownik geograficzny*, 15:328.]({% endraw %}{{ '/literature/slownik/#p-c28' | relative_url }}{% raw %})
 
@@ -32,13 +39,11 @@ Village east of Kopojno. Originally named *Kolonia Adelhof* and founded as a Ger
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

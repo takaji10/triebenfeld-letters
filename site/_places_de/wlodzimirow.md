@@ -21,20 +21,24 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.119722&amp;mlon=17.894167#map=15/52.119722/17.894167" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Michalinów Oleśnicki. Named after Count Włodzimierz Miączyński (1811-1879), owner of the Trąbczyn estate. According to Breyer, Włodzimirów was established on German-owned land.[^96] First mentioned in an 1826 Trąbczyn Catholic parish metrical record.[^97] Appeared as a folwark ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Kolonia Włodzimirów* ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a folwark, parish of Trąbczyn, powiat słupecki, with 1 house and 17 inhabitants at the time of the Słownik.[^98]
+Named after Count Włodzimierz Miączyński (1811-1879), owner of the Trąbczyn estate. According to Breyer, Włodzimirów was established on German-owned land.[^1] First mentioned in an 1826 Trąbczyn Catholic parish metrical record.[^2] Appeared as a folwark ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Kolonia Włodzimirów* ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a folwark, parish of Trąbczyn, powiat słupecki, with 1 house and 17 inhabitants at the time of the Słownik.[^3]
 
-[^96]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
+[^1]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 
-[^97]: [Parish of Trąbczyn, births, marriages and deaths 1826, no. 49, p. 23 (image 872).](https://www.familysearch.org/search/film/008022890?cat=186250)
+[^2]: [Parish of Trąbczyn, births, marriages and deaths 1826, no. 49, p. 23 (image 872).](https://www.familysearch.org/search/film/008022890?cat=186250)
 
-[^98]: [*Słownik geograficzny*, 13:718, sub 1.]({% endraw %}{{ '/literature/slownik/#p-c24' | relative_url }}{% raw %})
+[^3]: [*Słownik geograficzny*, 13:718, sub 1.]({% endraw %}{{ '/literature/slownik/#p-c24' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -46,10 +50,9 @@ Village south of Michalinów Oleśnicki. Named after Count Włodzimierz Miączy�
 </ul>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

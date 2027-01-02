@@ -1,25 +1,28 @@
 slug: lazinskie-oledry
 status: draft
-text_en: |
-  After the amalgamation of the Staro- and Nowo-Łazińska colonies, the colony of Łazińsk stood in the commune of Trąbczyn, Pyzdry circuit. Its liquidation table, made under the ukase of 2 March 1864, listed 91 farmsteads which passed into full peasant ownership,[^1] and a certified copy of the table was made at Kalisz on 10 September 1869.[^2] By a voluntary transaction of 14 June 1892, confirmed by the Kalisz Governorate Board for Peasant Affairs on 29 April 1894, the peasants gave up their forest and pasture servitudes for land, and after the survey of 1896 the whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^3] In July 1936 Albert Breyer recorded that the colony of Łazińsk had 2,040 Morgen and 250 farmers.[^4]
+merges_gazetteer: true
+text_en: |-
+  Łazińskie Olędry was created after the amalgamation of Trąbczyńskie Stare Olędry and Trąbczyńskie Nowe Olędry, and was first mentioned in Trąbczyn Catholic parish metrical records in 1822. At some point in the later half of the 20th century it was separated into the villages of Łazińsk Pierwszy (the area that contained Trąbczyńskie Stare Olędry) and Łazińsk Drugi (the area that contained Trąbczyńskie Nowe Olędry). Maps name it *Lazinskie Hol.* (Reymann 1834), *Hol. [Holendry] Lazinskie* (Richter 1843, with the location erroneously switched with *Michalinów Olędry*), *Łazinskie [Kolonie]* (Kozłowski 1861) and *Łazińska Kolonja* (Messtischblatt 1940 and Fig. 75).
+
+  Its liquidation table, made under the ukase of 2 March 1864, listed 91 farmsteads which passed into full peasant ownership,[^1] and a certified copy of the table was made at Kalisz on 10 September 1869.[^2] By a voluntary transaction of 14 June 1892, confirmed by the Kalisz Governorate Board for Peasant Affairs on 29 April 1894, the peasants gave up their forest and pasture servitudes for land, and after the survey of 1896 the whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^3] In July 1936 Albert Breyer recorded that the colony of Łazińsk had 2,040 Morgen and 250 farmers.[^4]
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868)."
+  text_en: APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).
   refs:
   - source: apl399806603
     locator: document 1, p. 1
     link: /documents/apl399806603/1/#p1
     status: linked
 - n: 2
-  text_en: "APŁ 39/98/0/-/6603, document 2, p. 1 (copy certified at Kalisz, 10 September 1869)."
+  text_en: APŁ 39/98/0/-/6603, document 2, p. 1 (copy certified at Kalisz, 10 September 1869).
   refs:
   - source: apl399806603
     locator: document 2, p. 1
     link: /documents/apl399806603/2/#p1
     status: linked
 - n: 3
-  text_en: "APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897)."
+  text_en: APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897).
   refs:
   - source: apl399806603
     locator: document 4, p. 1
@@ -30,7 +33,7 @@ footnotes:
     link: /documents/apl399806603/5/#p1
     status: linked
 - n: 4
-  text_en: "APP 53/968/0/-/669, document 1, p. 10 (July 1936)."
+  text_en: APP 53/968/0/-/669, document 1, p. 10 (July 1936).
   refs:
   - source: breyer-lazinsk1936
     locator: document 1, p. 10

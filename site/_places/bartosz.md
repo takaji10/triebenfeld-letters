@@ -16,24 +16,27 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Stream or canal running between Osiny and Łukom. The same waterway may have been noted in a 1775 court dispute between the owners of the Trąbczyn and Łukom estates, where the flow of water had been blocked by the people of Łukom and had caused flooding on land belonging to Trąbczyn.[^4] Breyer noted a stream running through the Łazińsk settlement which extended to Pyzdry via Łukom and Bukowe, and stated that it was called *Graben* (“stream” in English) by the local people.[^5]
+The same waterway may have been noted in a 1775 court dispute between the owners of the Trąbczyn and Łukom estates, where the flow of water had been blocked by the people of Łukom and had caused flooding on land belonging to Trąbczyn.[^1] Breyer noted a stream running through the Łazińsk settlement which extended to Pyzdry via Łukom and Bukowe, and stated that it was called *Graben* (“stream” in English) by the local people.[^2]
 
-[^4]: [APP, Konin Gr.145, fols. 668v–669.]({% endraw %}{{ '/documents/app53170koningr145/1/#p29' | relative_url }}{% raw %})
+[^1]: [APP, Konin Gr.145, fols. 668v–669.]({% endraw %}{{ '/documents/app53170koningr145/1/#p29' | relative_url }}{% raw %})
 
-[^5]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
+[^2]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -1,11 +1,55 @@
 slug: szetlewek
 status: draft
-text_en: |
-  In 1796 Szetlewek passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal deed of 9 August 1796.[^1] About 1797 the Prussian survey counted 20 houses and 140 inhabitants at Szetlewek, four of them Jews.[^2] In 1799 the Government at Kalisz certified the debts on the estate, valued at 24,000 Reichsthaler, among them Ignatz von Radzinski's loan of 8,333 Reichsthaler 8 Groschen, secured on the rent.[^3] A contract of 1 October 1798 agreed to sell the miller Samuel Lucke 1,000 Morgen of the home farm for 12,333 Reichsthaler; in July 1799 Lucke, the burgomaster Nüchler and Kriede of Wrąbczynek renounced their agreement of 20 November 1798 to divide up the estate, over the pledge holder's delay.[^4] The valuation of 1803 put the estate at 31,171 Reichsthaler 23 Groschen 4 Pfennig, 1,724 Morgen with three full-holding peasants, five half-holders and nine lodgers, an inn, a smithy and a water mill, and recorded its lease to Radzinski from 1799 to 1805 at 7,800 florins a year.[^5] In 1805 Peter Friedrich von Triebenfeld was treating with von Otocki, who offered 10,000 Reichsthaler entry money and 1,500 a year as canon,[^6] and on 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease.[^7] By a bond of 1803 Major von Seehausen held 5,000 Reichsthaler on the estate; in 1816 his heir was told that the estate had returned to Michalina Prusimska in 1807.[^8]
+merges_gazetteer: true
+text_en: |-
+  In 1589 Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^1] Szetlewek, or *Szetlewo Kątne*,[^2] was first pawned to Jan Goliński; later in 1671 the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska's mother Konstancja Krusińska and her husband Marcin Katowski.[^3] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records,[^4] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^5]
+
+  In 1796 Szetlewek passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal deed of 9 August 1796.[^6] About 1797 the Prussian survey counted 20 houses and 140 inhabitants at Szetlewek, four of them Jews.[^7] In 1799 the Government at Kalisz certified the debts on the estate, valued at 24,000 Reichsthaler, among them Ignatz von Radzinski's loan of 8,333 Reichsthaler 8 Groschen, secured on the rent.[^8] A contract of 1 October 1798 agreed to sell the miller Samuel Lucke 1,000 Morgen of the home farm for 12,333 Reichsthaler; in July 1799 Lucke, the burgomaster Nüchler and Kriede of Wrąbczynek renounced their agreement of 20 November 1798 to divide up the estate, over the pledge holder's delay.[^9] The valuation of 1803 put the estate at 31,171 Reichsthaler 23 Groschen 4 Pfennig, 1,724 Morgen with three full-holding peasants, five half-holders and nine lodgers, an inn, a smithy and a water mill, and recorded its lease to Radzinski from 1799 to 1805 at 7,800 florins a year.[^10] In 1805 Peter Friedrich von Triebenfeld was treating with von Otocki, who offered 10,000 Reichsthaler entry money and 1,500 a year as canon,[^11] and on 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease.[^12] By a bond of 1803 Major von Seehausen held 5,000 Reichsthaler on the estate; in 1816 his heir was told that the estate had returned to Michalina Prusimska in 1807.[^13]
+
+  Maps name the village *Szetlewka* (von Pfau 1770), *Szelkowek* (Trąbczyn 1790) and *Szedlewek* (Gilly 1802), and the Słownik geograficzny records the settlement.[^14] The Mortgage Commission of the Kalisz Voivodeship set 7 October 1820 for the regulation of the mortgage of the Trąbczyn and Szetlewek estates; in 1839 Marcin Radoński of Jarantów had them attached for 950,000 złoty (the 1840 notice repeating the attachment for 250,000 złoty, with a bid of 124,687 złoty for Szetlewek at the auction of 5/17 January 1840), and the register of 1842 entered the Szetlewek farm at 1,736 złoty and the village at 604, with a separate row for Szetlew village at 1,164.[^15] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^16]
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800)."
+  text_en: Inscriptiones, relationes, decreta [inducta] 1589 (53/6/0/-/17), 22-23v, 28-29, 32v-35v
+  refs:
+  - source: courtbook-1589
+    locator: 28-29
+    link: /documents/app536017/4/
+    status: linked
+  - source: courtbook-1589
+    locator: 22-23v, 32v-35v
+    link: null
+    status: missing
+- n: 2
+  text_en: “Relationes [protocollon],” 1786, 163v
+  refs:
+  - source: konin-gr120
+    locator: 163v
+    link: null
+    status: missing
+- n: 3
+  text_en: Ibid 161-167v
+  refs:
+  - source: konin-gr120
+    locator: 161-167v
+    link: null
+    status: missing
+- n: 4
+  text_en: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 52/Image 378'
+  refs:
+  - source: trabczyn-marriages-1597-1775
+    locator: Page 52/Image 378
+    link: https://www.familysearch.org/search/film/008019975?cat=1051867
+    status: linked
+- n: 5
+  text_en: “Relationes, citationes [protocollon] 1726-1727,” 1727, 222
+  refs:
+  - source: kalisz-1727
+    locator: p. 222
+    link: /documents/app534062/1/
+    status: linked
+- n: 6
+  text_en: HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).
   refs:
   - source: oe1bu14525
     locator: document 1, p. 3
@@ -15,15 +59,15 @@ footnotes:
     locator: document 1, p. 7
     link: /documents/oe1bu14525/1/#p7
     status: linked
-- n: 2
-  text_en: "AGAD 1/169/0/1/1745, p. 6, entry 279 (about 1797)."
+- n: 7
+  text_en: AGAD 1/169/0/1/1745, p. 6, entry 279 (about 1797).
   refs:
   - source: agad1745
     locator: entry 279
     link: /documents/agad1169011745/1/#p6
     status: linked
-- n: 3
-  text_en: "HZAN, Oe 1 Bü 14525, document 2, pp. 1, 2 (1799)."
+- n: 8
+  text_en: HZAN, Oe 1 Bü 14525, document 2, pp. 1, 2 (1799).
   refs:
   - source: oe1bu14525
     locator: document 2, p. 1
@@ -33,8 +77,8 @@ footnotes:
     locator: document 2, p. 2
     link: /documents/oe1bu14525/2/#p2
     status: linked
-- n: 4
-  text_en: "HZAN, Oe 1 Bü 14526, document 24, p. 1 (1 October 1798); document 25, p. 2 (1 July 1799)."
+- n: 9
+  text_en: HZAN, Oe 1 Bü 14526, document 24, p. 1 (1 October 1798); document 25, p. 2 (1 July 1799).
   refs:
   - source: oe1bu14526
     locator: document 24, p. 1
@@ -44,8 +88,8 @@ footnotes:
     locator: document 25, p. 2
     link: /documents/oe1bu14526/25/#p2
     status: linked
-- n: 5
-  text_en: "HZAN, Oe 1 Bü 14525, document 23, pp. 1, 5, 6 (valuation of 1803)."
+- n: 10
+  text_en: HZAN, Oe 1 Bü 14525, document 23, pp. 1, 5, 6 (valuation of 1803).
   refs:
   - source: oe1bu14525
     locator: document 23, p. 1
@@ -59,22 +103,22 @@ footnotes:
     locator: document 23, p. 6
     link: /documents/oe1bu14525/23/#p6
     status: linked
-- n: 6
-  text_en: "HZAN, Oe 1 Bü 9454, letter 163 (1805)."
+- n: 11
+  text_en: HZAN, Oe 1 Bü 9454, letter 163 (1805).
   refs:
   - source: oe1bu9454
     locator: letter 163
     link: /documents/oe1bu9454/163/
     status: linked
-- n: 7
-  text_en: "APP 53/968/0/-/801, document 2, p. 1 (28 January 1806)."
+- n: 12
+  text_en: APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).
   refs:
   - source: app539680801
     locator: document 2, p. 1
     link: /documents/app539680801/2/#p1
     status: linked
-- n: 8
-  text_en: "GStA PK, III. HA MdA, III Nr. 12765, document 15, pp. 1, 2 (26 April 1816)."
+- n: 13
+  text_en: GStA PK, III. HA MdA, III Nr. 12765, document 15, pp. 1, 2 (26 April 1816).
   refs:
   - source: iiihamdaiiinr12765
     locator: document 15, p. 1
@@ -83,4 +127,36 @@ footnotes:
   - source: iiihamdaiiinr12765
     locator: document 15, p. 2
     link: /documents/iiihamdaiiinr12765/15/#p2
+    status: linked
+- n: 14
+  text_en: Słownik geograficzny, t. XI, p. 911
+  refs:
+  - source: slownik
+    locator: t. XI, p. 911
+    status: missing
+- n: 15
+  text_en: Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21
+  refs:
+  - source: dziennikurzwojwagustowskiego1820n38
+    locator: pp. 323-324
+    link: /newspapers/dziennikurzwojwagustowskiego1820n38/
+    status: linked
+  - source: dziennikurzgubkaliskiej1839n45
+    locator: pp. 943-948
+    link: /newspapers/dziennikurzgubkaliskiej1839n45/
+    status: linked
+  - source: dziennikurzgubkaliskiej1840n5
+    locator: pp. 65-69
+    link: /newspapers/dziennikurzgubkaliskiej1840n5/
+    status: linked
+  - source: dziennikurzgubkaliskiej1842d26
+    locator: pp. 19-21
+    link: /newspapers/dziennikurzgubkaliskiej1842d26/
+    status: linked
+- n: 16
+  text_en: Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.
+  refs:
+  - source: wikimapia-szetlewek
+    locator: null
+    link: https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku
     status: linked

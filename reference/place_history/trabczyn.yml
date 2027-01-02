@@ -1,22 +1,55 @@
 slug: trabczyn
 status: draft
-text_en: |
-  Trąbczyn was the village and manor at the centre of the estate of its name. Its tithes went to the Cistercians of Ląd from 1240, and in 1276 Duke Bolesław the Chaste gave the village to Count Mikołaj, treasurer of Ląd.[^1] In 1746 Paweł Prusimski and his wife Katarzyna Rozdrażewska granted the first Olęder charter on its southern woods, and in 1754, after Paweł's death, the estate was inspected at the widow's request.[^2][^3] The boundary dispute with Łukom was settled by a crown commission in 1775; the succession of the childless Prusimski brothers was adjudged on the Trąbczyn grounds on 29 March 1784, and Antoni Prusimski's estates were confiscated in 1794 after he joined the Kościuszko rising.[^4] On 9 August 1796 Friedrich Wilhelm II granted Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, whose agent Peter Friedrich von Triebenfeld let land to settlers from 1805 and parcelled the demesne farms with the King's consent of 1806.[^5] In 1807 the estates were returned to Antoni's daughter Michalina Prusimska, later Countess Miączyńska; she died at Trąbczyn on 19 January 1851.[^6] From 1 April 1940 the German occupation ran the commune as the Amtsbezirk Drommin.[^7]
+merges_gazetteer: true
+text_en: |-
+  Trąbczyn is first mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir;[^2] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284,[^3] and the brothers Johannis and Przedpełk, and Andreas, owned it in 1346.[^4] In 1399 the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn (as *Trambczyno*) was to be given to Ląd Abbey instead of to the village's rector Johannes.[^5]
+
+  In 1746 Paweł Prusimski and his wife Katarzyna Rozdrażewska granted the first Olęder charter on its southern woods, and in 1754, after Paweł's death, the estate was inspected at the widow's request.[^6][^7] The boundary dispute with Łukom was settled by a crown commission in 1775; the succession of the childless Prusimski brothers was adjudged on the Trąbczyn grounds on 29 March 1784, and Antoni Prusimski's estates were confiscated in 1794 after he joined the Kościuszko rising.[^8] On 9 August 1796 Friedrich Wilhelm II granted Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, whose agent Peter Friedrich von Triebenfeld let land to settlers from 1805 and parcelled the demesne farms with the King's consent of 1806.[^9] In 1807 the estates were returned to Antoni's daughter Michalina Prusimska, later Countess Miączyńska; she died at Trąbczyn on 19 January 1851.[^10]
+
+  The Geographical Dictionary of the Kingdom of Poland stated in 1892 that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill;[^11] in the early 20th century a folwark of the same name surrounded the village (Pełzucki 1901). From 1 April 1940 the German occupation ran the commune as the Amtsbezirk Drommin.[^12] Maps name it *Trąmbczino* (Blaeu 1665), *Trompzin* (von Pfau 1770) and *Trąpczin* (Perthées 1798).
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "Zakrzewski, vol. 1, Nos. 222 and 460."
+  text_en: Zakrzewski, vol. 1, No. 222
   refs:
   - source: kdw
     locator: vol. 1, no. 222
     link: /documents/kdw/2/
     status: linked
+- n: 2
+  text_en: Ibid No. 460
+  refs:
   - source: kdw
     locator: vol. 1, no. 460
     link: /documents/kdw/5/
     status: linked
-- n: 2
-  text_en: "APP, Konin Gr.145, p. 76 (the decree of 1775); Chodyła, *Zarys*, 28."
+- n: 3
+  text_en: Ibid No. 535
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 535
+    link: /documents/kdw/23/
+    status: linked
+- n: 4
+  text_en: Zakrzewski, vol. 2, Nos. 1252 & 1253
+  refs:
+  - source: kdw
+    locator: vol. 2, no. 1252
+    link: /documents/kdw/9/
+    status: linked
+  - source: kdw
+    locator: vol. 2, no. 1253
+    link: /documents/kdw/10/
+    status: linked
+- n: 5
+  text_en: Zakrzewski, vol. 3, No. 2014
+  refs:
+  - source: kdw
+    locator: vol. 3, no. 2014
+    link: /documents/kdw/13/
+    status: linked
+- n: 6
+  text_en: APP, Konin Gr.145, p. 76 (the decree of 1775); Chodyła, *Zarys*, 28.
   refs:
   - source: konin-gr145
     locator: p. 76
@@ -26,15 +59,15 @@ footnotes:
     locator: p. 28
     link: /literature/chodyla2015/#p-28
     status: linked
-- n: 3
-  text_en: "APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754)."
+- n: 7
+  text_en: APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754).
   refs:
   - source: konin-gr136
     locator: p. 1
     link: /documents/app53170koningr136/1/#p1
     status: linked
-- n: 4
-  text_en: "APP, Konin Gr.145, p. 4 (1775); APP, Poznań Gr.1181, p. 1 (29 March 1784); HZAN, Oe 1 Bü 14525, document 12, p. 1 (1803, reciting the confiscation of 1794)."
+- n: 8
+  text_en: APP, Konin Gr.145, p. 4 (1775); APP, Poznań Gr.1181, p. 1 (29 March 1784); HZAN, Oe 1 Bü 14525, document 12, p. 1 (1803, reciting the confiscation of 1794).
   refs:
   - source: konin-gr145
     locator: p. 4
@@ -48,8 +81,8 @@ footnotes:
     locator: document 12, p. 1
     link: /documents/oe1bu14525/12/#p1
     status: linked
-- n: 5
-  text_en: "HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796); HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805); APP, 53/968/0/-/801, document 2, p. 1 (28 January 1806)."
+- n: 9
+  text_en: HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796); HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805); APP, 53/968/0/-/801, document 2, p. 1 (28 January 1806).
   refs:
   - source: oe1bu14525
     locator: document 1, p. 3
@@ -67,8 +100,8 @@ footnotes:
     locator: document 2, p. 1
     link: /documents/app539680801/2/#p1
     status: linked
-- n: 6
-  text_en: "GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815); Żychliński, *Złota księga*, 221."
+- n: 10
+  text_en: GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815); Żychliński, *Złota księga*, 221.
   refs:
   - source: iiihamdaiiinr12765
     locator: document 2, p. 1
@@ -78,8 +111,15 @@ footnotes:
     locator: p. 221
     link: /literature/zychlinski1891/#p-221
     status: linked
-- n: 7
-  text_en: "Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874-1945, s.v. Amtsbezirk Drommin."
+- n: 11
+  text_en: “Trąbczyn” 448-449
+  refs:
+  - source: slownik
+    locator: '"Trąbczyn", pp. 448-449'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448
+    status: linked
+- n: 12
+  text_en: Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874-1945, s.v. Amtsbezirk Drommin.
   refs:
   - source: jehke
     locator: Amtsbezirk Drommin

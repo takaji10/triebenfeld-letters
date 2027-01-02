@@ -21,36 +21,41 @@ hits_docs_count: 5
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.142252&amp;mlon=17.855218#map=15/52.142252/17.855218" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village north of Łukom. First mentioned as *Chemelino* in a 1243 document where Przemysł I, Duke of Greater Poland donated a hospital (almshouse) in Gniezno to “the rule of the Holy Sepulchre of the house of Miechov.”[^27] The hospital owned several villages, including Imielno. Mentioned in a 1461 privilege document for *Pustkowie Grądziem*.[^28] According to Chodyła, Imielno was re-established as *Imielno Olędry* on the initiative of the owner of the Łukom/Łomów estates before 1789,[^29] either through a change in its legal status or by clearing the land which had been long-abandoned.[^30] This appears likely as [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}) showed this place as *Dezerta Jemielno* (*dezerta* is Polish for an abandoned place). *Iemielna* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village and folwark, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 17 versts from Słupca, the village with 4 houses and the folwark, part of the Łukom estate, with 2 houses and 42 inhabitants.[^31] Nazwy miejscowe Polski records it as *Gemelne* in 1461-82 and *Imielno Łukomskich* in 1559-61, as *Imielna* in 1859 and *Imielno* from 1877.[^32] In 1791 Imielno had 63 inhabitants: 21 Catholics and 42 dissenters.[^33] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^34]
+First mentioned as *Chemelino* in a 1243 document where Przemysł I, Duke of Greater Poland donated a hospital (almshouse) in Gniezno to “the rule of the Holy Sepulchre of the house of Miechov.”[^1] The hospital owned several villages, including Imielno. Mentioned in a 1461 privilege document for *Pustkowie Grądziem*.[^2] According to Chodyła, Imielno was re-established as *Imielno Olędry* on the initiative of the owner of the Łukom/Łomów estates before 1789,[^3] either through a change in its legal status or by clearing the land which had been long-abandoned.[^4]
 
-[^27]: [*KDW*, vol. 1, no. 238.]({% endraw %}{{ '/documents/kdw/3/' | relative_url }}{% raw %})
+This appears likely as [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %}) showed this place as *Dezerta Jemielno* (*dezerta* is Polish for an abandoned place). *Iemielna* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village and folwark, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 17 versts from Słupca, the village with 4 houses and the folwark, part of the Łukom estate, with 2 houses and 42 inhabitants.[^5] Nazwy miejscowe Polski records it as *Gemelne* in 1461-82 and *Imielno Łukomskich* in 1559-61, as *Imielna* in 1859 and *Imielno* from 1877.[^6] In 1791 Imielno had 63 inhabitants: 21 Catholics and 42 dissenters.[^7] In 1791 the grain-levy table entered *Holendry Jemielno* with 9 hearths and *Myszaków z Olędrami* (Myszaków with its Olędry) with 23.[^8]
 
-[^28]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 238.]({% endraw %}{{ '/documents/kdw/3/' | relative_url }}{% raw %})
 
-[^29]: [Chodyła 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) Also see Poznań State Archives unit 53/67/0/-/1 containing mortgage documents relating to Imielno Olędry.
+[^2]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
-[^30]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
+[^3]: [Chodyła 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) Also see Poznań State Archives unit 53/67/0/-/1 containing mortgage documents relating to Imielno Olędry.
 
-[^31]: [*Słownik geograficzny*, 3:276, sub 3.]({% endraw %}{{ '/literature/slownik/#p-c06' | relative_url }}{% raw %})
+[^4]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
 
-[^32]: [*Nazwy miejscowe Polski*, 3:529.]({% endraw %}{{ '/literature/nmpol/#p-c14' | relative_url }}{% raw %})
+[^5]: [*Słownik geograficzny*, 3:276, sub 3.]({% endraw %}{{ '/literature/slownik/#p-c06' | relative_url }}{% raw %})
 
-[^33]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+[^6]: [*Nazwy miejscowe Polski*, 3:529.]({% endraw %}{{ '/literature/nmpol/#p-c14' | relative_url }}{% raw %})
 
-[^34]: [Chodyła, *Zarys*, 70, nn. 116–117; APP, Pyzdry Gr.115, fol. 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^7]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+
+[^8]: [Chodyła, *Zarys*, 70, nn. 116–117; APP, Pyzdry Gr.115, fol. 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

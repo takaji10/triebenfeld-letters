@@ -1,0 +1,22 @@
+slug: michalinow-olesnicki
+status: draft
+merges_gazetteer: true
+text_en: |-
+  Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) by an order of the Kalisz Governorate Board of 29 September 1892, as part of efforts by the Polish authorities to remove traces of previous Prussian occupation.
+
+  Albert Breyer copied the order into his notebook in Russian, “Калишск. губ. присутствiе переименов. 29 сент. 1892 Эмилейнхаймъ на мѣстное назв. Михалинова” (the Kalisz governorate board renamed, 29 September 1892, Emilienheim to the local name Michalinów), and added in German, “Eingeschrieben jedoch i. April 1892” (entered, however, in April 1892).[^1] *Hol. [Holendry] Emilienhain* (Reymann 1834). The Słownik geograficzny records it as a village, powiat słupecki.[^2]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Breyer, extract on Emilienheim
+  refs:
+  - source: breyer-emilienheim
+    locator: null
+    link: /documents/app539680716/3/
+    status: linked
+- n: 2
+  text_en: Słownik geograficzny, t. XV, p. 471
+  refs:
+  - source: slownik
+    locator: t. XV, p. 471
+    status: missing

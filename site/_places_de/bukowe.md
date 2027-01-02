@@ -21,26 +21,6 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.130685&amp;mlon=17.862187#map=15/52.130685/17.862187" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-Village east of Łukom. The name is an adjective for beech trees (*Buk*). According to Chodyła, *Bukowo*/*Bukowe* (which may have existed previously as a medieval-era village) or *Olędry Łomowskie* was established on the initiative of the owner of the Łukom/Łomów estates before 1789,[^6] either through a change in its legal status or by clearing land which had been long-since abandoned.[^7] It is illustrated as an Olęder settlement on a sketch of Zagórów parish from circa 1790 by Karól Perthées (Fig. 74).[^8] *Bukower Hol.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Bukowe* in 1802, with the form *Bukowo* alongside it (1827, 1880, 1921); the name is from *buk*, beech.[^9] In 1791 Bukowe, entered with Budy, had 74 inhabitants, all Catholics.[^10] An early modern glassworks of the second half of the seventeenth century was excavated here in 1975, the site about 0.3 km south of the edge of the village's buildings, west of the Bukowe–Łomów road and south of the Bartosz stream; a survey of eastern Wielkopolska in 1974 had listed seven glassmaking sites — Bukowe, Huta, Huta Stara (two sites), Królików, Łukom and Trąbczyńska Huta.[^11]
-
-[^6]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
-
-[^7]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
-
-[^8]: [Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
-
-[^9]: [*Nazwy miejscowe Polski*, 1:491.]({% endraw %}{{ '/literature/nmpol/#p-c03' | relative_url }}{% raw %})
-
-[^10]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
-
-[^11]: [Mucha and Olczak, “Bukowe,” 279–280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-279' | relative_url }}{% raw %})
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -49,24 +29,31 @@ Village east of Łukom. The name is an adjective for beech trees (*Buk*). Accord
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Bukowe was laid out as an Olęder settlement of the Łukom estate before 1789, on land cleared or converted from an older village.[^12] About 1790 Karol Perthées marked it as an Olęder settlement on his sketch of the parish of Zagórów.[^13] In 1791 the visitation of the parish entered Bukowe with Budy at 74 inhabitants, all Catholics.[^14] A glassworks of the second half of the seventeenth century, excavated in 1975 south of the village, shows an earlier working of the site.[^15]
+The name of Bukowe is an adjective for beech trees (*Buk*). According to Chodyła, *Bukowo*/*Bukowe* (which may have existed previously as a medieval-era village) or *Olędry Łomowskie* was established on the initiative of the owner of the Łukom/Łomów estates before 1789,[^1] either through a change in its legal status or by clearing land which had been long-since abandoned.[^2] It is illustrated as an Olęder settlement on a sketch of Zagórów parish from circa 1790 by Karol Perthées (Fig. 74).[^3]
 
-[^12]: [Zbigniew Chodyła, Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746-1793 (2015), 70, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %}))
+*Bukower Hol.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})). *Nazwy miejscowe Polski* records it as *Bukowe* in 1802, with the form *Bukowo* alongside it (1827, 1880, 1921); the name is from *buk*, beech.[^4] In 1791 Bukowe, entered with Budy, had 74 inhabitants, all Catholics.[^5]
 
-[^13]: [Karol Perthées, "Geograficzno statystyczne opisanie parafiów Królestwa Polskiego w roku 1796," 125 (image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
+An early modern glassworks of the second half of the seventeenth century was excavated here in 1975, the site about 0.3 km south of the edge of the village's buildings, west of the Bukowe-Łomów road and south of the Bartosz stream; a survey of eastern Wielkopolska in 1974 had listed seven glassmaking sites: Bukowe, Huta, Huta Stara (two sites), Królików, Łukom and Trąbczyńska Huta.[^6]
 
-[^14]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/#p5' | relative_url }}{% raw %})
+[^1]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
-[^15]: [Mucha and Olczak, “Bukowe,” 279–280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-279' | relative_url }}{% raw %})
+[^2]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
+
+[^3]: [Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
+
+[^4]: [*Nazwy miejscowe Polski*, 1:491.]({% endraw %}{{ '/literature/nmpol/#p-c03' | relative_url }}{% raw %})
+
+[^5]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+
+[^6]: [Mucha and Olczak, “Bukowe,” 279–280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-279' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

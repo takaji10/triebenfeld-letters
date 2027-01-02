@@ -21,10 +21,15 @@ hits_docs_count: 16
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.130278&amp;mlon=17.966944#map=15/52.130278/17.966944" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Łazy. A wrought iron workshop (Ger. *Eisenhammer*) and a watermill were located in the same vicinity on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}). Nazwy miejscowe Polski records it as *Marjantów* in 1877, *Maryantów* in 1885, *Marjantów* in 1921 and *Mariantów* in 1981.[^1] The sale notices of the Trąbczyn estate of 1839 and 1840 list the working village of Maryantów among the estate's villages.[^2]
+A wrought iron workshop (Ger. *Eisenhammer*) and a watermill were located in the same vicinity on [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}). Nazwy miejscowe Polski records it as *Marjantów* in 1877, *Maryantów* in 1885, *Marjantów* in 1921 and *Mariantów* in 1981.[^1] The sale notices of the Trąbczyn estate of 1839 and 1840 list the working village of Maryantów among the estate's villages.[^2]
 
 [^1]: [*Nazwy miejscowe Polski*, 6:523.]({% endraw %}{{ '/literature/nmpol/#p-c17' | relative_url }}{% raw %})
 
@@ -32,13 +37,11 @@ Village east of Łazy. A wrought iron workshop (Ger. *Eisenhammer*) and a waterm
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

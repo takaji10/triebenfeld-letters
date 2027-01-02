@@ -16,24 +16,31 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) in the southwest corner of the Trąbczyn estate in the Lusnie forest, whose settlers held rights granted in 1746. A 1775 border commission report detailed a dispute between the estates of Trąbczyn and Łukom, which involved an inn and twelve Olęder farms. In 1771 a court office, acting on earlier decrees, had put Stanisław Chełmski, owner of the Łukom estate, in possession of them; the commission found this unlawful. While the farms had originally been part of Trąbczyńskie Stare Olędry, over the next five years the area became known as *Lusnie Olędry*, *Łukomskie Olędry*, and *Chełmskie Olędry*. The border commission of 1775 ruled that the land be returned to Antoni Prusimski, then owner of the Trąbczyn estate; Chełmski resisted, the Crown Tribunal confirmed the decree in January 1782 and the Olęders were handed back in March 1782, all but Martin Hunt, who followed on 28 November 1782. According to the border commission report, Trąbczyńskie Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^44] No known map names Lusnie Olędry, and a map drawn for the 1775 border commission by “Reverend Benedict Woronowski, Doctor of Theology and Philosophy, and current Professor of Philosophy at the Academy of Poznań,”[^45] has not survived. The lower of two places marked *Holl.* on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}) may show Lusnie Olędry, whose farms already stood there before Chełmski was given them in 1771. The mark could instead show part of Trąbczyńskie Stare Olędry, from which the farms came. The map is not very precise and its two *Holl.* marks lie quite far apart, so linking the lower one to Lusnie Olędry is an assumption based on what is known.
+[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) in the southwest corner of the Trąbczyn estate in the Lusnie forest, whose settlers held rights granted in 1746. A 1775 border commission report detailed a dispute between the estates of Trąbczyn and Łukom, which involved an inn and twelve Olęder farms. In 1771 a court office, acting on earlier decrees, had put Stanisław Chełmski, owner of the Łukom estate, in possession of them; the commission found this unlawful.
 
-[^44]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+While the farms had originally been part of Trąbczyńskie Stare Olędry, over the next five years the area became known as *Lusnie Olędry*, *Łukomskie Olędry*, and *Chełmskie Olędry*. The border commission of 1775 ruled that the land be returned to Antoni Prusimski, then owner of the Trąbczyn estate; Chełmski resisted, the Crown Tribunal confirmed the decree in January 1782 and the Olęders were handed back in March 1782, all but Martin Hunt, who followed on 28 November 1782. According to the border commission report, Trąbczyńskie Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^1] No known map names Lusnie Olędry, and a map drawn for the 1775 border commission by “Reverend Benedict Woronowski, Doctor of Theology and Philosophy, and current Professor of Philosophy at the Academy of Poznań,”[^2] has not survived. The lower of two places marked *Holl.* on [von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %}) may show Lusnie Olędry, whose farms already stood there before Chełmski was given them in 1771.
 
-[^45]: [APP, Konin Gr.145, fol. 679v.]({% endraw %}{{ '/documents/app53170koningr145/1/#p51' | relative_url }}{% raw %})
+The mark could instead show part of Trąbczyńskie Stare Olędry, from which the farms came. The map is not very precise and its two *Holl.* marks lie quite far apart, so linking the lower one to Lusnie Olędry is an assumption based on what is known.
+
+[^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+
+[^2]: [APP, Konin Gr.145, fol. 679v.]({% endraw %}{{ '/documents/app53170koningr145/1/#p51' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

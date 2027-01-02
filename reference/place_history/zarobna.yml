@@ -1,0 +1,21 @@
+slug: zarobna
+status: draft
+merges_gazetteer: true
+text_en: |
+  Zarobna appears only as one of the villages of the Trąbczyn estate. On 16 June 1794 Stanisław Chełmski advanced Antoni Prusimski 12,000 ducats on a pledge that named the villages of Trąbczyn, Nowawies, Osiny, Zarobna and Łazy together with all the Hollanders of the estate;[^1] on 14 October 1830 Carl Gottlieb Weigel sent the Prussian minister of finance certified copies of the mortgage certificate of 14 August 1803 and the court valuation of 6 May 1803 for the estates of Trąbczyn, Osiny, Łazy, Nowawieś, Zarobna and the Trąbczyn settlers' villages.[^2] Where Zarobna lay and what became of it is not known: the hearth-tax and Prussian tables do not name it, and no Zarob- name stands in the gmina of Zagórów today.
+text_de: ''
+footnotes:
+- n: 1
+  text_en: "GStA PK, I. HA GR, Rep. 7 C, Nr. 421, document 6, p. 5 (19 March 1799, reciting the pledge of 16 June 1794)."
+  refs:
+  - source: ihagrrep7cnr421
+    locator: document 6, p. 5
+    link: /documents/ihagrrep7cnr421/6/#p5
+    status: linked
+- n: 2
+  text_en: "GStA PK, III. HA MdA, III. Nr. 12367, document 7, p. 1 (14 October 1830)."
+  refs:
+  - source: iiihamdaiiinr12367
+    locator: document 7, p. 1
+    link: /documents/iiihamdaiiinr12367/7/#p1
+    status: linked

@@ -1,0 +1,39 @@
+slug: stawisko
+status: draft
+merges_gazetteer: true
+text_en: |-
+  A significant swamp crossing existed west from here called *Brod Kaliski* and was shown on a map of the Łukom estate from 1766 (Łukom 1766). Appeared as a folwark (Richter 1843). In Polish, a *stawisko* is described as a large mud pond, or an area formerly occupied by a pond.[^1] The low-lying, marshy area north of Stawisko was being used for peat cuttings as late as the 1960s (Army Map Service 1962).
+
+  The Słownik geograficzny records it as a village and forestry settlement, gmina Trąbczyn, parish of Zagórów, powiat słupecki, 21 versts from Słupca, with 6 houses, and 381 inhabitants together with the villages of Bukowa and Imielno; the village, of 7 holdings and 64 Morgen, belonged to the Łukom estate.[^2] Nazwy miejscowe Polski records it as *Stawisko* from 1834 ("na Stawisku"), a folwark in 1839.[^3] In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^4]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Arct, “Stawisko,” 774
+  refs:
+  - source: arct
+    locator: p. 774
+    link: /glossary/#stawisko
+    status: linked
+- n: 2
+  text_en: Słownik geograficzny, t. XI, p. 295, sub 2
+  refs:
+  - source: slownik
+    locator: t. XI, p. 295, sub 2
+    status: missing
+- n: 3
+  text_en: Nazwy miejscowe Polski, t. 15, p. 223
+  refs:
+  - source: nmpol
+    locator: t. 15, p. 223
+    status: missing
+- n: 4
+  text_en: APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767
+  refs:
+  - source: konin-gr114
+    locator: document 1 (22 April 1767)
+    link: /documents/app53170koningr114/1/
+    status: linked
+  - source: konin-gr114
+    locator: document 2 (6 August 1767)
+    link: /documents/app53170koningr114/2/
+    status: linked

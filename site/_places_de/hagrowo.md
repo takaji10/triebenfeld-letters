@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Unknown place. Mentioned in a population table of Zagórów Catholic parish from 1790-91.[^23]
+Unknown place. Mentioned in a population table of Zagórów Catholic parish from 1790-91.[^1]
 
-[^23]: [ADWł 85, fol. 34a.]({% endraw %}{{ '/documents/adwl85/2/#p1' | relative_url }}{% raw %})
+[^1]: [ADWł 85, fol. 34a.]({% endraw %}{{ '/documents/adwl85/2/#p1' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

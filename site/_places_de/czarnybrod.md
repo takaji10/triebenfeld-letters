@@ -21,18 +21,22 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.083274&amp;mlon=17.957606#map=15/52.083274/17.957606" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Łazińsk Drugi in Grodziec Gmina. Czarnybród was once an Olęder settlement which likely belonged to the Biskupice estate. Notes on the Grodziec Catholic parish taken by geographer Karól Perthées mentioned a possible alternative name of Czarnybród as *Stary Młyn*.[^10] *Czarnybrod Hol.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Kol. [Kolonia] Czarnybrod* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Czarny Brod* in 1802 and *Czarnybród* (genitive *Czarnegobrodu*) in 1980.[^11]
+Czarnybród was once an Olęder settlement which likely belonged to the Biskupice estate. Notes on the Grodziec Catholic parish taken by geographer Karól Perthées mentioned a possible alternative name of Czarnybród as *Stary Młyn*.[^1] *Czarnybrod Hol.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Kol. [Kolonia] Czarnybrod* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Czarny Brod* in 1802 and *Czarnybród* (genitive *Czarnegobrodu*) in 1980.[^2]
 
-[^10]: [*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
+[^1]: [*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
 
-[^11]: [*Nazwy miejscowe Polski*, 2:196.]({% endraw %}{{ '/literature/nmpol/#p-c09' | relative_url }}{% raw %})
+[^2]: [*Nazwy miejscowe Polski*, 2:196.]({% endraw %}{{ '/literature/nmpol/#p-c09' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -50,10 +54,9 @@ Village south of Łazińsk Drugi in Grodziec Gmina. Czarnybród was once an Olę
 </ul>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

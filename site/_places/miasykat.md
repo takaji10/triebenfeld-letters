@@ -16,24 +16,27 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest located in the southwest corner of the Trąbczyn estate. Exact location unknown. Mentioned in a 1775 border commission report which detailed a boundary dispute between the estates of Trąbczyn and Łukom. According to the source, Trąbczyńskie Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^47] The boundary decree of 1775 names Miąsykąt with the woods Lusnie, Dziadulina and Ostrowiec and the Stawisko marsh, the ground claimed by both Trąbczyn and Łukom on the south-west of the Trąbczyn estate: it lay among them, between Stawisko and the Łukom and Drzewce boundaries.[^48]
+Exact location unknown. Mentioned in a 1775 border commission report which detailed a boundary dispute between the estates of Trąbczyn and Łukom. According to the source, Trąbczyńskie Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^1] The boundary decree of 1775 names Miąsykąt with the woods Lusnie, Dziadulina and Ostrowiec and the Stawisko marsh, the ground claimed by both Trąbczyn and Łukom on the south-west of the Trąbczyn estate: it lay among them, between Stawisko and the Łukom and Drzewce boundaries.[^2]
 
-[^47]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+[^1]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
-[^48]: [APP, Konin Gr.145, fols. 667v, 675v, 678v.]({% endraw %}{{ '/documents/app53170koningr145/1/#p26' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr145/1/#p42' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/app53170koningr145/1/#p48' | relative_url }}{% raw %}))
+[^2]: [APP, Konin Gr.145, fols. 667v, 675v, 678v.]({% endraw %}{{ '/documents/app53170koningr145/1/#p26' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr145/1/#p42' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/app53170koningr145/1/#p48' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -1,0 +1,51 @@
+{%- comment -%}
+  The place page's references (references.html, the one standard form) with the
+  place's map appearances brought into the same section as a group (the editor,
+  2027-01-02), the whole list collapsed by default behind "Show".
+  Data: site/_data/references.yml (place) and site/_data/place_maps.yml.
+{%- endcomment -%}
+{%- assign R = site.data.references.place[page.place] -%}
+{%- assign pm = site.data.place_maps[page.place] -%}
+{%- assign own_apps = pm.appearances | where_exp: "a", "a.feature == nil" -%}
+{%- assign feat_apps = pm.appearances | where_exp: "a", "a.feature" -%}
+{%- assign maps_n = own_apps.size | plus: feat_apps.size -%}
+{%- assign rtotal = R.total | default: 0 -%}
+{%- assign total = rtotal | plus: maps_n -%}
+{%- if total > 0 -%}
+<section class="refs-block place-refs-block">
+<h2>{{ t.refs_h | replace: '%d', total }}</h2>
+<details class="refs-all">
+<summary>{{ t.doclist_show_short }}</summary>
+{%- if R and rtotal > 0 %}
+{%- assign shown = 5 -%}
+{%- for g in R.groups %}
+<h3 class="refs-group-h">{% if lang == 'de' %}{{ g.de }}{% else %}{{ g.en }}{% endif %} ({{ g.n }})</h3>
+<ul class="refs-list">
+{%- for e in g.items limit: shown %}{% include references-item.html e=e %}{% endfor %}
+</ul>
+{%- if g.items.size > shown %}
+{%- assign rest = g.items.size | minus: shown %}
+<details class="refs-more">
+<summary><span class="rm-show">{{ t.refs_more | replace: '%d', rest }}</span><span class="rm-hide">{{ t.refs_fewer }}</span></summary>
+<ul class="refs-list">
+{%- for e in g.items offset: shown %}{% include references-item.html e=e %}{% endfor %}
+</ul>
+</details>
+{%- endif %}
+{%- endfor %}
+{%- endif %}
+{%- if maps_n > 0 %}
+<h3 class="refs-group-h">{{ t.place_maps_h2 }} ({{ maps_n }})</h3>
+<ul class="refs-list map-refs-list map-appearance-list">
+{%- for a in own_apps %}{% include place-map-item.html a=a %}{% endfor %}
+</ul>
+{%- if feat_apps.size > 0 %}
+<h4 id="place-features">{{ t.place_features_h3 }} ({{ feat_apps.size }})</h4>
+<ul class="refs-list map-refs-list map-appearance-list map-feature-list">
+{%- for a in feat_apps %}{% include place-map-item.html a=a %}{% endfor %}
+</ul>
+{%- endif %}
+{%- endif %}
+</details>
+</section>
+{%- endif -%}

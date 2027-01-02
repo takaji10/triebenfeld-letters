@@ -21,28 +21,33 @@ hits_docs_count: 62
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.13301&amp;mlon=17.84485#map=15/52.13301/17.84485" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Zagórów. First mentioned as *Lukome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^42] Łukom was also an estate owned by the Ścibor-Chełmski family roughly from the 15th to 19th centuries. In 1884 it was 204 *włóka* (5,850 Morgen or 33 km²) in size and included the settlements of Łukom, Łukomska Huta, Bukowe, Imielno, Małgorzatów, Myszaków, and Adamierz.[^43] *Lukom* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); with a chapel and water mill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); with a tavern ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^44] Before 1789 the owners of the Łukom and Łomów estates founded the Olęder settlements of Bukowe (Łomowskie Olędry), Imielno, Myszakówek and Stara Huta (Zagórowskie Olędry).[^45]
+First mentioned as *Lukome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Łukom was also an estate owned by the Ścibor-Chełmski family roughly from the 15th to 19th centuries. In 1884 it was 204 *włóka* (5,850 Morgen or 33 km²) in size and included the settlements of Łukom, Łukomska Huta, Bukowe, Imielno, Małgorzatów, Myszaków, and Adamierz.[^2]
 
-[^42]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+*Lukom* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); with a chapel and water mill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); with a tavern ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})). In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^3] Before 1789 the owners of the Łukom and Łomów estates founded the Olęder settlements of Bukowe (Łomowskie Olędry), Imielno, Myszakówek and Stara Huta (Zagórowskie Olędry).[^4]
 
-[^43]: [“Łukom,” *Słownik geograficzny*, 5:818.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818)
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^44]: [APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767.]({% endraw %}{{ '/documents/app53170koningr114/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr114/2/' | relative_url }}{% raw %}))
+[^2]: [“Łukom,” *Słownik geograficzny*, 5:818.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818)
 
-[^45]: [Chodyła 70; APP 53/64/0/-/Kalisz Tab.21, leaf 8v, entry 44; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53640kalisztab21/1/' | relative_url }}{% raw %}))
+[^3]: [APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767.]({% endraw %}{{ '/documents/app53170koningr114/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr114/2/' | relative_url }}{% raw %}))
+
+[^4]: [Chodyła 70; APP 53/64/0/-/Kalisz Tab.21, leaf 8v, entry 44; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53640kalisztab21/1/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

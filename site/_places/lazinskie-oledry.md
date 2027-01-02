@@ -21,14 +21,6 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.1013889&amp;mlon=17.95#map=15/52.1013889/17.95" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed south of Łazy. Created after the amalgamation of Trąbczyńskie Stare Olędry and Trąbczyńskie Nowe Olędry. First mentioned in Trąbczyn Catholic parish metrical records in 1822. At some point in the later half of the 20th century, Łazińskie Olędry was separated into the villages of Łazińsk Pierwszy (the area which contained Trąbczyńskie Stare Olędry) and Łazińsk Drugi (the area which contained Trąbczyńskie Nowe Olędry). *Lazinskie Hol.* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})); *Hol. [Holendry] Lazinskie* (location erroneously switched with *Michalinów Olędry*) ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); *Łazinskie [Kolonie]* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})); *Łazińska Kolonja* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}) and Fig. 75).
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -37,7 +29,9 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-After the amalgamation of the Staro- and Nowo-Łazińska colonies, the colony of Łazińsk stood in the commune of Trąbczyn, Pyzdry circuit. Its liquidation table, made under the ukase of 2 March 1864, listed 91 farmsteads which passed into full peasant ownership,[^1] and a certified copy of the table was made at Kalisz on 10 September 1869.[^2] By a voluntary transaction of 14 June 1892, confirmed by the Kalisz Governorate Board for Peasant Affairs on 29 April 1894, the peasants gave up their forest and pasture servitudes for land, and after the survey of 1896 the whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^3] In July 1936 Albert Breyer recorded that the colony of Łazińsk had 2,040 Morgen and 250 farmers.[^4]
+Łazińskie Olędry was created after the amalgamation of Trąbczyńskie Stare Olędry and Trąbczyńskie Nowe Olędry, and was first mentioned in Trąbczyn Catholic parish metrical records in 1822. At some point in the later half of the 20th century it was separated into the villages of Łazińsk Pierwszy (the area that contained Trąbczyńskie Stare Olędry) and Łazińsk Drugi (the area that contained Trąbczyńskie Nowe Olędry). Maps name it *Lazinskie Hol.* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})), *Hol. [Holendry] Lazinskie* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}), with the location erroneously switched with *Michalinów Olędry*), *Łazinskie [Kolonie]* ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})) and *Łazińska Kolonja* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}) and Fig. 75).
+
+Its liquidation table, made under the ukase of 2 March 1864, listed 91 farmsteads which passed into full peasant ownership,[^1] and a certified copy of the table was made at Kalisz on 10 September 1869.[^2] By a voluntary transaction of 14 June 1892, confirmed by the Kalisz Governorate Board for Peasant Affairs on 29 April 1894, the peasants gave up their forest and pasture servitudes for land, and after the survey of 1896 the whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^3] In July 1936 Albert Breyer recorded that the colony of Łazińsk had 2,040 Morgen and 250 farmers.[^4]
 
 [^1]: [APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).]({% endraw %}{{ '/documents/apl399806603/1/#p1' | relative_url }}{% raw %})
 
@@ -51,10 +45,9 @@ After the amalgamation of the Staro- and Nowo-Łazińska colonies, the colony of
 {% endraw %}
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

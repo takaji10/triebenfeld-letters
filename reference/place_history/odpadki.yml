@@ -1,0 +1,12 @@
+slug: odpadki
+status: draft
+merges_gazetteer: true
+text_en: The Słownik geograficzny records it as a settlement, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca.[^1]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: Słownik geograficzny, t. VII, p. 386
+  refs:
+  - source: slownik
+    locator: t. VII, p. 386
+    status: missing

@@ -21,10 +21,17 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.068855&amp;mlon=17.911626#map=15/52.068855/17.911626" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the largest of the cemeteries of the area, surrounded by a low stone wall, with many headstones well preserved and still standing, and a separate section for infants; a carved stone gravestone of the Jursch family names a birth of Gustav Jursch in Pleschen (Pleszew) in 1797. Founded before or in 1784 on the Królików estate by its owner Count Franciszek Stadnicki, starost of Ostrzeszów, through his agent Józef Koźmiński, with Bogusław Krol (sołtys) and Michał Arent as locators; the preliminary charter was issued at Królików on 5 May 1784. Twenty settlers came, most with Polish and some with German names, Catholics and Lutherans; eighteen held a whole huba and two half a huba, on 'the hubas beyond Otnie in the place called Orla' and the Królików wood Orlina.[^1] A chapel beside the school still stands, and the cemetery's wall is of bog iron ore.[^2] The Słownik geograficzny records it under *Orliny* as a colony on the Biała stream, in gmina Rzgów, parish of Królików, powiat koniński, 24 versts from Konin, with 54 houses and 546 inhabitants.[^3]
+Its Evangelical cemetery is the largest of the cemeteries of the area, surrounded by a low stone wall, with many headstones well preserved and still standing, and a separate section for infants; a carved stone gravestone of the Jursch family names a birth of Gustav Jursch in Pleschen (Pleszew) in 1797. Founded before or in 1784 on the Królików estate by its owner Count Franciszek Stadnicki, starost of Ostrzeszów, through his agent Józef Koźmiński, with Bogusław Krol (sołtys) and Michał Arent as locators; the preliminary charter was issued at Królików on 5 May 1784.
+
+Twenty settlers came, most with Polish and some with German names, Catholics and Lutherans; eighteen held a whole huba and two half a huba, on 'the hubas beyond Otnie in the place called Orla' and the Królików wood Orlina.[^1] A chapel beside the school still stands, and the cemetery's wall is of bog iron ore.[^2] The Słownik geograficzny records it under *Orliny* as a colony on the Biała stream, in gmina Rzgów, parish of Królików, powiat koniński, 24 versts from Konin, with 54 houses and 546 inhabitants.[^3]
 
 [^1]: [Chodyła 65, 84; APP, SAB 732.]({% endraw %}{{ '/literature/chodyla2015/#p-65' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-84' | relative_url }}{% raw %}))
 
@@ -34,7 +41,6 @@ Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the lar
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-cemetery" id="cemetery">
@@ -197,10 +203,9 @@ The original cantor's house still stands and is located across the road from the
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

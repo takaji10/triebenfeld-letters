@@ -21,24 +21,27 @@ hits_docs_count: 0
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.119624&amp;mlon=17.790422#map=15/52.119624/17.790422" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet east of and belonging to Koszelewska Łąka. May have been a place where tar was made (Pl. *smolarnia*).[^67] *Smoliniec* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Smoliniec* in 1783-84 and *Smoleniec* from 1802; the name was taken over from a meadow called *Smolieniecz* "between Łukom and Myszków" (1578), from *smolany*, tarry, and probably first named a forest of which the meadow remained.[^68]
+May have been a place where tar was made (Pl. *smolarnia*).[^1] *Smoliniec* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Smoliniec* in 1783-84 and *Smoleniec* from 1802; the name was taken over from a meadow called *Smolieniecz* "between Łukom and Myszków" (1578), from *smolany*, tarry, and probably first named a forest of which the meadow remained.[^2]
 
-[^67]: [Szwiec, *Katalog*, 11.]({% endraw %}{{ '/literature/szwiec2009/#p-11' | relative_url }}{% raw %})
+[^1]: [Szwiec, *Katalog*, 11.]({% endraw %}{{ '/literature/szwiec2009/#p-11' | relative_url }}{% raw %})
 
-[^68]: [*Nazwy miejscowe Polski*, 14:176.]({% endraw %}{{ '/literature/nmpol/#p-c06' | relative_url }}{% raw %})
+[^2]: [*Nazwy miejscowe Polski*, 14:176.]({% endraw %}{{ '/literature/nmpol/#p-c06' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

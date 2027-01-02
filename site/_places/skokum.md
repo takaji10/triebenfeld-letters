@@ -21,26 +21,29 @@ hits_docs_count: 20
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.16188&amp;mlon=17.95828#map=15/52.16188/17.95828" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Zagórów. First mentioned as *Skokome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^65] Mentioned in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages including Skokum.[^66] The Słownik geograficzny records it as a peasant village on the Czarna Struga, in gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 50 houses and 404 inhabitants at the time of the Słownik (21 and 244 in 1827), part of the Kopojno estate; the poll-tax register of the powiat of Koniń for 1579, when it belonged to Ląd Abbey, credits it with 9½ łany, 2 landless zagrodnicy, 2 landless komornicy and 2 craftsmen.[^67]
+First mentioned as *Skokome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Mentioned in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages including Skokum.[^2] The Słownik geograficzny records it as a peasant village on the Czarna Struga, in gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 50 houses and 404 inhabitants at the time of the Słownik (21 and 244 in 1827), part of the Kopojno estate; the poll-tax register of the powiat of Koniń for 1579, when it belonged to Ląd Abbey, credits it with 9½ łany, 2 landless zagrodnicy, 2 landless komornicy and 2 craftsmen.[^3]
 
-[^65]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^66]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
+[^2]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
 
-[^67]: [*Słownik geograficzny*, 10:689.]({% endraw %}{{ '/literature/slownik/#p-c18' | relative_url }}{% raw %})
+[^3]: [*Słownik geograficzny*, 10:689.]({% endraw %}{{ '/literature/slownik/#p-c18' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

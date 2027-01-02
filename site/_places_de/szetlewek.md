@@ -21,30 +21,6 @@ hits_docs_count: 47
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.11667&amp;mlon=18.0#map=15/52.11667/18.0" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^73] Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^74] *Szetlewka* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Szelkowek* ([Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %})); *Szedlewek* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})). The Słownik geograficzny records the settlement.[^80] The Mortgage Commission of the Kalisz Voivodeship set 7 October 1820 for the regulation of the mortgage of the Trąbczyn and Szetlewek estates; in 1839 Marcin Radoński of Jarantów had them attached for 950,000 złoty (the 1840 notice repeating the attachment for 250,000 złoty, with a bid of 124,687 złoty for Szetlewek at the auction of 5/17 January 1840), and the register of 1842 entered the Szetlewek farm at 1,736 złoty and the village at 604, with a separate row for Szetlew village at 1,164.[^81]
-
-[^73]: [Inscriptiones, relationes, decreta [inducta] 1589 (53/6/0/-/17), 22-23v, 28-29, 32v-35v.]({% endraw %}{{ '/documents/app536017/4/' | relative_url }}{% raw %})
-
-[^74]: [Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.](https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku)
-
-[^76]: APP, Konin Gr.120, fol. 163v.
-
-[^77]: APP, Konin Gr.120, fols. 161–167v.
-
-[^78]: [Parish of Trąbczyn, marriages 1597–1775, p. 52 (image 378).](https://www.familysearch.org/search/film/008019975?cat=1051867)
-
-[^79]: [“Relationes, citationes [protocollon] 1726-1727,” 1727, 222.]({% endraw %}{{ '/documents/app534062/1/' | relative_url }}{% raw %})
-
-[^80]: [*Słownik geograficzny*, 11:911.]({% endraw %}{{ '/literature/slownik/#p-c21' | relative_url }}{% raw %})
-
-[^81]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -53,32 +29,51 @@ Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his bro
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-In 1796 Szetlewek passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal deed of 9 August 1796.[^82] About 1797 the Prussian survey counted 20 houses and 140 inhabitants at Szetlewek, four of them Jews.[^83] In 1799 the Government at Kalisz certified the debts on the estate, valued at 24,000 Reichsthaler, among them Ignatz von Radzinski's loan of 8,333 Reichsthaler 8 Groschen, secured on the rent.[^84] A contract of 1 October 1798 agreed to sell the miller Samuel Lucke 1,000 Morgen of the home farm for 12,333 Reichsthaler; in July 1799 Lucke, the burgomaster Nüchler and Kriede of Wrąbczynek renounced their agreement of 20 November 1798 to divide up the estate, over the pledge holder's delay.[^85] The valuation of 1803 put the estate at 31,171 Reichsthaler 23 Groschen 4 Pfennig, 1,724 Morgen with three full-holding peasants, five half-holders and nine lodgers, an inn, a smithy and a water mill, and recorded its lease to Radzinski from 1799 to 1805 at 7,800 florins a year.[^86] In 1805 Peter Friedrich von Triebenfeld was treating with von Otocki, who offered 10,000 Reichsthaler entry money and 1,500 a year as canon,[^87] and on 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease.[^88] By a bond of 1803 Major von Seehausen held 5,000 Reichsthaler on the estate; in 1816 his heir was told that the estate had returned to Michalina Prusimska in 1807.[^89]
+In 1589 Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^1] Szetlewek, or *Szetlewo Kątne*,[^2] was first pawned to Jan Goliński; later in 1671 the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska's mother Konstancja Krusińska and her husband Marcin Katowski.[^3] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records,[^4] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^5]
 
-[^82]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %}))
+In 1796 Szetlewek passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal deed of 9 August 1796.[^6] About 1797 the Prussian survey counted 20 houses and 140 inhabitants at Szetlewek, four of them Jews.[^7] In 1799 the Government at Kalisz certified the debts on the estate, valued at 24,000 Reichsthaler, among them Ignatz von Radzinski's loan of 8,333 Reichsthaler 8 Groschen, secured on the rent.[^8] A contract of 1 October 1798 agreed to sell the miller Samuel Lucke 1,000 Morgen of the home farm for 12,333 Reichsthaler; in July 1799 Lucke, the burgomaster Nüchler and Kriede of Wrąbczynek renounced their agreement of 20 November 1798 to divide up the estate, over the pledge holder's delay.[^9] The valuation of 1803 put the estate at 31,171 Reichsthaler 23 Groschen 4 Pfennig, 1,724 Morgen with three full-holding peasants, five half-holders and nine lodgers, an inn, a smithy and a water mill, and recorded its lease to Radzinski from 1799 to 1805 at 7,800 florins a year.[^10] In 1805 Peter Friedrich von Triebenfeld was treating with von Otocki, who offered 10,000 Reichsthaler entry money and 1,500 a year as canon,[^11] and on 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease.[^12] By a bond of 1803 Major von Seehausen held 5,000 Reichsthaler on the estate; in 1816 his heir was told that the estate had returned to Michalina Prusimska in 1807.[^13]
 
-[^83]: [AGAD 1/169/0/1/1745, p. 6, entry 279 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %})
+Maps name the village *Szetlewka* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})), *Szelkowek* ([Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %})) and *Szedlewek* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})), and the Słownik geograficzny records the settlement.[^14] The Mortgage Commission of the Kalisz Voivodeship set 7 October 1820 for the regulation of the mortgage of the Trąbczyn and Szetlewek estates; in 1839 Marcin Radoński of Jarantów had them attached for 950,000 złoty (the 1840 notice repeating the attachment for 250,000 złoty, with a bid of 124,687 złoty for Szetlewek at the auction of 5/17 January 1840), and the register of 1842 entered the Szetlewek farm at 1,736 złoty and the village at 604, with a separate row for Szetlew village at 1,164.[^15] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^16]
 
-[^84]: [HZAN, Oe 1 Bü 14525, document 2, pp. 1, 2 (1799).]({% endraw %}{{ '/documents/oe1bu14525/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/2/#p2' | relative_url }}{% raw %}))
+[^1]: [Inscriptiones, relationes, decreta [inducta] 1589 (53/6/0/-/17), 22-23v, 28-29, 32v-35v.]({% endraw %}{{ '/documents/app536017/4/' | relative_url }}{% raw %})
 
-[^85]: [HZAN, Oe 1 Bü 14526, document 24, p. 1 (1 October 1798); document 25, p. 2 (1 July 1799).]({% endraw %}{{ '/documents/oe1bu14526/24/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/25/#p2' | relative_url }}{% raw %}))
+[^2]: APP, Konin Gr.120, fol. 163v.
 
-[^86]: [HZAN, Oe 1 Bü 14525, document 23, pp. 1, 5, 6 (valuation of 1803).]({% endraw %}{{ '/documents/oe1bu14525/23/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p5' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p6' | relative_url }}{% raw %}))
+[^3]: APP, Konin Gr.120, fols. 161–167v.
 
-[^87]: [HZAN, Oe 1 Bü 9454, letter 163 (1805).]({% endraw %}{{ '/documents/oe1bu9454/163/' | relative_url }}{% raw %})
+[^4]: [Parish of Trąbczyn, marriages 1597–1775, p. 52 (image 378).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
-[^88]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+[^5]: [“Relationes, citationes [protocollon] 1726-1727,” 1727, 222.]({% endraw %}{{ '/documents/app534062/1/' | relative_url }}{% raw %})
 
-[^89]: [GStA PK, III. HA MdA, III Nr. 12765, document 15, pp. 1, 2 (26 April 1816).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p2' | relative_url }}{% raw %}))
+[^6]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %}))
+
+[^7]: [AGAD 1/169/0/1/1745, p. 6, entry 279 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %})
+
+[^8]: [HZAN, Oe 1 Bü 14525, document 2, pp. 1, 2 (1799).]({% endraw %}{{ '/documents/oe1bu14525/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/2/#p2' | relative_url }}{% raw %}))
+
+[^9]: [HZAN, Oe 1 Bü 14526, document 24, p. 1 (1 October 1798); document 25, p. 2 (1 July 1799).]({% endraw %}{{ '/documents/oe1bu14526/24/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/25/#p2' | relative_url }}{% raw %}))
+
+[^10]: [HZAN, Oe 1 Bü 14525, document 23, pp. 1, 5, 6 (valuation of 1803).]({% endraw %}{{ '/documents/oe1bu14525/23/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p5' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p6' | relative_url }}{% raw %}))
+
+[^11]: [HZAN, Oe 1 Bü 9454, letter 163 (1805).]({% endraw %}{{ '/documents/oe1bu9454/163/' | relative_url }}{% raw %})
+
+[^12]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+
+[^13]: [GStA PK, III. HA MdA, III Nr. 12765, document 15, pp. 1, 2 (26 April 1816).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p2' | relative_url }}{% raw %}))
+
+[^14]: [*Słownik geograficzny*, 11:911.]({% endraw %}{{ '/literature/slownik/#p-c21' | relative_url }}{% raw %})
+
+[^15]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
+
+[^16]: [Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.](https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku)
 
 </div>
 {% endraw %}
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

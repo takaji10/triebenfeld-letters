@@ -23,8 +23,29 @@ hits_docs_count: 164
 
 </section>
 
-{% include place-maps.html %}
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+Kalisz was the seat of the land court and of the government offices through which the affairs of the Trąbczyn estate passed. On 18 October 1280 Duke Przemysł II renewed at Kalisz Duke Mieszko's privilege for the Cistercian abbey of Ląd, confirming its villages with their people, dues and services.[^1] On 28 January 1803 the Government at Kalisz valued the estate of Szetlewek at 31,171 Reichsthaler 23 Groschen 4 Pfennig,[^2] and on 28 January 1806 the South Prussian War and Domains Chamber at Kalisz allowed Prince Friedrich Ludwig of Hohenlohe-Ingelfingen to parcel the demesne farms and to let Oleśnica and Szetlewek in hereditary lease.[^3] On 10 September 1869 the Kalisz Commission for Peasant Affairs certified a copy of the liquidation table of the Łazińsk colony.[^4]
+
+[^1]: [*KDW*, vol. 6, no. 27.]({% endraw %}{{ '/documents/kdw/6/' | relative_url }}{% raw %})
+
+[^2]: [HZAN, Oe 1 Bü 14525, document 23, p. 1 (Kalisz, 28 January 1803).]({% endraw %}{{ '/documents/oe1bu14525/23/#p1' | relative_url }}{% raw %})
+
+[^3]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+
+[^4]: [APŁ 39/98/0/-/6603, document 2, p. 1 (Kalisz, 10 September 1869).]({% endraw %}{{ '/documents/apl399806603/2/#p1' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
+{% include place-plans.html %}
+
+{% include place-references.html %}
+
+<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

@@ -1,32 +1,48 @@
 slug: olesnica
 status: draft
-text_en: |
-  In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^1] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^2] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^3] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^4] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^5] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^6] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^7]
+merges_gazetteer: true
+text_en: |-
+  Oleśnica is first mentioned as *Oleszyno* in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery in Ląd made by Mieszko III and donated additional villages including Oleśnica.[^1] *Nazwy miejscowe Polski* records the name as *Oliesznycza* by 1507, later as *Oleśnica* (1827).[^2] The village first appeared with a windmill (Gilly 1802) and with a manor house (Richter 1843), and was renamed *Erlenbruch* during the Nazi German occupation (Hohensalza 1942).
+
+  In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^3] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^4] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^5] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^6] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^7] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^8] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^9]
 text_de: ''
 footnotes:
 - n: 1
-  text_en: "ADWł 85, p. 5 (visitation of the parish of Zagórów, 1791)."
+  text_en: Zakrzewski, vol. 1, No. 393
+  refs:
+  - source: kdw
+    locator: vol. 1, no. 393
+    link: /documents/kdw/4/
+    status: linked
+- n: 2
+  text_en: Nazwy miejscowe Polski, t. 8, p. 83
+  refs:
+  - source: nmpol
+    locator: t. 8, p. 83
+    status: missing
+- n: 3
+  text_en: ADWł 85, p. 5 (visitation of the parish of Zagórów, 1791).
   refs:
   - source: adwl85
     locator: p. 5
     link: /documents/adwl85/2/#p5
     status: linked
-- n: 2
-  text_en: "AGAD 1/169/0/1/1745, p. 3, entry 203 (about 1797)."
+- n: 4
+  text_en: AGAD 1/169/0/1/1745, p. 3, entry 203 (about 1797).
   refs:
   - source: agad1745
     locator: entry 203
     link: /documents/agad1169011745/1/#p3
     status: linked
-- n: 3
-  text_en: "HZAN, Oe 1 Bü 14525, document 8, p. 1 (grant of 19 June 1797)."
+- n: 5
+  text_en: HZAN, Oe 1 Bü 14525, document 8, p. 1 (grant of 19 June 1797).
   refs:
   - source: oe1bu14525
     locator: document 8, p. 1
     link: /documents/oe1bu14525/8/#p1
     status: linked
-- n: 4
-  text_en: "GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, p. 2 (reciting the lease of 22 February 1804); HZAN, Oe 1 Bü 9454, letter 118a (10 February 1804)."
+- n: 6
+  text_en: GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, p. 2 (reciting the lease of 22 February 1804); HZAN, Oe 1 Bü 9454, letter 118a (10 February 1804).
   refs:
   - source: ihagrrep7cnr3705
     locator: document 1, p. 2
@@ -36,8 +52,8 @@ footnotes:
     locator: letter 118a
     link: /documents/oe1bu9454/118a/
     status: linked
-- n: 5
-  text_en: "GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, pp. 1-2 (18 September 1805)."
+- n: 7
+  text_en: GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, pp. 1-2 (18 September 1805).
   refs:
   - source: ihagrrep7cnr3705
     locator: document 1, p. 1
@@ -47,15 +63,15 @@ footnotes:
     locator: document 1, p. 2
     link: /documents/ihagrrep7cnr3705/1/#p2
     status: linked
-- n: 6
-  text_en: "APP 53/968/0/-/801, document 2, p. 1 (28 January 1806)."
+- n: 8
+  text_en: APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).
   refs:
   - source: app539680801
     locator: document 2, p. 1
     link: /documents/app539680801/2/#p1
     status: linked
-- n: 7
-  text_en: "GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815)."
+- n: 9
+  text_en: GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815).
   refs:
   - source: iiihamdaiiinr12765
     locator: document 2, p. 1

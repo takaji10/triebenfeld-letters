@@ -21,18 +21,6 @@ hits_docs_count: 62
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.16728&amp;mlon=17.92293#map=15/52.16728/17.92293" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-Village east of Zagórów. First mentioned as *Oleszyno* in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery in Ląd made by Mieszko III and donated additional villages including Oleśnica.[^55] First appeared with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); renamed to *Erlenbruch* during Nazi Germany occupation ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Oliesznycza* by 1507, later as *Oleśnica* (1827).[^56]
-
-[^55]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
-
-[^56]: [*Nazwy miejscowe Polski*, 8:83.]({% endraw %}{{ '/literature/nmpol/#p-c22' | relative_url }}{% raw %})
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -41,30 +29,35 @@ Village east of Zagórów. First mentioned as *Oleszyno* in a 1261 document wher
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^57] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^58] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^59] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^60] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^61] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^62] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^63]
+Oleśnica is first mentioned as *Oleszyno* in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery in Ląd made by Mieszko III and donated additional villages including Oleśnica.[^1] *Nazwy miejscowe Polski* records the name as *Oliesznycza* by 1507, later as *Oleśnica* (1827).[^2] The village first appeared with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})) and with a manor house ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), and was renamed *Erlenbruch* during the Nazi German occupation ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})).
 
-[^57]: [ADWł 85, p. 5 (visitation of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/#p5' | relative_url }}{% raw %})
+In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^3] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^4] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^5] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^6] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^7] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^8] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^9]
 
-[^58]: [AGAD 1/169/0/1/1745, p. 3, entry 203 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
 
-[^59]: [HZAN, Oe 1 Bü 14525, document 8, p. 1 (grant of 19 June 1797).]({% endraw %}{{ '/documents/oe1bu14525/8/#p1' | relative_url }}{% raw %})
+[^2]: [*Nazwy miejscowe Polski*, 8:83.]({% endraw %}{{ '/literature/nmpol/#p-c22' | relative_url }}{% raw %})
 
-[^60]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, p. 2 (reciting the lease of 22 February 1804); HZAN, Oe 1 Bü 9454, letter 118a (10 February 1804).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu9454/118a/' | relative_url }}{% raw %}))
+[^3]: [ADWł 85, p. 5 (visitation of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/#p5' | relative_url }}{% raw %})
 
-[^61]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, pp. 1-2 (18 September 1805).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}))
+[^4]: [AGAD 1/169/0/1/1745, p. 3, entry 203 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
 
-[^62]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+[^5]: [HZAN, Oe 1 Bü 14525, document 8, p. 1 (grant of 19 June 1797).]({% endraw %}{{ '/documents/oe1bu14525/8/#p1' | relative_url }}{% raw %})
 
-[^63]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %})
+[^6]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, p. 2 (reciting the lease of 22 February 1804); HZAN, Oe 1 Bü 9454, letter 118a (10 February 1804).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu9454/118a/' | relative_url }}{% raw %}))
+
+[^7]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, pp. 1-2 (18 September 1805).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}))
+
+[^8]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+
+[^9]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

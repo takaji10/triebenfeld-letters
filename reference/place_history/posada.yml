@@ -1,0 +1,13 @@
+slug: posada
+status: draft
+merges_gazetteer: true
+text_en: Location unknown. Listed as an area or subdivision of the Trąbczyn estate by The Geographical Dictionary of the Kingdom of Poland in 1892.[^1]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: “Trąbczyn” 448-449
+  refs:
+  - source: slownik
+    locator: '"Trąbczyn", pp. 448-449'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448
+    status: linked

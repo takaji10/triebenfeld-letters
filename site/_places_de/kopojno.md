@@ -21,24 +21,30 @@ hits_docs_count: 39
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.16667&amp;mlon=17.98333#map=15/52.16667/17.98333" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Zagórów. First mentioned as *Kopanino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^32] Mentioned in a 1291 privilege document from Ląd Abbey which stated that Count Sendivogius traded Kopojno (*Copaino*) to the abbey in exchange for Główiew, Sławsk, and Chocz.[^33] *Kopaino* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Kopanie* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Kopiec* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})); with a manor house ([Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village on the Czarna Struga and a folwark on the Warta, gmina Emilienheim, parish of Zagórów, powiat słupecki, 20 versts from Słupca, the village with 65 houses and 791 inhabitants and the folwark with 9 houses and 102 inhabitants (52 houses and 480 inhabitants in 1827).[^34] The Słownik geograficzny records it as a village, powiat słupecki.[^35] Nazwy miejscowe Polski records the name as *Kopanino* by 1240, later as *Kopoyno* (1827).[^36]
+First mentioned as *Kopanino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^1] Mentioned in a 1291 privilege document from Ląd Abbey which stated that Count Sendivogius traded Kopojno (*Copaino*) to the abbey in exchange for Główiew, Sławsk, and Chocz.[^2] *Kopaino* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Kopanie* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Kopiec* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})); with a manor house ([Wreschen 1901]({% endraw %}{{ '/de/karten/wreschen1901/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village on the Czarna Struga and a folwark on the Warta, gmina Emilienheim, parish of Zagórów, powiat słupecki, 20 versts from Słupca, the village with 65 houses and 791 inhabitants and the folwark with 9 houses and 102 inhabitants (52 houses and 480 inhabitants in 1827).[^3]
 
-[^32]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+The Słownik geograficzny records it as a village, powiat słupecki.[^4] Nazwy miejscowe Polski records the name as *Kopanino* by 1240, later as *Kopoyno* (1827).[^5]
 
-[^33]: [*KDW*, vol. 2, no. 678.]({% endraw %}{{ '/documents/kdw/7/' | relative_url }}{% raw %})
+[^1]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^34]: [*Słownik geograficzny*, 4:382.]({% endraw %}{{ '/literature/slownik/#p-c07' | relative_url }}{% raw %})
+[^2]: [*KDW*, vol. 2, no. 678.]({% endraw %}{{ '/documents/kdw/7/' | relative_url }}{% raw %})
 
-[^35]: [*Słownik geograficzny*, 16:120.]({% endraw %}{{ '/literature/slownik/#p-c32' | relative_url }}{% raw %})
+[^3]: [*Słownik geograficzny*, 4:382.]({% endraw %}{{ '/literature/slownik/#p-c07' | relative_url }}{% raw %})
 
-[^36]: [*Nazwy miejscowe Polski*, 5:127.]({% endraw %}{{ '/literature/nmpol/#p-c15' | relative_url }}{% raw %})
+[^4]: [*Słownik geograficzny*, 16:120.]({% endraw %}{{ '/literature/slownik/#p-c32' | relative_url }}{% raw %})
+
+[^5]: [*Nazwy miejscowe Polski*, 5:127.]({% endraw %}{{ '/literature/nmpol/#p-c15' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -51,10 +57,9 @@ Village east of Zagórów. First mentioned as *Kopanino* in a 1240 document wher
 </ul>
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

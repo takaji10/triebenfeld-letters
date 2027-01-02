@@ -1,0 +1,43 @@
+slug: kolonia-wrabczyn
+status: draft
+merges_gazetteer: true
+text_en: |-
+  [German colony](/glossary/#kolonia) northwest of Wrąbczynek, not to be confused with Wrąbczynkowskie Holendry, the older Olęder settlement west of Wrąbczyn, or with Wrąbczyn Górski on the road from Wrąbczyn to Wrąbczynek. It was one of the colonies founded on the estates of Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, after his general agent Triebenfeld let 100 Hufen of forest to eighteen German settlers in hereditary lease (the lease of 21 March 1806 names no colony, so the tie to this one rests on the literature, not on the document).[^1]
+
+  Breyer and Wąsicki name *Kolonie Wrombczyn* (*kolonia Wrąbczyn*) among the German villages that came about in this way, with Ingelfingen, Emilienheim, Augustinhof and Schwentz on the upland beside the Warta valley.[^2][^3] Chodyła counts Wrąbczyn among the colonies whose settlers came chiefly from Silesia and in smaller part from the Neumark.[^4] *Ко. [Колонія] Вромбчинъ.* (Mapa dróg 1890). The Słownik geograficzny records it as *Wrąbczyńskie Holendry*, a colony, gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 8 houses and 61 inhabitants.[^5]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: APP 53/968/0/-/801, document 3 (the hereditary lease of 21 March 1806)
+  refs:
+  - source: app539680801
+    locator: document 3
+    link: /documents/app539680801/3/
+    status: linked
+- n: 2
+  text_en: Breyer, Die deutschen ländlichen Siedlungen des mittelpolnischen Warthebruchs (1938), p. 21
+  refs:
+  - source: breyer1938
+    locator: p. 21
+    link: /literature/breyer1938/#p-21
+    status: linked
+- n: 3
+  text_en: Wąsicki, Kolonizacja niemiecka w okresie Prus Południowych 1793-1806 (1953), p. 176
+  refs:
+  - source: wasicki1953
+    locator: p. 176
+    link: /literature/wasicki1953/#p-176
+    status: linked
+- n: 4
+  text_en: Chodyła, Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746-1793 (2015), p. 147
+  refs:
+  - source: chodyla2015
+    locator: p. 147
+    link: /literature/chodyla2015/#p-147
+    status: linked
+- n: 5
+  text_en: Słownik geograficzny, t. XIV, p. 16
+  refs:
+  - source: slownik
+    locator: t. XIV, p. 16
+    status: missing

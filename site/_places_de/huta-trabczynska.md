@@ -16,24 +16,30 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marriage record from Trąbczyn Catholic parish metrical records.[^24] According to a modern-day sign at the Lutheran cemetery, there was a glass factory here in the 18th and 19th centuries. Huta was sometimes referenced as an Olędry in the same metrical records in the early 1820s, and also sometimes as *Stara Huta*. *H.[olendry] Stara Huta* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})); *Trąbczynska-Huta* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})). Also known as *Huta Łazińska* and *Huta Trąbczyńska*. The Słownik geograficzny records it as a colony, parish of Trąbczyn, powiat słupecki, with 7 houses and 136 inhabitants at the time of the Słownik.[^25] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^26] The Prussian register of about 1797 lists it as *Stara Huta Trąpcz.*, with 2 houses and 9 inhabitants.[^27] A surface survey of eastern Wielkopolska in 1974 listed Trąbczyńska Huta among seven glassmaking sites, with Bukowe, Huta, Huta Stara (two sites), Królików and Łukom.[^28]
+First mentioned in a 1736 marriage record from Trąbczyn Catholic parish metrical records.[^1] According to a modern-day sign at the Lutheran cemetery, there was a glass factory here in the 18th and 19th centuries. Huta was sometimes referenced as an Olędry in the same metrical records in the early 1820s, and also sometimes as *Stara Huta*. *H.[olendry] Stara Huta* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})); *Trąbczynska-Huta* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})). Also known as *Huta Łazińska* and *Huta Trąbczyńska*.
 
-[^24]: [Parish of Trąbczyn, marriages 1597–1775, p. 101 (image 422).](https://www.familysearch.org/search/film/008019975?cat=1051867)
+The Słownik geograficzny records it as a colony, parish of Trąbczyn, powiat słupecki, with 7 houses and 136 inhabitants at the time of the Słownik.[^2] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^3] The Prussian register of about 1797 lists it as *Stara Huta Trąpcz.*, with 2 houses and 9 inhabitants.[^4] A surface survey of eastern Wielkopolska in 1974 listed Trąbczyńska Huta among seven glassmaking sites, with Bukowe, Huta, Huta Stara (two sites), Królików and Łukom.[^5]
 
-[^25]: [*Słownik geograficzny*, 12:449.]({% endraw %}{{ '/literature/slownik/#p-c23' | relative_url }}{% raw %})
+[^1]: [Parish of Trąbczyn, marriages 1597–1775, p. 101 (image 422).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
-[^26]: [APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754.]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
+[^2]: [*Słownik geograficzny*, 12:449.]({% endraw %}{{ '/literature/slownik/#p-c23' | relative_url }}{% raw %})
 
-[^27]: [AGAD 1/169/0/1/1745, entry 283.]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %})
+[^3]: [APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754.]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
 
-[^28]: [Mucha and Olczak, “Bukowe,” 280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-280' | relative_url }}{% raw %})
+[^4]: [AGAD 1/169/0/1/1745, entry 283.]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %})
+
+[^5]: [Mucha and Olczak, “Bukowe,” 280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-280' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
 <section class="place-photos" id="photos">
@@ -104,10 +110,9 @@ Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marri
 
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

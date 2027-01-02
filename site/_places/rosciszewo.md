@@ -16,22 +16,25 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
+</section>
+
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) which existed south of Łomów in the forest on the Łukom estate. Likely named after the Rościszewski family. Around 1740, Jakub Rościszewski married Helena Zielonacka who was the owner of the Łukom estate after the death of her spouse Józef Ścibor-Chełmski.[^64] *Rosciszew* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})); *Rostrziczewo* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); as part of the Łukom estate ([Królików 1800]({% endraw %}{{ '/maps/krolikow1800/' | relative_url }}{% raw %})); *Vorwerk Rosciszew* ([Pambo 1803]({% endraw %}{{ '/maps/pambo1803/' | relative_url }}{% raw %})); *Roscisewo* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})).
+Likely named after the Rościszewski family. Around 1740, Jakub Rościszewski married Helena Zielonacka who was the owner of the Łukom estate after the death of her spouse Józef Ścibor-Chełmski.[^1] *Rosciszew* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})); *Rostrziczewo* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); as part of the Łukom estate ([Królików 1800]({% endraw %}{{ '/maps/krolikow1800/' | relative_url }}{% raw %})); *Vorwerk Rosciszew* ([Pambo 1803]({% endraw %}{{ '/maps/pambo1803/' | relative_url }}{% raw %})); *Roscisewo* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})).
 
-[^64]: [Minakowska, “Helena Zielonacka”.]({% endraw %}{{ '/literature/minakowska2026zielonacka/' | relative_url }}{% raw %})
+[^1]: [Minakowska, “Helena Zielonacka”.]({% endraw %}{{ '/literature/minakowska2026zielonacka/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}
-
 </section>
 
-{% include place-maps.html %}
+{% include place-plans.html %}
 
-{% assign p_refs = site.data.references.place[page.place] %}
-{% include references.html refs=p_refs heading="h2" %}
+{% include place-references.html %}
 
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 
