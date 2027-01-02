@@ -74,15 +74,6 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t072-index-new-gazetteer-places
-  group: 'The gazetteer: the editor''s index of places (2026-10-23)'
-  title: Index the local gazetteer places in the documents
-  kind: claude
-  text: 'Step 7 of the gazetteer plan: the editor gave the word for the local Trąbczyn/Zagórów area only (2027-01-02): match the 108 gazetteer places new to the register in the documents (reference/places.yml match patterns from the gazetteer''s names and aliases, each pattern''s hits counted and a sample line read before keeping it), then rebuild the indexes and the place pages so the brief histories (t1034) can draw on the corpus. The outstanding sources of docs/MISSING_SOURCES.md stay outside it.'
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t077-record-a-scale-in
   group: The maps (planned 2026-10-23)
   title: Record a scale in the register for maps that lack one
@@ -629,6 +620,10 @@ items:
       label: Osiny
   nc: ''
 done:
+- id: t072-index-new-gazetteer-places
+  title: Index the local gazetteer places in the documents
+  date: '2027-01-02'
+  how: 'Done 2027-01-02 for the local Trąbczyn/Zagórów area: the 108 gazetteer places new to the register were added to reference/places.yml (display, kind, area trabczyn-zagorow); 30 got match patterns whose hits were read and survived (lomow 15 docs, lusnie-oledry 12, podbiel 9, warta 8, orlina-duza 7, lazinskie-oledry 6, czarnybrod 5, bukowe 4, drzezgi 4, myszakow 4, huta-lukomska 3, stawisko 3, wlodzimirow 3, huta-trabczynska 2, rosciszewo 2, studzianka 2, tarszew-mlyn 2, and one doc each for chrusciki, grabina, hagrowo, kolonia-wrabczyn, kosciolkow, maradz, miasykat, myszakowek, olchowo, ostrowiec, porabki, tarszewo, wymyslow; 104 document references in all), and 78 were left without a pattern because no confident occurrence stands in the documents (common words and false friends ruled out, e.g. Ingelfingen is the Prince, prefixes like Stanisław-, letters Trąbczyn A-G). Rebuilt build_site_data.py, references_site.py, person_pages.py, place_pages.py, search_indexes.py and Jekyll; verify_site.py and check_rules.py pass.'
 - id: t1033-place-histories-plan
   title: Decide the plan for histories and major events on the place pages
   date: '2027-01-02'

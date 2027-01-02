@@ -387,6 +387,12 @@
   docs: 15
   span: "1803–1812"
   letters: [{id: "2", uid: "oe1bu14526-2", url: "/documents/oe1bu14526/2/", unit_label: "Oe 1 Bü 14526", n: 3}, {id: "1", uid: "app539680801-1", url: "/documents/app539680801/1/", unit_label: "APP 53/968/0/-/801", n: 1}, {id: "163", uid: "oe1bu9454-163", url: "/documents/oe1bu9454/163/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "21", uid: "oe1bu14526-21", url: "/documents/oe1bu14526/21/", unit_label: "Oe 1 Bü 14526", n: 4}, {id: "173", uid: "oe1bu9454-173", url: "/documents/oe1bu9454/173/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "8", uid: "oe1bu14526-8", url: "/documents/oe1bu14526/8/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "1", uid: "app5371057-1", url: "/documents/app5371057/1/", unit_label: "APP 53/71/0/-/57", n: 1}, {id: "6", uid: "oe1bu14526-6", url: "/documents/oe1bu14526/6/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "31", uid: "oe1bu9454-31", url: "/documents/oe1bu9454/31/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "22", uid: "oe1bu9454-22", url: "/documents/oe1bu9454/22/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "23", uid: "oe1bu9454-23", url: "/documents/oe1bu9454/23/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "64", uid: "oe1bu9454-64", url: "/documents/oe1bu9454/64/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "215", uid: "oe1bu9454-215", url: "/documents/oe1bu9454/215/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "19", uid: "oe1bu9454-19", url: "/documents/oe1bu9454/19/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "1", uid: "oe1bu14526-1", url: "/documents/oe1bu14526/1/", unit_label: "Oe 1 Bü 14526", n: 1}]
+- slug: "lomow"
+  name: "Łomów"
+  count: 67
+  docs: 15
+  span: "1461–1797"
+  letters: [{id: "2", uid: "app5314550221-2", url: "/documents/app5314550221/2/", unit_label: "APP 53/1455/0/2/21", n: 1}, {id: "1", uid: "app536040-1", url: "/documents/app536040/1/", unit_label: "APP 53/6/0/-/40", n: 1}, {id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 2}, {id: "6", uid: "app5314550221-6", url: "/documents/app5314550221/6/", unit_label: "APP 53/1455/0/2/21", n: 3}, {id: "1", uid: "app53150kaliszgr414-1", url: "/documents/app53150kaliszgr414/1/", unit_label: "53/15/0/-/Kalisz Gr.414", n: 1}, {id: "1", uid: "app53170koningr142-1", url: "/documents/app53170koningr142/1/", unit_label: "53/17/0/-/Konin Gr.142", n: 1}, {id: "2", uid: "app53170koningr142-2", url: "/documents/app53170koningr142/2/", unit_label: "53/17/0/-/Konin Gr.142", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 45}, {id: "3", uid: "app53170koningr118-3", url: "/documents/app53170koningr118/3/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "27", uid: "app53170koningr118-27", url: "/documents/app53170koningr118/27/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "28", uid: "app53170koningr118-28", url: "/documents/app53170koningr118/28/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "2", uid: "app53170koningr119-2", url: "/documents/app53170koningr119/2/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "1", uid: "app53170koningr121-1", url: "/documents/app53170koningr121/1/", unit_label: "53/17/0/-/Konin Gr.121", n: 2}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 3}, {id: "1", uid: "agad1169011745-1", url: "/documents/agad1169011745/1/", unit_label: "AGAD 1/169/0/1/1745", n: 1}]
 - slug: "frankreich"
   name: "Frankreich"
   count: 24
@@ -417,6 +423,12 @@
   docs: 13
   span: "1794–1836"
   letters: [{id: "13", uid: "oe1bu14525-13", url: "/documents/oe1bu14525/13/", unit_label: "Oe 1 Bü 14525", n: 3}, {id: "101", uid: "oe1bu9454-101", url: "/documents/oe1bu9454/101/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "27", uid: "oe1bu14525-27", url: "/documents/oe1bu14525/27/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "18", uid: "oe1bu14526-18", url: "/documents/oe1bu14526/18/", unit_label: "Oe 1 Bü 14526", n: 2}, {id: "19", uid: "oe1bu14526-19", url: "/documents/oe1bu14526/19/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "22", uid: "oe1bu14526-22", url: "/documents/oe1bu14526/22/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "254", uid: "oe1bu9454-254", url: "/documents/oe1bu9454/254/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "265b", uid: "oe1bu9454-265b", url: "/documents/oe1bu9454/265b/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "4", uid: "iiihamdaiiinr12765-4", url: "/documents/iiihamdaiiinr12765/4/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "297", uid: "oe1bu9454-297", url: "/documents/oe1bu9454/297/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "299", uid: "oe1bu9454-299", url: "/documents/oe1bu9454/299/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "1", uid: "iiihamdaiiinr12366-1", url: "/documents/iiihamdaiiinr12366/1/", unit_label: "III. HA MdA, III. Nr. 12366", n: 1}, {id: "25", uid: "iiihamdaiiinr12368-25", url: "/documents/iiihamdaiiinr12368/25/", unit_label: "III. HA MdA, III. Nr. 12368", n: 1}]
+- slug: "lusnie-oledry"
+  name: "Lusnie Olędry"
+  count: 92
+  docs: 12
+  span: "1771–1789"
+  letters: [{id: "1", uid: "app53150kaliszgr414-1", url: "/documents/app53150kaliszgr414/1/", unit_label: "53/15/0/-/Kalisz Gr.414", n: 3}, {id: "1", uid: "app53170koningr142-1", url: "/documents/app53170koningr142/1/", unit_label: "53/17/0/-/Konin Gr.142", n: 2}, {id: "2", uid: "app53170koningr142-2", url: "/documents/app53170koningr142/2/", unit_label: "53/17/0/-/Konin Gr.142", n: 3}, {id: "4", uid: "app53170koningr115-4", url: "/documents/app53170koningr115/4/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "5", uid: "app53170koningr115-5", url: "/documents/app53170koningr115/5/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "6", uid: "app53170koningr115-6", url: "/documents/app53170koningr115/6/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "7", uid: "app53170koningr115-7", url: "/documents/app53170koningr115/7/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "9", uid: "app53170koningr115-9", url: "/documents/app53170koningr115/9/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "10", uid: "app53170koningr115-10", url: "/documents/app53170koningr115/10/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 68}, {id: "1", uid: "app53640kalisztab21-1", url: "/documents/app53640kalisztab21/1/", unit_label: "53/64/0/-/Kalisz Tab.21", n: 1}]
 - slug: "neisse"
   name: "Nysa (Neisse)"
   count: 18
@@ -487,6 +499,12 @@
   docs: 9
   span: "1797–1804"
   letters: [{id: "11", uid: "oe1bu14525-11", url: "/documents/oe1bu14525/11/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "6", uid: "oe1bu14525-6", url: "/documents/oe1bu14525/6/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "15", uid: "oe1bu14525-15", url: "/documents/oe1bu14525/15/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "16", uid: "oe1bu14525-16", url: "/documents/oe1bu14525/16/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "7", uid: "oe1bu14525-7", url: "/documents/oe1bu14525/7/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "18", uid: "oe1bu14525-18", url: "/documents/oe1bu14525/18/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "25", uid: "oe1bu14525-25", url: "/documents/oe1bu14525/25/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "18", uid: "oe1bu14526-18", url: "/documents/oe1bu14526/18/", unit_label: "Oe 1 Bü 14526", n: 5}, {id: "19", uid: "oe1bu14526-19", url: "/documents/oe1bu14526/19/", unit_label: "Oe 1 Bü 14526", n: 5}]
+- slug: "podbiel"
+  name: "Podbiel"
+  count: 10
+  docs: 9
+  span: "1773–1805"
+  letters: [{id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "2", uid: "app53170koningr116-2", url: "/documents/app53170koningr116/2/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 1}, {id: "3", uid: "app53170koningr119-3", url: "/documents/app53170koningr119/3/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}, {id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 2}, {id: "1", uid: "app53640kalisztab21-1", url: "/documents/app53640kalisztab21/1/", unit_label: "53/64/0/-/Kalisz Tab.21", n: 1}, {id: "1", uid: "agad1169011745-1", url: "/documents/agad1169011745/1/", unit_label: "AGAD 1/169/0/1/1745", n: 1}, {id: "23", uid: "oe1bu14525-23", url: "/documents/oe1bu14525/23/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "14", uid: "oe1bu14526-14", url: "/documents/oe1bu14526/14/", unit_label: "Oe 1 Bü 14526", n: 1}]
 - slug: "potsdam"
   name: "Potsdam"
   count: 12
@@ -561,6 +579,12 @@
   docs: 8
   span: "1796–1819"
   letters: [{id: "2", uid: "ihagrrep7cnr1414-2", url: "/documents/ihagrrep7cnr1414/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 1}, {id: "1", uid: "ihagrrep7cnr1414-1", url: "/documents/ihagrrep7cnr1414/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 2}, {id: "3", uid: "ihagrrep7cnr1414-3", url: "/documents/ihagrrep7cnr1414/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 1}, {id: "13", uid: "ihagrrep7cnr1413-13", url: "/documents/ihagrrep7cnr1413/13/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413", n: 1}, {id: "7", uid: "iharep74nr4680-7", url: "/documents/iharep74nr4680/7/", unit_label: "I. HA Rep. 74, Nr. 4680", n: 4}, {id: "6", uid: "iharep74nr4680-6", url: "/documents/iharep74nr4680/6/", unit_label: "I. HA Rep. 74, Nr. 4680", n: 1}, {id: "5", uid: "iharep74nr4680-5", url: "/documents/iharep74nr4680/5/", unit_label: "I. HA Rep. 74, Nr. 4680", n: 2}, {id: "1", uid: "iiihamdaiiinr12366-1", url: "/documents/iiihamdaiiinr12366/1/", unit_label: "III. HA MdA, III. Nr. 12366", n: 3}]
+- slug: "warta"
+  name: "Warta River"
+  count: 10
+  docs: 8
+  span: "1280–1936"
+  letters: [{id: "6", uid: "kdw-6", url: "/documents/kdw/6/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}, {id: "26", uid: "kdw-26", url: "/documents/kdw/26/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}, {id: "136", uid: "oe1bu9454-136", url: "/documents/oe1bu9454/136/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "9", uid: "oe1bu14526-9", url: "/documents/oe1bu14526/9/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "24", uid: "oe1bu9454-24", url: "/documents/oe1bu9454/24/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "265b", uid: "oe1bu9454-265b", url: "/documents/oe1bu9454/265b/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}]
 - slug: "bayern"
   name: "Bayern"
   count: 8
@@ -581,6 +605,12 @@
   docs: 7
   span: "1796–1815"
   letters: [{id: "39", uid: "oe1bu14525-39", url: "/documents/oe1bu14525/39/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "1", uid: "ihagrrep7cnr3570-1", url: "/documents/ihagrrep7cnr3570/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3570", n: 4}, {id: "4", uid: "ihagrrep7cnr1413-4", url: "/documents/ihagrrep7cnr1413/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413", n: 1}, {id: "3", uid: "oe1bu14525-3", url: "/documents/oe1bu14525/3/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "1", uid: "oe1bu14525-1", url: "/documents/oe1bu14525/1/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "4", uid: "oe1bu14525-4", url: "/documents/oe1bu14525/4/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "2", uid: "iiihamdaiiinr12765-2", url: "/documents/iiihamdaiiinr12765/2/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}]
+- slug: "orlina-duza"
+  name: "Orlina Duża"
+  count: 22
+  docs: 7
+  span: "1797–1936"
+  letters: [{id: "1", uid: "agad1169011745-1", url: "/documents/agad1169011745/1/", unit_label: "AGAD 1/169/0/1/1745", n: 1}, {id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 8}, {id: "9", uid: "app539680716-9", url: "/documents/app539680716/9/", unit_label: "APP 53/968/0/-/716", n: 1}, {id: "12", uid: "app539680716-12", url: "/documents/app539680716/12/", unit_label: "APP 53/968/0/-/716", n: 3}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 3}, {id: "2", uid: "app539680669-2", url: "/documents/app539680669/2/", unit_label: "APP 53/968/0/-/669", n: 1}, {id: "10", uid: "app539680716-10", url: "/documents/app539680716/10/", unit_label: "APP 53/968/0/-/716", n: 5}]
 - slug: "silna"
   name: "Silna"
   count: 7
@@ -659,6 +689,12 @@
   docs: 6
   span: "1797–1804"
   letters: [{id: "10", uid: "oe1bu14525-10", url: "/documents/oe1bu14525/10/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "8", uid: "oe1bu14525-8", url: "/documents/oe1bu14525/8/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "9", uid: "oe1bu14525-9", url: "/documents/oe1bu14525/9/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "17", uid: "oe1bu14525-17", url: "/documents/oe1bu14525/17/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "5", uid: "oe1bu14525-5", url: "/documents/oe1bu14525/5/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "22", uid: "oe1bu14525-22", url: "/documents/oe1bu14525/22/", unit_label: "Oe 1 Bü 14525", n: 2}]
+- slug: "lazinskie-oledry"
+  name: "Łazińskie Olędry"
+  count: 38
+  docs: 6
+  span: "1860–1936"
+  letters: [{id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 4}, {id: "5", uid: "apl399801333-5", url: "/documents/apl399801333/5/", unit_label: "APŁ 39/98/0/-/1333", n: 2}, {id: "4", uid: "app539680716-4", url: "/documents/app539680716/4/", unit_label: "APP 53/968/0/-/716", n: 1}, {id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 2}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 14}, {id: "2", uid: "app539680669-2", url: "/documents/app539680669/2/", unit_label: "APP 53/968/0/-/669", n: 15}]
 - slug: "lazy-trabczyn"
   name: "Łazy"
   count: 7
@@ -687,6 +723,12 @@
   docs: 5
   span: "1799–1813"
   letters: [{id: "96", uid: "oe1bu9454-96", url: "/documents/oe1bu9454/96/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "119", uid: "oe1bu9454-119", url: "/documents/oe1bu9454/119/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "120", uid: "oe1bu9454-120", url: "/documents/oe1bu9454/120/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "58", uid: "oe1bu9454-58", url: "/documents/oe1bu9454/58/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "241", uid: "oe1bu9454-241", url: "/documents/oe1bu9454/241/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "czarnybrod"
+  name: "Czarnybród"
+  count: 14
+  docs: 5
+  span: "1754–1936"
+  letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 10}, {id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 1}, {id: "12", uid: "app539680716-12", url: "/documents/app539680716/12/", unit_label: "APP 53/968/0/-/716", n: 1}, {id: "10", uid: "app539680716-10", url: "/documents/app539680716/10/", unit_label: "APP 53/968/0/-/716", n: 1}]
 - slug: "dormowo"
   name: "Dormowo"
   count: 9
@@ -781,12 +823,24 @@
   docs: 4
   span: "1805–1809"
   letters: [{id: "177", uid: "oe1bu9454-177", url: "/documents/oe1bu9454/177/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "24", uid: "oe1bu9454-24", url: "/documents/oe1bu9454/24/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "32", uid: "oe1bu9454-32", url: "/documents/oe1bu9454/32/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "47", uid: "oe1bu9454-47", url: "/documents/oe1bu9454/47/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "bukowe"
+  name: "Bukowe"
+  count: 16
+  docs: 4
+  span: "1776–1791"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 13}, {id: "4", uid: "app53170koningr117-4", url: "/documents/app53170koningr117/4/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "1", uid: "app53640kalisztab21-1", url: "/documents/app53640kalisztab21/1/", unit_label: "53/64/0/-/Kalisz Tab.21", n: 1}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
 - slug: "teutschland"
   name: "Deutschland"
   count: 4
   docs: 4
   span: "1815–1936"
   letters: [{id: "271", uid: "oe1bu9454-271", url: "/documents/oe1bu9454/271/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "286", uid: "oe1bu9454-286", url: "/documents/oe1bu9454/286/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "16", uid: "oe1bu9454-16", url: "/documents/oe1bu9454/16/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}]
+- slug: "drzezgi"
+  name: "Drzęzgi"
+  count: 12
+  docs: 4
+  span: "1589–1784"
+  letters: [{id: "4", uid: "app536017-4", url: "/documents/app536017/4/", unit_label: "APP 53/6/0/-/17", n: 3}, {id: "9", uid: "app53170koningr115-9", url: "/documents/app53170koningr115/9/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 7}, {id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 1}]
 - slug: "erfurt"
   name: "Erfurt"
   count: 8
@@ -847,6 +901,12 @@
   docs: 4
   span: "1807–1808"
   letters: [{id: "27", uid: "oe1bu9454-27", url: "/documents/oe1bu9454/27/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "29", uid: "oe1bu9454-29", url: "/documents/oe1bu9454/29/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "30", uid: "oe1bu9454-30", url: "/documents/oe1bu9454/30/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "35", uid: "oe1bu9454-35", url: "/documents/oe1bu9454/35/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "myszakow"
+  name: "Myszaków"
+  count: 6
+  docs: 4
+  span: "1772–1791"
+  letters: [{id: "7", uid: "app53170koningr115-7", url: "/documents/app53170koningr115/7/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "20", uid: "app53170koningr118-20", url: "/documents/app53170koningr118/20/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "1", uid: "app53640kalisztab21-1", url: "/documents/app53640kalisztab21/1/", unit_label: "53/64/0/-/Kalisz Tab.21", n: 1}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 3}]
 - slug: "neusalz"
   name: "Nowa Sól (Neusalz)"
   count: 6
@@ -931,6 +991,12 @@
   docs: 3
   span: "1935–1936"
   letters: [{id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 2}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 2}, {id: "2", uid: "app539680669-2", url: "/documents/app539680669/2/", unit_label: "APP 53/968/0/-/669", n: 1}]
+- slug: "huta-lukomska"
+  name: "Huta Łukomska"
+  count: 7
+  docs: 3
+  span: "1761–1797"
+  letters: [{id: "6", uid: "app5314550221-6", url: "/documents/app5314550221/6/", unit_label: "APP 53/1455/0/2/21", n: 4}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 2}, {id: "1", uid: "agad1169011745-1", url: "/documents/agad1169011745/1/", unit_label: "AGAD 1/169/0/1/1745", n: 1}]
 - slug: "karczyn"
   name: "Karczyn"
   count: 3
@@ -1005,6 +1071,12 @@
   docs: 3
   span: "1811"
   letters: [{id: "218", uid: "oe1bu9454-218", url: "/documents/oe1bu9454/218/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "220", uid: "oe1bu9454-220", url: "/documents/oe1bu9454/220/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "221", uid: "oe1bu9454-221", url: "/documents/oe1bu9454/221/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "stawisko"
+  name: "Stawisko"
+  count: 4
+  docs: 3
+  span: "1767–1771"
+  letters: [{id: "1", uid: "app53170koningr114-1", url: "/documents/app53170koningr114/1/", unit_label: "53/17/0/-/Konin Gr.114", n: 2}, {id: "2", uid: "app53170koningr114-2", url: "/documents/app53170koningr114/2/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "6", uid: "app53170koningr115-6", url: "/documents/app53170koningr115/6/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}]
 - slug: "szczytniki"
   name: "Szczytniki (Scheitnig)"
   count: 8
@@ -1027,6 +1099,12 @@
   docs: 3
   span: "1805–1815"
   letters: [{id: "171", uid: "oe1bu9454-171", url: "/documents/oe1bu9454/171/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "246", uid: "oe1bu9454-246", url: "/documents/oe1bu9454/246/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "287", uid: "oe1bu9454-287", url: "/documents/oe1bu9454/287/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "wlodzimirow"
+  name: "Włodzimirów"
+  count: 7
+  docs: 3
+  span: "1865–1936"
+  letters: [{id: "4", uid: "apl399801333-4", url: "/documents/apl399801333/4/", unit_label: "APŁ 39/98/0/-/1333", n: 3}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}, {id: "2", uid: "app539680669-2", url: "/documents/app539680669/2/", unit_label: "APP 53/968/0/-/669", n: 3}]
 - slug: "alexandrien"
   name: "Alexandrien"
   count: 2
@@ -1093,6 +1171,12 @@
   docs: 2
   span: "1798–1805"
   letters: [{id: "82", uid: "oe1bu9454-82", url: "/documents/oe1bu9454/82/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "177", uid: "oe1bu9454-177", url: "/documents/oe1bu9454/177/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "huta-trabczynska"
+  name: "Huta Trąbczyńska"
+  count: 2
+  docs: 2
+  span: "1935–1936"
+  letters: [{id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 1}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}]
 - slug: "kassel"
   name: "Kassel"
   count: 2
@@ -1147,6 +1231,18 @@
   docs: 2
   span: "1784–1797"
   letters: [{id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 7}, {id: "1", uid: "agad1169011745-1", url: "/documents/agad1169011745/1/", unit_label: "AGAD 1/169/0/1/1745", n: 1}]
+- slug: "rosciszewo"
+  name: "Rosciszewo"
+  count: 5
+  docs: 2
+  span: "1776–1791"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 4}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
+- slug: "studzianka"
+  name: "Studzianka"
+  count: 42
+  docs: 2
+  span: "1776–1860"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 24}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 18}]
 - slug: "wartenberg"
   name: "Syców (Polnisch Wartenberg)"
   count: 3
@@ -1161,6 +1257,12 @@
   docs: 2
   span: "1797–1802"
   letters: [{id: "11", uid: "oe1bu14525-11", url: "/documents/oe1bu14525/11/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "6", uid: "oe1bu14525-6", url: "/documents/oe1bu14525/6/", unit_label: "Oe 1 Bü 14525", n: 1}]
+- slug: "tarszew-mlyn"
+  name: "Tarszew"
+  count: 6
+  docs: 2
+  span: "1776–1791"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 4}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 2}]
 - slug: "toulon"
   name: "Toulon"
   count: 3
@@ -1265,6 +1367,12 @@
   docs: 1
   span: "1805"
   letters: [{id: "1", uid: "oe1u199-1", url: "/documents/oe1u199/1/", unit_label: "HZAN Oe 1 U 199", n: 3}]
+- slug: "chrusciki"
+  name: "Chruściki"
+  count: 1
+  docs: 1
+  span: "1936"
+  letters: [{id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}]
 - slug: "chyby"
   name: "Chyby"
   count: 2
@@ -1301,6 +1409,12 @@
   docs: 1
   span: "1811"
   letters: [{id: "224", uid: "oe1bu9454-224", url: "/documents/oe1bu9454/224/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "grabina"
+  name: "Grabina"
+  count: 1
+  docs: 1
+  span: "1936"
+  letters: [{id: "2", uid: "app539680669-2", url: "/documents/app539680669/2/", unit_label: "APP 53/968/0/-/669", n: 1}]
 - slug: "graz"
   name: "Graz"
   count: 1
@@ -1309,6 +1423,12 @@
   docs: 1
   span: "1814"
   letters: [{id: "249", uid: "oe1bu9454-249", url: "/documents/oe1bu9454/249/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "hagrowo"
+  name: "Hagrowo"
+  count: 1
+  docs: 1
+  span: "1791"
+  letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
 - slug: "heidelberg"
   name: "Heidelberg"
   count: 1
@@ -1379,6 +1499,18 @@
   docs: 1
   span: "1814"
   letters: [{id: "262", uid: "oe1bu9454-262", url: "/documents/oe1bu9454/262/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "kolonia-wrabczyn"
+  name: "Kolonia Wrąbczyn"
+  count: 1
+  docs: 1
+  span: "1791"
+  letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
+- slug: "kosciolkow"
+  name: "Kościołków"
+  count: 3
+  docs: 1
+  span: "1791"
+  letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 3}]
 - slug: "liegnitz"
   name: "Legnica (Liegnitz)"
   count: 1
@@ -1395,6 +1527,18 @@
   docs: 1
   span: "1815"
   letters: [{id: "284", uid: "oe1bu9454-284", url: "/documents/oe1bu9454/284/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
+- slug: "maradz"
+  name: "Maradz"
+  count: 1
+  docs: 1
+  span: "1935"
+  letters: [{id: "8", uid: "app539680716-8", url: "/documents/app539680716/8/", unit_label: "APP 53/968/0/-/716", n: 1}]
+- slug: "miasykat"
+  name: "Miąsykąt"
+  count: 10
+  docs: 1
+  span: "1776"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 10}]
 - slug: "miedzibor"
   name: "Międzybórz (Medzibor)"
   count: 1
@@ -1411,6 +1555,12 @@
   docs: 1
   span: "1810"
   letters: [{id: "64", uid: "oe1bu9454-64", url: "/documents/oe1bu9454/64/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "myszakowek"
+  name: "Myszakówek"
+  count: 1
+  docs: 1
+  span: "1791"
+  letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
 - slug: "myslowice"
   name: "Mysłowice"
   count: 1
@@ -1435,6 +1585,12 @@
   docs: 1
   span: "1814"
   letters: [{id: "242", uid: "oe1bu9454-242", url: "/documents/oe1bu9454/242/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "olchowo"
+  name: "Olchowo"
+  count: 3
+  docs: 1
+  span: "1936"
+  letters: [{id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 3}]
 - slug: "oporowo"
   name: "Oporowo"
   count: 18
@@ -1449,6 +1605,12 @@
   docs: 1
   span: "1799"
   letters: [{id: "29", uid: "oe1bu14526-29", url: "/documents/oe1bu14526/29/", unit_label: "Oe 1 Bü 14526", n: 1}]
+- slug: "ostrowiec"
+  name: "Ostrowiec"
+  count: 41
+  docs: 1
+  span: "1776"
+  letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 41}]
 - slug: "ostrow"
   name: "Ostrów"
   count: 1
@@ -1467,6 +1629,12 @@
   docs: 1
   span: "1794"
   letters: [{id: "13", uid: "oe1bu14525-13", url: "/documents/oe1bu14525/13/", unit_label: "Oe 1 Bü 14525", n: 2}]
+- slug: "porabki"
+  name: "Porąbki"
+  count: 3
+  docs: 1
+  span: "1791"
+  letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 3}]
 - slug: "rypin"
   name: "Rypin"
   count: 1
@@ -1479,6 +1647,12 @@
   docs: 1
   span: "1806"
   letters: [{id: "189", uid: "oe1bu9454-189", url: "/documents/oe1bu9454/189/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "tarszewo"
+  name: "Tarszewo"
+  count: 3
+  docs: 1
+  span: "1936"
+  letters: [{id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 3}]
 - slug: "toplitz"
   name: "Teplitz"
   count: 1
@@ -1522,6 +1696,12 @@
   docs: 1
   span: "1784"
   letters: [{id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 6}]
+- slug: "wymyslow"
+  name: "Wymysłów"
+  count: 1
+  docs: 1
+  span: "1791"
+  letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
 - slug: "frankenstein"
   name: "Ząbkowice Śląskie (Frankenstein)"
   count: 2

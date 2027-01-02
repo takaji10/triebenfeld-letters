@@ -105,13 +105,38 @@ budy:
   span: ''
   letters: []
 bukowe:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 4
+  span: 1776–1791
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 13
+  - id: '4'
+    uid: app53170koningr117-4
+    url: /documents/app53170koningr117/4/
+    unit_label: 53/17/0/-/Konin Gr.117
+    n: 1
+  - id: '1'
+    uid: app53640kalisztab21-1
+    url: /documents/app53640kalisztab21/1/
+    unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 1
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 chrusciki:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1936'
+  letters:
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 1
 cygany:
   docs: 0
   span: ''
@@ -125,9 +150,34 @@ czarna-struga:
   span: ''
   letters: []
 czarnybrod:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 5
+  span: 1754–1936
+  letters:
+  - id: '1'
+    uid: app53170koningr136-1
+    url: /documents/app53170koningr136/1/
+    unit_label: 53/17/0/-/Konin Gr.136
+    n: 1
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 10
+  - id: '8'
+    uid: app539680716-8
+    url: /documents/app539680716/8/
+    unit_label: APP 53/968/0/-/716
+    n: 1
+  - id: '12'
+    uid: app539680716-12
+    url: /documents/app539680716/12/
+    unit_label: APP 53/968/0/-/716
+    n: 1
+  - id: '10'
+    uid: app539680716-10
+    url: /documents/app539680716/10/
+    unit_label: APP 53/968/0/-/716
+    n: 1
 czerwonka:
   docs: 0
   span: ''
@@ -366,9 +416,29 @@ drzewce:
     unit_label: APP 53/968/0/-/669
     n: 4
 drzezgi:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 4
+  span: 1589–1784
+  letters:
+  - id: '4'
+    uid: app536017-4
+    url: /documents/app536017/4/
+    unit_label: APP 53/6/0/-/17
+    n: 3
+  - id: '9'
+    uid: app53170koningr115-9
+    url: /documents/app53170koningr115/9/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 1
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 7
+  - id: '1'
+    uid: app5320pozgr1181-1
+    url: /documents/app5320pozgr1181/1/
+    unit_label: 53/20/0/-/Poznań Gr.1181
+    n: 1
 dziadolina:
   docs: 0
   span: ''
@@ -382,9 +452,14 @@ glinianki:
   span: ''
   letters: []
 grabina:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1936'
+  letters:
+  - id: '2'
+    uid: app539680669-2
+    url: /documents/app539680669/2/
+    unit_label: APP 53/968/0/-/669
+    n: 1
 gradzyn:
   docs: 20
   span: 1447–1936
@@ -494,21 +569,51 @@ gradzen-las:
   span: ''
   letters: []
 hagrowo:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 bukowe-hunters-lodge:
   docs: 0
   span: ''
   letters: []
 huta-lukomska:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 3
+  span: 1761–1797
+  letters:
+  - id: '6'
+    uid: app5314550221-6
+    url: /documents/app5314550221/6/
+    unit_label: APP 53/1455/0/2/21
+    n: 4
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 2
+  - id: '1'
+    uid: agad1169011745-1
+    url: /documents/agad1169011745/1/
+    unit_label: AGAD 1/169/0/1/1745
+    n: 1
 huta-trabczynska:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 2
+  span: 1935–1936
+  letters:
+  - id: '8'
+    uid: app539680716-8
+    url: /documents/app539680716/8/
+    unit_label: APP 53/968/0/-/716
+    n: 1
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 1
 imielanka:
   docs: 0
   span: ''
@@ -1395,9 +1500,14 @@ kolonia-bialobrzeg:
   span: ''
   letters: []
 kolonia-wrabczyn:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 konin:
   docs: 109
   span: 1280–1936
@@ -2159,9 +2269,14 @@ koszelewska-laka:
   span: ''
   letters: []
 kosciolkow:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 3
 kowaliska:
   docs: 0
   span: ''
@@ -2416,9 +2531,69 @@ lisewska-kolonia:
   span: ''
   letters: []
 lusnie-oledry:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 12
+  span: 1771–1789
+  letters:
+  - id: '1'
+    uid: app53150kaliszgr414-1
+    url: /documents/app53150kaliszgr414/1/
+    unit_label: 53/15/0/-/Kalisz Gr.414
+    n: 3
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 2
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 3
+  - id: '4'
+    uid: app53170koningr115-4
+    url: /documents/app53170koningr115/4/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 2
+  - id: '5'
+    uid: app53170koningr115-5
+    url: /documents/app53170koningr115/5/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 1
+  - id: '6'
+    uid: app53170koningr115-6
+    url: /documents/app53170koningr115/6/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 2
+  - id: '7'
+    uid: app53170koningr115-7
+    url: /documents/app53170koningr115/7/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 3
+  - id: '8'
+    uid: app53170koningr115-8
+    url: /documents/app53170koningr115/8/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 2
+  - id: '9'
+    uid: app53170koningr115-9
+    url: /documents/app53170koningr115/9/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 2
+  - id: '10'
+    uid: app53170koningr115-10
+    url: /documents/app53170koningr115/10/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 3
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 68
+  - id: '1'
+    uid: app53640kalisztab21-1
+    url: /documents/app53640kalisztab21/1/
+    unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 1
 lazinsk-drugi:
   docs: 0
   span: ''
@@ -2428,9 +2603,39 @@ lazinsk-pierwszy:
   span: ''
   letters: []
 lazinskie-oledry:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 6
+  span: 1860–1936
+  letters:
+  - id: '1'
+    uid: app539680783-1
+    url: /documents/app539680783/1/
+    unit_label: APP 53/968/0/-/783
+    n: 4
+  - id: '5'
+    uid: apl399801333-5
+    url: /documents/apl399801333/5/
+    unit_label: APŁ 39/98/0/-/1333
+    n: 2
+  - id: '4'
+    uid: app539680716-4
+    url: /documents/app539680716/4/
+    unit_label: APP 53/968/0/-/716
+    n: 1
+  - id: '8'
+    uid: app539680716-8
+    url: /documents/app539680716/8/
+    unit_label: APP 53/968/0/-/716
+    n: 2
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 14
+  - id: '2'
+    uid: app539680669-2
+    url: /documents/app539680669/2/
+    unit_label: APP 53/968/0/-/669
+    n: 15
 lazy-trabczyn:
   docs: 6
   span: 1789–1815
@@ -2466,9 +2671,84 @@ lazy-trabczyn:
     unit_label: 53/21/0/-/Pyzdry Gr.115
     n: 1
 lomow:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 15
+  span: 1461–1797
+  letters:
+  - id: '2'
+    uid: app5314550221-2
+    url: /documents/app5314550221/2/
+    unit_label: APP 53/1455/0/2/21
+    n: 1
+  - id: '1'
+    uid: app536040-1
+    url: /documents/app536040/1/
+    unit_label: APP 53/6/0/-/40
+    n: 1
+  - id: '1'
+    uid: app53170koningr136-1
+    url: /documents/app53170koningr136/1/
+    unit_label: 53/17/0/-/Konin Gr.136
+    n: 2
+  - id: '6'
+    uid: app5314550221-6
+    url: /documents/app5314550221/6/
+    unit_label: APP 53/1455/0/2/21
+    n: 3
+  - id: '1'
+    uid: app53150kaliszgr414-1
+    url: /documents/app53150kaliszgr414/1/
+    unit_label: 53/15/0/-/Kalisz Gr.414
+    n: 1
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 1
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 1
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 45
+  - id: '3'
+    uid: app53170koningr118-3
+    url: /documents/app53170koningr118/3/
+    unit_label: 53/17/0/-/Konin Gr.118
+    n: 1
+  - id: '27'
+    uid: app53170koningr118-27
+    url: /documents/app53170koningr118/27/
+    unit_label: 53/17/0/-/Konin Gr.118
+    n: 1
+  - id: '28'
+    uid: app53170koningr118-28
+    url: /documents/app53170koningr118/28/
+    unit_label: 53/17/0/-/Konin Gr.118
+    n: 2
+  - id: '2'
+    uid: app53170koningr119-2
+    url: /documents/app53170koningr119/2/
+    unit_label: 53/17/0/-/Konin Gr.119
+    n: 2
+  - id: '1'
+    uid: app53170koningr121-1
+    url: /documents/app53170koningr121/1/
+    unit_label: 53/17/0/-/Konin Gr.121
+    n: 2
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 3
+  - id: '1'
+    uid: agad1169011745-1
+    url: /documents/agad1169011745/1/
+    unit_label: AGAD 1/169/0/1/1745
+    n: 1
 lukom:
   docs: 62
   span: 1240–1936
@@ -2822,9 +3102,14 @@ ludwigslust:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 maradz:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1935'
+  letters:
+  - id: '8'
+    uid: app539680716-8
+    url: /documents/app539680716/8/
+    unit_label: APP 53/968/0/-/716
+    n: 1
 maradz-oledry:
   docs: 0
   span: ''
@@ -2914,9 +3199,14 @@ mariantow:
     unit_label: 53/21/0/-/Pyzdry Gr.115
     n: 1
 miasykat:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1776'
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 10
 michalinow-olesnicki:
   docs: 0
   span: ''
@@ -2930,13 +3220,38 @@ mlocin:
   span: ''
   letters: []
 myszakow:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 4
+  span: 1772–1791
+  letters:
+  - id: '7'
+    uid: app53170koningr115-7
+    url: /documents/app53170koningr115/7/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 1
+  - id: '20'
+    uid: app53170koningr118-20
+    url: /documents/app53170koningr118/20/
+    unit_label: 53/17/0/-/Konin Gr.118
+    n: 1
+  - id: '1'
+    uid: app53640kalisztab21-1
+    url: /documents/app53640kalisztab21/1/
+    unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 1
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 3
 myszakowek:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 nowawies-trabczyn:
   docs: 25
   span: 1589–1870
@@ -3071,9 +3386,14 @@ odpadki:
   span: ''
   letters: []
 olchowo:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1936'
+  letters:
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 3
 olesnica:
   docs: 62
   span: 1261–1936
@@ -3393,9 +3713,44 @@ olesnica-folwark:
   span: ''
   letters: []
 orlina-duza:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 7
+  span: 1797–1936
+  letters:
+  - id: '1'
+    uid: agad1169011745-1
+    url: /documents/agad1169011745/1/
+    unit_label: AGAD 1/169/0/1/1745
+    n: 1
+  - id: '8'
+    uid: app539680716-8
+    url: /documents/app539680716/8/
+    unit_label: APP 53/968/0/-/716
+    n: 8
+  - id: '9'
+    uid: app539680716-9
+    url: /documents/app539680716/9/
+    unit_label: APP 53/968/0/-/716
+    n: 1
+  - id: '12'
+    uid: app539680716-12
+    url: /documents/app539680716/12/
+    unit_label: APP 53/968/0/-/716
+    n: 3
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 3
+  - id: '2'
+    uid: app539680669-2
+    url: /documents/app539680669/2/
+    unit_label: APP 53/968/0/-/669
+    n: 1
+  - id: '10'
+    uid: app539680716-10
+    url: /documents/app539680716/10/
+    unit_label: APP 53/968/0/-/716
+    n: 5
 osiny:
   docs: 19
   span: 1589–1870
@@ -3496,21 +3851,76 @@ osiny:
     unit_label: 53/21/0/-/Pyzdry Gr.115
     n: 1
 ostrowiec:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1776'
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 41
 plociczne-moczydla:
   docs: 0
   span: ''
   letters: []
 podbiel:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 9
+  span: 1773–1805
+  letters:
+  - id: '8'
+    uid: app53170koningr115-8
+    url: /documents/app53170koningr115/8/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 1
+  - id: '2'
+    uid: app53170koningr116-2
+    url: /documents/app53170koningr116/2/
+    unit_label: 53/17/0/-/Konin Gr.116
+    n: 1
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 1
+  - id: '3'
+    uid: app53170koningr119-3
+    url: /documents/app53170koningr119/3/
+    unit_label: 53/17/0/-/Konin Gr.119
+    n: 1
+  - id: '1'
+    uid: app5320pozgr1181-1
+    url: /documents/app5320pozgr1181/1/
+    unit_label: 53/20/0/-/Poznań Gr.1181
+    n: 2
+  - id: '1'
+    uid: app53640kalisztab21-1
+    url: /documents/app53640kalisztab21/1/
+    unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 1
+  - id: '1'
+    uid: agad1169011745-1
+    url: /documents/agad1169011745/1/
+    unit_label: AGAD 1/169/0/1/1745
+    n: 1
+  - id: '23'
+    uid: oe1bu14525-23
+    url: /documents/oe1bu14525/23/
+    unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '14'
+    uid: oe1bu14526-14
+    url: /documents/oe1bu14526/14/
+    unit_label: Oe 1 Bü 14526
+    n: 1
 porabki:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '1'
+    uid: adwl85-1
+    url: /documents/adwl85/1/
+    unit_label: ADWł 85
+    n: 3
 posada:
   docs: 0
   span: ''
@@ -3697,9 +4107,19 @@ rogal:
   span: ''
   letters: []
 rosciszewo:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 2
+  span: 1776–1791
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 4
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 rydlowa-gora:
   docs: 0
   span: ''
@@ -3897,17 +4317,42 @@ stanislawow:
   span: ''
   letters: []
 stawisko:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 3
+  span: 1767–1771
+  letters:
+  - id: '1'
+    uid: app53170koningr114-1
+    url: /documents/app53170koningr114/1/
+    unit_label: 53/17/0/-/Konin Gr.114
+    n: 2
+  - id: '2'
+    uid: app53170koningr114-2
+    url: /documents/app53170koningr114/2/
+    unit_label: 53/17/0/-/Konin Gr.114
+    n: 1
+  - id: '6'
+    uid: app53170koningr115-6
+    url: /documents/app53170koningr115/6/
+    unit_label: 53/17/0/-/Konin Gr.115
+    n: 1
 stawiszyn:
   docs: 0
   span: ''
   letters: []
 studzianka:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 2
+  span: 1776–1860
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 24
+  - id: '1'
+    uid: app539680783-1
+    url: /documents/app539680783/1/
+    unit_label: APP 53/968/0/-/783
+    n: 18
 szetlew:
   docs: 7
   span: 1240–1791
@@ -4314,13 +4759,28 @@ tarczewo:
   span: ''
   letters: []
 tarszew-mlyn:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 2
+  span: 1776–1791
+  letters:
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 4
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 2
 tarszewo:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1936'
+  letters:
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 3
 tarszewo-mlyn:
   docs: 0
   span: ''
@@ -5849,9 +6309,49 @@ tumidaj:
   span: ''
   letters: []
 warta:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 8
+  span: 1280–1936
+  letters:
+  - id: '6'
+    uid: kdw-6
+    url: /documents/kdw/6/
+    unit_label: Kodeks Dyplomatyczny Wielkopolski
+    n: 2
+  - id: '26'
+    uid: kdw-26
+    url: /documents/kdw/26/
+    unit_label: Kodeks Dyplomatyczny Wielkopolski
+    n: 2
+  - id: '136'
+    uid: oe1bu9454-136
+    url: /documents/oe1bu9454/136/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '9'
+    uid: oe1bu14526-9
+    url: /documents/oe1bu14526/9/
+    unit_label: Oe 1 Bü 14526
+    n: 1
+  - id: '191'
+    uid: oe1bu9454-191
+    url: /documents/oe1bu9454/191/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '24'
+    uid: oe1bu9454-24
+    url: /documents/oe1bu9454/24/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: 265b
+    uid: oe1bu9454-265b
+    url: /documents/oe1bu9454/265b/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 1
 wielki-las:
   docs: 0
   span: ''
@@ -5861,9 +6361,24 @@ wincentowo:
   span: ''
   letters: []
 wlodzimirow:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 3
+  span: 1865–1936
+  letters:
+  - id: '4'
+    uid: apl399801333-4
+    url: /documents/apl399801333/4/
+    unit_label: APŁ 39/98/0/-/1333
+    n: 3
+  - id: '1'
+    uid: app539680669-1
+    url: /documents/app539680669/1/
+    unit_label: APP 53/968/0/-/669
+    n: 1
+  - id: '2'
+    uid: app539680669-2
+    url: /documents/app539680669/2/
+    unit_label: APP 53/968/0/-/669
+    n: 3
 wrabczyn:
   docs: 48
   span: 1240–1812
@@ -6174,9 +6689,14 @@ wygoda:
   span: ''
   letters: []
 wymyslow:
-  docs: 0
-  span: ''
-  letters: []
+  docs: 1
+  span: '1791'
+  letters:
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
 zagorowskie-oledry:
   docs: 0
   span: ''

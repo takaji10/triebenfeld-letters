@@ -2066,6 +2066,803 @@ places:
     variants:
     - Pawlow
     - Pawlower
+  anielewo:
+    display: Anielewo
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bartosz:
+    display: Bartosz
+    kind: stream
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bezslug:
+    display: Beźsług
+    kind: tavern
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bialobrzeg-karczma:
+    display: Karczma Białobrzeg
+    kind: tavern
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bialobrzeg-mlyn:
+    display: Białobrzeg Młyn
+    kind: mill
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bieganszczyzna:
+    display: Bieganszczyzna, Osada
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  biskupice-karczma:
+    display: Biskupice
+    kind: tavern
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  buda-wrabczynek:
+    display: Buda
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  budy:
+    display: Budy
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  bukowe:
+    display: Bukowe
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Bukow(?:e|a|u|o|em|ie|iu)(?![a-ząćęłńóśźż])'
+    tier: ''
+    variants: []
+
+  bukowe-hunters-lodge:
+    display: Hunter's lodge south of Bukowe
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  chrusciki:
+    display: Chruściki
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Chruścik\w*|Chruscik\w*|Chrosczyn\w*|Crosczin\w*|Adellzof\w*'
+    tier: ''
+    variants: []
+
+  cygany:
+    display: Cygany
+    kind: mounds
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  czarna-gora:
+    display: Czarna Góra
+    kind: hill
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  czarna-struga:
+    display: Czarna Struga
+    kind: river
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  czarnybrod:
+    display: Czarnybród
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Czarnybród\w*|Czarnybrod\w*|Czarn(?:y|em|ego)?\s+Bród\w*|Czarn(?:y|em|ego)?\s+Brod\w*'
+    tier: ''
+    variants: []
+
+  czerwonka:
+    display: Czerwonka
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  dluga-gorka:
+    display: Długa Górka
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  drzezgi:
+    display: Drzęzgi
+    kind: water-mill
+    area: trabczyn-zagorow
+    match: 'Drzęzg\w*|Drzezg\w*'
+    tier: ''
+    variants: []
+
+  dziadolina:
+    display: Dziadolina
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  glinianki:
+    display: Glinianki
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  grabina:
+    display: Grabina
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    match: 'Grabina(?![a-ząćęłńóśźż])|Grabinie(?![a-ząćęłńóśźż])|Grabiny(?![a-ząćęłńóśźż])|Grabinę(?![a-ząćęłńóśźż])'
+    tier: ''
+    variants: []
+
+  gradzen-las:
+    display: Grądzeń-Las
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  hagrowo:
+    display: Hagrowo
+    kind: unknown
+    area: trabczyn-zagorow
+    match: 'Hagrow\w*'
+    tier: ''
+    variants: []
+
+  huta-lukomska:
+    display: Huta Łukomska
+    kind: hamlet
+    area: trabczyn-zagorow
+    match: 'Huta\s+Łukomsk\w*|Huta\s+Lukomsk\w*|Stara\s+Huta\s+Lukom\w*'
+    match_in:
+    - match: 'Huta'
+      only_in: [app5314550221-6]
+    - match: 'Huta\s+(?:Nowa|nowa|stara|Stara)'
+      only_in: [adwl85-2]
+    tier: ''
+    variants: []
+
+  huta-trabczynska:
+    display: Huta Trąbczyńska
+    kind: hamlet
+    area: trabczyn-zagorow
+    match: 'Huta\s+Trąbczyńsk\w*|Huta\s+Trabczynsk\w*|Huta\s+Łazińsk\w*|Huta\s+Lazinsk\w*|Stara\s+Huta\s+Trąpcz\w*'
+    match_in:
+    - match: 'Huta'
+      only_in: [app53170koningr136-1]
+    tier: ''
+    variants: []
+
+  imielanka:
+    display: Imielanka
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  jamnica:
+    display: Jamnica
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  jasniczy:
+    display: Jasniczy
+    kind: unknown
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  jeziorko:
+    display: Jeziorko
+    kind: folwark
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kapelusz:
+    display: Kapelusz
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kirchol:
+    display: Kirchol
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kolonia-bialobrzeg:
+    display: Kolonia Białobrzeg
+    kind: colony
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kolonia-wrabczyn:
+    display: Kolonia Wrąbczyn
+    kind: settlement
+    area: trabczyn-zagorow
+    match: 'Wrombczyn\w*|Wrąbczyn\w*\s+Holendr\w*|Holendr\w*\s+Wrąbczyn\w*|Koloni\w*\s+Wrąbczyn\w*'
+    tier: ''
+    variants: []
+
+  kopczyk:
+    display: Kopczyk
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kopojno-parcele:
+    display: Kopojno-Parcele
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kosciolkow:
+    display: Kościołków
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Kościołkow\w*|Kosciolkow\w*'
+    tier: ''
+    variants: []
+
+  koszelewska-laka:
+    display: Koszelewska Łąka
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kowaliska:
+    display: Kowaliska
+    kind: unknown
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  krolestwo:
+    display: Królestwo
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  kruszyniak:
+    display: Kruszyniak
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  krzyzowe-jeziorko:
+    display: Krzyzowe Jeziorko
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  laski:
+    display: Laski
+    kind: folwark
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  lazinsk-drugi:
+    display: Łazińsk Drugi
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  lazinsk-pierwszy:
+    display: Łazińsk Pierwszy
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  lazinskie-oledry:
+    display: Łazińskie Olędry
+    kind: oleder-settlement
+    area: trabczyn-zagorow
+    match: 'Łazińsk\w*|Łazinsk\w*|Lazinsk\w*|Łązińsk\w*'
+    tier: ''
+    variants: []
+
+  lomow:
+    display: Łomów
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Łomow\w*|Lomow\w*|Łamow\w*|Łomów\w*|Łomy(?![a-ząćęłńóśźż])'
+    tier: ''
+    variants: []
+
+  lusnie-oledry:
+    display: Lusnie Olędry
+    kind: oleder-settlement
+    area: trabczyn-zagorow
+    match: 'Lusn\w*|Luśn\w*'
+    not_in: [adwl85-1]
+    tier: ''
+    variants: []
+
+  lutow:
+    display: Łutow
+    kind: windmills
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  maleniec:
+    display: Maleniec
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  malgorzatow:
+    display: Małgorzatów
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  maly:
+    display: Maly
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  maradz:
+    display: Maradz
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    match: 'Maradz\w*'
+    tier: ''
+    variants: []
+
+  maradz-oledry:
+    display: Maradz Olędry
+    kind: oleder-settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  miasykat:
+    display: Miąsykąt
+    kind: forest
+    area: trabczyn-zagorow
+    match: 'Miąsyk\w*|Miasyk\w*'
+    tier: ''
+    variants: []
+
+  mlocin:
+    display: Młocin
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  myszakow:
+    display: Myszaków
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Myszakow(?!ko)\w*|Misszakow\w*|Myssakow\w*|Myszacow\w*|Missakow\w*'
+    tier: ''
+    variants: []
+
+  myszakowek:
+    display: Myszakówek
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Myszakowko|Myszakówek|Myszakowek|Myszakowka|Myszakowku|Myszakowkiem|Myszakowkowi'
+    tier: ''
+    variants: []
+
+  odpadki:
+    display: Odpadki
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  olchowo:
+    display: Olchowo
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Olchow\w*'
+    tier: ''
+    variants: []
+
+  olesnica-folwark:
+    display: Oleśnica-Folwark
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  orlina-duza:
+    display: Orlina Duża
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Orlin\w*'
+    tier: ''
+    variants: []
+
+  ostrowiec:
+    display: Ostrowiec
+    kind: forest
+    area: trabczyn-zagorow
+    match: 'Ostrow(?:iec|c\w*)'
+    tier: ''
+    variants: []
+
+  plociczne-moczydla:
+    display: Płociczne Moczydła
+    kind: field
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  podbiel:
+    display: Podbiel
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Podbiel\w*'
+    tier: ''
+    variants: []
+
+  porabki:
+    display: Porąbki
+    kind: hamlet
+    area: trabczyn-zagorow
+    match: 'Porąbki(?![a-ząćęłńóśźż])|Porąbkach(?![a-ząćęłńóśźż])|Porąbkami(?![a-ząćęłńóśźż])|Porąbkom(?![a-ząćęłńóśźż])|Porąbka(?![a-ząćęłńóśźż])|Porąbku(?![a-ząćęłńóśźż])|Porąbkiem(?![a-ząćęłńóśźż])|Porąbków(?![a-ząćęłńóśźż])'
+    tier: ''
+    variants: []
+
+  posada:
+    display: Posada
+    kind: foresters-house
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  potaszniki:
+    display: Potaszniki
+    kind: unknown
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  rosciszewo:
+    display: Rosciszewo
+    kind: folwark
+    area: trabczyn-zagorow
+    match: 'Rościszew\w*|Rosciszew\w*|Roscieszew\w*'
+    tier: ''
+    variants: []
+
+  rydlowa-gora:
+    display: Rydlowa Góra
+    kind: mound
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  ryjew:
+    display: Ryjew
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  sadornicz:
+    display: Sadornicz
+    kind: unknown
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  sklanna-huta:
+    display: Sklanna Huta
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  skokamskie-oledry:
+    display: Skokamskie Olędry
+    kind: oleder-settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  smoleniec:
+    display: Smoleniec
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  stanislawow:
+    display: Stanisławów
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  stanislawow-foresters-house:
+    display: Forester's house southwest of Stanisławów
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  stawisko:
+    display: Stawisko
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    match: 'Stawisk\w*'
+    tier: ''
+    variants: []
+
+  stawiszyn:
+    display: Stawiszyn
+    kind: town
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  studzianka:
+    display: Studzianka
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Studziank\w*|Studzienk\w*'
+    tier: ''
+    variants: []
+
+  szubianka:
+    display: Szubianka
+    kind: forest
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  tarczewo:
+    display: Tarczewo
+    kind: folwark
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  tarszew-mlyn:
+    display: Tarszew
+    kind: water-mill
+    area: trabczyn-zagorow
+    match: '[Mm]łyn\w*\s+[Tt]arszew(?:sk)?\w*|[Tt]arszewsk\w*\s+[Mm]łyn\w*'
+    tier: ''
+    variants: []
+
+  tarszewo:
+    display: Tarszewo
+    kind: village
+    area: trabczyn-zagorow
+    match_in:
+    - match: 'Tarszewo(?![a-ząćęłńóśźż])'
+      only_in: [app539680669-1]
+    tier: ''
+    variants: []
+
+  tarszewo-mlyn:
+    display: Tarszewo Młyn
+    kind: mill
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-a:
+    display: Trąbczyn A
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-b:
+    display: Trąbczyn B
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-c:
+    display: Trąbczyn C
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-d:
+    display: Trąbczyn D
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-dworski:
+    display: Trąbczyn Dworski
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-e:
+    display: Trąbczyn E
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-f:
+    display: Trąbczyn F
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  trabczyn-g:
+    display: Trąbczyn G
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  tumidaj:
+    display: Tumidaj
+    kind: tavern
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  warta:
+    display: Warta River
+    kind: river
+    area: trabczyn-zagorow
+    match: 'Warthe\b|Wartę\b|Warty\b|Wartą\b|fluvio\s+Warta|fluvi\w*\s+Warta'
+    tier: ''
+    variants: []
+
+  wielki-las:
+    display: Wielki Las
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wincentowo:
+    display: Wincentowo
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wlodzimirow:
+    display: Włodzimirów
+    kind: village
+    area: trabczyn-zagorow
+    match: 'Włodzimir\w*|Włodzimierow\w*'
+    tier: ''
+    variants: []
+
+  wrabczyn-gorski:
+    display: Wrąbczyn Górski
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wrabczynek-dwor:
+    display: Wrąbczynek-Dwór
+    kind: hamlet
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wrabczynkowskie-holendry:
+    display: Wrąbczynkowskie Holendry
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wygoda:
+    display: Wygoda
+    kind: tavern
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  wymyslow:
+    display: Wymysłów
+    kind: isolated-dwellings
+    area: trabczyn-zagorow
+    match: 'Wymysłow\w*|Wymyslow\w*'
+    tier: ''
+    variants: []
+
+  zagorow-forest:
+    display: Zagórów Forest
+    kind: forest
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  zagorowskie-oledry:
+    display: Zagórowskie Olędry
+    kind: oleder-settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  zalesie:
+    display: Zalesie
+    kind: village
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  zbiersk-kolonia:
+    display: Zbiersk Kolonia
+    kind: settlement
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
+  zdzary:
+    display: Zdżary
+    kind: locale
+    area: trabczyn-zagorow
+    tier: ''
+    variants: []
+
 reject:
 - beden
 - bendlin[?]

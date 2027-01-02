@@ -8207,6 +8207,44 @@ zagorow.pl English is a source translation shown beside its original.
   Trąbczyn and the Łazińsk group get the same condensed shape with links to their
   full pages.
 
+## The local gazetteer index (t072, 2027-01-02)
+
+- **The 108 gazetteer places not yet in the register were added to
+  `reference/places.yml`**: display from the gazetteer heading, kind from the
+  gazetteer kind, `area: trabczyn-zagorow`, `tier: ''`, `variants: []` (empty on
+  purpose: bare variants auto-match in `entities._pattern_for`, so the patterns
+  live only in `match` / `match_in`).
+- **30 of the 108 got match patterns** whose hits were read against the document
+  text (`dataset/documents/*.json` `text`, the original-language field that
+  build_site_data matches): `bukowe`, `chrusciki`, `czarnybrod`, `drzezgi`,
+  `grabina`, `hagrowo`, `huta-lukomska`, `huta-trabczynska`, `kosciolkow`,
+  `lazinskie-oledry`, `lomow`, `lusnie-oledry`, `miasykat`, `myszakow`,
+  `myszakowek`, `ostrowiec`, `podbiel`, `porabki`, `rosciszewo`, `stawisko`,
+  `studzianka`, `tarszew-mlyn`, `wlodzimirow`, `warta`, `wymyslow`,
+  `orlina-duza`, `maradz`, `olchowo`, `kolonia-wrabczyn`, plus `tarszewo` by
+  `match_in` (app539680669-1 only). 104 document references in all.
+  `match_in` also limits `Huta` in app5314550221-6 (Huta Łukomska), `Huta` in
+  app53170koningr136-1 (Huta Trąbczyńska), and `Huta (Nowa|stara)` in adwl85-2
+  (Huta Łukomska); `not_in: [adwl85-1]` keeps `Lusn\w*` off the false `Lusnie`
+  of the visitation's inventory.
+- **78 left without a pattern**: no confident occurrence in the documents. The
+  traps: `Ingelfingen` is Prince Hohenlohe-Ingelfingen's title (never
+  Anielewo); `Stanisław-` prefixes match the personal name; `Trąbczyn A-G`
+  must have a non-letter boundary or matches `Güter`/`a dziada`; `Młyn\w*`
+  must be case-flexible (`[Mm]łyn`); `Wart[aęy]` matches the town Warta unless
+  narrowed; `Mały`, `Królestwo`, `Wygoda`, `Posada`, `Laski`, `Huta`, `Budy`,
+  `Biskupice`, `Kapelusz` are ordinary words and were not matched without a
+  distinctive phrase. The register entries stand without a pattern; their
+  pages have no document references until a source names them.
+- **Rebuilds after changing `places.yml`**: `python pipeline/build/build_site_data.py`
+  (rewrites `places_named.yml`, `places.yml`, `places_index.yml`, ratings and
+  search data), then `pipeline/build/references_site.py`,
+  `pipeline/build/person_pages.py --quiet`, `pipeline/places/place_pages.py --quiet`,
+  `pipeline/build/search_indexes.py`, Jekyll build, `pipeline/verify_site.py`.
+  `places_named.yml` now has 238 places with references (on the 30 new pages,
+  counts from 1 to 15 docs; `references_site.py` printed 238 places, 4534
+  references).
+
 ## The brief history built: the pilot and its rail (2027-01-02, t1034)
 
 - **Map features and name variants in prose (pilot, Szetlewek, 2027-01-02)**: the

@@ -27,8 +27,9 @@ single **Brief history** in paragraphs; the gazetteer text and its citations are
 kept, with the opening descriptor dropped where it repeats the header standfirst.
 The place pages' map appearances now sit as a group inside the one References
 section (`site/_includes/place-references.html`), the whole list collapsed behind
-"Show". The 108 gazetteer places not yet in the register still have no document
-index (t072), so their pages rest on the gazetteer's own text for now.
+"Show". The 108 gazetteer places were added to the register and 30 of them got
+document match patterns on 2027-01-02 (t072 done; 104 document references;
+the other 78 had no confident occurrence in the documents).
 
 **Later the same day (map features and name variants, all local pages).** Every
 local page whose sources allow it now closes its brief history with two prose

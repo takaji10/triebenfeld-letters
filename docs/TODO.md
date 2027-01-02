@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 5 decision, 2 task, 18 claude, 6 waiting.
+30 open: 5 decision, 2 task, 17 claude, 6 waiting.
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -39,14 +39,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Build gazetteer downloads (JSON, CSV, GeoJSON)** (`t069-build-gazetteer-downloads-json`, claude). Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of
       the 112 places, offered on the site. This is Claude's work and needs no answer
       from you.
-
-- [ ] **Index the local gazetteer places in the documents** (`t072-index-new-gazetteer-places`, claude). Step 7 of the gazetteer plan: the editor gave the word for the local Trąbczyn/Zagórów
-      area only (2027-01-02): match the 108 gazetteer places new to the register in the
-      documents (reference/places.yml match patterns from the gazetteer's names and
-      aliases, each pattern's hits counted and a sample line read before keeping it),
-      then rebuild the indexes and the place pages so the brief histories (t1034) can
-      draw on the corpus. The outstanding sources of docs/MISSING_SOURCES.md stay
-      outside it.
 
 - [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
       in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
