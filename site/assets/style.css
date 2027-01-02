@@ -1367,6 +1367,8 @@ body[data-related="off"] .lit-related { display: none; }
 .place-map .refs { margin: .4rem 0 0; }
 .place-docs h2, .place-maps h2, .place-cite-h { margin: 0 0 .5rem; font-size: 1.1rem; }
 .place-cite-h { margin-top: 2rem; }
+.place-cites > summary.place-cite-h { cursor: pointer; margin: 2rem 0 .5rem; font-size: 1.1rem; }
+.place-cites > summary.place-cite-h:hover { color: var(--accent); }
 .place-maps > .litlist > .litlist-body { margin-top: .4rem; }
 /* the target of a footnote jump flashes (assets/notejump.js) */
 @keyframes nj-flash { from { background: color-mix(in srgb, var(--accent) 24%, transparent); }

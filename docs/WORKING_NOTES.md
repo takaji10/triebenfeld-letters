@@ -8209,6 +8209,16 @@ zagorow.pl English is a source translation shown beside its original.
 
 ## The local gazetteer index (t072, 2027-01-02)
 
+- **Place-page citations are collapsed by default (2027-01-02, the editor's word)**:
+  `site/assets/place-citations.js`, loaded in `site/_layouts/place.html`, wraps
+  kramdown's `.place-cite-h` heading and `.footnotes` list in a
+  `<details class="place-cites" id="citations">` whose summary carries the
+  heading text. A click on `a[href^="#fn:"]`, a `#fn:` hash on load or a
+  hashchange opens the details and scrolls the target into view. CSS:
+  `.place-cites > summary.place-cite-h`. Without JavaScript the footnotes stay
+  visible. Only the place layout includes the script (person/letter pages
+  unchanged).
+
 - **The 108 gazetteer places not yet in the register were added to
   `reference/places.yml`**: display from the gazetteer heading, kind from the
   gazetteer kind, `area: trabczyn-zagorow`, `tier: ''`, `variants: []` (empty on

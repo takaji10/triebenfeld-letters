@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2027-01-02: Place-page citations hidden by default and opened on a footnote click
+
+At the editor's word the Citations block of a place page now sits in a `<details class="place-cites" id="citations">`: `site/assets/place-citations.js` (loaded by `site/_layouts/place.html`) wraps the kramdown-generated `.place-cite-h` heading and `.footnotes` list into the details on load, keeping the heading "Citations" (German "Belege") as its summary; clicking a superscript footnote link opens the details before the browser follows the `#fn:N` anchor, and a hash of `#fn:N` on load or hashchange opens it and scrolls the note into view. CSS adds the pointer cursor and hover colour on the summary. The footnotes stay visible if JavaScript is off. Rebuilt Jekyll; checks pass; committed and pushed.
+
 ## 2027-01-02: Index rulings for the newly matched places (t072 follow-up)
 
 The deploy's `check_rules.py --ci` failed at three gates not in `--fast`: `pipeline/literature/literature_index.py --check`, `pipeline/newspapers/newspapers_index.py --check` and `pipeline/places/places_index.py --check`, which demand a ruling for every new spelling of a place found in the literature, the newspapers and the place sources. Rulings were added: 23 place slugs in `literature/index.yml` (the false hits ruled no with their reasons: the other Grabinas, the Łomowskie Olędry = Bukowe, the Myszakowskie Olędry = Myszakówek, the surname Łaziński, the Rościszewski family seat, E. Stawiski the author, Wymysłowo in Poniec), 5 in `newspapers/index.yml`, 3 in `places/index.yml`. Ran the three indexes to rewrite mentions, then references_site, person_pages, place_pages, search_indexes, Jekyll; `check_rules.py --ci` and `verify_site.py` pass; committed and pushed with the workflow confirmed.
