@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 5 decision, 2 task, 15 claude, 8 waiting.
+31 open: 1 question, 5 decision, 2 task, 15 claude, 8 waiting.
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -284,3 +284,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Słowiński (2023): the number "twenty-five" photographs; whether the 1718 date is the Ostdeutscher Beobachter's or the annex's; and Jacek Kin's share of the translations.
       - Gulke's first name, and the Erdmann dates the book gives.
       Concerns: [Słowiński (2023)](/literature/slowinski2023/), [Słowiński & Połom (2024)](/literature/slowinskipolom2024/), [Żychliński (1885)](/literature/zychlinski1885/), [Chodyła (2015)](/literature/chodyla2015/), [Łukasiewicz (1997)](/literature/lukasiewicz1997/), [Paciorkowski (1776)](/literature/paciorkowski1776/), [Karwowski (1900)](/literature/karwowski1900/)
+
+- [ ] **Decide the plan for histories and major events on the place pages** (`t1033-place-histories-plan`, question). The plan in docs/PLACE_HISTORY_PLAN.md sets out how the whole site corpus would give
+      each place page a short History and a dated list of Major events with citations
+      (document, literature, newspaper, map), kept in reference/place_history/<slug>.yml
+      and rendered by place_pages.py. Trąbczyn and the main Trąbczyn Olęder settlement
+      get the same condensed shape, with links to the fuller pages. Seven decisions are
+      asked in its section 9; nothing is built until you give the word.
+      - The exception: the Łazińsk group (trabczynskie-stare-oledry, lazinskie-oledry and the two village pages) as default?
+      - Scope: the 144 local places first, and the register places outside the area only where the corpus has something of their own?
+      - Length: 120-250 words and 3-10 events a page?
+      - German written with the English in the same batch?
+      - Run the gazetteer index (t072, GAZETTEER_PLAN step 7) for the local area first?
+      - May timeline events carry a places list, the place events linking to /timeline/#id?
+      - Are the population figures of t091 taken up and t091 closed by this work?
+      Options: Proceed as planned: local pages first, 120-250 words and 3-10 events, German with English, running t072 first / Pilot first, and nothing more until I have seen the rendered pages / Write the histories now without t072, searching each place by hand
+      Concerns: [Trąbczyn](/places/trabczyn/), [Łazińskie Olędry](/places/lazinskie-oledry/), [Trąbczyńskie Stare Olędry](/places/trabczynskie-stare-oledry/), [Osiny](/places/osiny/)

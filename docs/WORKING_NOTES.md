@@ -8175,3 +8175,27 @@ zagorow.pl English is a source translation shown beside its original.
 - Rebuilt in order: newspapers_index.py --check, gazetteer.py --check, build_site_data.py,
   references_site.py, person_pages.py, place_pages.py, search_indexes.py; Jekyll build and
   verify_site.py passed (721 documents; 324 place pages; 0 broken links); check_rules passed.
+
+## The place pages: what the corpus gives and the history plan (2027-01-02, t1033)
+
+- The editor asked for a plan to build the place pages up from the whole corpus with
+  history and major events. The plan is `docs/PLACE_HISTORY_PLAN.md`; nothing is
+  built yet and t1033 (a question) asks seven decisions.
+- The counts a future session needs, measured 2027-01-02: 324 place pages
+  (`site/_data/places_pages.yml`): 216 register places (`reference/places.yml`),
+  140 gazetteer entries (`reference/gazetteer/`), 32 in both; the local area
+  (gazetteer plus the register's `area: trabczyn-zagorow` places) has 144 places
+  (140 + 34 less 30 in both). Documents naming a place
+  (`site/_data/places_named.yml`): none 116, 1-2 70, 3-9 74, 10-49 48, 50+ 16.
+  Of the 144 local places only 30 have a document indexed: the 108 gazetteer
+  places new to the register are not yet matched in the documents (GAZETTEER_PLAN
+  step 7, t072) and their pages rest on the gazetteer text alone.
+- `site/_data/timeline.yml` has 97 events and no place key; `reference/connections.yml`
+  has 19 connections over 58 documents (156 links between document pages); the
+  literature mentions cover 35 places
+  (`literature_mentions.yml`), the newspapers 7 (`newspapers_mentions.yml`).
+- The plan's proposed data is authored at `reference/place_history/<slug>.yml`
+  (history_en/de with footnotes, events with sources), rendered by
+  `pipeline/places/place_pages.py`; the gazetteer's own text is not rewritten.
+  Trąbczyn and the Łazińsk Olęder group get the same condensed shape with links to
+  their full pages.
