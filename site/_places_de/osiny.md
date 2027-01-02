@@ -41,6 +41,36 @@ Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn 
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom before the land court at Konin over a pond on the Łukom estate whose waters he said had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny; the court ordered an inspection of the ground.[^61] At the judicial inspection of the Trąbczyn estates on 9 July 1754 Osiny numbered one full farmer, two half-farmers, two cottagers and three female lodgers, and its cottages were old and in need of repair.[^62] In 1775 the royal boundary commission between Trąbczyn and Łukom named Osiny among the Prusimski villages whose bounds were in dispute.[^63] The village paid 17 złoty 15 groszy in the hearth tax of 1789,[^64] and the visitation of the parish of Trąbczyn in 1791 counted 71 Catholics at Osiny.[^65] In 1796 Osiny passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, and about 1797 the Prussian survey counted 6 houses and 55 inhabitants there.[^66][^67] On 18 July 1806 the Prince's agent Peter Friedrich von Triebenfeld let the farmer Blazy Kukulski one Hufe at Osiny in perpetual hereditary lease for a hundred Reichsthaler entry money and thirty a year, free of labour services.[^68] In September and November 1869 the peasants of Osiny petitioned in the liquidation of the Trąbczyn estate.[^69]
+
+[^61]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})
+
+[^62]: [APP, Konin Gr.136, p. 3 (inspection of 9 July 1754, entered 12 July 1754); p. 4 (the list of holders).]({% endraw %}{{ '/documents/app53170koningr136/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %}))
+
+[^63]: [APP, Konin Gr.145, p. 4 (the commission's act, 1775).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %})
+
+[^64]: [APP, Kalisz Tab.21, p. 12, entry 181 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
+
+[^65]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+
+[^66]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
+
+[^67]: [AGAD 1/169/0/1/1745, p. 3, entry 211 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
+
+[^68]: [HZAN, Oe 1 Bü 14526, document 6, pp. 1, 4, 6 (18 July 1806).]({% endraw %}{{ '/documents/oe1bu14526/6/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p4' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p6' | relative_url }}{% raw %}))
+
+[^69]: [APŁ 39/98/0/-/1333, p. 12, entries 115 and 117 (index of the file, about 1870).]({% endraw %}{{ '/documents/apl399801333/1/#p12' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

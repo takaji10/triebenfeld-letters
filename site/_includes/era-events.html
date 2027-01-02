@@ -21,6 +21,7 @@
     {%- if lang == 'de' and ev.note_de %}{%- assign ev_note = ev.note_de -%}{%- endif -%}
     {%- if ev_note %}<p>{{ ev_note }}</p>{% endif -%}
     <p class="tl-src">{% if lang == 'de' and ev.when_de %}{{ ev.when_de }}{% else %}{{ ev.when | default: ev.date }}{% endif %}{% if ev.sources %} &middot; {% for s in ev.sources %}{% assign s_text = s.text %}{% if lang == 'de' and s.text_de %}{% assign s_text = s.text_de %}{% endif %}{% if s.url %}<a href="{{ s.url | relative_url }}">{{ s_text }}</a>{% else %}{{ s_text }}{% endif %}{% unless forloop.last %} &middot; {% endunless %}{% endfor %}{% endif %}</p>
+    {%- if ev.places %}<p class="tl-places">{{ t.tl_places }}: {% for ps in ev.places %}{% assign _p = site.data.places_pages[ps] %}{% assign _pp = '/places/' | append: ps | append: '/' %}{% if lang == 'de' %}{% assign _pp = '/de/orte/' | append: ps | append: '/' %}{% endif %}<a href="{{ _pp | relative_url }}">{% if lang == 'de' and _p.heading_de %}{{ _p.heading_de }}{% elsif _p.heading %}{{ _p.heading }}{% else %}{{ ps }}{% endif %}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>{% endif -%}
   </div>
   {%- endfor -%}
 </div>

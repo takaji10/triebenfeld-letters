@@ -8194,7 +8194,9 @@ zagorow.pl English is a source translation shown beside its original.
   Of the 144 local places only 30 have a document indexed: the 108 gazetteer
   places new to the register are not yet matched in the documents (GAZETTEER_PLAN
   step 7, t072) and their pages rest on the gazetteer text alone.
-- `site/_data/timeline.yml` has 97 events and no place key; `reference/connections.yml`
+- `site/_data/timeline.yml` has 97 events and an optional `places:` list for the
+  brief history (12 events annotated for the pilot, shown by `era-events.html`);
+  `reference/connections.yml`
   has 19 connections over 58 documents (156 links between document pages); the
   literature mentions cover 35 places
   (`literature_mentions.yml`), the newspapers 7 (`newspapers_mentions.yml`).
@@ -8204,3 +8206,46 @@ zagorow.pl English is a source translation shown beside its original.
   `pipeline/places/place_pages.py`; the gazetteer's own text is not rewritten.
   Trąbczyn and the Łazińsk group get the same condensed shape with links to their
   full pages.
+
+## The brief history built: the pilot and its rail (2027-01-02, t1034)
+
+- Nine pilot files were written and committed (all `status: draft`, awaiting the
+  editor's look): `osiny`, `szetlewek`, `olesnica`, `nowawies-trabczyn`,
+  `bukowe`, `trabczyn`, `trabczynskie-stare-oledry`, `lazinskie-oledry` and the
+  authored `zagorowo` page. Run `python pipeline/places/place_history.py --missing`
+  to see the 135 local places still without one (9 of 144 done).
+- Rendering: `history_lines()` in `pipeline/places/place_pages.py` is called in
+  both page loops (`for pl in places` for the authored pages, and the auto loop
+  after the gazetteer `</section>`). It renumbers `[^n]` markers by adding the
+  place page's existing highest footnote number (the gazetteer's), appends the
+  history footnotes after them, wraps the text in `{% raw %}` with the page's
+  `.place-desc` markdown block, converts internal markdown links (`](/...)`) through
+  `relative_url`, and adds `<section class="place-gaz place-history" id="history">`
+  with `<h2>{{ t.place_brief_history_h2 }}</h2>`. The German place page shows the
+  English text with `lang="en"` until `text_de` is filled; `text_de` and
+  footnote `text_de` are already supported.
+- `pipeline/places/place_history.py --check` is a gate in `check_rules.py`'s
+  FAST_GATES and GATES, and `verify_site.py` checks that each slug with a file
+  renders `id="history"`. The checker validates slugs, markers vs notes,
+  `gazetteer_sources.yml` keys, links (`/documents/...`, `/literature/...`,
+  `/newspapers/...`, `/maps/...`, `/places/...`, `/people/...`, `/glossary/#...`,
+  `/timeline/#...`, `/eras/...`, external `http(s)`), and `places:` lists in
+  `site/_data/timeline.yml`.
+- Footnote text is the authored `text_en` (or `text_de` when present); when the
+  source key has `short` and `loc` in `gazetteer_sources.yml`, `short_note`
+  regenerates the short note from `refs` (literature, adwl85, agad1745 etc.), so
+  write `refs` with the exact `locator`. Source keys used by the pilot were added
+  to `gazetteer_sources.yml`: `apl399801333`, `iiihamdaiiinr12765`,
+  `ihagrrep7cnr3705`, `app5320pozgr1181`, `app539680782`, `app539680783`,
+  `apl399806603`, `breyer-lazinsk1936`, `zychlinski1891`, `dean2012warthegau`,
+  `kneifel1937`, `karwowski1900`.
+- `site/_data/timeline.yml` is authored (not generated); 12 events got a
+  `places: [slug, ...]` list, rendered by `site/_includes/era-events.html`
+  (i18n `tl_places`). Timeline events may link to places; the brief history can
+  link to `/timeline/#<id>` in its prose.
+- Still next: the **local gazetteer index (t072)** for the 108 gazetteer places
+  new to the register (match patterns in `reference/places.yml`, hits read), then
+  the sweep; the pilot is for the editor's look first. The editor's rulings are
+  in `docs/PLACE_HISTORY_PLAN.md` section 8 (one prose section labelled Brief
+  history, local places only, 120-250 words, English first, German later, t091
+  taken up).

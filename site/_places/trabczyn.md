@@ -58,6 +58,32 @@ The estate's forests were divided into precincts (*obręb*), each of three numbe
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+Trąbczyn was the village and manor at the centre of the estate of its name. Its tithes went to the Cistercians of Ląd from 1240, and in 1276 Duke Bolesław the Chaste gave the village to Count Mikołaj, treasurer of Ląd.[^92] In 1746 Paweł Prusimski and his wife Katarzyna Rozdrażewska granted the first Olęder charter on its southern woods, and in 1754, after Paweł's death, the estate was inspected at the widow's request.[^93][^94] The boundary dispute with Łukom was settled by a crown commission in 1775; the succession of the childless Prusimski brothers was adjudged on the Trąbczyn grounds on 29 March 1784, and Antoni Prusimski's estates were confiscated in 1794 after he joined the Kościuszko rising.[^95] On 9 August 1796 Friedrich Wilhelm II granted Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, whose agent Peter Friedrich von Triebenfeld let land to settlers from 1805 and parcelled the demesne farms with the King's consent of 1806.[^96] In 1807 the estates were returned to Antoni's daughter Michalina Prusimska, later Countess Miączyńska; she died at Trąbczyn on 19 January 1851.[^97] From 1 April 1940 the German occupation ran the commune as the Amtsbezirk Drommin.[^98]
+
+[^92]: *KDW*, vol. 1, nos. [222]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %}) and [460]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %}).
+
+[^93]: [APP, Konin Gr.145, p. 76 (the decree of 1775); Chodyła, *Zarys*, 28.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-28' | relative_url }}{% raw %}))
+
+[^94]: [APP, Konin Gr.136, p. 1 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p1' | relative_url }}{% raw %})
+
+[^95]: [APP, Konin Gr.145, p. 4 (1775); APP, Poznań Gr.1181, p. 1 (29 March 1784); HZAN, Oe 1 Bü 14525, document 12, p. 1 (1803, reciting the confiscation of 1794).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app5320pozgr1181/1/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/12/#p1' | relative_url }}{% raw %}))
+
+[^96]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796); HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805); APP, 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/15/#p1' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %}))
+
+[^97]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815); Żychliński, *Złota księga*, 221.]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/zychlinski1891/#p-221' | relative_url }}{% raw %}))
+
+[^98]: [Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten Gebieten 1874-1945, s.v. Amtsbezirk Drommin.](https://www.territorial.de/wart//konin/drommin.htm)
+
+</div>
+{% endraw %}
+</section>
+
 <section class="place-photos" id="photos">
 <h2>{{ t.place_photos_h2 }}</h2>
 <ul class="ph-grid place-photo-grid">

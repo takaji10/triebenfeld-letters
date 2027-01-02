@@ -163,6 +163,7 @@
   id: 1746-the-prusimskis-give-the-hollanders-their-charter
   when: '1746'
   era: prusimski-boundary
+  places: [trabczyn, trabczynskie-stare-oledry]
   title: The Prusimskis give the Hollanders their charter
   note: 'Paweł Prusimski and his wife Katarzyna, born Rozdrażewska, grant German Olęder settlers ("Hollanders") the woods and wastes south of the manor of Trąbczyn; from this charter come the Trąbczyńskie Stare Olędry, later called Łazińsk. The charter itself is lost; it is known because the boundary decree of 1775 and the summons of 1860 cite it.'
   sources:
@@ -180,6 +181,7 @@
   id: 1754-the-estate-is-inspected-fifteen-oleders
   when: 9 July 1754
   era: prusimski-boundary
+  places: [trabczyn, nowawies-trabczyn, osiny, lazy-trabczyn, trabczynskie-stare-oledry]
   title: 'The estate is inspected and fifteen Olęders counted'
   note: 'At the request of Katarzyna Prusimska, now the chamberlain''s widow, the court inspects the manor of Trąbczyn and its villages Nowa Wieś, Osiny, Łazy, the Olędry and Huta. Fifteen Olęder settlers are there, some well built, others living in huts dug into the ground, and the best oaks have been cut.'
   sources:
@@ -343,6 +345,7 @@
   id: 1784-the-succession-is-adjudged-on-the-trabczyn
   when: 29 March 1784
   era: prusimski-boundary
+  places: [trabczyn]
   title: The succession is adjudged on the Trąbczyn grounds
   note: The condescensio divides the childless brothers' maternal fortune among six heirs and adjudges the paternal substance to their nephew Antoni in Kolno, starost of Niszczewice — the last Polish owner of Trąbczyn.
   sources:
@@ -387,6 +390,7 @@
   id: 1794-the-kosciuszko-uprising-the-prusimski-estates-are
   when: '1794'
   era: insurgency
+  places: [trabczyn]
   title: The Kościuszko uprising; the Prusimski estates are confiscated
   note: Antoni Prusimski, starost and owner of Trąbczyn, Kamionna and Kolno, joins the rising against the partitioning powers; Prussia confiscates his property. These are the estates a Prussian prince will be given two years later.
   sources:
@@ -500,6 +504,7 @@
   id: 1796-the-king-grants-the-prusimski-estates
   when: 9 August 1796
   era: hohenlohe
+  places: [trabczyn, szetlewek, nowawies-trabczyn, osiny]
   title: The King grants the Prusimski estates
   note: On minister von Hoym's proposal, Friedrich Wilhelm II grants Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, Kamionna and Kolno, Trąbczyn with its villages and Brzyce — confiscated from the fugitive owner — and reckons Hohenlohe-Ingelfingen's yearly income from them at 4,000 Thaler.
   sources:
@@ -584,6 +589,7 @@
   id: 1798-szetlewek-is-sold
   when: 1 October 1798
   era: hohenlohe
+  places: [szetlewek]
   title: Szetlewek is sold
   note: 'In the first sale the demesne farm of Szetlewek near Trąbczyn, 1,000 Morgen, goes to the miller Samuel Lucke for 12,333 Thaler, of which 8,333 go straight to a creditor who held the farm in mortgage.'
   sources:
@@ -685,6 +691,7 @@
   id: 1805-270-hufen-let-to-settlers
   when: 6 April 1805
   era: hohenlohe
+  places: [trabczyn, nowawies-trabczyn, osiny]
   title: 270 Hufen let to settlers
   note: Triebenfeld lets 270 Hufen at Trąbczyn, Łazy, Osiny, Neudorff and Przybysław in hereditary lease, at 300 Thaler a Hufe on entry and 15 a year in rent; through the following year the estates' court records one lease after another, at first on the same terms and by the spring of 1806 at 100 Thaler on entry and 30 a year per Hufe.
   sources:
@@ -716,6 +723,7 @@
   id: 1806-the-king-consents-to-the-parcelling
   when: 28 January 1806
   era: hohenlohe
+  places: [trabczyn, szetlewek, olesnica]
   title: The King consents to the parcelling
   note: The chamber at Kalisz allows the demesne farms of both lordships to be divided into holdings and the labour services turned into a money rent — keeping back part of Trąbczyn and part of the forest, and requiring compensation for the subjects' rights of pasture and wood.
   sources:
@@ -785,6 +793,7 @@
   id: 1807-the-estates-are-returned-to-prusimski-s
   when: 21 July 1807
   era: restitution
+  places: [trabczyn]
   title: The estates are returned to Prusimski's daughter
   note: 'Michalina Dąbska, born Prusimska, petitions the Governing Commission at Dresden, which extends Napoleon''s decree for Wybicki to her. The estates are to return to their true owners, though the decree names none and says nothing of the debts secured on them. In October a judge takes Trąbczyn from Hohenlohe-Ingelfingen''s officials, without any court''s judgment. He never gets it back.'
   sources:
@@ -1217,6 +1226,7 @@
   id: 1851-michalina-miaczynska-dies-at-trabczyn
   when: 19 January 1851
   era: wlodzimierz
+  places: [trabczyn]
   title: Michalina Miączyńska dies at Trąbczyn
   note: The last of the Prusimskis, who regained Trąbczyn in 1807, dies at Trąbczyn; her son Włodzimierz Miączyński holds the estate after her.
   sources:
@@ -1341,6 +1351,7 @@
   id: 1894-the-forest-rights-are-given-up-for
   when: 12 October 1894
   era: wlodzimierz
+  places: [lazinskie-oledry]
   title: The forest rights are given up for land
   note: By a voluntary transaction of 1892, confirmed in 1894, the colonists give up their rights in "Studzianka" once and for all to the owner of Trąbczyn, Countess Maria Wielopolska, for 393 Morgen of manor land — four Morgen to most farmsteads, six to seven of them.
   sources:
@@ -1399,6 +1410,7 @@
   id: 1940-the-commune-of-trabczyn-becomes-the-amtsbezirk
   when: 1 April 1940
   era: twentieth-century
+  places: [trabczyn]
   title: The commune of Trąbczyn becomes the Amtsbezirk Drommin
   note: The German occupation renames the rural commune — provisionally from November 1939, confirmed on 18 May 1943 — and runs it from an Amtskommissar at Grabina.
   sources:

@@ -33,6 +33,34 @@ hits_docs_count: 15
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+The visitation of the parish of Trąbczyn in 1791 entered the Olędry with 86 Catholics and 189 dissidents,[^95] and the hearth-tax register of 1789 put the Hollander settlement of Trąbczyn at 35 złoty.[^96] The royal deed of 9 August 1796 named Hauland Trąbczyński among the villages granted to Prince Hohenlohe-Ingelfingen.[^97] On 14 March 1820 the village board of the old Olęder colony on the Trąbczyn estate engaged Samuel Adolph of Borwiezer Holland as teacher of its school.[^98] In October 1860 Count Włodzimierz Miączyński counterclaimed before the civil tribunal at Kalisz against 97 colonists, 80 of the Staro-Łazińska and 17 of the Nowo-Łazińska colony, over their rights in his forest.[^99] The colonists petitioned the peasant-reform committee in December 1867 and August 1868 for their old forest rights,[^100] and under the ukase of 2 March 1864 91 farmsteads of the Łazińsk colony passed into full peasant ownership.[^101] In 1892 the colony gave up its forest and pasture servitudes for land, and after the survey of 1896 its whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^102]
+
+[^95]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+
+[^96]: [APP, Kalisz Tab.21, p. 12, entry 183 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
+
+[^97]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
+
+[^98]: [APP 53/968/0/-/782, p. 1 (14 March 1820).]({% endraw %}{{ '/documents/app539680782/1/#p1' | relative_url }}{% raw %})
+
+[^99]: [APP 53/968/0/-/783, p. 1 (19 October 1860).]({% endraw %}{{ '/documents/app539680783/1/#p1' | relative_url }}{% raw %})
+
+[^100]: [APŁ 39/98/0/-/1333, document 5, p. 1 (18 December 1867); document 6, p. 4 (22 August 1868).]({% endraw %}{{ '/documents/apl399801333/5/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399801333/6/#p4' | relative_url }}{% raw %}))
+
+[^101]: [APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).]({% endraw %}{{ '/documents/apl399806603/1/#p1' | relative_url }}{% raw %})
+
+[^102]: [APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897).]({% endraw %}{{ '/documents/apl399806603/4/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399806603/5/#p1' | relative_url }}{% raw %}))
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

@@ -1,0 +1,81 @@
+slug: osiny
+status: draft
+text_en: |
+  In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom before the land court at Konin over a pond on the Łukom estate whose waters he said had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny; the court ordered an inspection of the ground.[^1] At the judicial inspection of the Trąbczyn estates on 9 July 1754 Osiny numbered one full farmer, two half-farmers, two cottagers and three female lodgers, and its cottages were old and in need of repair.[^2] In 1775 the royal boundary commission between Trąbczyn and Łukom named Osiny among the Prusimski villages whose bounds were in dispute.[^3] The village paid 17 złoty 15 groszy in the hearth tax of 1789,[^4] and the visitation of the parish of Trąbczyn in 1791 counted 71 Catholics at Osiny.[^5] In 1796 Osiny passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, and about 1797 the Prussian survey counted 6 houses and 55 inhabitants there.[^6][^7] On 18 July 1806 the Prince's agent Peter Friedrich von Triebenfeld let the farmer Blazy Kukulski one Hufe at Osiny in perpetual hereditary lease for a hundred Reichsthaler entry money and thirty a year, free of labour services.[^8] In September and November 1869 the peasants of Osiny petitioned in the liquidation of the Trąbczyn estate.[^9]
+text_de: ''
+footnotes:
+- n: 1
+  text_en: "APP, 53/6/0/-/17, fol. 1 (12 June 1589)."
+  refs:
+  - source: courtbook-1589
+    locator: fol. 1
+    link: /documents/app536017/1/#p1
+    status: linked
+- n: 2
+  text_en: "APP, Konin Gr.136, p. 3 (inspection of 9 July 1754, entered 12 July 1754); p. 4 (the list of holders)."
+  refs:
+  - source: konin-gr136
+    locator: p. 3
+    link: /documents/app53170koningr136/1/#p3
+    status: linked
+  - source: konin-gr136
+    locator: p. 4
+    link: /documents/app53170koningr136/1/#p4
+    status: linked
+- n: 3
+  text_en: "APP, Konin Gr.145, p. 4 (the commission's act, 1775)."
+  refs:
+  - source: konin-gr145
+    locator: p. 4
+    link: /documents/app53170koningr145/1/#p4
+    status: linked
+- n: 4
+  text_en: "APP, Kalisz Tab.21, p. 12, entry 181 (1789)."
+  refs:
+  - source: kalisz-tab21
+    locator: p. 12, entry 181
+    link: /documents/app53640kalisztab21/1/#p12
+    status: linked
+- n: 5
+  text_en: "ADWł 85, p. 3 (visitation of 1791)."
+  refs:
+  - source: adwl85
+    locator: p. 3
+    link: /documents/adwl85/1/#p3
+    status: linked
+- n: 6
+  text_en: "HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796; copy certified at Kalisz in July 1800)."
+  refs:
+  - source: oe1bu14525
+    locator: document 1, p. 3
+    link: /documents/oe1bu14525/1/#p3
+    status: linked
+- n: 7
+  text_en: "AGAD 1/169/0/1/1745, p. 3, entry 211 (about 1797)."
+  refs:
+  - source: agad1745
+    locator: entry 211
+    link: /documents/agad1169011745/1/#p3
+    status: linked
+- n: 8
+  text_en: "HZAN, Oe 1 Bü 14526, document 6, pp. 1, 4, 6 (18 July 1806)."
+  refs:
+  - source: oe1bu14526
+    locator: document 6, p. 1
+    link: /documents/oe1bu14526/6/#p1
+    status: linked
+  - source: oe1bu14526
+    locator: document 6, p. 4
+    link: /documents/oe1bu14526/6/#p4
+    status: linked
+  - source: oe1bu14526
+    locator: document 6, p. 6
+    link: /documents/oe1bu14526/6/#p6
+    status: linked
+- n: 9
+  text_en: "APŁ 39/98/0/-/1333, p. 12, entries 115 and 117 (index of the file, about 1870)."
+  refs:
+  - source: apl399801333
+    locator: p. 12
+    link: /documents/apl399801333/1/#p12
+    status: linked

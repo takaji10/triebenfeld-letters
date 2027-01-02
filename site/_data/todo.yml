@@ -630,12 +630,17 @@ items:
   kind: claude
   text: 'The editor approved the plan in docs/PLACE_HISTORY_PLAN.md (2027-01-02): one Brief history section,
     in prose paragraphs and 120-250 words, on each of the 144 local Trąbczyn/Zagórów place pages, cited
-    to the documents, literature and newspapers, English first and the German later. The work begins with
-    the local gazetteer index (t072), then a pilot for the editor''s look, then batches. Trąbczyn and
-    the Łazińsk group (trabczynskie-stare-oledry, lazinskie-oledry and the village pages) get the same
+    to the documents, literature and newspapers, English first and the German later. The pilot is built
+    (2027-01-02) on nine pages (osiny, szetlewek, olesnica, nowawies-trabczyn, bukowe, trabczyn, trabczynskie-stare-oledry,
+    lazinskie-oledry, zagorowo) and waits for the editor''s look; the local gazetteer index (t072) is
+    next, before the sweep of the remaining 135 local places. Trąbczyn and the Łazińsk group get the same
     condensed shape with links to their fuller pages, and the population figures of t091 are taken up
     and t091 closes with this work.'
-  points: []
+  points:
+  - 'Pilot: nine pages in reference/place_history/, English only, the German saved for later; the editor''s
+    look before the sweep.'
+  - 'Next: the local gazetteer index (t072) for the 108 gazetteer places new to the register, then batches
+    of the remaining local places.'
   options: []
   links:
   - label: Trąbczyn
@@ -649,7 +654,7 @@ items:
   nc: ''
   note: ''
   editor_note: ''
-  h: afa4d8c5
+  h: 859177a7
 counts:
   question: 0
   decision: 5

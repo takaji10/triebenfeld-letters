@@ -37,6 +37,34 @@ Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical recor
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom at the Konin land court over a pond on the Łukom estate whose waters had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny.[^56] At the inspection of 9 July 1754 Nowa Wieś held fifteen Olęder settlers with the sixteenth plot empty; the settlement had two half-farmers, two cottagers and a lodger, beside its small manor farm.[^57] In 1789 the village paid 12 złoty 15 groszy in hearth tax,[^58] and the visitation of 1791 counted 65 Catholics there.[^59] About 1797 the Prussian survey numbered 5 houses and 49 inhabitants at Nowawies Trąbczyn.[^60] In 1796 the village passed with Trąbczyn to Prince Hohenlohe-Ingelfingen,[^61] and in the preliminary lease agreement of 6 April 1805 its lands were among the 270 Hufen made over out of Trąbczyn, Łazy, Osiny, Nowa Wieś and Przybysław to hereditary lessees.[^62] In May 1865 the peasants of Nowawies petitioned in the liquidation, and in August 1865 Count Włodzimierz Miączyński petitioned the Kalisz Commission against the return of six farmsteads in the village to the peasants who had held them.[^63]
+
+[^56]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})
+
+[^57]: [APP, Konin Gr.136, p. 4 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
+
+[^58]: [APP, Kalisz Tab.21, p. 12, entry 182 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
+
+[^59]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+
+[^60]: [AGAD 1/169/0/1/1745, p. 2, entry 194 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p2' | relative_url }}{% raw %})
+
+[^61]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %}))
+
+[^62]: [HZAN, Oe 1 Bü 14526, document 15, p. 1 (6 April 1805).]({% endraw %}{{ '/documents/oe1bu14526/15/#p1' | relative_url }}{% raw %})
+
+[^63]: [APŁ 39/98/0/-/1333, p. 3, entry 25 (index of the file: petition of the peasants of Nowawies, 21 May/2 June 1865); document 3, p. 1 (10/22 August 1865).]({% endraw %}{{ '/documents/apl399801333/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399801333/3/#p1' | relative_url }}{% raw %}))
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

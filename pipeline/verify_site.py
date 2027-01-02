@@ -614,6 +614,10 @@ def main():
                         fail(f'place page: {base}/{slug}/ shows no source section')
                 elif 'class="place-gaz"' not in built:
                     fail(f'place page: {base}/{slug}/ shows no gazetteer section')
+                if os.path.isfile(os.path.join(ROOT, 'reference', 'place_history',
+                                               slug + '.yml')):
+                    if 'id="history"' not in built:
+                        fail(f'place page: {base}/{slug}/ shows no Brief history')
                 for s in pl.get('sources') or []:
                     if not s.get('visible'):
                         continue

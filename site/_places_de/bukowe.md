@@ -43,6 +43,26 @@ Village east of Łukom. The name is an adjective for beech trees (*Buk*). Accord
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+Bukowe was laid out as an Olęder settlement of the Łukom estate before 1789, on land cleared or converted from an older village.[^12] About 1790 Karol Perthées marked it as an Olęder settlement on his sketch of the parish of Zagórów.[^13] In 1791 the visitation of the parish entered Bukowe with Budy at 74 inhabitants, all Catholics.[^14] A glassworks of the second half of the seventeenth century, excavated in 1975 south of the village, shows an earlier working of the site.[^15]
+
+[^12]: [Zbigniew Chodyła, Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746-1793 (2015), 70, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %}))
+
+[^13]: [Karol Perthées, "Geograficzno statystyczne opisanie parafiów Królestwa Polskiego w roku 1796," 125 (image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
+
+[^14]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/#p5' | relative_url }}{% raw %})
+
+[^15]: [Mucha and Olczak, “Bukowe,” 279–280.]({% endraw %}{{ '/literature/muchaolczak1976/#p-279' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

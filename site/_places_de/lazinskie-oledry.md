@@ -31,8 +31,30 @@ hits_docs_count: 0
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+After the amalgamation of the Staro- and Nowo-Łazińska colonies, the colony of Łazińsk stood in the commune of Trąbczyn, Pyzdry circuit. Its liquidation table, made under the ukase of 2 March 1864, listed 91 farmsteads which passed into full peasant ownership,[^1] and a certified copy of the table was made at Kalisz on 10 September 1869.[^2] By a voluntary transaction of 14 June 1892, confirmed by the Kalisz Governorate Board for Peasant Affairs on 29 April 1894, the peasants gave up their forest and pasture servitudes for land, and after the survey of 1896 the whole peasant allotment was entered at 1,068 desiatins 1,272 sazhens.[^3] In July 1936 Albert Breyer recorded that the colony of Łazińsk had 2,040 Morgen and 250 farmers.[^4]
+
+[^1]: [APŁ 39/98/0/-/6603, document 1, p. 1 (liquidation table of 1868).]({% endraw %}{{ '/documents/apl399806603/1/#p1' | relative_url }}{% raw %})
+
+[^2]: [APŁ 39/98/0/-/6603, document 2, p. 1 (copy certified at Kalisz, 10 September 1869).]({% endraw %}{{ '/documents/apl399806603/2/#p1' | relative_url }}{% raw %})
+
+[^3]: [APŁ 39/98/0/-/6603, document 4, p. 1 (transaction of 14 June 1892); document 5, p. 1 (29 November 1897).]({% endraw %}{{ '/documents/apl399806603/4/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/apl399806603/5/#p1' | relative_url }}{% raw %}))
+
+[^4]: [APP 53/968/0/-/669, document 1, p. 10 (July 1936).]({% endraw %}{{ '/documents/app539680669/1/#p10' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}
 {% include references.html refs=p_refs heading="h2" %}
+
+<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

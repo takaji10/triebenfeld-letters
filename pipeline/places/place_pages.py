@@ -140,7 +140,7 @@ def generated_cite(f_, cite, name=''):
 
 
 def footnote_md(f_, name=''):
-    text = (f_.get('text') or '').strip()
+    text = (f_.get('text') or f_.get('text_en') or '').strip()
     links = []
     for r_ in (f_.get('refs') or []):
         if r_.get('status') == 'linked' and r_.get('link'):
@@ -234,6 +234,74 @@ def link_maps(text, lang):
 
 def yaml_str(v):
     return json.dumps(v, ensure_ascii=False)
+
+
+HISTORY_DIR = os.path.join(ROOT, 'reference', 'place_history')
+
+
+def history_entry(slug):
+    """The authored brief history of a place (reference/place_history/<slug>.yml),
+    or {}. Written by hand from the corpus; docs/PLACE_HISTORY_PLAN.md."""
+    p = os.path.join(HISTORY_DIR, slug + '.yml')
+    if not os.path.isfile(p):
+        return {}
+    with open(p, encoding='utf-8') as f:
+        return yaml.safe_load(f) or {}
+
+
+def internal_md_links(text):
+    """An absolute in-site markdown link goes through relative_url, as the
+    gazetteer's glossary links do, so it carries the live site's prefix."""
+    return re.sub(r'\]\((/[^)\s]+)\)',
+                  lambda m: '](' + _liquid_url(m.group(1)) + ')', text)
+
+
+def history_lines(slug, lang, start_n, head=''):
+    """The Brief history section of a place page (reference/place_history/):
+    prose in paragraphs, its footnotes numbered after the gazetteer's
+    (offset start_n). English first; until `text_de` is written the English
+    text stands on the German page too, as the gazetteer text does. Returns
+    (lines, last footnote number)."""
+    h = history_entry(slug)
+    en = (h.get('text_en') or '').strip()
+    de = (h.get('text_de') or '').strip()
+    if lang == 'de' and de:
+        text, lang_attr = de, 'de'
+    else:
+        text, lang_attr = en, 'en'
+    if not text:
+        return [], start_n
+    nums = []
+
+    def _num(m):
+        n = int(m.group(1))
+        nums.append(n)
+        return '[^%d]' % (start_n + n)
+    text = re.sub(r'\[\^(\d+)\]', _num, text)
+    text = link_maps(text, lang)
+    text = internal_md_links(text)
+    out = ['<section class="place-gaz place-history" id="history">',
+           '<h2>{{ t.place_brief_history_h2 }}</h2>', '',
+           '{% raw %}',
+           f'<div class="place-desc" lang="{lang_attr}" markdown="1">', '',
+           text, '']
+    issued = []
+    for f_ in h.get('footnotes') or []:
+        try:
+            n = int(f_['n'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if n not in nums:
+            continue
+        g_ = dict(f_)
+        g_['n'] = start_n + n
+        if lang == 'de' and f_.get('text_de'):
+            g_['text'] = f_.get('text_de')
+        out.append('[^%d]: ' % g_['n'] + footnote_md(g_, head or ''))
+        out.append('')
+        issued.append(g_['n'])
+    out += ['</div>', '{% endraw %}', '</section>', '']
+    return out, (max(issued) if issued else start_n)
 
 
 sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'cemeteries'))
@@ -543,6 +611,8 @@ def main():
                 for para in [x.strip() for x in desc.strip().split('\n\n') if x.strip()]:
                     body += ['<p>' + html.escape(para, quote=False) + '</p>', '']
                 body += ['</div>', '</section>', '']
+            _hl, _ = history_lines(slug, lang, 0, pl.get('heading') or '')
+            body += _hl
             body += place_photo_lines(slug, lang)
             body += heimatkarte_lines(slug, lang)
             body += cemetery_lines(slug, gaz_entry(slug), lang)
@@ -716,6 +786,14 @@ def main():
                     body.append('')
                 body += ['</div>', '{% endraw %}', '']
             body += ['</section>', '']
+            # The Brief history (docs/PLACE_HISTORY_PLAN.md): one prose section,
+            # its footnotes after the gazetteer's (the page's marker numbers are
+            # made unique across both texts). English first; German later.
+            _hn = max([int(f_['n']) for f_ in fns] or [0]) if fns else 0
+            _hl, _hend = history_lines(slug, lang, _hn,
+                                       g.get('heading') or a['heading'])
+            body += _hl
+            has_hist_fn = _hend > _hn
             # the place's cemetery of the editor's survey, if it has one: a section of this page
             # (the editor, 2026-12-16), not a page of its own
             body += place_photo_lines(slug, lang)
@@ -730,7 +808,7 @@ def main():
                      '{% include references.html refs=p_refs heading="h2" %}', '']
             # kramdown puts the footnotes at the end of the page: the
             # heading is the last thing before them
-            if fns:
+            if fns or has_hist_fn:
                 body += ['<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>', '']
             fm = ['---',
                   'layout: place',

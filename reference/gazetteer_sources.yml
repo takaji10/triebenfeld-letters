@@ -151,6 +151,15 @@ sources:
     short: "AGAD 1/169/0/1/1745"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
     loc: entry
 
+  apl399801333:
+    cite: >-
+      APŁ 39/98/0/-/1333, the Kalisz peasant-affairs office's file on the
+      liquidation tables of the Trąbczyn estate, 1864 to 1870
+    kind: archive
+    resolve: document
+    document: apl399801333-1
+    in_project: "whole (apl399801333)"
+
   kalisz-tab21:
     cite: "APP 53/64/0/-/Kalisz Tab.21, the hearth-tax register of 1789"
     kind: archive
@@ -279,6 +288,111 @@ sources:
       "letter 24": {document: oe1bu9454-24}
       "letter 212": {document: oe1bu9454-212}
       "letter 213": {document: oe1bu9454-213}
+
+  iiihamdaiiinr12765:
+    cite: >-
+      GStA PK, III. HA MdA, III Nr. 12765, the Prussian foreign ministry's
+      file on Prince Friedrich Ludwig of Hohenlohe-Ingelfingen's claim for
+      compensation for his Trąbczyn estates
+    kind: archive
+    resolve: document
+    document: iiihamdaiiinr12765-2
+    in_project: "whole (iiihamdaiiinr12765), 24 documents"
+
+  ihagrrep7cnr3705:
+    cite: >-
+      GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, Triebenfeld's petition of
+      18 September 1805 for the sequestration of the Oleśnica estate
+    kind: archive
+    resolve: document
+    document: ihagrrep7cnr3705-1
+    in_project: "whole (ihagrrep7cnr3705)"
+
+  app5320pozgr1181:
+    cite: >-
+      APP 53/20/0/-/Poznań Gr.1181, the condescensio decree of 29 March 1784
+      on the succession of the Prusimski brothers
+    kind: archive
+    resolve: document
+    document: app5320pozgr1181-1
+    in_project: "whole (app5320pozgr1181), 14 pages"
+
+  app539680782:
+    cite: >-
+      APP 53/968/0/-/782, the contract of 14 March 1820 between the village
+      board of the old Olęder colony on the Trąbczyn estate and the teacher
+      Samuel Adolph
+    kind: archive
+    resolve: document
+    document: app539680782-1
+    in_project: "whole (app539680782)"
+
+  app539680783:
+    cite: >-
+      APP 53/968/0/-/783, the printed summons of 19 October 1860 in Count
+      Włodzimierz Miączyński's counterclaim against 97 colonists of Trąbczyn
+    kind: archive
+    resolve: document
+    document: app539680783-1
+    in_project: "whole (app539680783)"
+
+  apl399806603:
+    cite: >-
+      APŁ 39/98/0/-/6603, the liquidation table of the Łazińsk colony (1868),
+      its copy (1869) and the later entries to 1901
+    kind: archive
+    resolve: document
+    document: apl399806603-1
+    in_project: "whole (apl399806603), 6 documents"
+
+  breyer-lazinsk1936:
+    cite: >-
+      APP 53/968/0/-/669, Albert Breyer's notebook of July 1936 from Łazińsk
+      and Emilienheim, document 1
+    kind: archive
+    resolve: document
+    document: app539680669-1
+    in_project: "whole (app539680669, document 1)"
+
+  zychlinski1891:
+    cite: >-
+      Teodor Żychliński, Złota księga szlachty polskiej, rocznik XIII
+      (Poznań 1891), pp. 219-225: the Miączyński family
+    kind: book
+    resolve: literature
+    work: zychlinski1891
+    short: "Żychliński, *Złota księga*"
+    loc: lit
+
+  dean2012warthegau:
+    cite: >-
+      Joseph Robert White, Martin Dean, Jolanta Kraemer and Evelyn Zegenhagen,
+      Encyclopedia of Camps and Ghettos 1933-1945, vol. II: Ghettos in
+      German-Occupied Eastern Europe, Warthegau Region (2012)
+    kind: book
+    resolve: literature
+    work: dean2012warthegau
+    short: "White et al., *Encyclopedia of Camps and Ghettos*"
+    loc: lit
+
+  kneifel1937:
+    cite: >-
+      Eduard Kneifel, Die evangelisch-augsburgischen Gemeinden der Kalischer
+      Diözese (1937)
+    kind: book
+    resolve: literature
+    work: kneifel1937
+    short: "Kneifel, *Die evangelisch-augsburgischen Gemeinden*"
+    loc: lit
+
+  karwowski1900:
+    cite: >-
+      Stanisław Karwowski, "Klasztor pp. cystersek w Ołoboku" (1900)
+    kind: article
+    resolve: literature
+    work: karwowski1900
+    short: "Karwowski, “Klasztor pp. cystersek w Ołoboku”"
+    loc: lit
 
   minakowska-zielonacka:
     cite: 'Maria Jadwiga Minakowska, Wielcy.pl genealogy database (sejm-wielki.pl), "Helena Zielonacka (ID: 2.976.216)"'

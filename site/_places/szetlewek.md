@@ -47,6 +47,34 @@ Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his bro
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+In 1796 Szetlewek passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen by the royal deed of 9 August 1796.[^82] About 1797 the Prussian survey counted 20 houses and 140 inhabitants at Szetlewek, four of them Jews.[^83] In 1799 the Government at Kalisz certified the debts on the estate, valued at 24,000 Reichsthaler, among them Ignatz von Radzinski's loan of 8,333 Reichsthaler 8 Groschen, secured on the rent.[^84] A contract of 1 October 1798 agreed to sell the miller Samuel Lucke 1,000 Morgen of the home farm for 12,333 Reichsthaler; in July 1799 Lucke, the burgomaster Nüchler and Kriede of Wrąbczynek renounced their agreement of 20 November 1798 to divide up the estate, over the pledge holder's delay.[^85] The valuation of 1803 put the estate at 31,171 Reichsthaler 23 Groschen 4 Pfennig, 1,724 Morgen with three full-holding peasants, five half-holders and nine lodgers, an inn, a smithy and a water mill, and recorded its lease to Radzinski from 1799 to 1805 at 7,800 florins a year.[^86] In 1805 Peter Friedrich von Triebenfeld was treating with von Otocki, who offered 10,000 Reichsthaler entry money and 1,500 a year as canon,[^87] and on 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease.[^88] By a bond of 1803 Major von Seehausen held 5,000 Reichsthaler on the estate; in 1816 his heir was told that the estate had returned to Michalina Prusimska in 1807.[^89]
+
+[^82]: [HZAN, Oe 1 Bü 14525, document 1, pp. 3, 7 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/1/#p7' | relative_url }}{% raw %}))
+
+[^83]: [AGAD 1/169/0/1/1745, p. 6, entry 279 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %})
+
+[^84]: [HZAN, Oe 1 Bü 14525, document 2, pp. 1, 2 (1799).]({% endraw %}{{ '/documents/oe1bu14525/2/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/2/#p2' | relative_url }}{% raw %}))
+
+[^85]: [HZAN, Oe 1 Bü 14526, document 24, p. 1 (1 October 1798); document 25, p. 2 (1 July 1799).]({% endraw %}{{ '/documents/oe1bu14526/24/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/25/#p2' | relative_url }}{% raw %}))
+
+[^86]: [HZAN, Oe 1 Bü 14525, document 23, pp. 1, 5, 6 (valuation of 1803).]({% endraw %}{{ '/documents/oe1bu14525/23/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p5' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14525/23/#p6' | relative_url }}{% raw %}))
+
+[^87]: [HZAN, Oe 1 Bü 9454, letter 163 (1805).]({% endraw %}{{ '/documents/oe1bu9454/163/' | relative_url }}{% raw %})
+
+[^88]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+
+[^89]: [GStA PK, III. HA MdA, III Nr. 12765, document 15, pp. 1, 2 (26 April 1816).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/iiihamdaiiinr12765/15/#p2' | relative_url }}{% raw %}))
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

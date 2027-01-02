@@ -185,6 +185,7 @@ en:
   places_tier_kind: Kind
   places_docs_h2: References in documents
   place_citations_h2: Citations
+  place_brief_history_h2: Brief history
   doclist_show_short: Show
   map_satellite: Satellite
   map_street: Map
@@ -424,6 +425,7 @@ en:
   tl_read_more: Read more about this era
   tl_further: Further reading
   tl_era_docs: Read the documents of this era
+  tl_places: Places
   sort: Sort
   sort_most_mentions: Most mentions
   sort_fewest_mentions: Fewest mentions
@@ -795,6 +797,7 @@ de:
   places_tier_kind: Art
   places_docs_h2: Verweise in Dokumenten
   place_citations_h2: Belege
+  place_brief_history_h2: Kurze Geschichte
   doclist_show_short: Anzeigen
   map_satellite: Satellit
   map_street: Karte
@@ -1035,6 +1038,7 @@ de:
   tl_read_more: Mehr zu dieser Epoche
   tl_further: Weiterführend
   tl_era_docs: Die Dokumente dieser Epoche lesen
+  tl_places: Orte
   sort: Sortieren
   sort_most_mentions: Meiste Nennungen
   sort_fewest_mentions: Wenigste Nennungen

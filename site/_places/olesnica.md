@@ -35,6 +35,32 @@ Village east of Zagórów. First mentioned as *Oleszyno* in a 1261 document wher
 
 </section>
 
+<section class="place-gaz place-history" id="history">
+<h2>{{ t.place_brief_history_h2 }}</h2>
+
+{% raw %}
+<div class="place-desc" lang="en" markdown="1">
+
+In 1791 the visitation of the parish of Zagórów counted 201 Catholics at Oleśnica,[^57] and about 1797 the Prussian survey numbered 18 houses and 202 inhabitants.[^58] By the royal grant of 19 June 1797 Oleśnica passed among the sixteen former church villages to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen.[^59] On 22 February 1804 he concluded a hereditary lease of the estate with Giese, Bagans and Gietzinger for 20,000 Reichsthaler entry money and a yearly rent of 2,000; in the same year Triebenfeld judged Kunkel and two colonists from Oleśnica unable to pay the 17,000 Reichsthaler due at Martinmas and Midsummer.[^60] On 18 September 1805 Triebenfeld petitioned the King to sequester the estate, the lessees having paid only half the entry money and no rent and sold off parts of it without the chamber's consent.[^61] On 28 January 1806 the Kalisz Chamber allowed the Prince to let Oleśnica and Szetlewek in hereditary lease,[^62] and in 1807 the estate was taken from the Prince by the Polish administrative commission and given to Michalina Prusimska.[^63]
+
+[^57]: [ADWł 85, p. 5 (visitation of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/#p5' | relative_url }}{% raw %})
+
+[^58]: [AGAD 1/169/0/1/1745, p. 3, entry 203 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
+
+[^59]: [HZAN, Oe 1 Bü 14525, document 8, p. 1 (grant of 19 June 1797).]({% endraw %}{{ '/documents/oe1bu14525/8/#p1' | relative_url }}{% raw %})
+
+[^60]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, p. 2 (reciting the lease of 22 February 1804); HZAN, Oe 1 Bü 9454, letter 118a (10 February 1804).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu9454/118a/' | relative_url }}{% raw %}))
+
+[^61]: [GStA PK, I. HA GR, Rep. 7 C, Nr. 3705, document 1, pp. 1-2 (18 September 1805).]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/ihagrrep7cnr3705/1/#p2' | relative_url }}{% raw %}))
+
+[^62]: [APP 53/968/0/-/801, document 2, p. 1 (28 January 1806).]({% endraw %}{{ '/documents/app539680801/2/#p1' | relative_url }}{% raw %})
+
+[^63]: [GStA PK, III. HA MdA, III Nr. 12765, document 2, p. 1 (2 March 1815).]({% endraw %}{{ '/documents/iiihamdaiiinr12765/2/#p1' | relative_url }}{% raw %})
+
+</div>
+{% endraw %}
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

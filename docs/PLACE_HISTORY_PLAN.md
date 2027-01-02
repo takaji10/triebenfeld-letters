@@ -1,6 +1,12 @@
 # Plan: the brief history on the place pages (2027-01-02, revised after the editor's rulings)
 
-Status: **ruled** by the editor, 2027-01-02. The editor asked (2027-01-02):
+Status: **ruled** by the editor, 2027-01-02; the **pilot is built** (2027-01-02)
+and is under the editor's look before the sweep. Pilot pages: `osiny`,
+`szetlewek`, `olesnica`, `nowawies-trabczyn`, `bukowe` (a short, sparse page),
+`trabczyn` (the exception), `trabczynskie-stare-oledry` and `lazinskie-oledry`
+(the Łazińsk group), and `zagorowo` (an authored page). English only, the German
+saved for later; the local gazetteer index (t072) is not yet run, so the
+remaining 135 local places wait on it. The editor asked (2027-01-02):
 "use the entire site corpus to build up the place pages, such as history and major
 events. Could you make a plan for how to enhance these pages, citing in the usual
 fashion whatever you include? We should make exceptions for Trąbczyn and the main
