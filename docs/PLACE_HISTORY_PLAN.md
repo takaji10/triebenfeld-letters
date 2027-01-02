@@ -208,6 +208,15 @@ reference/place_history/<slug>.yml    one place's brief history
   `reference/gazetteer/`). A history file for no place fails the check.
 - The file is never generated; it is edited by hand (or by the batch script) and
   committed with its batch.
+- **Combining the description and the brief history**: at the editor's look of
+  2027-01-02 the description and the brief history of Osiny repeated each other,
+  and the editor asked for one section, without repeating what the place is
+  (the header standfirst already says "Village west of Łazy"). A history file
+  may therefore set `merges_gazetteer: true`: its text then includes the facts
+  of the gazetteer description with their citations, and `place_pages.py` shows
+  only the Brief history section for that page (the gazetteer description and
+  its footnotes are not rendered twice; the gazetteer YAML itself is untouched).
+  Osiny is the first page so written.
 - It is rendered by `pipeline/places/place_pages.py` into the place page. The
   English comes first; the German is **saved for later** (the editor's ruling): a
   `text_de` may stand empty until written, and until then the German place page

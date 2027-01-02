@@ -21,24 +21,6 @@ hits_docs_count: 19
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.12586&amp;mlon=17.93077#map=15/52.12586/17.93077" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
-{% raw %}
-<div class="place-desc" lang="en" markdown="1">
-
-Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})), *Ossiny* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59] Osiny stands in the 1820 notice of the Kalisz Mortgage Commission (with Trąbczyn, Szetlewek and Nowa Wieś, for 7 October 1820), among the villages of the Trąbczyn estate in the 1839 and 1840 sale notices, and in the 1842 register of liquidation certificates at 346 złoty.[^60]
-
-[^56]: [Parish of Trąbczyn, marriages 1597–1775, p. 8 (image 342).](https://www.familysearch.org/search/film/008019975?cat=1051867)
-
-[^57]: APP, Konin Gr.120, fol. 164.
-
-[^58]: [*Nazwy miejscowe Polski*, 8:178.]({% endraw %}{{ '/literature/nmpol/#p-c20' | relative_url }}{% raw %})
-
-[^59]: [APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754.]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
-
-[^60]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
-
-</div>
-{% endraw %}
-
 </section>
 
 <section class="place-gaz place-history" id="history">
@@ -47,25 +29,35 @@ Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn 
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom before the land court at Konin over a pond on the Łukom estate whose waters he said had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny; the court ordered an inspection of the ground.[^61] At the judicial inspection of the Trąbczyn estates on 9 July 1754 Osiny numbered one full farmer, two half-farmers, two cottagers and three female lodgers, and its cottages were old and in need of repair.[^62] In 1775 the royal boundary commission between Trąbczyn and Łukom named Osiny among the Prusimski villages whose bounds were in dispute.[^63] The village paid 17 złoty 15 groszy in the hearth tax of 1789,[^64] and the visitation of the parish of Trąbczyn in 1791 counted 71 Catholics at Osiny.[^65] In 1796 Osiny passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, and about 1797 the Prussian survey counted 6 houses and 55 inhabitants there.[^66][^67] On 18 July 1806 the Prince's agent Peter Friedrich von Triebenfeld let the farmer Blazy Kukulski one Hufe at Osiny in perpetual hereditary lease for a hundred Reichsthaler entry money and thirty a year, free of labour services.[^68] In September and November 1869 the peasants of Osiny petitioned in the liquidation of the Trąbczyn estate.[^69]
+Osiny is first mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*, and *Nazwy miejscowe Polski* records the name as *Ossyny* by 1475;[^1][^2] maps of the area name it *Oszin* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})) and *Ossiny* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})). In 1589 Albert Trąmpczyński Otha of Trąbczyn cited Tomasz Łukomski of Łukom before the land court at Konin over a pond on the Łukom estate whose waters he said had flooded the woods, pasture and meadow of Trąbczyn, Nowa Wieś and Osiny; the court ordered an inspection of the ground.[^3] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^4] At the inspection of the Trąbczyn estates on the same day Osiny numbered one full farmer, two half-farmers, two cottagers and three female lodgers, and its cottages were old and in need of repair.[^5] In 1775 the royal boundary commission between Trąbczyn and Łukom named Osiny among the Prusimski villages whose bounds were in dispute,[^6] and in 1784 a court document challenging the inheritance of the Trąbczyn estate by Antoni Prusimski named a mill at Osiny.[^7] The village paid 17 złoty 15 groszy in the hearth tax of 1789,[^8] and the visitation of the parish of Trąbczyn in 1791 counted 71 Catholics there.[^9] In 1796 Osiny passed with Trąbczyn to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, and about 1797 the Prussian survey counted 6 houses and 55 inhabitants.[^10][^11] On 18 July 1806 the Prince's agent Peter Friedrich von Triebenfeld let the farmer Blazy Kukulski one Hufe at Osiny in perpetual hereditary lease for a hundred Reichsthaler entry money and thirty a year, free of labour services.[^12] Osiny stands in the 1820 notice of the Kalisz Mortgage Commission (with Trąbczyn, Szetlewek and Nowa Wieś, for 7 October 1820), among the villages of the Trąbczyn estate in the 1839 and 1840 sale notices, and in the 1842 register of liquidation certificates at 346 złoty;[^13] in September and November 1869 the peasants of Osiny petitioned in the liquidation of the Trąbczyn estate.[^14]
 
-[^61]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})
+[^1]: [Parish of Trąbczyn, marriages 1597-1775, p. 8 (image 342).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
-[^62]: [APP, Konin Gr.136, p. 3 (inspection of 9 July 1754, entered 12 July 1754); p. 4 (the list of holders).]({% endraw %}{{ '/documents/app53170koningr136/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %}))
+[^2]: [*Nazwy miejscowe Polski*, 8:178.]({% endraw %}{{ '/literature/nmpol/#p-c20' | relative_url }}{% raw %})
 
-[^63]: [APP, Konin Gr.145, p. 4 (the commission's act, 1775).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %})
+[^3]: [APP, 53/6/0/-/17, fol. 1 (12 June 1589).]({% endraw %}{{ '/documents/app536017/1/#p1' | relative_url }}{% raw %})
 
-[^64]: [APP, Kalisz Tab.21, p. 12, entry 181 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
+[^4]: [APP, Konin Gr.136, p. 5 (inspection of 9 July 1754, entered 12 July 1754).]({% endraw %}{{ '/documents/app53170koningr136/1/#p5' | relative_url }}{% raw %})
 
-[^65]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+[^5]: [APP, Konin Gr.136, pp. 3-4 (the same inspection).]({% endraw %}{{ '/documents/app53170koningr136/1/#p3' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %}))
 
-[^66]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
+[^6]: [APP, Konin Gr.145, p. 4 (the commission's act, 1775).]({% endraw %}{{ '/documents/app53170koningr145/1/#p4' | relative_url }}{% raw %})
 
-[^67]: [AGAD 1/169/0/1/1745, p. 3, entry 211 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
+[^7]: APP, Konin Gr.120, fol. 164 (Relationes [protocollon] 1786).
 
-[^68]: [HZAN, Oe 1 Bü 14526, document 6, pp. 1, 4, 6 (18 July 1806).]({% endraw %}{{ '/documents/oe1bu14526/6/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p4' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p6' | relative_url }}{% raw %}))
+[^8]: [APP, Kalisz Tab.21, p. 12, entry 181 (1789).]({% endraw %}{{ '/documents/app53640kalisztab21/1/#p12' | relative_url }}{% raw %})
 
-[^69]: [APŁ 39/98/0/-/1333, p. 12, entries 115 and 117 (index of the file, about 1870).]({% endraw %}{{ '/documents/apl399801333/1/#p12' | relative_url }}{% raw %})
+[^9]: [ADWł 85, p. 3 (visitation of 1791).]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
+
+[^10]: [HZAN, Oe 1 Bü 14525, document 1, p. 3 (deed of 9 August 1796; copy certified at Kalisz in July 1800).]({% endraw %}{{ '/documents/oe1bu14525/1/#p3' | relative_url }}{% raw %})
+
+[^11]: [AGAD 1/169/0/1/1745, p. 3, entry 211 (about 1797).]({% endraw %}{{ '/documents/agad1169011745/1/#p3' | relative_url }}{% raw %})
+
+[^12]: [HZAN, Oe 1 Bü 14526, document 6, pp. 1, 4, 6 (18 July 1806).]({% endraw %}{{ '/documents/oe1bu14526/6/#p1' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p4' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/documents/oe1bu14526/6/#p6' | relative_url }}{% raw %}))
+
+[^13]: [Dziennik Urzędowy Województwa Augustowskiego, 1820 nr 38, pp. 323-324; Dziennik Urzędowy Guberni Kaliskiej, 1839 nr 45, pp. 943-948; 1840 nr 5, Dodatek 1szy, pp. 65-69; 1842, Dodatek do nr 26, pp. 19-21.]({% endraw %}{{ '/newspapers/dziennikurzwojwagustowskiego1820n38/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1839n45/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1840n5/' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/newspapers/dziennikurzgubkaliskiej1842d26/' | relative_url }}{% raw %}))
+
+[^14]: [APŁ 39/98/0/-/1333, p. 12, entries 115 and 117 (index of the file, about 1870).]({% endraw %}{{ '/documents/apl399801333/1/#p12' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

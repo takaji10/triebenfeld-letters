@@ -8209,6 +8209,15 @@ zagorow.pl English is a source translation shown beside its original.
 
 ## The brief history built: the pilot and its rail (2027-01-02, t1034)
 
+- **`merges_gazetteer: true`** (2027-01-02, the editor's look of Osiny): when the
+  gazetteer description and the brief history say the same things, the history
+  file sets this flag and its `text_en` takes over the gazetteer's facts and
+  footnote citations in one prose section; `place_pages.py` then skips the
+  gazetteer description and its footnotes for that page (both loops: auto and
+  authored), so the page shows a single "Brief history". The header standfirst
+  already says what the place is; the text does not repeat "Village west of...".
+  The gazetteer YAML stays untouched. Only `osiny` has the flag so far.
+
 - Nine pilot files were written and committed (all `status: draft`, awaiting the
   editor's look): `osiny`, `szetlewek`, `olesnica`, `nowawies-trabczyn`,
   `bukowe`, `trabczyn`, `trabczynskie-stare-oledry`, `lazinskie-oledry` and the

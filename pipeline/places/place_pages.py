@@ -605,6 +605,8 @@ def main():
                 body += ['{% endraw %}', '</blockquote>', '</details>', '',
                          '</section>', '']
             desc = (pl.get('text_de') if lang == 'de' else pl.get('text_en')) or ''
+            if history_entry(slug).get('merges_gazetteer'):
+                desc = ''
             if desc.strip():
                 body += ['<section class="place-gaz" id="description">',
                          f'<div class="place-desc" lang="{lang}">', '']
@@ -765,9 +767,10 @@ def main():
             # forms' footnote references resolve by the same kramdown
             # numbering as the description's (the editor, 2026-10-27: the
             # superscripts lead somewhere and count from one)
-            names = [n for n in (g.get('names') or []) if n.get('form')]
-            text_en = (g.get('text_en') or '').strip()
-            fns = g.get('footnotes') or []
+            _merged = bool(history_entry(slug).get('merges_gazetteer'))
+            names = [] if _merged else [n for n in (g.get('names') or []) if n.get('form')]
+            text_en = '' if _merged else (g.get('text_en') or '').strip()
+            fns = [] if _merged else (g.get('footnotes') or [])
             if names or text_en or fns:
                 body += ['{% raw %}',
                          '<div class="place-desc" lang="en" markdown="1">', '']
